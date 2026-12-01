@@ -258,3 +258,11 @@ FUN_00019668 [0x00019668], task_ball_search [0x0103b5e4], FUN_0103b89c [0x0103b8
 - Tournament record update after the game (FUN_0001e810) only when the tournament type is 4; deff 0x22 (34) when the player does not qualify; checksum ~sum16 over 0x128 bytes written back [0x0001e810]. Matches the record layout in rom/rom_data (checksum at +0x128).
 - Ball search task 0x2b [0x0103b5e4]: waits (6-tick steps) until the search may run; if the counted balls equal the expected count it stops; else at the first pass of each round: event 0xd, deff 0xb, audit 0x25 (37), coil pulses, event 0xc / 0xe; each round waits up to 0x34 = 52 passes of 6 ticks (312 ticks) before the next search; **4 rounds** (round counter 1..4, ends when it passes 4): then game flag 0xb is set if fewer balls are found than expected, deff 0xb stopped. The spec's "5th search" is 4 here (the fifth round never starts; the spec's 10 s first trigger is the start condition FUN_0103a4d0, not re-read). To fix in game_flow.md 5.3: 4 rounds per task start.
 - Not re-read: high score entry 0x00018d54, slam tilt, replay.
+
+## Tilt and high score entry (game_flow.md sections 5.4, 5.6), checked in the decompile 2026-12-01
+
+tilt [0x0001db40], high_score_entry [0x00018d54]. Label: code.
+
+- Tilt (when FUN_0001da38 allows): message record 0x00090015 = deff 0x15 (21 TILT), leff 9, sound 0x17; event 0x66, state |= 0x200, audit 0x2a (42), flippers and slings off (FUN_0000d8c4, FUN_00006668, FUN_00003650), kill tasks with flag 0x1000, event 0x65 (modes stop), deff/leff/sound started, FUN_00017c24(0xf) (15, the post-tilt ball search delay: the spec's "15 s"), event 0x67 [0x0001db40]. Spec confirmed.
+- High scores: state |= 0x40; for each of the 6 score tables (record stride 0x24 at 0x040cfc48: grand champion and the four high scores, plus one) and each player whose score qualifies (FUN_00018b70 returns the place): the "player n" deff 0x1f (31) once per player, events 0x33-0x36 (hooks), initials entry deff 0x20 (32) with the place and the table; adj_get(0x3c) (adj 60) == 1 selects a 10-character entry (sounds 0x369/0x36a) else 3 characters (0x367/0x368); the score is inserted (FUN_00018c04) [0x00018d54]. Spec confirmed (deffs 31 and 32, 3-character initials by default).
+- Not re-read: replay (FUN_0001d7a0 family), the slam-tilt task 0x39, tournament result deffs 34-37 body.
