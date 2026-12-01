@@ -12,7 +12,7 @@ flowchart LR
   n0100a788["sub_0100a788\n0x0100a788"]:::root
   n0100bd1c["sub_0100bd1c\n0x0100bd1c"]:::root
   n0100dcc0["sub_0100dcc0\n0x0100dcc0"]:::root
-  n0100ff58["sub_0100ff58\n0x0100ff58"]:::root
+  n0100ff58["game_flag_0x3d_test\n0x0100ff58"]:::root
   n0100ff80["side_mode_gate\n0x0100ff80"]:::root
   n0100fff0["wizard_side_mode_start\n0x0100fff0"]:::root
   n01010100["sub_01010100\n0x01010100"]:::root
@@ -45,7 +45,7 @@ flowchart LR
   n0002c124["sub_0002c124\n0x0002c124"]:::gen
   n0002d24c["sub_0002d24c\n0x0002d24c"]:::gen
   n01002ac8["sub_01002ac8\n0x01002ac8"]:::gen
-  n01002b28["sub_01002b28\n0x01002b28"]:::gen
+  n01002b28["tasks_0x92_to_0x93_running\n0x01002b28"]:::gen
   n01023538["shot_multiplier_get\n0x01023538"]:::gen
   n0001aa40["current_player\n0x0001aa40"]:::named
   n0001caf0["score_add\n0x0001caf0"]:::named
@@ -53,12 +53,12 @@ flowchart LR
   n00000c3c["audit_add\n0x00000c3c"]:::named
   n0000af20["task_kill_range\n0x0000af20"]:::named
   n0000aa04["task_create\n0x0000aa04"]:::named
-  n01019058["sub_01019058\n0x01019058"]:::gen
-  n01027698["sub_01027698\n0x01027698"]:::gen
-  n0102970c["sub_0102970c\n0x0102970c"]:::gen
-  n01017780["sub_01017780\n0x01017780"]:::gen
-  n0101e2c8["sub_0101e2c8\n0x0101e2c8"]:::gen
-  n0101c8a4["sub_0101c8a4\n0x0101c8a4"]:::gen
+  n01019058["game_flag_0x1e_test\n0x01019058"]:::gen
+  n01027698["game_flag_0x1f_test\n0x01027698"]:::gen
+  n0102970c["game_flag_0x22_test\n0x0102970c"]:::gen
+  n01017780["task_0x9c_running\n0x01017780"]:::gen
+  n0101e2c8["task_0x9e_running\n0x0101e2c8"]:::gen
+  n0101c8a4["task_0xa0_running\n0x0101c8a4"]:::gen
   n000180c8["sub_000180c8\n0x000180c8"]:::gen
   n0000ab4c["sub_0000ab4c\n0x0000ab4c"]:::gen
   n010237ac["sub_010237ac\n0x010237ac"]:::gen
@@ -66,9 +66,9 @@ flowchart LR
   n0000acfc["task_sleep\n0x0000acfc"]:::named
   n000251f4["snd_play\n0x000251f4"]:::named
   n0100bcc0["sub_0100bcc0\n0x0100bcc0"]:::gen
-  n00005b58["flag_bit_test\n0x00005b58"]:::gen
+  n00005b58["game_flag_test\n0x00005b58"]:::gen
   n00005a88["game_flag_set\n0x00005a88"]:::named
-  n0100ff6c["sub_0100ff6c\n0x0100ff6c"]:::gen
+  n0100ff6c["game_flag_0x3c_test\n0x0100ff6c"]:::gen
   n0100feb4["sub_0100feb4\n0x0100feb4"]:::gen
   n0100fee8["allspark_all_six_counters_reached\n0x0100fee8"]:::named
   n000209b4["deff_start\n0x000209b4"]:::named
@@ -98,7 +98,7 @@ flowchart LR
   n0103aec0["multiball_start\n0x0103aec0"]:::named
   n0103628c["sub_0103628c\n0x0103628c"]:::gen
   n0000ae1c["task_kill\n0x0000ae1c"]:::named
-  n0103657c["sub_0103657c\n0x0103657c"]:::gen
+  n0103657c["game_flag_0x3e_test\n0x0103657c"]:::gen
   n0002fe30["strcpy\n0x0002fe30"]:::named
   n0002fe4c["strlen\n0x0002fe4c"]:::named
   n0104fb94["sub_0104fb94\n0x0104fb94"]:::gen

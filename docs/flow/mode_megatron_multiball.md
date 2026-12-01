@@ -32,7 +32,7 @@ flowchart LR
   n0100e29c["megatron_mb_d_hit\n0x0100e29c"]:::root
   n0100e798["sub_0100e798\n0x0100e798"]:::root
   n0100ee0c["sub_0100ee0c\n0x0100ee0c"]:::root
-  n0100ff6c["sub_0100ff6c\n0x0100ff6c"]:::root
+  n0100ff6c["game_flag_0x3c_test\n0x0100ff6c"]:::root
   n01024a60["sub_01024a60\n0x01024a60"]:::root
   n010309a4["energon_hit\n0x010309a4"]:::root
   n01035af0["wizard_requirement_set\n0x01035af0"]:::root
@@ -41,7 +41,7 @@ flowchart LR
   n0002c124["sub_0002c124\n0x0002c124"]:::gen
   n0002d24c["sub_0002d24c\n0x0002d24c"]:::gen
   n01002ac8["sub_01002ac8\n0x01002ac8"]:::gen
-  n01002b28["sub_01002b28\n0x01002b28"]:::gen
+  n01002b28["tasks_0x92_to_0x93_running\n0x01002b28"]:::gen
   n01023538["shot_multiplier_get\n0x01023538"]:::gen
   n0001aa40["current_player\n0x0001aa40"]:::named
   n0001caf0["score_add\n0x0001caf0"]:::named
@@ -49,9 +49,9 @@ flowchart LR
   n00000c3c["audit_add\n0x00000c3c"]:::named
   n0000af20["task_kill_range\n0x0000af20"]:::named
   n0000aa04["task_create\n0x0000aa04"]:::named
-  n01019058["sub_01019058\n0x01019058"]:::gen
-  n01027698["sub_01027698\n0x01027698"]:::gen
-  n0102970c["sub_0102970c\n0x0102970c"]:::gen
+  n01019058["game_flag_0x1e_test\n0x01019058"]:::gen
+  n01027698["game_flag_0x1f_test\n0x01027698"]:::gen
+  n0102970c["game_flag_0x22_test\n0x0102970c"]:::gen
   n0103a3c0["sub_0103a3c0\n0x0103a3c0"]:::gen
   n0000b248["task_running\n0x0000b248"]:::named
   n0100ae4c["sub_0100ae4c\n0x0100ae4c"]:::gen
@@ -72,8 +72,8 @@ flowchart LR
   n0000ae1c["task_kill\n0x0000ae1c"]:::named
   n000251f4["snd_play\n0x000251f4"]:::named
   n0000ba94["random_below\n0x0000ba94"]:::named
-  n0100be3c["sub_0100be3c\n0x0100be3c"]:::gen
-  n0100de78["sub_0100de78\n0x0100de78"]:::gen
+  n0100be3c["game_flag_0x25_test\n0x0100be3c"]:::gen
+  n0100de78["game_flag_0x29_test\n0x0100de78"]:::gen
   n000209b4["deff_start\n0x000209b4"]:::named
   n00017650["request_music_refresh\n0x00017650"]:::gen
   n01033e30["player_side\n0x01033e30"]:::named
@@ -100,7 +100,7 @@ flowchart LR
   n0100dec0["sub_0100dec0\n0x0100dec0"]:::gen
   n0100dd94["sub_0100dd94\n0x0100dd94"]:::gen
   n0100de8c["sub_0100de8c\n0x0100de8c"]:::gen
-  n00005b58["flag_bit_test\n0x00005b58"]:::gen
+  n00005b58["game_flag_test\n0x00005b58"]:::gen
   n01006760["sub_01006760\n0x01006760"]:::gen
   n0103aff4["sub_0103aff4\n0x0103aff4"]:::gen
   n0103096c["sub_0103096c\n0x0103096c"]:::gen
