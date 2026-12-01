@@ -140,7 +140,10 @@ def run(deff_id, fn, words=None, seed=None):
     mu.hook_add(UC_HOOK_CODE, hook_sleep, begin=TASK_SLEEP, end=TASK_SLEEP)
     mu.hook_add(UC_HOOK_CODE, hook_show, begin=SHOW_PAGES, end=SHOW_PAGES)
     for a in (TEXT_DRAW_STR, BITMAP_DRAW, 0x23c7c): mu.hook_add(UC_HOOK_CODE, hook_draw, begin=a, end=a)
-    for a in SOUND: mu.hook_add(UC_HOOK_CODE, lambda uc, ad, sz, ud: uc.reg_write(UC_ARM_REG_PC, uc.reg_read(UC_ARM_REG_LR)), begin=a, end=a)
+    def hook_sound(uc, ad, sz, ud):     # sound start 0x24ae4(call): logged, not run (rom_data/sound/sound_call_uses.csv)
+        st.setdefault('sounds', []).append((st['tick'], R(0), uc.reg_read(UC_ARM_REG_LR) - 4)); uc.reg_write(UC_ARM_REG_PC, uc.reg_read(UC_ARM_REG_LR))
+    for a in SOUND: mu.hook_add(UC_HOOK_CODE, hook_sound, begin=a, end=a)
+    mu.hook_add(UC_HOOK_CODE, lambda uc, ad, sz, ud: st.setdefault('leffs', []).append((st['tick'], R(0), uc.reg_read(UC_ARM_REG_LR) - 4)), begin=0x7c10, end=0x7c10)   # leff_start(id): logged, still executed
     mu.hook_add(UC_HOOK_CODE, lambda uc, ad, sz, ud: (st.__setitem__('stop', 'returned'), uc.emu_stop()), begin=0x800000, end=0x800003)
     # task_create FUN_0000ac20(fn, 0, stack size) -> task block: the child is queued (block at 0x00810000 + k x 0x100, zeroed) and run after its parent
     # returns, one at a time (limit 4 of the README: no interleaving); the block keeps the words the parent stored after the call (+0x30 = round...)
@@ -257,6 +260,10 @@ def main():
             w = csv.writer(fh); w.writerow(['seq', 'tick', 'kind', 'arg', 'page', 'x', 'y', 'p5', 'p6', 'p7', 'caller', 'flips_before'])
             for k, r in enumerate(st['draws'][:3000]):
                 w.writerow([k] + list(r[:9]) + [hex(r[9]), r[10]])
+        with open(d + '/events.csv', 'w', newline='') as fh:
+            w = csv.writer(fh); w.writerow(['tick', 'kind', 'arg', 'caller'])
+            for t, a, lr in st.get('sounds', []): w.writerow([t, 'sound', hex(a), hex(lr)])
+            for t, a, lr in st.get('leffs', []): w.writerow([t, 'leff', a, hex(lr)])
         summ.append((sub, hex(fn), st['stop'], len(st['flips']), len(frames), st['tick'], len(st['draws']), st['children']))
         print(summ[-1], flush=True)
     with open(out + '/summary.csv', 'w', newline='') as fh:
