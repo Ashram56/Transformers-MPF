@@ -144,7 +144,7 @@ flowchart LR
   n0000febc["sub_0000febc\n0x0000febc"]:::gen
   n0000ff00["sub_0000ff00\n0x0000ff00"]:::gen
   n01033244["sub_01033244\n0x01033244"]:::gen
-  n01033f54["sub_01033f54\n0x01033f54"]:::gen
+  n01033f54["side_choice_finish_deff_0x29\n0x01033f54"]:::gen
   n0000ae1c["task_kill\n0x0000ae1c"]:::named
   n010062f0["pause_timers\n0x010062f0"]:::gen
   n01031630["skill_shot_top_lane_hit\n0x01031630"]:::gen
