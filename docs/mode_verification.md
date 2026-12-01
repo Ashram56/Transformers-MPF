@@ -232,3 +232,11 @@ Ghidra had no function at the timer-task entry points (they are only referenced 
 - Ironhide timer, entry 0x0101acfc: same body on byte 0x350b0, task_set_id(0xa7), total FUN_0101b2d0 [0x0101ad6c-0x0101ad88]. Ratchet timer, entry 0x0101224c: byte 0x34f14, task_set_id(0xab), total FUN_01012770 [0x010122bc-0x010122d8]. Equal to the spec.
 - Mudflap & Skids grace, entry 0x01019504: sleep 0x9c (156 ticks), then the total FUN_010194ac unless the state word has 0x310 bits [0x01019504]. The spec says "a short grace": 156 ticks (2.5 s).
 - Combo window, FUN_01002b5c [0x01002b5c]: after the countdown reaches 0 the task re-tags itself 0x93, calls FUN_00017650 and **sleeps 0x7d = 125 ticks** [0x01002bc8-0x01002bdc]. The spec's 124 is corrected to 125 (it was inferred from a stack write in the broken decompile). The pause polarity is confirmed in the disassembly: FUN_01002b40 true -> sleep 7 and no subtraction.
+
+## End of ball and game over (game_flow.md section 6), checked in the decompile 2026-12-01
+
+FUN_00019e44 [0x00019e44], FUN_0001a144 [0x0001a144]. Label: code.
+
+- End of ball runs only if tasks 0x29 and 0x2a are not running and the state word has no 0x10 (no game). Event 0x1e (veto-able), state |= 4, task_set_id(0x2a), event 0x1d (the game hooks end the modes), audit 8; audits 0x28 / 0x29 (#40 / #41) when the left / right outlane save-window task 0x37 / 0x38 is running; waits up to the stored tick count (0x33324) while FUN_0000b424(0x2000) holds ("total" displays), then while state & 0x100; playfield multiplier = 1 (FUN_0001cce0(1)); if not tilted (state & 0x200 == 0): event 0x14, state |= 1, deff 0x19 (25, the bonus display) waited for, then event 0x16 with the player and score_add_player (the bonus is added only if the event is not vetoed), event 0x15; state & ~1, wait for tasks 0x33-0x34 and FUN_0000febc(2) (replay), FUN_0000d82c, state & 0xfdfd; event 0x1f; state & ~4; next_up() false -> game over, else ball_start() [0x00019e44]. Spec confirmed.
+- Game over: event 0x2a, state |= 0x18, high_score_entry, FUN_00019668 (match), event 0x2b, attract_start, state & ~8 [0x0001a144]. Spec confirmed.
+- Still not re-read (OS code, same family as Tron): game start 0x00019c64, ball start 0x00019d30, next_up 0x0001abb4, match 0x00019668, high scores 0x00018d54, slam tilt, ball search.
