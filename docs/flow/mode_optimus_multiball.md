@@ -73,7 +73,7 @@ flowchart LR
   n0000b248["task_running\n0x0000b248"]:::named
   n00020a90["deff_is_active\n0x00020a90"]:::gen
   n01029558["sub_01029558\n0x01029558"]:::gen
-  n01029754["sub_01029754\n0x01029754"]:::gen
+  n01029754["flag_0x22_or_tasks_0xb9_0xba_running\n0x01029754"]:::gen
   n01029670["sub_01029670\n0x01029670"]:::gen
   n01035d00["wizard_requirements_done_count\n0x01035d00"]:::gen
   n00005b58["game_flag_test\n0x00005b58"]:::gen

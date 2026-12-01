@@ -23,7 +23,7 @@ flowchart LR
   n01010544["deff_081_complete_all_shots\n0x01010544"]:::root
   n01010958["sub_01010958\n0x01010958"]:::root
   n01022b88["sub_01022b88\n0x01022b88"]:::root
-  n01024a60["sub_01024a60\n0x01024a60"]:::root
+  n01024a60["multiball_start_with_flag_0x14\n0x01024a60"]:::root
   n01027510["sub_01027510\n0x01027510"]:::root
   n01029558["sub_01029558\n0x01029558"]:::root
   n010359f4["sub_010359f4\n0x010359f4"]:::root

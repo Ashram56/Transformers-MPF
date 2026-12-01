@@ -35,7 +35,7 @@ flowchart LR
   n010243b4["allspark_mystery_award\n0x010243b4"]:::root
   n01024808["sub_01024808\n0x01024808"]:::root
   n01024924["start_task_0x5f_return_1\n0x01024924"]:::root
-  n01024a60["sub_01024a60\n0x01024a60"]:::root
+  n01024a60["multiball_start_with_flag_0x14\n0x01024a60"]:::root
   n01024b14["sub_01024b14\n0x01024b14"]:::root
   n01024e90["sub_01024e90\n0x01024e90"]:::root
   n01024f24["sub_01024f24\n0x01024f24"]:::root
@@ -46,7 +46,7 @@ flowchart LR
   n0102c8a4["game_flag_0x4d_test\n0x0102c8a4"]:::root
   n0102d31c["super_pops_light\n0x0102d31c"]:::root
   n0102e9c0["twobank_hit\n0x0102e9c0"]:::root
-  n010308a8["sub_010308a8\n0x010308a8"]:::root
+  n010308a8["store_disabled_switch_mask_for_player\n0x010308a8"]:::root
   n01030908["sub_01030908\n0x01030908"]:::root
   n01030934["energon_set_value\n0x01030934"]:::root
   n0103096c["no_multiball_running\n0x0103096c"]:::root
@@ -142,12 +142,12 @@ flowchart LR
   n01024fe0["sub_01024fe0\n0x01024fe0"]:::gen
   n010276e0["sub_010276e0\n0x010276e0"]:::gen
   n01027628["sub_01027628\n0x01027628"]:::gen
-  n01029754["sub_01029754\n0x01029754"]:::gen
+  n01029754["flag_0x22_or_tasks_0xb9_0xba_running\n0x01029754"]:::gen
   n01029670["sub_01029670\n0x01029670"]:::gen
-  n0102c56c["sub_0102c56c\n0x0102c56c"]:::gen
-  n0102d270["sub_0102d270\n0x0102d270"]:::gen
-  n0102d2bc["sub_0102d2bc\n0x0102d2bc"]:::gen
-  n0102e994["sub_0102e994\n0x0102e994"]:::gen
+  n0102c56c["pop_value_grow\n0x0102c56c"]:::gen
+  n0102d270["super_pops_value\n0x0102d270"]:::gen
+  n0102d2bc["super_pops_hits\n0x0102d2bc"]:::gen
+  n0102e994["no_multiball_no_timed_mode\n0x0102e994"]:::gen
   n01004394["fast_scoring_start\n0x01004394"]:::gen
   n0102e88c["fast_scoring_set_hits_needed\n0x0102e88c"]:::gen
   n0000d480["sw_is_disabled\n0x0000d480"]:::named
