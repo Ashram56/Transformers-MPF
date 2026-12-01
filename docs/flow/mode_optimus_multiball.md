@@ -62,7 +62,7 @@ flowchart LR
   n01033e30["player_side\n0x01033e30"]:::named
   n0103a5ec["balls_in_play\n0x0103a5ec"]:::named
   n0103aec0["multiball_start\n0x0103aec0"]:::named
-  n01027510["sub_01027510\n0x01027510"]:::gen
+  n01027510["shot_mask_state_init_group_1fc0\n0x01027510"]:::gen
   n00005a38["game_flag_clear\n0x00005a38"]:::named
   n01025028["sub_01025028\n0x01025028"]:::gen
   n0000ab4c["task_create_replace\n0x0000ab4c"]:::gen
@@ -72,7 +72,7 @@ flowchart LR
   n0000aaf8["task_create_if_not_running\n0x0000aaf8"]:::gen
   n0000b248["task_running\n0x0000b248"]:::named
   n00020a90["deff_is_active\n0x00020a90"]:::gen
-  n01029558["sub_01029558\n0x01029558"]:::gen
+  n01029558["shot_mask_state_init_group_2010\n0x01029558"]:::gen
   n01029754["flag_0x22_or_tasks_0xb9_0xba_running\n0x01029754"]:::gen
   n01029670["record_accessor_0c7400_x7\n0x01029670"]:::gen
   n01035d00["wizard_requirements_done_count\n0x01035d00"]:::gen

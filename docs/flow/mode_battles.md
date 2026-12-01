@@ -32,8 +32,8 @@ flowchart LR
   n010161e4["sub_010161e4\n0x010161e4"]:::root
   n0101633c["sub_0101633c\n0x0101633c"]:::root
   n01017824["sub_01017824\n0x01017824"]:::root
-  n0101795c["sub_0101795c\n0x0101795c"]:::root
-  n01017a78["sub_01017a78\n0x01017a78"]:::root
+  n0101795c["timed_battle_start_tasks_0x9c_0x68\n0x0101795c"]:::root
+  n01017a78["timed_battle_add_seconds_0x9c\n0x01017a78"]:::root
   n01017b24["sub_01017b24\n0x01017b24"]:::root
   n01017d40["sub_01017d40\n0x01017d40"]:::root
   n01017d98["sub_01017d98\n0x01017d98"]:::root
@@ -58,7 +58,7 @@ flowchart LR
   n0101ceb8["sub_0101ceb8\n0x0101ceb8"]:::root
   n0101e3c8["sub_0101e3c8\n0x0101e3c8"]:::root
   n0101e400["sub_0101e400\n0x0101e400"]:::root
-  n0101e528["sub_0101e528\n0x0101e528"]:::root
+  n0101e528["timed_battle_add_seconds_0x9e\n0x0101e528"]:::root
   n0101e5d4["sub_0101e5d4\n0x0101e5d4"]:::root
   n0101e8ac["sub_0101e8ac\n0x0101e8ac"]:::root
   n0101fd34["sub_0101fd34\n0x0101fd34"]:::root
@@ -68,8 +68,8 @@ flowchart LR
   n01020074["sub_01020074\n0x01020074"]:::root
   n01022854["sub_01022854\n0x01022854"]:::root
   n010229ec["battle_next_choice\n0x010229ec"]:::root
-  n01022aa0["sub_01022aa0\n0x01022aa0"]:::root
-  n01022b88["sub_01022b88\n0x01022b88"]:::root
+  n01022aa0["lit_battle_set_for_player\n0x01022aa0"]:::root
+  n01022b88["battles_end_by_mask\n0x01022b88"]:::root
   n01022c20["sub_01022c20\n0x01022c20"]:::root
   n01022ca8["battle_move_lit_allowed\n0x01022ca8"]:::root
   n01022cf8["battle_lit_advance\n0x01022cf8"]:::root
@@ -77,8 +77,8 @@ flowchart LR
   n01022dbc["sub_01022dbc\n0x01022dbc"]:::root
   n01022e08["battle_start\n0x01022e08"]:::root
   n01022f34["sub_01022f34\n0x01022f34"]:::root
-  n01022f64["sub_01022f64\n0x01022f64"]:::root
-  n01023048["sub_01023048\n0x01023048"]:::root
+  n01022f64["any_battle_running\n0x01022f64"]:::root
+  n01023048["battles_call_01022fc4_for_running\n0x01023048"]:::root
   n01023058["sub_01023058\n0x01023058"]:::root
   n010230d0["sub_010230d0\n0x010230d0"]:::root
   n01023150["leff_104\n0x01023150"]:::root
