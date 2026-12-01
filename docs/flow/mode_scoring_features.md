@@ -40,7 +40,7 @@ flowchart LR
   n0102d270["sub_0102d270\n0x0102d270"]:::root
   n0102d2bc["sub_0102d2bc\n0x0102d2bc"]:::root
   n0102d31c["super_pops_light\n0x0102d31c"]:::root
-  n0102e88c["sub_0102e88c\n0x0102e88c"]:::root
+  n0102e88c["fast_scoring_set_hits_needed\n0x0102e88c"]:::root
   n0102e994["sub_0102e994\n0x0102e994"]:::root
   n0102e9c0["twobank_hit\n0x0102e9c0"]:::root
   n010320a4["sub_010320a4\n0x010320a4"]:::root

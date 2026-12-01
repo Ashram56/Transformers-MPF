@@ -9,7 +9,7 @@ flowchart LR
   n00005fd4["coilgroup_pulse\n0x00005fd4"]:::root
   n01004644["sub_01004644\n0x01004644"]:::root
   n0103070c["sub_0103070c\n0x0103070c"]:::root
-  n010307a0["sub_010307a0\n0x010307a0"]:::root
+  n010307a0["adj_0x60_threshold_then_0103070c\n0x010307a0"]:::root
   n0105233c["parse_dollar_hex_string\n0x0105233c"]:::root
   n00004f78["error_log\n0x00004f78"]:::named
   n00001e50["sub_00001e50\n0x00001e50"]:::gen

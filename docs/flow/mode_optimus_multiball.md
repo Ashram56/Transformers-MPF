@@ -75,7 +75,7 @@ flowchart LR
   n01029558["sub_01029558\n0x01029558"]:::gen
   n01029754["sub_01029754\n0x01029754"]:::gen
   n01029670["sub_01029670\n0x01029670"]:::gen
-  n01035d00["sub_01035d00\n0x01035d00"]:::gen
+  n01035d00["wizard_requirements_done_count\n0x01035d00"]:::gen
   n00005b58["game_flag_test\n0x00005b58"]:::gen
   n01007b40["start_task_0x5f_when_000180c8\n0x01007b40"]:::gen
   n0002fe30["strcpy\n0x0002fe30"]:::named
