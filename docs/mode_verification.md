@@ -187,3 +187,13 @@ FUN_0102e994 [0x0102e994], 2-bank hit FUN_0102e9c0 [0x0102e9c0], FUN_01004520, F
 - Addition not in the spec: FUN_01004644 also calls FUN_0103070c(1) when adj_get(0x60) > 2 (adj 96); not decoded here.
 - Countdown: wait_display_idle(0x138), then 11 x 6 = 66 ticks per count (restarting the 66 when the ball is not free-running, FUN_0100683c), count - 1 until 0, task 0xae killed, 0xfa = 250 ticks, total FUN_01004950 (deff 137) [0x01004220]. Spec confirmed (the "1.07 s" is 66 ticks).
 - ADD MORE TIME: adds adj_get(0x51) (or the argument), cap 0x5a, returns the added amount [0x0100457c]. Spec confirmed.
+
+## Skill shots (game_flow.md section 5.1), checked in the decompile 2026-12-01
+
+Arming FUN_01031928 [0x01031928], top-lane arming FUN_01031518 [0x01031518], super arming FUN_0103177c [0x0103177c], top-lane hit FUN_01031630 [0x01031630], super hit FUN_01031848 [0x01031848], values FUN_01031590, FUN_010315e0, FUN_010317cc, cancel FUN_010319f4, flipper shift FUN_0103196c [0x0103196c]. Label: code.
+
+- Arming: serve type 1 cancels (FUN_010319f4); types 3 and 4 arm both skill shots; other types do nothing [0x01031928]. Spec confirmed.
+- Lit lane mask (0x3570c) = 2 for an Autobot player, else 1; task 0xb2, flag 0x11 cleared [0x01031518]. Flipper: mask >> 1, 0 -> 2 (toggles with two lanes); flag 0x11 is set (bit in the game-flag word) only when the side choice is not running [0x0103196c]. Spec confirmed.
+- Top-lane hit on the lit lane while task 0xb2 runs: flag 0x11 clear (hands free): 350,000 + 25,000 x byte 0x021120d3 + p (0x021120d4 + p-1), cap 0x7a120 = 500,000 [0x010315e0], count + 1; flag set: 0x3d090 + 25,000 x byte 0x021120cf + p (0x021120d0 + p-1) = 250,000 + 25,000 x count, cap 500,000 [0x01031590]; deff 0x2a with the lane and the flag. Either way (lit lane or not) both skill tasks are cancelled [0x01031630]. Spec confirmed.
+- Super skill shot: 500,000 + 100,000 x byte 0x021120d7 + p (0x021120d8 + p-1), cap 0xf4240 = 1,000,000; count + 1; deff through task 0x65; both tasks cancelled [0x010317cc, 0x01031848]. Spec confirmed.
+- Not re-read: the end-of-skill-shot switch counters (FUN_010313cc, FUN_01031420, FUN_01031470, objects 0x31400 / 0x3140c), and the OS parts of game_flow.md (game start 0x00019c64, ball start 0x00019d30, ball save 0x00017acc, tilt 0x0001da8c, bonus, match, high scores): those are OS code, same family as Tron, with a Ghidra decompile but not yet re-read against the spec.
