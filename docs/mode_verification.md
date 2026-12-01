@@ -205,3 +205,10 @@ ball_save_arm [0x00017acc], ball_save_task [0x00017a28], ball_save_try [0x00017b
 - Ball save: adj_get(0x26) (adj 38) = 0 -> not armed; else task 0x31 with the seconds in its argument; the task counts down seconds x 0x3e (62 ticks per second) in 6-tick steps, holding while FUN_000179dc says the playfield is not valid; at the end it kills task 0x32, stops leff 0xe, and itself sleeps 0xda = 218 ticks (the 3.54 s grace) [0x00017acc, 0x00017a28]. Spec confirmed.
 - ball_save_try(n): n != 0 kills tasks 0x37-0x38; n = 1 or 2 (outlane left / right) starts task 0x37 / 0x38 for 0x271 = 625 ticks (10.2 s, an early-save window the spec marks "not traced"); if the save is available (FUN_00017b24; for n != 0 also FUN_0103b4ac) -> FUN_00017be4, deff 0x14, leff 0xf, audit 0x2b [0x00017b3c]. Spec confirmed, window length added.
 - Tilt warning: only when FUN_0001da38 (coin door tilt rule, adj 64) allows; if warnings (0x37628) < adj_get(0x20) (adj 32): event 0x68 (message deff/leff/sound), warnings + 1; else tilt() [0x0001da8c]. Spec confirmed (adj 32 = TILT WARNINGS).
+
+## Extra ball and special (game_flow.md section 5.5), checked in the decompile 2026-12-01
+
+FUN_01007b40 [0x01007b40], FUN_01007b74 [0x01007b74], FUN_01008528 [0x01008528], FUN_01008684 [0x01008684]. Label: code.
+
+- Light extra ball: the OS lit counter FUN_000180c8(0); if it accepted, task 0x5f (FUN_01007b14, deff 53) [0x01007b40]. Collect: if FUN_00018090 (lit), OS award FUN_00018204(0), deff 0x36 = 54 [0x01007b74]. Spec confirmed.
+- Light special: lamp 0x35 = 53 on, task 0x61 (deff 55); and it keeps a record in NVRAM 0x02102cf8..0x02102d04 (count of lights, not in the spec; plus a checksum word: the 12-byte block 0x02102cf8 is summed by FUN_00001c50 and stored inverted at 0x02102d04; when the state word has bit 0x10 set (no game) the counters at 0x02102cf8 and 0x02102d00 are incremented, else the one at 0x02102cfc) [0x01008528]. Collect: if lamp 53 lit, lamp off, OS special FUN_0001d7a0(0), task 0x62 (deff 56) [0x01008684]. Spec confirmed; NVRAM record added (probably an audit-style counter pair: play vs. demo/attract awards, inferred).
