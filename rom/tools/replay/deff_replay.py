@@ -139,7 +139,7 @@ def run(deff_id, fn, words=None, seed=None):
     mu.hook_add(UC_HOOK_CODE, lambda uc, a, sz, ud: st.__setitem__('random_calls', st.get('random_calls', 0) + 1), begin=0xba94, end=0xba94)      # random_below (entry only counted, still executed)
     mu.hook_add(UC_HOOK_CODE, hook_sleep, begin=TASK_SLEEP, end=TASK_SLEEP)
     mu.hook_add(UC_HOOK_CODE, hook_show, begin=SHOW_PAGES, end=SHOW_PAGES)
-    for a in (TEXT_DRAW_STR, BITMAP_DRAW): mu.hook_add(UC_HOOK_CODE, hook_draw, begin=a, end=a)
+    for a in (TEXT_DRAW_STR, BITMAP_DRAW, 0x23c7c): mu.hook_add(UC_HOOK_CODE, hook_draw, begin=a, end=a)
     for a in SOUND: mu.hook_add(UC_HOOK_CODE, lambda uc, ad, sz, ud: uc.reg_write(UC_ARM_REG_PC, uc.reg_read(UC_ARM_REG_LR)), begin=a, end=a)
     mu.hook_add(UC_HOOK_CODE, lambda uc, ad, sz, ud: (st.__setitem__('stop', 'returned'), uc.emu_stop()), begin=0x800000, end=0x800003)
     # task_create FUN_0000ac20(fn, 0, stack size) -> task block: the child is queued (block at 0x00810000 + k x 0x100, zeroed) and run after its parent
