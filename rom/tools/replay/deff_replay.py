@@ -37,6 +37,19 @@ def mix(fg, bg):
     m = fg >> 4
     return (((bg & m) | (fg & ~m)) & 0x0f).astype(np.uint8)
 
+def tournament_record():
+    """A valid tournament record 0 of NVRAM (tournament_get 0x1ec30 reads 0x02100000 + DAT_02100bb8 * 300; valid = u16 at +0x128 equals ~FUN_00001c50(record, 0x128), the
+    checksum 0x1c50; type u32 at +0x124 = 4 is what the attract pages 0x276a8.. test). Test inputs chosen by us, not ROM data: +0x28 = 1, +0x2c = 1, +0x31 = 2, +0x34 = "TEST", +0x4c = 5.
+    Set with env DEFF_TOURN=1 (the pages of effect 1 that return at once without a tournament)."""
+    r = bytearray(0x12a)
+    struct.pack_into('<I', r, 0x124, 4); struct.pack_into('<I', r, 0x28, 1); struct.pack_into('<I', r, 0x2c, 1); r[0x31] = 2; r[0x34:0x38] = b'TEST'; struct.pack_into('<I', r, 0x4c, 5)
+    c = 0
+    for b in r[:0x128]: c = (((b + (c & 0xffff)) * 0x10000) & 0xffffffff)
+    c = 0
+    for b in r[:0x128]: c = ((b + (c & 0xffff)) & 0xffff)
+    struct.pack_into('<H', r, 0x128, (~c) & 0xffff)
+    return bytes(r)
+
 SNAP = None
 def boot_snapshot():
     """Factory state (code): FUN_00023758 0x00023758 (image heap header at 0x01098000, as Iron Man's image_heap_init 0x2725c) then factory_reset_state FUN_000265e8 0x000265e8
@@ -64,6 +77,7 @@ def run(deff_id, fn, words=None, seed=None):
     st = {'tick': 0, 'stop': None, 'draws': [], 'flips': [], 'sleeps': 0}
     if not os.environ.get('DEFF_NOBOOT'):
         sn = boot_snapshot(); mu.mem_write(0x34058, sn[0]); mu.mem_write(0x02000000, sn[1]); mu.mem_write(0x01098000, sn[2])
+    if os.environ.get('DEFF_TOURN'): mu.mem_write(0x02100000, tournament_record())
     mu.mem_write(FAKE_TASK, bytes(0x70)); mu.mem_write(FAKE_TASK + 0x24, struct.pack('<H', deff_id)); mu.mem_write(TASKPTR, struct.pack('<I', FAKE_TASK))
     for off, v in (words or {}).items(): mu.mem_write(FAKE_TASK + off, struct.pack('<I', v & 0xffffffff))
     if seed is not None: mu.mem_write(SEED, struct.pack('<I', seed & 0xffffffff))     # LCG state of FUN_0000ba64 (x = x * 0x19660d + 1), read by random_below 0xba94
