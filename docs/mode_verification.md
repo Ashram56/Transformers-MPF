@@ -266,3 +266,10 @@ tilt [0x0001db40], high_score_entry [0x00018d54]. Label: code.
 - Tilt (when FUN_0001da38 allows): message record 0x00090015 = deff 0x15 (21 TILT), leff 9, sound 0x17; event 0x66, state |= 0x200, audit 0x2a (42), flippers and slings off (FUN_0000d8c4, FUN_00006668, FUN_00003650), kill tasks with flag 0x1000, event 0x65 (modes stop), deff/leff/sound started, FUN_00017c24(0xf) (15, the post-tilt ball search delay: the spec's "15 s"), event 0x67 [0x0001db40]. Spec confirmed.
 - High scores: state |= 0x40; for each of the 6 score tables (record stride 0x24 at 0x040cfc48: grand champion and the four high scores, plus one) and each player whose score qualifies (FUN_00018b70 returns the place): the "player n" deff 0x1f (31) once per player, events 0x33-0x36 (hooks), initials entry deff 0x20 (32) with the place and the table; adj_get(0x3c) (adj 60) == 1 selects a 10-character entry (sounds 0x369/0x36a) else 3 characters (0x367/0x368); the score is inserted (FUN_00018c04) [0x00018d54]. Spec confirmed (deffs 31 and 32, 3-character initials by default).
 - Not re-read: replay (FUN_0001d7a0 family), the slam-tilt task 0x39, tournament result deffs 34-37 body.
+
+## Slam tilt (game_flow.md section 5.4), checked in the decompile 2026-12-01
+
+Slam tilt handler (the function containing line 26760 of tf_decompiled.c, before FUN_0001d50c) and task FUN_0001d50c [0x0001d50c]. Label: code.
+
+- Handler: ignored while state & 0x100, when the switch is not active (FUN_0000d464) or task 0x39 already runs; event 0x55 (veto), state |= 0x200, FUN_000064f0, FUN_00003650, kill tasks with flag 0x1000, event 0x54, kill tasks 0x3a, create task 0x39, deff 0x18 (24 SLAM TILT), leff 0xc (12), sound 0x18, FUN_00017c24(0xf). Spec confirmed (deff 24, leff 12, sound 0x018).
+- Task 0x39: sleep 0xda (218 ticks, 3.5 s), re-tag itself 0x3a, sleep 0x5d (93 ticks), then the no-return call thunk_FUN_000100d0(0) [0x0001d50c]: the machine restarts (the spec's "resets the game"), 311 ticks (5.1 s) after the slam.
