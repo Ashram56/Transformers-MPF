@@ -133,3 +133,6 @@ Open items:
 2. 225 library animations keep a 50 ms placeholder frame time; about 35 effects need live play to capture.
 3. Meaning of the sound call fields at +0x0c..+0x13 (`flags_0x10` holds values like 0x1b0, 0x1ff) is not decoded.
 4. 60 samples are in no sound call; they may be played directly or be unused.
+
+## Source status of the capture-derived files (2026-12-01)
+Authoritative (code or replay): `rom_data/dmd_durations.csv` (effect durations, replay), `rom_data/dmd_replay/` (draws), `rom_data/leff_replay*.csv`, `rom_data/io/coil_time_from_code.csv` and `coils.csv` pulse times (descriptors), `rom_data/settings/adj_labels_replay.csv`. Still from the PinMAME capture, to be replaced and not to be used as ROM data: `mpf_package/media/dmd/deffs/*/timing.json` (153), `config/shows/lampfx_*.yaml` (111; 27 regenerated in `config/shows_replay/`), `rom_data/io/coil_timing.csv`. Waiver status: not recorded (docs/pinmame_waivers.md) pending Vincent.
