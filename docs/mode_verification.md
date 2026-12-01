@@ -104,3 +104,15 @@ FUN_01000eac [0x01000eac], FUN_01000ee0 [0x01000ee0], FUN_01000f00 [0x01000f00],
 - Bonus Hold: when game flag 0x4b is set and not in the end state (DAT_00031468 & 0x200 == 0), the held bonus is replaced by the full base (count x 670 + held) [0x01000f68]. Spec confirmed.
 - Display: sound 0x21 when player_side() == 1, else 0x20, then 0x77, 0x78, the multiplier count-up 2..N (8 frames per step below 6, else 4, sound 0x76), 0x79, then the total with 0x7a [0x01000ffc]. The spec's mapping of 0x21 to Autobot rests on the meaning of player_side() == 1, not re-read here.
 - Not re-read here: lanes (section 5), shot multipliers (section 6), whose spec lines still come from the traces plus the earlier code reading; to do next.
+
+## Lanes and shot multipliers (combos_and_multipliers.md sections 5-6), checked in the decompile 2026-12-01
+
+Left lanes FUN_0102db28 [0x0102db28], right lanes FUN_0102e208 [0x0102e208], light multipliers FUN_010236e8 [0x010236e8], shot multiplier FUN_01023538 [0x01023538], display deff 50 [0x01023c5c]. Label: code.
+
+- Lamp not lit: lamp lit, leff 0x61 (left) / 0x64 (right), sound 0x169 / 0x16d, 2,500 (0x9c4). Lamp lit: leff 0x62 / 0x65, sound 0x168 / 0x16c, 1,000. Group complete (FUN_000088d4 test on the group): group cleared, completions (0x02112080 left, 0x02112088 right, +2(p-1), stops at 0xffff) + 1, leff 99 / 0x66, sound 0x16a / 0x16e, 10,000. Spec confirmed. Addition: the right lanes take a flag (param_2) that silences their sounds; the left lanes do not.
+- Top-lane remap: switch lamp '3' (0x33) becomes '2' when 0x33 is already lit (left), '4' becomes '1' when 0x34 is lit (right) [0x0102db28, 0x0102e208] (the "51 or 50 if 51 lit" rule of the spec).
+- Completion by side: left lanes with player_side() == 2 (Decepticon) and right lanes with player_side() == 1 (Autobot) light the shot multipliers (deff 0x2c); the other side adds 1 to the bonus multiplier (FUN_01000e44(1), cap 25) and starts deff 0x2d with the completions count and the multiplier. Spec confirmed.
+- FUN_010236e8: FUN_01023494 returns 2 when some shot is below 2X (then the "multipliers lit" byte 0x02111f3f + p = 1), 3 when all six are at 2X (then task 0xb6 starts, index 0x351c0 = 6, unless it already runs), 0 when it cannot start [0x010236e8]. Spec confirmed.
+- FUN_01023538(shot): 3 when task 0xb6 runs and the shot equals 0x351c0 or 0x351c4, else the stored multiplier (table 0x040c6f5c, 5 words per shot, byte per player); an index outside 1-6 logs error 0xb5 and returns 1 [0x01023538]. Spec confirmed.
+- deff 50: sound 0x5b at start, leff 0x26, at frame 0x28 sound 0x5c (2X) or 0x5d (3X) [0x01023c5c]. Spec confirmed.
+- Not re-read: the lane-change rotation (0x01032d5c, 0x01032dac, 0x0102dd58), the roving 3X task body 0x01023650, the reset 0x01023418.
