@@ -35,12 +35,12 @@ flowchart LR
   n01023b10["deff_049_multipliers_lit\n0x01023b10"]:::root
   n01023c5c["deff_050\n0x01023c5c"]:::root
   n01024924["start_task_0x5f_return_1\n0x01024924"]:::root
-  n0102dad8["sub_0102dad8\n0x0102dad8"]:::root
+  n0102dad8["clear_player_u16_02112080\n0x0102dad8"]:::root
   n0102db28["lanes_left_hit\n0x0102db28"]:::root
   n0102dd58["sub_0102dd58\n0x0102dd58"]:::root
   n0102e208["lanes_right_hit\n0x0102e208"]:::root
-  n0102f1c0["sub_0102f1c0\n0x0102f1c0"]:::root
-  n0102f1f0["sub_0102f1f0\n0x0102f1f0"]:::root
+  n0102f1c0["set_word_021120ac_clear_021120a8\n0x0102f1c0"]:::root
+  n0102f1f0["set_word_021120ae\n0x0102f1f0"]:::root
   n0102f200["sub_0102f200\n0x0102f200"]:::root
   n01032d2c["sub_01032d2c\n0x01032d2c"]:::root
   n01032d5c["sub_01032d5c\n0x01032d5c"]:::root

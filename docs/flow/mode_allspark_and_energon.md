@@ -47,11 +47,11 @@ flowchart LR
   n0102d31c["super_pops_light\n0x0102d31c"]:::root
   n0102e9c0["twobank_hit\n0x0102e9c0"]:::root
   n010308a8["store_disabled_switch_mask_for_player\n0x010308a8"]:::root
-  n01030908["sub_01030908\n0x01030908"]:::root
+  n01030908["player_byte_021120cb_clear_store_switch_mask\n0x01030908"]:::root
   n01030934["energon_set_value\n0x01030934"]:::root
   n0103096c["no_multiball_running\n0x0103096c"]:::root
   n010309a4["energon_hit\n0x010309a4"]:::root
-  n01030f80["sub_01030f80\n0x01030f80"]:::root
+  n01030f80["lamps_040c7630_update\n0x01030f80"]:::root
   n010312e4["sub_010312e4\n0x010312e4"]:::root
   n01032280["game_flag_0x4c_test\n0x01032280"]:::root
   n010325bc["sub_010325bc\n0x010325bc"]:::root
