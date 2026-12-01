@@ -10,6 +10,8 @@
 > 7. **Post a factual progress report at least every 15 minutes** (done, running, blocked). The coordinator checks every active session every 15 minutes; a session that shows no progress is chased.
 > 8. Enforced by `python tools/check_strict_rule.py .` (canonical copy: `tools/strict_rule/` in Stern-SAM-Decryption). Run it before every push; it must pass.
 
+> **GHIDRA RULE (owner, 2026-12-01): no manual decompilation.** A function that is missing, fails or is badly decompiled in Ghidra (inlined callee, lost call, bad instruction warning, function only referenced from a table, literal pool read as code) is fixed by **correcting Ghidra** (flow overrides, function creation, read-only memory blocks, no-return flags, signatures) and **regenerating the export**, never by reading raw disassembly in its place. Disassembly may diagnose the defect, never replace the decompile. Tools: `rom/tools/ghidra/FixTailCalls.java` (tail calls, table-only entries, names). Every reading that was made from raw disassembly is redone from the corrected export.
+
 This repository is the MPF recreation of Stern Transformers Pro 1.80 (ROM `tf_180`), built by the agents of the
 master plan in [Ashram56/Stern-SAM-Decryption `agents/README.md`](https://github.com/Ashram56/Stern-SAM-Decryption/blob/main/agents/README.md)
 (agents in `agents/`, knowledge base in `knowledge/`). Read that plan first; it says which agent file covers the task.
