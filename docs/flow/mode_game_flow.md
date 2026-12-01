@@ -13,7 +13,7 @@ flowchart LR
   n00018170["sub_00018170\n0x00018170"]:::root
   n00018204["sub_00018204\n0x00018204"]:::root
   n00018d54["high_score_entry\n0x00018d54"]:::root
-  n00019668["sub_00019668\n0x00019668"]:::root
+  n00019668["match_run\n0x00019668"]:::root
   n00019c64["game_init\n0x00019c64"]:::root
   n00019d30["ball_start\n0x00019d30"]:::root
   n00019e44["sub_00019e44\n0x00019e44"]:::root
@@ -61,12 +61,12 @@ flowchart LR
   n01031518["sub_01031518\n0x01031518"]:::root
   n01031590["sub_01031590\n0x01031590"]:::root
   n010315e0["sub_010315e0\n0x010315e0"]:::root
-  n01031630["sub_01031630\n0x01031630"]:::root
+  n01031630["skill_shot_top_lane_hit\n0x01031630"]:::root
   n0103177c["sub_0103177c\n0x0103177c"]:::root
   n010317cc["sub_010317cc\n0x010317cc"]:::root
-  n01031848["sub_01031848\n0x01031848"]:::root
+  n01031848["super_skill_shot_hit\n0x01031848"]:::root
   n010318cc["sub_010318cc\n0x010318cc"]:::root
-  n01031928["sub_01031928\n0x01031928"]:::root
+  n01031928["skill_shot_arm\n0x01031928"]:::root
   n0103196c["sub_0103196c\n0x0103196c"]:::root
   n010319b0["sub_010319b0\n0x010319b0"]:::root
   n01031a04["leff_092\n0x01031a04"]:::root
@@ -75,20 +75,20 @@ flowchart LR
   n010324dc["sub_010324dc\n0x010324dc"]:::root
   n01033488["sub_01033488\n0x01033488"]:::root
   n010359ac["sub_010359ac\n0x010359ac"]:::root
-  n01035af0["sub_01035af0\n0x01035af0"]:::root
+  n01035af0["wizard_requirement_set\n0x01035af0"]:::root
   n0103621c["sub_0103621c\n0x0103621c"]:::root
   n0103686c["sub_0103686c\n0x0103686c"]:::root
   n0103b39c["serve_ball\n0x0103b39c"]:::root
   n0103bd5c["sub_0103bd5c\n0x0103bd5c"]:::root
   n0105233c["sub_0105233c\n0x0105233c"]:::root
-  n00006eb8["sub_00006eb8\n0x00006eb8"]:::gen
+  n00006eb8["nop_stub\n0x00006eb8"]:::gen
   n0000e714["sub_0000e714\n0x0000e714"]:::gen
   n0000e3dc["sub_0000e3dc\n0x0000e3dc"]:::gen
   n00006da8["event_hook_add\n0x00006da8"]:::named
   n00007c10["leff_start\n0x00007c10"]:::named
   n0000acfc["task_sleep\n0x0000acfc"]:::named
   n000179dc["sub_000179dc\n0x000179dc"]:::gen
-  n0000b4b0["sub_0000b4b0\n0x0000b4b0"]:::gen
+  n0000b4b0["task_set_id\n0x0000b4b0"]:::gen
   n0000b7e4["sub_0000b7e4\n0x0000b7e4"]:::gen
   n00000340["adj_get\n0x00000340"]:::named
   n0000ab4c["sub_0000ab4c\n0x0000ab4c"]:::gen
@@ -110,10 +110,10 @@ flowchart LR
   n0001e994["sub_0001e994\n0x0001e994"]:::gen
   n0000ba94["random_below\n0x0000ba94"]:::named
   n00000afc["audit_get\n0x00000afc"]:::named
-  n0002d1b4["sub_0002d1b4\n0x0002d1b4"]:::gen
+  n0002d1b4["udiv32\n0x0002d1b4"]:::gen
   n0001cacc["sub_0001cacc\n0x0001cacc"]:::gen
   n00004f78["error_log\n0x00004f78"]:::named
-  n00020a90["sub_00020a90\n0x00020a90"]:::gen
+  n00020a90["deff_is_active\n0x00020a90"]:::gen
   n00005a38["game_flag_clear\n0x00005a38"]:::named
   n00005a88["game_flag_set\n0x00005a88"]:::named
   n00020be4["deff_stop\n0x00020be4"]:::named
@@ -121,7 +121,7 @@ flowchart LR
   n0000ae1c["task_kill\n0x0000ae1c"]:::named
   n00005870["sub_00005870\n0x00005870"]:::gen
   n0001aae4["sub_0001aae4\n0x0001aae4"]:::gen
-  n00005b58["sub_00005b58\n0x00005b58"]:::gen
+  n00005b58["flag_bit_test\n0x00005b58"]:::gen
   n0000b248["task_running\n0x0000b248"]:::named
   n0000b534["sub_0000b534\n0x0000b534"]:::gen
   n0000b56c["sub_0000b56c\n0x0000b56c"]:::gen
@@ -133,7 +133,7 @@ flowchart LR
   n00018284["sub_00018284\n0x00018284"]:::gen
   n0001aacc["sub_0001aacc\n0x0001aacc"]:::gen
   n000043c8["sub_000043c8\n0x000043c8"]:::gen
-  n0001aa74["task_set_id\n0x0001aa74"]:::named
+  n0001aa74["set_current_player\n0x0001aa74"]:::named
   n0000d464["sub_0000d464\n0x0000d464"]:::gen
   n000064f0["sub_000064f0\n0x000064f0"]:::gen
   n00003650["sub_00003650\n0x00003650"]:::gen
@@ -150,7 +150,7 @@ flowchart LR
   n0001e8c0["tournament_get_type\n0x0001e8c0"]:::named
   n0001ec30["tournament_get\n0x0001ec30"]:::named
   n0001ffd4["dmd_page_alloc\n0x0001ffd4"]:::named
-  n0001fb94["sub_0001fb94\n0x0001fb94"]:::gen
+  n0001fb94["dmd_clear_fg_page\n0x0001fb94"]:::gen
   n00023d28["bitmap_draw\n0x00023d28"]:::named
   n000201f0["sub_000201f0\n0x000201f0"]:::gen
   n010049a8["sub_010049a8\n0x010049a8"]:::gen

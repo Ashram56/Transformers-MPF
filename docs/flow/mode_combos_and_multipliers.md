@@ -6,19 +6,19 @@ From the decompile by `rom/tools/gen_flow_modes.py` (tag code): 148 nodes (51 ro
 flowchart LR
   n01000cd0["sub_01000cd0\n0x01000cd0"]:::root
   n01000dfc["sub_01000dfc\n0x01000dfc"]:::root
-  n01000e44["sub_01000e44\n0x01000e44"]:::root
-  n01000f38["sub_01000f38\n0x01000f38"]:::root
+  n01000e44["bonus_multiplier_add\n0x01000e44"]:::root
+  n01000f38["bonus_total\n0x01000f38"]:::root
   n01000f68["sub_01000f68\n0x01000f68"]:::root
-  n01000ffc["sub_01000ffc\n0x01000ffc"]:::root
+  n01000ffc["bonus_display_deff\n0x01000ffc"]:::root
   n010026ec["sub_010026ec\n0x010026ec"]:::root
-  n01002918["sub_01002918\n0x01002918"]:::root
+  n01002918["combo_best_update\n0x01002918"]:::root
   n01002afc["sub_01002afc\n0x01002afc"]:::root
-  n01002b5c["sub_01002b5c\n0x01002b5c"]:::root
-  n01002be4["sub_01002be4\n0x01002be4"]:::root
-  n01002c7c["sub_01002c7c\n0x01002c7c"]:::root
+  n01002b5c["combo_window_task\n0x01002b5c"]:::root
+  n01002be4["combo_window_start\n0x01002be4"]:::root
+  n01002c7c["combo_value\n0x01002c7c"]:::root
   n01002ca4["sub_01002ca4\n0x01002ca4"]:::root
   n01002d54["sub_01002d54\n0x01002d54"]:::root
-  n01002f0c["sub_01002f0c\n0x01002f0c"]:::root
+  n01002f0c["combo_shot\n0x01002f0c"]:::root
   n01003104["leff_034\n0x01003104"]:::root
   n01003354["deff_048_0_way_combo\n0x01003354"]:::root
   n01006704["any_multiball_running\n0x01006704"]:::root
@@ -27,18 +27,18 @@ flowchart LR
   n01020074["sub_01020074\n0x01020074"]:::root
   n01023048["sub_01023048\n0x01023048"]:::root
   n01023418["sub_01023418\n0x01023418"]:::root
-  n01023538["sub_01023538\n0x01023538"]:::root
+  n01023538["shot_multiplier_get\n0x01023538"]:::root
   n01023650["sub_01023650\n0x01023650"]:::root
-  n010236e8["sub_010236e8\n0x010236e8"]:::root
+  n010236e8["shot_multipliers_light\n0x010236e8"]:::root
   n010237ac["sub_010237ac\n0x010237ac"]:::root
   n01023a84["sub_01023a84\n0x01023a84"]:::root
   n01023b10["deff_049_multipliers_lit\n0x01023b10"]:::root
   n01023c5c["deff_050\n0x01023c5c"]:::root
   n01024924["sub_01024924\n0x01024924"]:::root
   n0102dad8["sub_0102dad8\n0x0102dad8"]:::root
-  n0102db28["sub_0102db28\n0x0102db28"]:::root
+  n0102db28["lanes_left_hit\n0x0102db28"]:::root
   n0102dd58["sub_0102dd58\n0x0102dd58"]:::root
-  n0102e208["sub_0102e208\n0x0102e208"]:::root
+  n0102e208["lanes_right_hit\n0x0102e208"]:::root
   n0102f1c0["sub_0102f1c0\n0x0102f1c0"]:::root
   n0102f1f0["sub_0102f1f0\n0x0102f1f0"]:::root
   n0102f200["sub_0102f200\n0x0102f200"]:::root
@@ -53,21 +53,21 @@ flowchart LR
   n01033824["sub_01033824\n0x01033824"]:::root
   n01033918["sub_01033918\n0x01033918"]:::root
   n01033b3c["sub_01033b3c\n0x01033b3c"]:::root
-  n0103a4f0["sub_0103a4f0\n0x0103a4f0"]:::root
+  n0103a4f0["task_slot_idle\n0x0103a4f0"]:::root
   n0105233c["sub_0105233c\n0x0105233c"]:::root
   n0001ffd4["dmd_page_alloc\n0x0001ffd4"]:::named
-  n0001fb94["sub_0001fb94\n0x0001fb94"]:::gen
+  n0001fb94["dmd_clear_fg_page\n0x0001fb94"]:::gen
   n00023d28["bitmap_draw\n0x00023d28"]:::named
   n000201f0["sub_000201f0\n0x000201f0"]:::gen
   n0000acfc["task_sleep\n0x0000acfc"]:::named
   n0001aa40["current_player\n0x0001aa40"]:::named
   n01000f00["sub_01000f00\n0x01000f00"]:::gen
-  n01000f18["sub_01000f18\n0x01000f18"]:::gen
-  n00005b58["sub_00005b58\n0x00005b58"]:::gen
+  n01000f18["bonus_multiplier_get\n0x01000f18"]:::gen
+  n00005b58["flag_bit_test\n0x00005b58"]:::gen
   n0000b598["sub_0000b598\n0x0000b598"]:::gen
   n01033e30["player_side\n0x01033e30"]:::named
   n000251f4["snd_play\n0x000251f4"]:::named
-  n0001fb78["sub_0001fb78\n0x0001fb78"]:::gen
+  n0001fb78["dmd_clear_bg_page\n0x0001fb78"]:::gen
   n00023c7c["bitmap_draw2\n0x00023c7c"]:::named
   n000215ac["text_draw_msg_page\n0x000215ac"]:::named
   n010302ec["deff_status_frames\n0x010302ec"]:::named
@@ -75,33 +75,33 @@ flowchart LR
   n000217b4["text_printf_msg_fit_page\n0x000217b4"]:::named
   n00021660["text_printf_msg\n0x00021660"]:::named
   n0002174c["text_draw_msg_fit\n0x0002174c"]:::named
-  n0001a928["sub_0001a928\n0x0001a928"]:::gen
+  n0001a928["player_number_checked\n0x0001a928"]:::gen
   n01002b40["sub_01002b40\n0x01002b40"]:::gen
-  n0000b4b0["sub_0000b4b0\n0x0000b4b0"]:::gen
-  n00017650["sub_00017650\n0x00017650"]:::gen
+  n0000b4b0["task_set_id\n0x0000b4b0"]:::gen
+  n00017650["request_music_refresh\n0x00017650"]:::gen
   n00004ef4["default\n0x00004ef4"]:::named
   n01002b28["sub_01002b28\n0x01002b28"]:::gen
   n0000af20["task_kill_range\n0x0000af20"]:::named
   n0000aa04["task_create\n0x0000aa04"]:::named
-  n0002d1b4["sub_0002d1b4\n0x0002d1b4"]:::gen
+  n0002d1b4["udiv32\n0x0002d1b4"]:::gen
   n0002d71c["sub_0002d71c\n0x0002d71c"]:::gen
   n01002ac8["sub_01002ac8\n0x01002ac8"]:::gen
   n0001caf0["score_add\n0x0001caf0"]:::named
   n00007c10["leff_start\n0x00007c10"]:::named
   n00000c3c["audit_add\n0x00000c3c"]:::named
   n00007f1c["sub_00007f1c\n0x00007f1c"]:::gen
-  n00007200["sub_00007200\n0x00007200"]:::gen
+  n00007200["lamp_layer_alloc\n0x00007200"]:::gen
   n000076d0["sub_000076d0\n0x000076d0"]:::gen
   n010307a0["sub_010307a0\n0x010307a0"]:::gen
   n0000ba94["random_below\n0x0000ba94"]:::named
   n00023e58["palette_identity\n0x00023e58"]:::named
   n00023e70["sub_00023e70\n0x00023e70"]:::gen
-  n0001fd04["sub_0001fd04\n0x0001fd04"]:::gen
+  n0001fd04["dmd_fill_fg_page\n0x0001fd04"]:::gen
   n01019058["sub_01019058\n0x01019058"]:::gen
   n01027698["sub_01027698\n0x01027698"]:::gen
   n0102970c["sub_0102970c\n0x0102970c"]:::gen
-  n010365c4["sub_010365c4\n0x010365c4"]:::gen
-  n01010174["sub_01010174\n0x01010174"]:::gen
+  n010365c4["wizard_mb_hit\n0x010365c4"]:::gen
+  n01010174["wizard_side_mode_hit\n0x01010174"]:::gen
   n0000b2ac["task_running_range\n0x0000b2ac"]:::named
   n010177ec["sub_010177ec\n0x010177ec"]:::gen
   n01017924["sub_01017924\n0x01017924"]:::gen
@@ -114,7 +114,7 @@ flowchart LR
   n01022fc4["sub_01022fc4\n0x01022fc4"]:::gen
   n0000b248["task_running\n0x0000b248"]:::named
   n00004f78["error_log\n0x00004f78"]:::named
-  n01023494["sub_01023494\n0x01023494"]:::gen
+  n01023494["shot_multipliers_lightable\n0x01023494"]:::gen
   n0000aaf8["sub_0000aaf8\n0x0000aaf8"]:::gen
   n010235d0["sub_010235d0\n0x010235d0"]:::gen
   n00007714["sub_00007714\n0x00007714"]:::gen
@@ -146,9 +146,9 @@ flowchart LR
   n01033244["sub_01033244\n0x01033244"]:::gen
   n01033f54["sub_01033f54\n0x01033f54"]:::gen
   n0000ae1c["task_kill\n0x0000ae1c"]:::named
-  n010062f0["sub_010062f0\n0x010062f0"]:::gen
-  n01031630["sub_01031630\n0x01031630"]:::gen
-  n010047b8["sub_010047b8\n0x010047b8"]:::gen
+  n010062f0["pause_timers\n0x010062f0"]:::gen
+  n01031630["skill_shot_top_lane_hit\n0x01031630"]:::gen
+  n010047b8["fast_scoring_switch_hook\n0x010047b8"]:::gen
   n0002fe30["strcpy\n0x0002fe30"]:::named
   n0002fe4c["strlen\n0x0002fe4c"]:::named
   n0104fb94["sub_0104fb94\n0x0104fb94"]:::gen

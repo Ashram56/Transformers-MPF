@@ -5,40 +5,40 @@ From the decompile by `rom/tools/gen_flow_modes.py` (tag code): 78 nodes (29 roo
 ```mermaid
 flowchart LR
   n0002fef0["vsprintf\n0x0002fef0"]:::root
-  n01002f0c["sub_01002f0c\n0x01002f0c"]:::root
+  n01002f0c["combo_shot\n0x01002f0c"]:::root
   n01006704["any_multiball_running\n0x01006704"]:::root
   n0100e798["sub_0100e798\n0x0100e798"]:::root
-  n01025cf0["recog_reset_player_at_game_start\n0x01025cf0"]:::root
+  n01025cf0["optimus_battle_player_reset_at_game_start\n0x01025cf0"]:::root
   n01025d7c["sub_01025d7c\n0x01025d7c"]:::root
-  n01025de4["sub_01025de4\n0x01025de4"]:::root
-  n010260d8["dbattle_can_progress\n0x010260d8"]:::root
-  n010261cc["dbattle_set_hits_needed\n0x010261cc"]:::root
-  n01026240["dbattle_start_award_value\n0x01026240"]:::root
-  n0102628c["sub_0102628c\n0x0102628c"]:::root
-  n010262f0["sub_010262f0\n0x010262f0"]:::root
+  n01025de4["optimus_access_hit\n0x01025de4"]:::root
+  n010260d8["optimus_battle_gate\n0x010260d8"]:::root
+  n010261cc["optimus_battle_set_hits_needed\n0x010261cc"]:::root
+  n01026240["optimus_battle_start_award\n0x01026240"]:::root
+  n0102628c["optimus_battle_start\n0x0102628c"]:::root
+  n010262f0["optimus_battle_hit\n0x010262f0"]:::root
   n01026418["sub_01026418\n0x01026418"]:::root
   n0102779c["sub_0102779c\n0x0102779c"]:::root
   n0102781c["sub_0102781c\n0x0102781c"]:::root
   n01027874["sub_01027874\n0x01027874"]:::root
-  n01027994["sub_01027994\n0x01027994"]:::root
-  n01027b74["sub_01027b74\n0x01027b74"]:::root
+  n01027994["optimus_mb_a_start\n0x01027994"]:::root
+  n01027b74["optimus_mb_a_hit\n0x01027b74"]:::root
   n01027ec0["sub_01027ec0\n0x01027ec0"]:::root
   n010285a0["sub_010285a0\n0x010285a0"]:::root
   n01029810["sub_01029810\n0x01029810"]:::root
   n01029890["sub_01029890\n0x01029890"]:::root
   n010298e8["sub_010298e8\n0x010298e8"]:::root
-  n01029a08["sub_01029a08\n0x01029a08"]:::root
-  n01029bf4["sub_01029bf4\n0x01029bf4"]:::root
+  n01029a08["optimus_mb_d_start\n0x01029a08"]:::root
+  n01029bf4["optimus_mb_d_hit\n0x01029bf4"]:::root
   n01029fa4["sub_01029fa4\n0x01029fa4"]:::root
   n0102a6e4["sub_0102a6e4\n0x0102a6e4"]:::root
-  n01035af0["sub_01035af0\n0x01035af0"]:::root
+  n01035af0["wizard_requirement_set\n0x01035af0"]:::root
   n0105233c["sub_0105233c\n0x0105233c"]:::root
   n0002c75c["sub_0002c75c\n0x0002c75c"]:::gen
   n0002c124["sub_0002c124\n0x0002c124"]:::gen
   n0002d24c["sub_0002d24c\n0x0002d24c"]:::gen
   n01002ac8["sub_01002ac8\n0x01002ac8"]:::gen
   n01002b28["sub_01002b28\n0x01002b28"]:::gen
-  n01023538["sub_01023538\n0x01023538"]:::gen
+  n01023538["shot_multiplier_get\n0x01023538"]:::gen
   n0001aa40["current_player\n0x0001aa40"]:::named
   n0001caf0["score_add\n0x0001caf0"]:::named
   n00007c10["leff_start\n0x00007c10"]:::named
@@ -56,9 +56,9 @@ flowchart LR
   n000209b4["deff_start\n0x000209b4"]:::named
   n010260c4["sub_010260c4\n0x010260c4"]:::gen
   n00005a88["game_flag_set\n0x00005a88"]:::named
-  n00017650["sub_00017650\n0x00017650"]:::gen
+  n00017650["request_music_refresh\n0x00017650"]:::gen
   n00004f78["error_log\n0x00004f78"]:::named
-  n01026484["dbattle_clear\n0x01026484"]:::named
+  n01026484["optimus_battle_clear\n0x01026484"]:::named
   n01033e30["player_side\n0x01033e30"]:::named
   n0103a5ec["balls_in_play\n0x0103a5ec"]:::named
   n0103aec0["multiball_start\n0x0103aec0"]:::named
@@ -71,17 +71,17 @@ flowchart LR
   n00025924["snd_call_sample_count\n0x00025924"]:::named
   n0000aaf8["sub_0000aaf8\n0x0000aaf8"]:::gen
   n0000b248["task_running\n0x0000b248"]:::named
-  n00020a90["sub_00020a90\n0x00020a90"]:::gen
+  n00020a90["deff_is_active\n0x00020a90"]:::gen
   n01029558["sub_01029558\n0x01029558"]:::gen
   n01029754["sub_01029754\n0x01029754"]:::gen
   n01029670["sub_01029670\n0x01029670"]:::gen
   n01035d00["sub_01035d00\n0x01035d00"]:::gen
-  n00005b58["sub_00005b58\n0x00005b58"]:::gen
+  n00005b58["flag_bit_test\n0x00005b58"]:::gen
   n01007b40["sub_01007b40\n0x01007b40"]:::gen
   n0002fe30["strcpy\n0x0002fe30"]:::named
   n0002fe4c["strlen\n0x0002fe4c"]:::named
   n0104fb94["sub_0104fb94\n0x0104fb94"]:::gen
-  n0002d1b4["sub_0002d1b4\n0x0002d1b4"]:::gen
+  n0002d1b4["udiv32\n0x0002d1b4"]:::gen
   n0002fef0 --> n0002c75c
   n0002fef0 --> n0002c124
   n0002fef0 --> n0002d24c

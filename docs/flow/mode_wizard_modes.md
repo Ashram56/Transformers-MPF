@@ -5,7 +5,7 @@ From the decompile by `rom/tools/gen_flow_modes.py` (tag code): 99 nodes (37 roo
 ```mermaid
 flowchart LR
   n0002fef0["vsprintf\n0x0002fef0"]:::root
-  n01002f0c["sub_01002f0c\n0x01002f0c"]:::root
+  n01002f0c["combo_shot\n0x01002f0c"]:::root
   n01006704["any_multiball_running\n0x01006704"]:::root
   n010067bc["any_timed_mode_running\n0x010067bc"]:::root
   n01007b40["sub_01007b40\n0x01007b40"]:::root
@@ -13,10 +13,10 @@ flowchart LR
   n0100bd1c["sub_0100bd1c\n0x0100bd1c"]:::root
   n0100dcc0["sub_0100dcc0\n0x0100dcc0"]:::root
   n0100ff58["sub_0100ff58\n0x0100ff58"]:::root
-  n0100ff80["zuse_qualify_enabled\n0x0100ff80"]:::root
-  n0100fff0["sub_0100fff0\n0x0100fff0"]:::root
+  n0100ff80["side_mode_gate\n0x0100ff80"]:::root
+  n0100fff0["wizard_side_mode_start\n0x0100fff0"]:::root
   n01010100["sub_01010100\n0x01010100"]:::root
-  n01010174["sub_01010174\n0x01010174"]:::root
+  n01010174["wizard_side_mode_hit\n0x01010174"]:::root
   n01010330["sub_01010330\n0x01010330"]:::root
   n010103c0["sub_010103c0\n0x010103c0"]:::root
   n010103f8["sub_010103f8\n0x010103f8"]:::root
@@ -28,14 +28,14 @@ flowchart LR
   n01029558["sub_01029558\n0x01029558"]:::root
   n010359f4["sub_010359f4\n0x010359f4"]:::root
   n01035ad0["sub_01035ad0\n0x01035ad0"]:::root
-  n01035af0["sub_01035af0\n0x01035af0"]:::root
-  n01035d50["items_all_collected\n0x01035d50"]:::root
-  n01035db4["sub_01035db4\n0x01035db4"]:::root
+  n01035af0["wizard_requirement_set\n0x01035af0"]:::root
+  n01035d50["wizard_requirements_all_collected\n0x01035d50"]:::root
+  n01035db4["wizard_side_five_done\n0x01035db4"]:::root
   n01036318["sub_01036318\n0x01036318"]:::root
   n010363b4["sub_010363b4\n0x010363b4"]:::root
-  n010363ec["sub_010363ec\n0x010363ec"]:::root
+  n010363ec["wizard_mb_start\n0x010363ec"]:::root
   n01036534["sub_01036534\n0x01036534"]:::root
-  n010365c4["sub_010365c4\n0x010365c4"]:::root
+  n010365c4["wizard_mb_hit\n0x010365c4"]:::root
   n010367c4["sub_010367c4\n0x010367c4"]:::root
   n01036814["sub_01036814\n0x01036814"]:::root
   n0103686c["sub_0103686c\n0x0103686c"]:::root
@@ -46,7 +46,7 @@ flowchart LR
   n0002d24c["sub_0002d24c\n0x0002d24c"]:::gen
   n01002ac8["sub_01002ac8\n0x01002ac8"]:::gen
   n01002b28["sub_01002b28\n0x01002b28"]:::gen
-  n01023538["sub_01023538\n0x01023538"]:::gen
+  n01023538["shot_multiplier_get\n0x01023538"]:::gen
   n0001aa40["current_player\n0x0001aa40"]:::named
   n0001caf0["score_add\n0x0001caf0"]:::named
   n00007c10["leff_start\n0x00007c10"]:::named
@@ -66,15 +66,15 @@ flowchart LR
   n0000acfc["task_sleep\n0x0000acfc"]:::named
   n000251f4["snd_play\n0x000251f4"]:::named
   n0100bcc0["sub_0100bcc0\n0x0100bcc0"]:::gen
-  n00005b58["sub_00005b58\n0x00005b58"]:::gen
+  n00005b58["flag_bit_test\n0x00005b58"]:::gen
   n00005a88["game_flag_set\n0x00005a88"]:::named
   n0100ff6c["sub_0100ff6c\n0x0100ff6c"]:::gen
   n0100feb4["sub_0100feb4\n0x0100feb4"]:::gen
-  n0100fee8["portal_mb_all_shots_done\n0x0100fee8"]:::named
+  n0100fee8["allspark_all_six_counters_reached\n0x0100fee8"]:::named
   n000209b4["deff_start\n0x000209b4"]:::named
   n0000aaf8["sub_0000aaf8\n0x0000aaf8"]:::gen
   n00005a38["game_flag_clear\n0x00005a38"]:::named
-  n00017650["sub_00017650\n0x00017650"]:::gen
+  n00017650["request_music_refresh\n0x00017650"]:::gen
   n0000b598["sub_0000b598\n0x0000b598"]:::gen
   n00009818["sub_00009818\n0x00009818"]:::gen
   n010307a0["sub_010307a0\n0x010307a0"]:::gen
@@ -83,7 +83,7 @@ flowchart LR
   n00023c7c["bitmap_draw2\n0x00023c7c"]:::named
   n000215ac["text_draw_msg_page\n0x000215ac"]:::named
   n0000b248["task_running\n0x0000b248"]:::named
-  n00020a90["sub_00020a90\n0x00020a90"]:::gen
+  n00020a90["deff_is_active\n0x00020a90"]:::gen
   n01022ae8["sub_01022ae8\n0x01022ae8"]:::gen
   n01022aa0["sub_01022aa0\n0x01022aa0"]:::gen
   n01006760["sub_01006760\n0x01006760"]:::gen
@@ -102,7 +102,7 @@ flowchart LR
   n0002fe30["strcpy\n0x0002fe30"]:::named
   n0002fe4c["strlen\n0x0002fe4c"]:::named
   n0104fb94["sub_0104fb94\n0x0104fb94"]:::gen
-  n0002d1b4["sub_0002d1b4\n0x0002d1b4"]:::gen
+  n0002d1b4["udiv32\n0x0002d1b4"]:::gen
   n0002fef0 --> n0002c75c
   n0002fef0 --> n0002c124
   n0002fef0 --> n0002d24c

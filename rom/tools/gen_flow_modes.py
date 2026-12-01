@@ -19,7 +19,12 @@ for n, (a, b) in F.items():
         c = m.group(1)
         if c in F and c != n and c not in CALLS[n]: CALLS[n].append(c)
 GEN = ('FUN_', 'thunk')
-def label(n): return '%s\\n0x%s' % ((n if not n.startswith(GEN) else 'sub_' + F[n][0]).replace('"', ''), F[n][0])
+REVIEW = {}   # names read from the Transformers code (rom/rom_data/function_names_review.csv, role + evidence in the row): shown instead of the Tron-derived or generic name
+for r in csv.reader(open('rom/rom_data/function_names_review.csv')):
+    if r and len(r[0]) == 8 and r[0] != 'address': REVIEW[r[0]] = r[1]
+def label(n):
+    nm = REVIEW.get(F[n][0], n if not n.startswith(GEN) else 'sub_' + F[n][0])
+    return '%s\\n0x%s' % (nm.replace('"', ''), F[n][0])
 def nid(n): return 'n' + F[n][0]
 os.makedirs('docs/flow', exist_ok=True); os.makedirs('rom/rom_data/flow', exist_ok=True)
 idx = []
