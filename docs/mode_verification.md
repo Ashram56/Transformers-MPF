@@ -37,3 +37,14 @@ Start FUN_010142dc [0x010142dc], hit FUN_01014638 [0x01014638], end FUN_01014970
 - Phase 1 complete when (mask & 0x7f) == 0: mask = 0x40, phase = 2 (saved at 0x02111e34), task restarted at LAB_0101421c [0x01014638].
 - Phase 2: jackpot = 0x30d40 = 200,000 when the battle starts in phase 2, else the sum of phase-1 lit awards (0x34f74 starts 0) [0x010142dc]. Hit on the lit shot: score_add(jackpot), deff 0x6e flag 1, C++ (not at 0xff), FUN_01035af0(6,2), FUN_010230d0(0x10), end FUN_01014970 [0x01014638]. Timer 0x34f7c = adj_get(0x4c) (15 s); extension +5 (or the argument) capped at 15 [0x0101456c]. Spec confirmed.
 - Not read from code: the timer task body at LAB_0101421c (not a decompiled function, Ghidra has no function there); the 15 s tick rate stays "inferred".
+
+## Ironhide (battles.md 5.6), checked in the decompile 2026-12-01
+
+Start FUN_0101adc8 [0x0101adc8], hit FUN_0101afbc [0x0101afbc], level pattern FUN_0101ab5c / reset FUN_0101abd0 [0x0101ab5c, 0x0101abd0], base FUN_0101ad90, timer extension FUN_0101af10, end FUN_0101b328. Label: code.
+
+- Base value = 0x30d40 + C x 0xc350 (200,000 + 50,000 C, pointer arithmetic on 4-byte items), capped at 0x7a120 = 500,000 [0x0101ad90]. Hit award = m x (base + hits x 50,000), hits (0x350a4) counted before the increment, kept across level changes [0x0101afbc]. Spec confirmed.
+- Unlit hit 25,000 flat, no m, added to the total [0x0101afbc]. Spec confirmed.
+- Shots left (0x02111e8c) set to 10 at reset [0x0101abd0]; each lit hit decrements it; the hit where it was 1 completes the battle: C++ (not at 0xff), FUN_01035af0(7,2), FUN_010230d0(0x20), end FUN_0101b328. So completion is the 10th lit hit. The spec's trace line (5 hits, completes) rests on a poked counter, not on a rule.
+- Level (0x02111e6c) 1 at reset, pattern = word table 0x040c6b3c[level]; when (mask & 0x3f) == 0: 1 -> 2, 2 -> 3, 3 -> 4, 4 stays 4, new pattern lit, timer task restarted [0x0101afbc, 0x0101ab5c]. Spec confirmed (pattern words themselves: from the spec table, not re-read here).
+- Timer: initial adj_get(0x4d) (77); after a level-up the timer becomes max(current, adj 77); extension adds 15 (or the argument), capped 0x5a = 90 [0x0101af10]. The spec's "restarts at max" is confirmed.
+- Not read from code: timer task body LAB_0101acfc (no function in Ghidra).
