@@ -41,3 +41,6 @@ Added: leffs 139, 140, 141 (0x8b, 0x8c, 0x8d, FUN_010309a4) and 143, 144 (0x8f, 
 Added: leffs 27, 28, 29 (pop bumpers top, right, bottom; FUN_0102ca98 reads the 8-byte table at 0x040c74d0: leff at +2, lamp at +4 = 60, 61, 62): 7 states instead of 1.
 Checked: leff 145 (0x91, FUN_010047b8, lamp arg 20 or 21) gives the same single state with or without argument.
 leff 14 (0x0e, ball_save_task, pointer to 62 ticks x adjustment-38 seconds; new env LEFF_ARGMEM=addr:value in leff_replay.py): replayed with 1240, still 1 state (no lamp change, the effect 0x00028224 reads game state we do not model); left as is.
+
+## Draw logs regenerated with `bitmap_draw2` hooked (2026-12-01)
+Full rerun of the 154 effects with 0x23c7c hooked: `draws.csv` of 71 effects gained the `bitmap_draw2` calls (283 call sites in the code; the image draws are the first argument = bitmap id). Frames are identical for 150 effects. Effects 25, 27, 46, 134 differ because they reach `random_below` 0xba94: the current `deff_replay.py` seeds the LCG explicitly (SEED 0x314b4), the committed run used the unseeded state; their frames and draws in this folder are left as committed until the seed to keep is chosen (a seed is test input, not ROM data).
