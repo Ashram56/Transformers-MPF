@@ -103,8 +103,8 @@ flowchart LR
   n0101c8a4["task_0xa0_running\n0x0101c8a4"]:::gen
   n000180c8["stat_counter_increment\n0x000180c8"]:::gen
   n0000ab4c["task_create_replace\n0x0000ab4c"]:::gen
-  n000077a0["sub_000077a0\n0x000077a0"]:::gen
-  n00007814["sub_00007814\n0x00007814"]:::gen
+  n000077a0["lamp_set_bit_banks\n0x000077a0"]:::gen
+  n00007814["lamp_set_bit\n0x00007814"]:::gen
   n00009ec8["nvram_unlock\n0x00009ec8"]:::named
   n0000d464["switch_bit_test_36902\n0x0000d464"]:::gen
   n00001bdc["sum8_bytes\n0x00001bdc"]:::gen
@@ -151,7 +151,7 @@ flowchart LR
   n01004394["fast_scoring_start\n0x01004394"]:::gen
   n0102e88c["fast_scoring_set_hits_needed\n0x0102e88c"]:::gen
   n0000d480["sw_is_disabled\n0x0000d480"]:::named
-  n00007714["sub_00007714\n0x00007714"]:::gen
+  n00007714["lamp_clear_bit_banks_and_blink\n0x00007714"]:::gen
   n00017728["sub_00017728\n0x00017728"]:::gen
   n00017500["sub_00017500\n0x00017500"]:::gen
   n0000bae8 --> n0000e374
