@@ -80,3 +80,8 @@ address,name,origin_status,proposed_neutral_name
 00005b58,flag_bit_test,"code: id 1..0x4d (else error_log(0x15), returns 0); returns byte (id >> 3) of the bit array at DAT_00031454 masked with 1 << (id & 7)",
 00007200,lamp_layer_alloc,"code: takes a 0x28-byte record from the free list at 0x31484 (error 0x2d when empty), clears it, sets its lamp group mask via FUN_000086d4(group, +0x14), +0x1e = param_2, +0x20 = task_current, links it into the layer chain 0x31480 that lamp_compositor_tick walks",
 0002d1b4,udiv32,"code: unsigned 32-bit division by shift and subtract; divisor 0 calls FUN_0002c758",
+000084cc,lamp_group_set_layer,"code: group 1..0x93 (else error ring record), walks the zero-terminated list of lamp numbers at pointer table 0x040d1510[group] and calls FUN_0000765c(lamp, param_2, param_3) for each (leff_start calls it with 0x36394 / 0xff)",
+0002c758,udiv_zero_handler,"code: empty function, called by udiv32 when the divisor is 0",
+000100d0,fatal_halt,"code: calls FUN_00015f94(1) then loops forever",
+00020a90,deff_is_active,"code: returns deff_active_id == param_1",
+00005f88,coil_group_table_byte,"code: group 1..0x3d (else error_log(0x4b)); returns byte param_2 of the list at pointer table 0x040cf65c[group]",
