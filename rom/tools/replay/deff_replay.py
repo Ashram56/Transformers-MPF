@@ -12,13 +12,13 @@ Frame = one call of dmd_show_pages 0x00020134 (fg page R0, bg page R1; it writes
 Initial state: RAM = ROM image up to 0x34058 (boot), zero above; task block of the effect at task_current (0x314b0) with +0x24 = effect id.
 Limits: one path per run (state = factory zeros, no NVRAM, no game state); tasks do not interleave; ticks are the code's sleeps, not measured.
 Usage: deff_replay.py ROM OUTDIR [ids...]   -> OUTDIR/deff_NNN/{frames.npz, frames.csv, draws.csv}, OUTDIR/summary.csv"""
-import sys, os, struct, csv, hashlib, hashlib
+import sys, os, struct, csv, hashlib, collections
 import numpy as np
 from unicorn import *
 from unicorn.arm_const import *
 
 TASK_SLEEP = 0xacfc; SHOW_PAGES = 0x20134; BITMAP_DRAW = 0x23d28; TEXT_DRAW_STR = 0x21878; SOUND = (0x24ae4,)
-TASKPTR = 0x314b0; FAKE_TASK = 0x00800400; PAGE_BASE = 0x01080000; DEFF_TABLE = 0xce7c4
+TASKPTR = 0x314b0; SEED = 0x314b4; FAKE_TASK = 0x00800400; PAGE_BASE = 0x01080000; DEFF_TABLE = 0xce7c4
 TICK_CAP = int(os.environ.get('RENDER_TICKS', 3000)); FRAME_CAP = 1500; CAP = int(os.environ.get('DEFF_CAP', 40_000_000))
 ROM = None
 
@@ -37,11 +37,12 @@ def mix(fg, bg):
     m = fg >> 4
     return (((bg & m) | (fg & ~m)) & 0x0f).astype(np.uint8)
 
-def run(deff_id, fn, words=None):
+def run(deff_id, fn, words=None, seed=None):
     mu = make(); R = lambda n: mu.reg_read(UC_ARM_REG_R0 + n)
     st = {'tick': 0, 'stop': None, 'draws': [], 'flips': [], 'sleeps': 0}
     mu.mem_write(FAKE_TASK, bytes(0x70)); mu.mem_write(FAKE_TASK + 0x24, struct.pack('<H', deff_id)); mu.mem_write(TASKPTR, struct.pack('<I', FAKE_TASK))
     for off, v in (words or {}).items(): mu.mem_write(FAKE_TASK + off, struct.pack('<I', v & 0xffffffff))
+    if seed is not None: mu.mem_write(SEED, struct.pack('<I', seed & 0xffffffff))     # LCG state of FUN_0000ba64 (x = x * 0x19660d + 1), read by random_below 0xba94
     mu.reg_write(UC_ARM_REG_SP, 0x0080f000); mu.reg_write(UC_ARM_REG_LR, 0x00800000)
     def unm(uc, access, addr, size, value, ud):
         try: uc.mem_map(addr & ~0xfff, 0x1000)
@@ -57,6 +58,9 @@ def run(deff_id, fn, words=None):
     mu.hook_add(UC_HOOK_MEM_WRITE, bankw, begin=0x02580000, end=0x02580003)
     def hook_sleep(uc, addr, size, ud):
         n = R(0); st['sleeps'] += 1; st['tick'] += max(n, 1)
+        site = uc.reg_read(UC_ARM_REG_LR) - 4
+        if 0x20220 <= site < 0x20244: site = st.get('fs_lr', 0) - 4        # deff_frame_sleep 0x20220: the wait site is its caller
+        st.setdefault('sleep_list', []).append((site, n))
         if st['tick'] > TICK_CAP: st['stop'] = 'tick_cap'; uc.emu_stop(); return
         uc.reg_write(UC_ARM_REG_PC, uc.reg_read(UC_ARM_REG_LR))
     def hook_show(uc, addr, size, ud):
@@ -78,14 +82,35 @@ def run(deff_id, fn, words=None):
             st['draws'].append((st['tick'], 'text', bytes(s).decode('latin1'), (a[1] - PAGE_BASE) // 0x1000, a[4], a[5], a[2], a[3], a[6], lr, len(st['flips'])))
         else:
             st['draws'].append((st['tick'], 'image', a[0], a[1], a[2], a[3], a[4], '', '', lr, len(st['flips'])))
+    mu.hook_add(UC_HOOK_CODE, lambda uc, a, sz, ud: st.__setitem__('fs_lr', uc.reg_read(UC_ARM_REG_LR)), begin=0x20220, end=0x20220)
     mu.hook_add(UC_HOOK_CODE, hook_sleep, begin=TASK_SLEEP, end=TASK_SLEEP)
     mu.hook_add(UC_HOOK_CODE, hook_show, begin=SHOW_PAGES, end=SHOW_PAGES)
     for a in (TEXT_DRAW_STR, BITMAP_DRAW): mu.hook_add(UC_HOOK_CODE, hook_draw, begin=a, end=a)
     for a in SOUND: mu.hook_add(UC_HOOK_CODE, lambda uc, ad, sz, ud: uc.reg_write(UC_ARM_REG_PC, uc.reg_read(UC_ARM_REG_LR)), begin=a, end=a)
     mu.hook_add(UC_HOOK_CODE, lambda uc, ad, sz, ud: (st.__setitem__('stop', 'returned'), uc.emu_stop()), begin=0x800000, end=0x800003)
-    try: mu.emu_start(fn, 0x00800000, count=CAP)
-    except UcError as e: st['stop'] = st['stop'] or 'error:%s pc=%x' % (e, mu.reg_read(UC_ARM_REG_PC))
-    if st['stop'] is None: st['stop'] = 'returned' if mu.reg_read(UC_ARM_REG_PC) == 0x00800000 else 'cap'
+    # task_create FUN_0000ac20(fn, 0, stack size) -> task block: the child is queued (block at 0x00810000 + k x 0x100, zeroed) and run after its parent
+    # returns, one at a time (limit 4 of the README: no interleaving); the block keeps the words the parent stored after the call (+0x30 = round...)
+    queue = []
+    def hook_create(uc, addr, size, ud):
+        blk = 0x00810000 + 0x100 * len(queue)
+        if len(queue) < 64:
+            uc.mem_write(blk, bytes(0x100)); uc.mem_write(blk + 0x24, struct.pack('<H', deff_id)); queue.append((R(0), blk))
+            uc.reg_write(UC_ARM_REG_R0, blk)
+        else: uc.reg_write(UC_ARM_REG_R0, 0)
+        uc.reg_write(UC_ARM_REG_PC, uc.reg_read(UC_ARM_REG_LR))
+    mu.mem_map(0x00810000, 0x10000)
+    mu.hook_add(UC_HOOK_CODE, hook_create, begin=0xac20, end=0xac20)
+    st['children'] = 0
+    entry, blkp = fn, FAKE_TASK
+    while True:
+        st['stop'] = None
+        mu.mem_write(TASKPTR, struct.pack('<I', blkp)); mu.reg_write(UC_ARM_REG_SP, 0x0080f000); mu.reg_write(UC_ARM_REG_LR, 0x00800000)
+        try: mu.emu_start(entry, 0x00800000, count=CAP)
+        except UcError as e: st['stop'] = st['stop'] or 'error:%s pc=%x' % (e, mu.reg_read(UC_ARM_REG_PC))
+        if st['stop'] is None: st['stop'] = 'returned' if mu.reg_read(UC_ARM_REG_PC) == 0x00800000 else 'cap'
+        if st['stop'] in ('tick_cap', 'frame_cap') or st['children'] >= len(queue): break
+        entry, blkp = queue[st['children']]; st['children'] += 1
+        st['draws'].append((st['tick'], 'task', hex(entry), '', '', '', '', '', '', 0, len(st['flips'])))
     return st
 
 def pack(flips):
@@ -98,17 +123,69 @@ def pack(flips):
     for a, b in zip(runs, runs[1:]): a['dur'] = b['tick'] - a['tick']
     return frames, runs
 
+def period(seq, maxp=400):
+    n = len(seq)
+    for p in range(1, min(maxp, n // 3) + 1):
+        if seq[n - p:] == seq[n - 2 * p:n - p] == seq[n - 3 * p:n - 2 * p]: return p
+    return None
+
+def durations(out):
+    """rom_data/dmd_durations.csv (method D of Stern-SAM-Decryption knowledge/dmd_animation_durations.md): every task_sleep logged with its call site, three states
+    (default, random seed A, random seed B; the task words +0x30.. stay zero: caller states are not enumerated, said in notes)."""
+    rows = []
+    for i in range(1, 0x9b):
+        fn, fl, pr = struct.unpack_from('<IHB', ROM, DEFF_TABLE + 8 * i)
+        if fn == 0:
+            rows.append(dict(animation_id=i, entry_addr='0x0', cls='empty', ticks=0, notes='deff table record has no function')); continue
+        res = []
+        for name, seed in (('default', None), ('seed_a', 12345), ('seed_b', 0xdeadbeef)):
+            st = run(i, fn, None, seed); res.append((name, st['stop'], st.get('sleep_list', []), st))
+        outs = []
+        for name, why, sl, st in res:
+            if why == 'returned': cls = 'finite'; t = sum(max(n, 0) for _, n in sl); loop = ''
+            else:
+                per = period(sl)
+                if per: cls = 'loop'; t = sum(n for _, n in sl[-per:]); loop = hex(sl[-per][0])
+                else: cls = 'unmeasured'; t = ''; loop = ''
+            outs.append((cls, t, loop, sl, why))
+        cl = {o[0] for o in outs}; tt = [o[1] for o in outs if o[1] != '']
+        stable = 'yes' if len({(o[0], o[1]) for o in outs}) == 1 else 'no'
+        cls = outs[0][0] if len(cl) == 1 else 'state_dependent'
+        sl = outs[0][3]; cnt = collections.Counter(sl)
+        r = dict(animation_id=i, entry_addr=hex(fn), cls=cls, ticks=outs[0][1] if cls != 'state_dependent' else '', min_ticks=min(tt) if tt else '', max_ticks=max(tt) if tt else '',
+                 end_addr=hex(sl[-1][0]) if cls == 'finite' and sl else '', loop_addr=outs[0][2], states_tested=3, state_stable=stable,
+                 wait_sites=' '.join('%x:%dx%d' % (a, t, n) for (a, t), n in cnt.items()),
+                 notes='first run stops: %s; task words zero (caller states not enumerated)' % outs[0][4])
+        if cls == 'finite' and not sl: r['cls'] = 'empty'; r['ticks'] = 0
+        rows.append(r); print(r['animation_id'], r['cls'], r.get('ticks'), flush=True)
+    cols = ['game', 'animation_id', 'kind', 'board', 'entry_addr', 'class', 'ticks', 'ms', 'min_ticks', 'max_ticks', 'end_addr', 'loop_addr', 'decider_addr', 'method', 'notes', 'states_tested', 'state_stable', 'wait_sites']
+    with open(out, 'w', newline='') as fh:
+        w = csv.writer(fh); w.writerow(cols)
+        for r in rows:
+            ticks = r.get('ticks', ''); ms = '%.3f' % (ticks * 16.0) if isinstance(ticks, int) and r['cls'] in ('finite', 'loop', 'empty') else ''
+            w.writerow(['transformers_pro', r['animation_id'], 'deff', 'main_cpu', r['entry_addr'], r['cls'], ticks, ms, r.get('min_ticks', ticks), r.get('max_ticks', ticks), r.get('end_addr', ''), r.get('loop_addr', ''), '', 'exec_hooked', r['notes'], r.get('states_tested', ''), r.get('state_stable', ''), r.get('wait_sites', '')])
+
 def main():
     global ROM
     rom, out = sys.argv[1:3]; ROM = open(rom, 'rb').read()
     assert hashlib.sha1(ROM).hexdigest() == '62e1328e8462680694157aca266055d57347e904', 'not tf_180'
-    ids = [int(x) for x in sys.argv[3:]] or list(range(1, 0x9b))
+    args = sys.argv[3:]
+    if args and args[0] == 'durations': return durations(out)
     os.makedirs(out, exist_ok=True); summ = []
-    for i in ids:
-        fn, fl, pr = struct.unpack_from('<IHB', ROM, DEFF_TABLE + 8 * i)
-        if fn == 0: continue
-        st = run(i, fn); frames, runs = pack(st['flips'])
-        d = '%s/deff_%03d' % (out, i); os.makedirs(d, exist_ok=True)
+    jobs = []
+    if args and args[0] == 'attract':
+        # effect 1 (deff_001_game_over 0x0103c584) is a driver: table at 0x30d10 of 39 (condition fn, page task fn) pairs; each page task is run alone, rounds 1 and 2
+        # (+0x30 = round, as the driver stores it after task_create); the condition is not evaluated (state), so a page the ROM would skip in the factory state is shown too.
+        for k in range(39):
+            c, t = struct.unpack_from('<II', ROM, 0x30d10 + 8 * k)
+            for r in (1, 2): jobs.append((1, t, {0x30: r}, 'deff_001/page_%02d_r%d' % (k, r), 'cond=%#x' % c))
+    else:
+        for i in ([int(x) for x in args] or list(range(1, 0x9b))):
+            fn, fl, pr = struct.unpack_from('<IHB', ROM, DEFF_TABLE + 8 * i)
+            if fn: jobs.append((i, fn, None, 'deff_%03d' % i, ''))
+    for i, fn, words, sub, note in jobs:
+        st = run(i, fn, words); frames, runs = pack(st['flips'])
+        d = '%s/%s' % (out, sub); os.makedirs(d, exist_ok=True)
         if frames: np.savez_compressed(d + '/frames.npz', frames=np.array(frames))
         with open(d + '/frames.csv', 'w', newline='') as fh:
             w = csv.writer(fh); w.writerow(['seq', 'tick', 'duration_ticks', 'frame', 'flip_site', 'fg_page', 'bg_page', 'mask_used'])
@@ -117,9 +194,9 @@ def main():
             w = csv.writer(fh); w.writerow(['seq', 'tick', 'kind', 'arg', 'page', 'x', 'y', 'p5', 'p6', 'p7', 'caller', 'flips_before'])
             for k, r in enumerate(st['draws'][:3000]):
                 w.writerow([k] + list(r[:9]) + [hex(r[9]), r[10]])
-        summ.append((i, hex(fn), st['stop'], len(st['flips']), len(frames), st['tick'], len(st['draws'])))
+        summ.append((sub, hex(fn), st['stop'], len(st['flips']), len(frames), st['tick'], len(st['draws']), st['children']))
         print(summ[-1], flush=True)
     with open(out + '/summary.csv', 'w', newline='') as fh:
-        w = csv.writer(fh); w.writerow(['deff', 'fn', 'end', 'flips', 'unique_frames', 'ticks', 'draws']); w.writerows(summ)
+        w = csv.writer(fh); w.writerow(['deff', 'fn', 'end', 'flips', 'unique_frames', 'ticks', 'draws', 'child_tasks']); w.writerows(summ)
 
 if __name__ == '__main__': main()
