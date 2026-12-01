@@ -1,0 +1,210 @@
+# Mode diagram: optimus_multiball
+
+From the decompile by `rom/tools/gen_flow_modes.py` (tag code): 78 nodes (29 roots = functions containing the addresses cited by `rom/rules/modes/optimus_multiball.md`), 122 edges, each node one ROM address, each edge a call in the caller body (roots and their direct callees; at most 3 unnamed callees per function, 150 nodes). Orange = root, blue = named, grey = unnamed. The rules text and values are in the spec; this diagram is the code structure behind it.
+
+```mermaid
+flowchart LR
+  n0002fef0["vsprintf\n0x0002fef0"]:::root
+  n01002f0c["sub_01002f0c\n0x01002f0c"]:::root
+  n01006704["any_multiball_running\n0x01006704"]:::root
+  n0100e798["sub_0100e798\n0x0100e798"]:::root
+  n01025cf0["recog_reset_player_at_game_start\n0x01025cf0"]:::root
+  n01025d7c["sub_01025d7c\n0x01025d7c"]:::root
+  n01025de4["sub_01025de4\n0x01025de4"]:::root
+  n010260d8["dbattle_can_progress\n0x010260d8"]:::root
+  n010261cc["dbattle_set_hits_needed\n0x010261cc"]:::root
+  n01026240["dbattle_start_award_value\n0x01026240"]:::root
+  n0102628c["sub_0102628c\n0x0102628c"]:::root
+  n010262f0["sub_010262f0\n0x010262f0"]:::root
+  n01026418["sub_01026418\n0x01026418"]:::root
+  n0102779c["sub_0102779c\n0x0102779c"]:::root
+  n0102781c["sub_0102781c\n0x0102781c"]:::root
+  n01027874["sub_01027874\n0x01027874"]:::root
+  n01027994["sub_01027994\n0x01027994"]:::root
+  n01027b74["sub_01027b74\n0x01027b74"]:::root
+  n01027ec0["sub_01027ec0\n0x01027ec0"]:::root
+  n010285a0["sub_010285a0\n0x010285a0"]:::root
+  n01029810["sub_01029810\n0x01029810"]:::root
+  n01029890["sub_01029890\n0x01029890"]:::root
+  n010298e8["sub_010298e8\n0x010298e8"]:::root
+  n01029a08["sub_01029a08\n0x01029a08"]:::root
+  n01029bf4["sub_01029bf4\n0x01029bf4"]:::root
+  n01029fa4["sub_01029fa4\n0x01029fa4"]:::root
+  n0102a6e4["sub_0102a6e4\n0x0102a6e4"]:::root
+  n01035af0["sub_01035af0\n0x01035af0"]:::root
+  n0105233c["sub_0105233c\n0x0105233c"]:::root
+  n0002c75c["sub_0002c75c\n0x0002c75c"]:::gen
+  n0002c124["sub_0002c124\n0x0002c124"]:::gen
+  n0002d24c["sub_0002d24c\n0x0002d24c"]:::gen
+  n01002ac8["sub_01002ac8\n0x01002ac8"]:::gen
+  n01002b28["sub_01002b28\n0x01002b28"]:::gen
+  n01023538["sub_01023538\n0x01023538"]:::gen
+  n0001aa40["current_player\n0x0001aa40"]:::named
+  n0001caf0["score_add\n0x0001caf0"]:::named
+  n00007c10["leff_start\n0x00007c10"]:::named
+  n00000c3c["audit_add\n0x00000c3c"]:::named
+  n0000af20["task_kill_range\n0x0000af20"]:::named
+  n0000aa04["task_create\n0x0000aa04"]:::named
+  n01019058["sub_01019058\n0x01019058"]:::gen
+  n01027698["sub_01027698\n0x01027698"]:::gen
+  n0102970c["sub_0102970c\n0x0102970c"]:::gen
+  n0100de8c["sub_0100de8c\n0x0100de8c"]:::gen
+  n00000340["adj_get\n0x00000340"]:::named
+  n0100be3c["sub_0100be3c\n0x0100be3c"]:::gen
+  n000251f4["snd_play\n0x000251f4"]:::named
+  n01025ccc["sub_01025ccc\n0x01025ccc"]:::gen
+  n000209b4["deff_start\n0x000209b4"]:::named
+  n010260c4["sub_010260c4\n0x010260c4"]:::gen
+  n00005a88["game_flag_set\n0x00005a88"]:::named
+  n00017650["sub_00017650\n0x00017650"]:::gen
+  n00004f78["error_log\n0x00004f78"]:::named
+  n01026484["dbattle_clear\n0x01026484"]:::named
+  n01033e30["player_side\n0x01033e30"]:::named
+  n0103a5ec["balls_in_play\n0x0103a5ec"]:::named
+  n0103aec0["multiball_start\n0x0103aec0"]:::named
+  n01027510["sub_01027510\n0x01027510"]:::gen
+  n00005a38["game_flag_clear\n0x00005a38"]:::named
+  n01025028["sub_01025028\n0x01025028"]:::gen
+  n0000ab4c["sub_0000ab4c\n0x0000ab4c"]:::gen
+  n010276e0["sub_010276e0\n0x010276e0"]:::gen
+  n01027628["sub_01027628\n0x01027628"]:::gen
+  n00025924["snd_call_sample_count\n0x00025924"]:::named
+  n0000aaf8["sub_0000aaf8\n0x0000aaf8"]:::gen
+  n0000b248["task_running\n0x0000b248"]:::named
+  n00020a90["sub_00020a90\n0x00020a90"]:::gen
+  n01029558["sub_01029558\n0x01029558"]:::gen
+  n01029754["sub_01029754\n0x01029754"]:::gen
+  n01029670["sub_01029670\n0x01029670"]:::gen
+  n01035d00["sub_01035d00\n0x01035d00"]:::gen
+  n00005b58["sub_00005b58\n0x00005b58"]:::gen
+  n01007b40["sub_01007b40\n0x01007b40"]:::gen
+  n0002fe30["strcpy\n0x0002fe30"]:::named
+  n0002fe4c["strlen\n0x0002fe4c"]:::named
+  n0104fb94["sub_0104fb94\n0x0104fb94"]:::gen
+  n0002d1b4["sub_0002d1b4\n0x0002d1b4"]:::gen
+  n0002fef0 --> n0002c75c
+  n0002fef0 --> n0002c124
+  n0002fef0 --> n0002d24c
+  n01002f0c --> n01002ac8
+  n01002f0c --> n01002b28
+  n01002f0c --> n01023538
+  n01002f0c --> n0001aa40
+  n01002f0c --> n0001caf0
+  n01002f0c --> n00007c10
+  n01002f0c --> n00000c3c
+  n01002f0c --> n0000af20
+  n01002f0c --> n0000aa04
+  n01006704 --> n01019058
+  n01006704 --> n01027698
+  n01006704 --> n0102970c
+  n0100e798 --> n0100de8c
+  n01025cf0 --> n0001aa40
+  n01025cf0 --> n00000340
+  n01025cf0 --> n01026418
+  n01025d7c --> n01027698
+  n01025d7c --> n0102970c
+  n01025d7c --> n0100be3c
+  n01025de4 --> n01025d7c
+  n01025de4 --> n00007c10
+  n01025de4 --> n000251f4
+  n01025de4 --> n0001caf0
+  n01025de4 --> n0001aa40
+  n01025de4 --> n0102628c
+  n01025de4 --> n01025ccc
+  n01025de4 --> n000209b4
+  n010260d8 --> n01027698
+  n010260d8 --> n0102970c
+  n010260d8 --> n0100be3c
+  n010261cc --> n0001aa40
+  n01026240 --> n0001aa40
+  n0102628c --> n010260c4
+  n0102628c --> n00005a88
+  n0102628c --> n010261cc
+  n0102628c --> n00000c3c
+  n0102628c --> n0001caf0
+  n0102628c --> n000209b4
+  n0102628c --> n00017650
+  n0102628c --> n00004f78
+  n010262f0 --> n010260d8
+  n010262f0 --> n0001aa40
+  n010262f0 --> n01026240
+  n010262f0 --> n0001caf0
+  n010262f0 --> n01026484
+  n010262f0 --> n01033e30
+  n010262f0 --> n01023538
+  n010262f0 --> n01027994
+  n010262f0 --> n01029a08
+  n010262f0 --> n000209b4
+  n010262f0 --> n00007c10
+  n010262f0 --> n000251f4
+  n01026418 --> n0001aa40
+  n0102779c --> n0001aa40
+  n0102781c --> n0102779c
+  n01027874 --> n0001aa40
+  n01027994 --> n0103a5ec
+  n01027994 --> n0103aec0
+  n01027994 --> n00000340
+  n01027994 --> n0001aa40
+  n01027994 --> n01027510
+  n01027994 --> n0001caf0
+  n01027994 --> n01006704
+  n01027994 --> n00005a38
+  n01027994 --> n00005a88
+  n01027994 --> n01025028
+  n01027994 --> n0000ab4c
+  n01027994 --> n00000c3c
+  n01027b74 --> n010276e0
+  n01027b74 --> n01027628
+  n01027b74 --> n01023538
+  n01027b74 --> n0001aa40
+  n01027b74 --> n0001caf0
+  n01027b74 --> n000209b4
+  n01027b74 --> n00025924
+  n01027b74 --> n00000c3c
+  n01027ec0 --> n0000aaf8
+  n010285a0 --> n01027698
+  n010285a0 --> n0000b248
+  n010285a0 --> n00020a90
+  n01029810 --> n0001aa40
+  n01029890 --> n01029810
+  n010298e8 --> n0001aa40
+  n01029a08 --> n0103a5ec
+  n01029a08 --> n0103aec0
+  n01029a08 --> n00000340
+  n01029a08 --> n0001aa40
+  n01029a08 --> n01029558
+  n01029a08 --> n0001caf0
+  n01029a08 --> n01006704
+  n01029a08 --> n00005a38
+  n01029a08 --> n00005a88
+  n01029a08 --> n01025028
+  n01029a08 --> n0000ab4c
+  n01029a08 --> n00000c3c
+  n01029bf4 --> n01029754
+  n01029bf4 --> n01029670
+  n01029bf4 --> n01023538
+  n01029bf4 --> n0001aa40
+  n01029bf4 --> n0001caf0
+  n01029bf4 --> n000209b4
+  n01029bf4 --> n00025924
+  n01029bf4 --> n00000c3c
+  n01029fa4 --> n0000aaf8
+  n0102a6e4 --> n0102970c
+  n0102a6e4 --> n0000b248
+  n0102a6e4 --> n00020a90
+  n01035af0 --> n0001aa40
+  n01035af0 --> n01035d00
+  n01035af0 --> n00000340
+  n01035af0 --> n00005b58
+  n01035af0 --> n00005a88
+  n01035af0 --> n01007b40
+  n01035af0 --> n00000c3c
+  n01035af0 --> n00004f78
+  n0105233c --> n0002fe30
+  n0105233c --> n0002fe4c
+  n0105233c --> n0104fb94
+  n0105233c --> n0002d1b4
+  classDef root fill:#ffd9a0,stroke:#a60,stroke-width:2px
+  classDef named fill:#d6e9ff,stroke:#336
+  classDef gen fill:#eee,stroke:#999
+```
