@@ -21,6 +21,9 @@ Source: `rom/code/tf_decompiled.c` (Ghidra 11.4.2, `rom/tools/ghidra/`). Tags: c
 
 **Open to fix in Ghidra** (cspec / data declaration): mark the literal pool at 0x104f0dc-0x104f0e8 as data and declare 0x000100d0 no-return consistently; re-export. Not done here (Ghidra is not available in this session): `FUN_0104ef44` is the one function whose decompile is known to be incomplete.
 
+## Names found by exact body match with Iron Man (2026-12-01)
+`rom/tools/fmatch_c.py` (Iron Man `ghidra/im_arm.c` vs this decompile): 451 exact matches, 425 of them for functions that were generic `FUN_` (for example `factory_reset_state` 0x000265e8, `hstd_reset_all` 0x00018b20, `heap_init`, `adj_reset_one`): `rom/rom_data/function_names_ironman_match.csv`. Names are Iron Man's (read there), the match is by normalised body text (identical bodies); 19 rows give a different name from the current one and need a check. The generic count therefore falls from 2,538 to about 2,113 once these names are applied (not applied to the decompile file yet).
+
 ## Names
 OS functions were named by matching Tron's decompile (same OS); game functions that matched a Tron game function **keep Tron's name** (for example `zuse_qualify_enabled`, `clu_start_allowed`, `recog_reset_player_at_game_start`, `dbattle_*`, `portal_mb_*`, `arcade_lamp_rule`). Those are **inferred**, not proven, and wrong for Transformers (there is no Zuse or Recognizer here): `docs/flow/` marks them orange. They should be renamed from the Transformers code (rules in `rom/rules/modes/`).
 

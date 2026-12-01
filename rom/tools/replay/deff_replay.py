@@ -37,9 +37,33 @@ def mix(fg, bg):
     m = fg >> 4
     return (((bg & m) | (fg & ~m)) & 0x0f).astype(np.uint8)
 
+SNAP = None
+def boot_snapshot():
+    """Factory state (code): FUN_00023758 0x00023758 (image heap header at 0x01098000, as Iron Man's image_heap_init 0x2725c) then factory_reset_state FUN_000265e8 0x000265e8
+    (the same function as Iron Man's 0x2a06c: adjustments, audits, hstd tables 1-9 reset to their default entries, replay blocks). The names come from the exact body match
+    with Iron Man (rom_data/function_names_ironman_match.csv: inferred names, the bodies are the code). RAM above 0x34058, NVRAM 0x02000000 and the heap are then reused by every run.
+    Off with env DEFF_NOBOOT=1 (all-zero state, as in the first run)."""
+    global SNAP
+    if SNAP is None:
+        mu = make(); mu.mem_map(0x00810000, 0x10000)
+        def unm(uc, a, ad, sz, v, ud):
+            try: uc.mem_map(ad & ~0xfff, 0x1000)
+            except UcError: return False
+            return True
+        mu.hook_add(UC_HOOK_MEM_UNMAPPED, unm)
+        mu.hook_add(UC_HOOK_CODE, lambda uc, a, sz, ud: uc.reg_write(UC_ARM_REG_PC, uc.reg_read(UC_ARM_REG_LR)), begin=TASK_SLEEP, end=TASK_SLEEP)
+        for fn in (0x23758, 0x265e8):
+            mu.reg_write(UC_ARM_REG_SP, 0x0080e000); mu.reg_write(UC_ARM_REG_LR, 0x00800000)
+            try: mu.emu_start(fn, 0x00800000, count=50_000_000)
+            except UcError as e: print('boot snapshot: error in %#x: %s pc=%#x' % (fn, e, mu.reg_read(UC_ARM_REG_PC)), file=sys.stderr)
+        SNAP = (bytes(mu.mem_read(0x34058, 0x100000 - 0x34058)), bytes(mu.mem_read(0x02000000, 0x130000)), bytes(mu.mem_read(0x01098000, 0x8000)))
+    return SNAP
+
 def run(deff_id, fn, words=None, seed=None):
     mu = make(); R = lambda n: mu.reg_read(UC_ARM_REG_R0 + n)
     st = {'tick': 0, 'stop': None, 'draws': [], 'flips': [], 'sleeps': 0}
+    if not os.environ.get('DEFF_NOBOOT'):
+        sn = boot_snapshot(); mu.mem_write(0x34058, sn[0]); mu.mem_write(0x02000000, sn[1]); mu.mem_write(0x01098000, sn[2])
     mu.mem_write(FAKE_TASK, bytes(0x70)); mu.mem_write(FAKE_TASK + 0x24, struct.pack('<H', deff_id)); mu.mem_write(TASKPTR, struct.pack('<I', FAKE_TASK))
     for off, v in (words or {}).items(): mu.mem_write(FAKE_TASK + off, struct.pack('<I', v & 0xffffffff))
     if seed is not None: mu.mem_write(SEED, struct.pack('<I', seed & 0xffffffff))     # LCG state of FUN_0000ba64 (x = x * 0x19660d + 1), read by random_below 0xba94
