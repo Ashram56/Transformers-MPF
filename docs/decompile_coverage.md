@@ -1,0 +1,28 @@
+# Decompile coverage: Transformers Pro 1.80 (tf_180), state 2026-12-01
+
+Source: `rom/code/tf_decompiled.c` (Ghidra 11.4.2, `rom/tools/ghidra/`). Tags: code. This report is the step of the strict rule that checks the decompile for Ghidra defects before anything is read from it (owner, 2026-12-01).
+
+| Measure | Value |
+|---|---|
+| Functions exported | 3,021 |
+| With a name (OS API, leff / deff functions, game helpers) | 483 (of which `leff_NNN` / `deff_NNN`: the 178 + 154 effect entry points) |
+| Generic `FUN_xxxxxxxx` | 2,538: no role written; the call graph and the effects' replay reach them, but their role is not documented per function |
+| Decompile failures (`decompile failed`) | 0 |
+| Entry points with no function (2-3 instruction thunks) | 23 addresses of the attract page table 0x30d10 (e.g. 0x01000aac: `mov r0,#2; mov r1,#0; b 0x01000894`): shared-code entries, their target is decompiled; run by the replay as ROM code |
+
+## Ghidra defects found (the rule: fix Ghidra before reading, not read around them)
+| Where | Warning | Cause (code) | Effect |
+|---|---|---|---|
+| Vectors 0x14, 0x18 (IRQ), 0x1c (FIQ) | "Could not recover jumptable ... Too many branches", "Treating indirect jump as call" | `ldr pc,[pc,#..]` through a RAM handler pointer | handlers are not followed from the vectors; the handlers are reached through their RAM pointers (IO tick FUN_000114b0 0x000114b0) |
+| `FUN_0104ef44` 0x0104ef44 | "Control flow encountered bad instruction data", `halt_baddata()` | the call `bl 0x1d8` (thunk to the endless-loop function FUN_000100d0) is followed by literal-pool words (0x104f0dc-0x104f0e8, used by the `ldr r3,[pc,#0x17c]` at 0x104ef58); Ghidra decodes them as code and truncates the flow | the tail of the function (0x104f0ec: `ldr r2,[pc,#0x18]; ldr r3,[r2]; cmp r3,#0; beq 0x104ef74 ...`) is missing from the C: **read the disassembly for it**, the C is incomplete |
+| `FUN_0002d24c` 0x0002d24c | "Ignoring partial resolution of indirect" | indirect jump | check the disassembly when reading this function |
+| `memcmp` 0x2fd08, `memcpy` 0x2fd48 | "Load size is inaccurate" | byte / word loads on one pointer | cosmetic |
+| 642 "Removing unreachable block", 11 "Do nothing block with infinite loop" | | fatal halts and `thunk_FUN_000100d0` loops | expected |
+
+**Open to fix in Ghidra** (cspec / data declaration): mark the literal pool at 0x104f0dc-0x104f0e8 as data and declare 0x000100d0 no-return consistently; re-export. Not done here (Ghidra is not available in this session): `FUN_0104ef44` is the one function whose decompile is known to be incomplete.
+
+## Names
+OS functions were named by matching Tron's decompile (same OS); game functions that matched a Tron game function **keep Tron's name** (for example `zuse_qualify_enabled`, `clu_start_allowed`, `recog_reset_player_at_game_start`, `dbattle_*`, `portal_mb_*`, `arcade_lamp_rule`). Those are **inferred**, not proven, and wrong for Transformers (there is no Zuse or Recognizer here): `docs/flow/` marks them orange. They should be renamed from the Transformers code (rules in `rom/rules/modes/`).
+
+## State
+Main CPU: `partiel` in `docs/boards_inventory.md`. To become `complet`: (1) fix `FUN_0104ef44` and re-export; (2) a role for each of the 2,538 generic functions, or a documented reason (unreached); (3) rename the Tron-derived names; (4) per-mode functional diagrams (`docs/functional_diagram.md` has the OS, lifecycle, ball and display / sound diagrams only).

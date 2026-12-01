@@ -1,0 +1,200 @@
+kind,a,a_addr,b,b_addr,source
+node,attract_start,0x00000a84,,,"code: rom/code/tf_decompiled.c, header ""// ==== 00000a84 attract_start"""
+node,game_init,0x00019c64,,,"code: rom/code/tf_decompiled.c, header ""// ==== 00019c64 game_init"""
+node,ball_start,0x00019d30,,,"code: rom/code/tf_decompiled.c, header ""// ==== 00019d30 ball_start"""
+node,next_up,0x0001abb4,,,"code: rom/code/tf_decompiled.c, header ""// ==== 0001abb4 next_up"""
+node,tilt,0x0001db40,,,"code: rom/code/tf_decompiled.c, header ""// ==== 0001db40 tilt"""
+node,match_award,0x00019874,,,"code: rom/code/tf_decompiled.c, header ""// ==== 00019874 match_award"""
+node,high_score_entry,0x00018d54,,,"code: rom/code/tf_decompiled.c, header ""// ==== 00018d54 high_score_entry"""
+node,replay_award,0x0001c410,,,"code: rom/code/tf_decompiled.c, header ""// ==== 0001c410 replay_award"""
+node,replay_check,0x0001c5fc,,,"code: rom/code/tf_decompiled.c, header ""// ==== 0001c5fc replay_check"""
+node,score_add,0x0001caf0,,,"code: rom/code/tf_decompiled.c, header ""// ==== 0001caf0 score_add"""
+node,score_award_check,0x0001b6ec,,,"code: rom/code/tf_decompiled.c, header ""// ==== 0001b6ec score_award_check"""
+node,serve_ball,0x0103b39c,,,"code: rom/code/tf_decompiled.c, header ""// ==== 0103b39c serve_ball"""
+node,trough_drain_check,0x01039ed4,,,"code: rom/code/tf_decompiled.c, header ""// ==== 01039ed4 trough_drain_check"""
+node,balls_in_play,0x0103a5ec,,,"code: rom/code/tf_decompiled.c, header ""// ==== 0103a5ec balls_in_play"""
+node,event_post,0x00006e50,,,"code: rom/code/tf_decompiled.c, header ""// ==== 00006e50 event_post"""
+node,deff_start,0x000209b4,,,"code: rom/code/tf_decompiled.c, header ""// ==== 000209b4 deff_start"""
+node,FUN_0000b7e4,0x0000b7e4,,,"code: rom/code/tf_decompiled.c, header ""// ==== 0000b7e4 FUN_0000b7e4"""
+node,leff_start,0x00007c10,,,"code: rom/code/tf_decompiled.c, header ""// ==== 00007c10 leff_start"""
+node,FUN_00020a90,0x00020a90,,,"code: rom/code/tf_decompiled.c, header ""// ==== 00020a90 FUN_00020a90"""
+node,game_flag_clear,0x00005a38,,,"code: rom/code/tf_decompiled.c, header ""// ==== 00005a38 game_flag_clear"""
+node,game_flag_set,0x00005a88,,,"code: rom/code/tf_decompiled.c, header ""// ==== 00005a88 game_flag_set"""
+node,deff_stop,0x00020be4,,,"code: rom/code/tf_decompiled.c, header ""// ==== 00020be4 deff_stop"""
+node,FUN_00025e6c,0x00025e6c,,,"code: rom/code/tf_decompiled.c, header ""// ==== 00025e6c FUN_00025e6c"""
+node,task_kill,0x0000ae1c,,,"code: rom/code/tf_decompiled.c, header ""// ==== 0000ae1c task_kill"""
+node,FUN_00005870,0x00005870,,,"code: rom/code/tf_decompiled.c, header ""// ==== 00005870 FUN_00005870"""
+node,FUN_0001ab88,0x0001ab88,,,"code: rom/code/tf_decompiled.c, header ""// ==== 0001ab88 FUN_0001ab88"""
+node,FUN_00017fdc,0x00017fdc,,,"code: rom/code/tf_decompiled.c, header ""// ==== 00017fdc FUN_00017fdc"""
+node,FUN_0001d624,0x0001d624,,,"code: rom/code/tf_decompiled.c, header ""// ==== 0001d624 FUN_0001d624"""
+node,FUN_0001aae4,0x0001aae4,,,"code: rom/code/tf_decompiled.c, header ""// ==== 0001aae4 FUN_0001aae4"""
+node,FUN_00005b58,0x00005b58,,,"code: rom/code/tf_decompiled.c, header ""// ==== 00005b58 FUN_00005b58"""
+node,FUN_000074fc,0x000074fc,,,"code: rom/code/tf_decompiled.c, header ""// ==== 000074fc FUN_000074fc"""
+node,FUN_00017d2c,0x00017d2c,,,"code: rom/code/tf_decompiled.c, header ""// ==== 00017d2c FUN_00017d2c"""
+node,FUN_0001801c,0x0001801c,,,"code: rom/code/tf_decompiled.c, header ""// ==== 0001801c FUN_0001801c"""
+node,current_player,0x0001aa40,,,"code: rom/code/tf_decompiled.c, header ""// ==== 0001aa40 current_player"""
+node,FUN_00018284,0x00018284,,,"code: rom/code/tf_decompiled.c, header ""// ==== 00018284 FUN_00018284"""
+node,FUN_0001aacc,0x0001aacc,,,"code: rom/code/tf_decompiled.c, header ""// ==== 0001aacc FUN_0001aacc"""
+node,FUN_000043c8,0x000043c8,,,"code: rom/code/tf_decompiled.c, header ""// ==== 000043c8 FUN_000043c8"""
+node,FUN_0001a760,0x0001a760,,,"code: rom/code/tf_decompiled.c, header ""// ==== 0001a760 FUN_0001a760"""
+node,FUN_00005bb0,0x00005bb0,,,"code: rom/code/tf_decompiled.c, header ""// ==== 00005bb0 FUN_00005bb0"""
+node,task_set_id,0x0001aa74,,,"code: rom/code/tf_decompiled.c, header ""// ==== 0001aa74 task_set_id"""
+node,FUN_0001a7b4,0x0001a7b4,,,"code: rom/code/tf_decompiled.c, header ""// ==== 0001a7b4 FUN_0001a7b4"""
+node,FUN_0001da38,0x0001da38,,,"code: rom/code/tf_decompiled.c, header ""// ==== 0001da38 FUN_0001da38"""
+node,audit_add,0x00000c3c,,,"code: rom/code/tf_decompiled.c, header ""// ==== 00000c3c audit_add"""
+node,FUN_0000d8c4,0x0000d8c4,,,"code: rom/code/tf_decompiled.c, header ""// ==== 0000d8c4 FUN_0000d8c4"""
+node,FUN_00006668,0x00006668,,,"code: rom/code/tf_decompiled.c, header ""// ==== 00006668 FUN_00006668"""
+node,FUN_00003650,0x00003650,,,"code: rom/code/tf_decompiled.c, header ""// ==== 00003650 FUN_00003650"""
+node,snd_play,0x000251f4,,,"code: rom/code/tf_decompiled.c, header ""// ==== 000251f4 snd_play"""
+node,error_log,0x00004f78,,,"code: rom/code/tf_decompiled.c, header ""// ==== 00004f78 error_log"""
+node,adj_get,0x00000340,,,"code: rom/code/tf_decompiled.c, header ""// ==== 00000340 adj_get"""
+node,FUN_0000f4e0,0x0000f4e0,,,"code: rom/code/tf_decompiled.c, header ""// ==== 0000f4e0 FUN_0000f4e0"""
+node,FUN_000041a0,0x000041a0,,,"code: rom/code/tf_decompiled.c, header ""// ==== 000041a0 FUN_000041a0"""
+node,FUN_00019378,0x00019378,,,"code: rom/code/tf_decompiled.c, header ""// ==== 00019378 FUN_00019378"""
+node,memset,0x0002fd80,,,"code: rom/code/tf_decompiled.c, header ""// ==== 0002fd80 memset"""
+node,FUN_00018644,0x00018644,,,"code: rom/code/tf_decompiled.c, header ""// ==== 00018644 FUN_00018644"""
+node,FUN_00018ab4,0x00018ab4,,,"code: rom/code/tf_decompiled.c, header ""// ==== 00018ab4 FUN_00018ab4"""
+node,FUN_0001855c,0x0001855c,,,"code: rom/code/tf_decompiled.c, header ""// ==== 0001855c FUN_0001855c"""
+node,FUN_000185c8,0x000185c8,,,"code: rom/code/tf_decompiled.c, header ""// ==== 000185c8 FUN_000185c8"""
+node,FUN_00018b70,0x00018b70,,,"code: rom/code/tf_decompiled.c, header ""// ==== 00018b70 FUN_00018b70"""
+node,FUN_0001e994,0x0001e994,,,"code: rom/code/tf_decompiled.c, header ""// ==== 0001e994 FUN_0001e994"""
+node,task_sleep,0x0000acfc,,,"code: rom/code/tf_decompiled.c, header ""// ==== 0000acfc task_sleep"""
+node,FUN_00018170,0x00018170,,,"code: rom/code/tf_decompiled.c, header ""// ==== 00018170 FUN_00018170"""
+node,nvram_unlock,0x00009ec8,,,"code: rom/code/tf_decompiled.c, header ""// ==== 00009ec8 nvram_unlock"""
+node,FUN_00001cc0,0x00001cc0,,,"code: rom/code/tf_decompiled.c, header ""// ==== 00001cc0 FUN_00001cc0"""
+node,task_create,0x0000aa04,,,"code: rom/code/tf_decompiled.c, header ""// ==== 0000aa04 task_create"""
+node,FUN_0001a928,0x0001a928,,,"code: rom/code/tf_decompiled.c, header ""// ==== 0001a928 FUN_0001a928"""
+node,num_players,0x0001a94c,,,"code: rom/code/tf_decompiled.c, header ""// ==== 0001a94c num_players"""
+node,FUN_0001e194,0x0001e194,,,"code: rom/code/tf_decompiled.c, header ""// ==== 0001e194 FUN_0001e194"""
+node,FUN_000183ac,0x000183ac,,,"code: rom/code/tf_decompiled.c, header ""// ==== 000183ac FUN_000183ac"""
+node,FUN_00017d60,0x00017d60,,,"code: rom/code/tf_decompiled.c, header ""// ==== 00017d60 FUN_00017d60"""
+node,FUN_000192e8,0x000192e8,,,"code: rom/code/tf_decompiled.c, header ""// ==== 000192e8 FUN_000192e8"""
+node,FUN_0001b1f0,0x0001b1f0,,,"code: rom/code/tf_decompiled.c, header ""// ==== 0001b1f0 FUN_0001b1f0"""
+node,FUN_0001b624,0x0001b624,,,"code: rom/code/tf_decompiled.c, header ""// ==== 0001b624 FUN_0001b624"""
+node,FUN_0001b534,0x0001b534,,,"code: rom/code/tf_decompiled.c, header ""// ==== 0001b534 FUN_0001b534"""
+node,ball_save_arm,0x00017acc,,,"code: rom/code/tf_decompiled.c, header ""// ==== 00017acc ball_save_arm"""
+node,FUN_0001ce44,0x0001ce44,,,"code: rom/code/tf_decompiled.c, header ""// ==== 0001ce44 FUN_0001ce44"""
+node,FUN_0000ab4c,0x0000ab4c,,,"code: rom/code/tf_decompiled.c, header ""// ==== 0000ab4c FUN_0000ab4c"""
+node,FUN_0103a758,0x0103a758,,,"code: rom/code/tf_decompiled.c, header ""// ==== 0103a758 FUN_0103a758"""
+node,FUN_0103a4d0,0x0103a4d0,,,"code: rom/code/tf_decompiled.c, header ""// ==== 0103a4d0 FUN_0103a4d0"""
+node,task_running,0x0000b248,,,"code: rom/code/tf_decompiled.c, header ""// ==== 0000b248 task_running"""
+node,balls_count_all,0x01037e5c,,,"code: rom/code/tf_decompiled.c, header ""// ==== 01037e5c balls_count_all"""
+node,FUN_0103a1c4,0x0103a1c4,,,"code: rom/code/tf_decompiled.c, header ""// ==== 0103a1c4 FUN_0103a1c4"""
+node,FUN_0103a228,0x0103a228,,,"code: rom/code/tf_decompiled.c, header ""// ==== 0103a228 FUN_0103a228"""
+node,FUN_01037bdc,0x01037bdc,,,"code: rom/code/tf_decompiled.c, header ""// ==== 01037bdc FUN_01037bdc"""
+node,FUN_01037c9c,0x01037c9c,,,"code: rom/code/tf_decompiled.c, header ""// ==== 01037c9c FUN_01037c9c"""
+node,FUN_0103801c,0x0103801c,,,"code: rom/code/tf_decompiled.c, header ""// ==== 0103801c FUN_0103801c"""
+node,ball_save_try,0x00017b3c,,,"code: rom/code/tf_decompiled.c, header ""// ==== 00017b3c ball_save_try"""
+edge,game_init,0x00019c64,ball_start,0x00019d30,code: call to ball_start in the body of game_init (0x00019c64)
+edge,ball_start,0x00019d30,serve_ball,0x0103b39c,code: call to serve_ball in the body of ball_start (0x00019d30)
+edge,replay_check,0x0001c5fc,replay_award,0x0001c410,code: call to replay_award in the body of replay_check (0x0001c5fc)
+edge,score_add,0x0001caf0,replay_check,0x0001c5fc,code: call to replay_check in the body of score_add (0x0001caf0)
+edge,score_add,0x0001caf0,score_award_check,0x0001b6ec,code: call to score_award_check in the body of score_add (0x0001caf0)
+edge,trough_drain_check,0x01039ed4,serve_ball,0x0103b39c,code: call to serve_ball in the body of trough_drain_check (0x01039ed4)
+edge,attract_start,0x00000a84,event_post,0x00006e50,code: call to event_post in the body of attract_start (0x00000a84)
+edge,attract_start,0x00000a84,deff_start,0x000209b4,code: call to deff_start in the body of attract_start (0x00000a84)
+edge,attract_start,0x00000a84,FUN_0000b7e4,0x0000b7e4,code: call to FUN_0000b7e4 in the body of attract_start (0x00000a84)
+edge,attract_start,0x00000a84,leff_start,0x00007c10,code: call to leff_start in the body of attract_start (0x00000a84)
+edge,game_init,0x00019c64,event_post,0x00006e50,code: call to event_post in the body of game_init (0x00019c64)
+edge,game_init,0x00019c64,FUN_00020a90,0x00020a90,code: call to FUN_00020a90 in the body of game_init (0x00019c64)
+edge,game_init,0x00019c64,game_flag_clear,0x00005a38,code: call to game_flag_clear in the body of game_init (0x00019c64)
+edge,game_init,0x00019c64,game_flag_set,0x00005a88,code: call to game_flag_set in the body of game_init (0x00019c64)
+edge,game_init,0x00019c64,deff_stop,0x00020be4,code: call to deff_stop in the body of game_init (0x00019c64)
+edge,game_init,0x00019c64,FUN_00025e6c,0x00025e6c,code: call to FUN_00025e6c in the body of game_init (0x00019c64)
+edge,game_init,0x00019c64,task_kill,0x0000ae1c,code: call to task_kill in the body of game_init (0x00019c64)
+edge,game_init,0x00019c64,FUN_00005870,0x00005870,code: call to FUN_00005870 in the body of game_init (0x00019c64)
+edge,game_init,0x00019c64,FUN_0001ab88,0x0001ab88,code: call to FUN_0001ab88 in the body of game_init (0x00019c64)
+edge,game_init,0x00019c64,FUN_00017fdc,0x00017fdc,code: call to FUN_00017fdc in the body of game_init (0x00019c64)
+edge,game_init,0x00019c64,FUN_0001d624,0x0001d624,code: call to FUN_0001d624 in the body of game_init (0x00019c64)
+edge,ball_start,0x00019d30,event_post,0x00006e50,code: call to event_post in the body of ball_start (0x00019d30)
+edge,ball_start,0x00019d30,task_kill,0x0000ae1c,code: call to task_kill in the body of ball_start (0x00019d30)
+edge,ball_start,0x00019d30,FUN_0001aae4,0x0001aae4,code: call to FUN_0001aae4 in the body of ball_start (0x00019d30)
+edge,ball_start,0x00019d30,FUN_00005b58,0x00005b58,code: call to FUN_00005b58 in the body of ball_start (0x00019d30)
+edge,ball_start,0x00019d30,FUN_00005870,0x00005870,code: call to FUN_00005870 in the body of ball_start (0x00019d30)
+edge,ball_start,0x00019d30,FUN_000074fc,0x000074fc,code: call to FUN_000074fc in the body of ball_start (0x00019d30)
+edge,ball_start,0x00019d30,FUN_00017d2c,0x00017d2c,code: call to FUN_00017d2c in the body of ball_start (0x00019d30)
+edge,ball_start,0x00019d30,FUN_0001801c,0x0001801c,code: call to FUN_0001801c in the body of ball_start (0x00019d30)
+edge,ball_start,0x00019d30,deff_start,0x000209b4,code: call to deff_start in the body of ball_start (0x00019d30)
+edge,ball_start,0x00019d30,current_player,0x0001aa40,code: call to current_player in the body of ball_start (0x00019d30)
+edge,ball_start,0x00019d30,leff_start,0x00007c10,code: call to leff_start in the body of ball_start (0x00019d30)
+edge,next_up,0x0001abb4,event_post,0x00006e50,code: call to event_post in the body of next_up (0x0001abb4)
+edge,next_up,0x0001abb4,FUN_00018284,0x00018284,code: call to FUN_00018284 in the body of next_up (0x0001abb4)
+edge,next_up,0x0001abb4,game_flag_set,0x00005a88,code: call to game_flag_set in the body of next_up (0x0001abb4)
+edge,next_up,0x0001abb4,game_flag_clear,0x00005a38,code: call to game_flag_clear in the body of next_up (0x0001abb4)
+edge,next_up,0x0001abb4,current_player,0x0001aa40,code: call to current_player in the body of next_up (0x0001abb4)
+edge,next_up,0x0001abb4,FUN_0001aacc,0x0001aacc,code: call to FUN_0001aacc in the body of next_up (0x0001abb4)
+edge,next_up,0x0001abb4,FUN_000043c8,0x000043c8,code: call to FUN_000043c8 in the body of next_up (0x0001abb4)
+edge,next_up,0x0001abb4,FUN_0001a760,0x0001a760,code: call to FUN_0001a760 in the body of next_up (0x0001abb4)
+edge,next_up,0x0001abb4,FUN_00005bb0,0x00005bb0,code: call to FUN_00005bb0 in the body of next_up (0x0001abb4)
+edge,next_up,0x0001abb4,task_set_id,0x0001aa74,code: call to task_set_id in the body of next_up (0x0001abb4)
+edge,next_up,0x0001abb4,FUN_0001a7b4,0x0001a7b4,code: call to FUN_0001a7b4 in the body of next_up (0x0001abb4)
+edge,tilt,0x0001db40,FUN_0001da38,0x0001da38,code: call to FUN_0001da38 in the body of tilt (0x0001db40)
+edge,tilt,0x0001db40,event_post,0x00006e50,code: call to event_post in the body of tilt (0x0001db40)
+edge,tilt,0x0001db40,audit_add,0x00000c3c,code: call to audit_add in the body of tilt (0x0001db40)
+edge,tilt,0x0001db40,FUN_0000d8c4,0x0000d8c4,code: call to FUN_0000d8c4 in the body of tilt (0x0001db40)
+edge,tilt,0x0001db40,FUN_00006668,0x00006668,code: call to FUN_00006668 in the body of tilt (0x0001db40)
+edge,tilt,0x0001db40,FUN_00003650,0x00003650,code: call to FUN_00003650 in the body of tilt (0x0001db40)
+edge,tilt,0x0001db40,task_kill,0x0000ae1c,code: call to task_kill in the body of tilt (0x0001db40)
+edge,tilt,0x0001db40,FUN_00005870,0x00005870,code: call to FUN_00005870 in the body of tilt (0x0001db40)
+edge,tilt,0x0001db40,FUN_00025e6c,0x00025e6c,code: call to FUN_00025e6c in the body of tilt (0x0001db40)
+edge,tilt,0x0001db40,deff_start,0x000209b4,code: call to deff_start in the body of tilt (0x0001db40)
+edge,tilt,0x0001db40,leff_start,0x00007c10,code: call to leff_start in the body of tilt (0x0001db40)
+edge,tilt,0x0001db40,snd_play,0x000251f4,code: call to snd_play in the body of tilt (0x0001db40)
+edge,match_award,0x00019874,error_log,0x00004f78,code: call to error_log in the body of match_award (0x00019874)
+edge,match_award,0x00019874,adj_get,0x00000340,code: call to adj_get in the body of match_award (0x00019874)
+edge,match_award,0x00019874,FUN_0000f4e0,0x0000f4e0,code: call to FUN_0000f4e0 in the body of match_award (0x00019874)
+edge,match_award,0x00019874,FUN_000041a0,0x000041a0,code: call to FUN_000041a0 in the body of match_award (0x00019874)
+edge,match_award,0x00019874,FUN_00019378,0x00019378,code: call to FUN_00019378 in the body of match_award (0x00019874)
+edge,match_award,0x00019874,audit_add,0x00000c3c,code: call to audit_add in the body of match_award (0x00019874)
+edge,high_score_entry,0x00018d54,memset,0x0002fd80,code: call to memset in the body of high_score_entry (0x00018d54)
+edge,high_score_entry,0x00018d54,FUN_00018644,0x00018644,code: call to FUN_00018644 in the body of high_score_entry (0x00018d54)
+edge,high_score_entry,0x00018d54,FUN_00018ab4,0x00018ab4,code: call to FUN_00018ab4 in the body of high_score_entry (0x00018d54)
+edge,high_score_entry,0x00018d54,FUN_0001855c,0x0001855c,code: call to FUN_0001855c in the body of high_score_entry (0x00018d54)
+edge,high_score_entry,0x00018d54,FUN_000185c8,0x000185c8,code: call to FUN_000185c8 in the body of high_score_entry (0x00018d54)
+edge,high_score_entry,0x00018d54,FUN_00018b70,0x00018b70,code: call to FUN_00018b70 in the body of high_score_entry (0x00018d54)
+edge,high_score_entry,0x00018d54,FUN_0001e994,0x0001e994,code: call to FUN_0001e994 in the body of high_score_entry (0x00018d54)
+edge,high_score_entry,0x00018d54,event_post,0x00006e50,code: call to event_post in the body of high_score_entry (0x00018d54)
+edge,high_score_entry,0x00018d54,deff_start,0x000209b4,code: call to deff_start in the body of high_score_entry (0x00018d54)
+edge,high_score_entry,0x00018d54,task_sleep,0x0000acfc,code: call to task_sleep in the body of high_score_entry (0x00018d54)
+edge,high_score_entry,0x00018d54,adj_get,0x00000340,code: call to adj_get in the body of high_score_entry (0x00018d54)
+edge,replay_award,0x0001c410,FUN_0001e994,0x0001e994,code: call to FUN_0001e994 in the body of replay_award (0x0001c410)
+edge,replay_award,0x0001c410,adj_get,0x00000340,code: call to adj_get in the body of replay_award (0x0001c410)
+edge,replay_award,0x0001c410,FUN_000041a0,0x000041a0,code: call to FUN_000041a0 in the body of replay_award (0x0001c410)
+edge,replay_award,0x0001c410,FUN_00019378,0x00019378,code: call to FUN_00019378 in the body of replay_award (0x0001c410)
+edge,replay_award,0x0001c410,FUN_0000f4e0,0x0000f4e0,code: call to FUN_0000f4e0 in the body of replay_award (0x0001c410)
+edge,replay_award,0x0001c410,FUN_00018170,0x00018170,code: call to FUN_00018170 in the body of replay_award (0x0001c410)
+edge,replay_award,0x0001c410,nvram_unlock,0x00009ec8,code: call to nvram_unlock in the body of replay_award (0x0001c410)
+edge,replay_award,0x0001c410,FUN_00001cc0,0x00001cc0,code: call to FUN_00001cc0 in the body of replay_award (0x0001c410)
+edge,replay_award,0x0001c410,audit_add,0x00000c3c,code: call to audit_add in the body of replay_award (0x0001c410)
+edge,replay_award,0x0001c410,task_create,0x0000aa04,code: call to task_create in the body of replay_award (0x0001c410)
+edge,replay_check,0x0001c5fc,FUN_0001a928,0x0001a928,code: call to FUN_0001a928 in the body of replay_check (0x0001c5fc)
+edge,score_add,0x0001caf0,current_player,0x0001aa40,code: call to current_player in the body of score_add (0x0001caf0)
+edge,score_add,0x0001caf0,FUN_0001a928,0x0001a928,code: call to FUN_0001a928 in the body of score_add (0x0001caf0)
+edge,score_add,0x0001caf0,num_players,0x0001a94c,code: call to num_players in the body of score_add (0x0001caf0)
+edge,score_add,0x0001caf0,error_log,0x00004f78,code: call to error_log in the body of score_add (0x0001caf0)
+edge,score_add,0x0001caf0,event_post,0x00006e50,code: call to event_post in the body of score_add (0x0001caf0)
+edge,score_add,0x0001caf0,FUN_0001e194,0x0001e194,code: call to FUN_0001e194 in the body of score_add (0x0001caf0)
+edge,score_add,0x0001caf0,game_flag_clear,0x00005a38,code: call to game_flag_clear in the body of score_add (0x0001caf0)
+edge,score_add,0x0001caf0,FUN_000183ac,0x000183ac,code: call to FUN_000183ac in the body of score_add (0x0001caf0)
+edge,score_add,0x0001caf0,FUN_00017d60,0x00017d60,code: call to FUN_00017d60 in the body of score_add (0x0001caf0)
+edge,score_add,0x0001caf0,FUN_000192e8,0x000192e8,code: call to FUN_000192e8 in the body of score_add (0x0001caf0)
+edge,score_award_check,0x0001b6ec,FUN_0001b1f0,0x0001b1f0,code: call to FUN_0001b1f0 in the body of score_award_check (0x0001b6ec)
+edge,score_award_check,0x0001b6ec,FUN_0001a928,0x0001a928,code: call to FUN_0001a928 in the body of score_award_check (0x0001b6ec)
+edge,score_award_check,0x0001b6ec,FUN_0001b624,0x0001b624,code: call to FUN_0001b624 in the body of score_award_check (0x0001b6ec)
+edge,score_award_check,0x0001b6ec,FUN_0001b534,0x0001b534,code: call to FUN_0001b534 in the body of score_award_check (0x0001b6ec)
+edge,serve_ball,0x0103b39c,event_post,0x00006e50,code: call to event_post in the body of serve_ball (0x0103b39c)
+edge,serve_ball,0x0103b39c,ball_save_arm,0x00017acc,code: call to ball_save_arm in the body of serve_ball (0x0103b39c)
+edge,serve_ball,0x0103b39c,FUN_0001ce44,0x0001ce44,code: call to FUN_0001ce44 in the body of serve_ball (0x0103b39c)
+edge,serve_ball,0x0103b39c,FUN_0000ab4c,0x0000ab4c,code: call to FUN_0000ab4c in the body of serve_ball (0x0103b39c)
+edge,serve_ball,0x0103b39c,FUN_0103a758,0x0103a758,code: call to FUN_0103a758 in the body of serve_ball (0x0103b39c)
+edge,trough_drain_check,0x01039ed4,FUN_0103a4d0,0x0103a4d0,code: call to FUN_0103a4d0 in the body of trough_drain_check (0x01039ed4)
+edge,trough_drain_check,0x01039ed4,task_running,0x0000b248,code: call to task_running in the body of trough_drain_check (0x01039ed4)
+edge,trough_drain_check,0x01039ed4,balls_count_all,0x01037e5c,code: call to balls_count_all in the body of trough_drain_check (0x01039ed4)
+edge,trough_drain_check,0x01039ed4,FUN_0103a1c4,0x0103a1c4,code: call to FUN_0103a1c4 in the body of trough_drain_check (0x01039ed4)
+edge,trough_drain_check,0x01039ed4,FUN_0103a228,0x0103a228,code: call to FUN_0103a228 in the body of trough_drain_check (0x01039ed4)
+edge,trough_drain_check,0x01039ed4,FUN_01037bdc,0x01037bdc,code: call to FUN_01037bdc in the body of trough_drain_check (0x01039ed4)
+edge,trough_drain_check,0x01039ed4,FUN_01037c9c,0x01037c9c,code: call to FUN_01037c9c in the body of trough_drain_check (0x01039ed4)
+edge,trough_drain_check,0x01039ed4,FUN_0103801c,0x0103801c,code: call to FUN_0103801c in the body of trough_drain_check (0x01039ed4)
+edge,trough_drain_check,0x01039ed4,ball_save_try,0x00017b3c,code: call to ball_save_try in the body of trough_drain_check (0x01039ed4)
+edge,balls_in_play,0x0103a5ec,task_running,0x0000b248,code: call to task_running in the body of balls_in_play (0x0103a5ec)
+edge,balls_in_play,0x0103a5ec,FUN_0103a1c4,0x0103a1c4,code: call to FUN_0103a1c4 in the body of balls_in_play (0x0103a5ec)

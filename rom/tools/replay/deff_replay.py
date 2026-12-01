@@ -83,6 +83,7 @@ def run(deff_id, fn, words=None, seed=None):
         else:
             st['draws'].append((st['tick'], 'image', a[0], a[1], a[2], a[3], a[4], '', '', lr, len(st['flips'])))
     mu.hook_add(UC_HOOK_CODE, lambda uc, a, sz, ud: st.__setitem__('fs_lr', uc.reg_read(UC_ARM_REG_LR)), begin=0x20220, end=0x20220)
+    mu.hook_add(UC_HOOK_CODE, lambda uc, a, sz, ud: st.__setitem__('random_calls', st.get('random_calls', 0) + 1), begin=0xba94, end=0xba94)      # random_below (entry only counted, still executed)
     mu.hook_add(UC_HOOK_CODE, hook_sleep, begin=TASK_SLEEP, end=TASK_SLEEP)
     mu.hook_add(UC_HOOK_CODE, hook_show, begin=SHOW_PAGES, end=SHOW_PAGES)
     for a in (TEXT_DRAW_STR, BITMAP_DRAW): mu.hook_add(UC_HOOK_CODE, hook_draw, begin=a, end=a)
@@ -138,8 +139,10 @@ def durations(out):
         if fn == 0:
             rows.append(dict(animation_id=i, entry_addr='0x0', cls='empty', ticks=0, notes='deff table record has no function')); continue
         res = []
-        for name, seed in (('default', None), ('seed_a', 12345), ('seed_b', 0xdeadbeef)):
-            st = run(i, fn, None, seed); res.append((name, st['stop'], st.get('sleep_list', []), st))
+        st = run(i, fn, None, None); res.append(('default', st['stop'], st.get('sleep_list', []), st))
+        if st.get('random_calls'):      # random_below 0xba94 reached: the path may depend on the draw, so two more seeds are run
+            for name, seed in (('seed_a', 12345), ('seed_b', 0xdeadbeef)):
+                st = run(i, fn, None, seed); res.append((name, st['stop'], st.get('sleep_list', []), st))
         outs = []
         for name, why, sl, st in res:
             if why == 'returned': cls = 'finite'; t = sum(max(n, 0) for _, n in sl); loop = ''
@@ -153,11 +156,12 @@ def durations(out):
         cls = outs[0][0] if len(cl) == 1 else 'state_dependent'
         sl = outs[0][3]; cnt = collections.Counter(sl)
         r = dict(animation_id=i, entry_addr=hex(fn), cls=cls, ticks=outs[0][1] if cls != 'state_dependent' else '', min_ticks=min(tt) if tt else '', max_ticks=max(tt) if tt else '',
-                 end_addr=hex(sl[-1][0]) if cls == 'finite' and sl else '', loop_addr=outs[0][2], states_tested=3, state_stable=stable,
+                 end_addr=hex(sl[-1][0]) if cls == 'finite' and sl else '', loop_addr=outs[0][2], states_tested=len(res), state_stable=('single' if len(res) == 1 else stable),
                  wait_sites=' '.join('%x:%dx%d' % (a, t, n) for (a, t), n in cnt.items()),
                  notes='first run stops: %s; task words zero (caller states not enumerated)' % outs[0][4])
         if cls == 'finite' and not sl: r['cls'] = 'empty'; r['ticks'] = 0
-        rows.append(r); print(r['animation_id'], r['cls'], r.get('ticks'), flush=True)
+        r['notes'] += '; random_below reached: %s' % ('yes, 3 states' if len(res) > 1 else 'no')
+        rows.append(r); print(r['animation_id'], r['cls'], r.get('ticks'), len(res), flush=True)
     cols = ['game', 'animation_id', 'kind', 'board', 'entry_addr', 'class', 'ticks', 'ms', 'min_ticks', 'max_ticks', 'end_addr', 'loop_addr', 'decider_addr', 'method', 'notes', 'states_tested', 'state_stable', 'wait_sites']
     with open(out, 'w', newline='') as fh:
         w = csv.writer(fh); w.writerow(cols)

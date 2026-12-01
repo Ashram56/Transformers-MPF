@@ -1,0 +1,73 @@
+kind,a,a_addr,b,b_addr,source
+node,task_create,0x0000aa04,,,"code: rom/code/tf_decompiled.c, header ""// ==== 0000aa04 task_create"""
+node,task_sleep,0x0000acfc,,,"code: rom/code/tf_decompiled.c, header ""// ==== 0000acfc task_sleep"""
+node,task_kill,0x0000ae1c,,,"code: rom/code/tf_decompiled.c, header ""// ==== 0000ae1c task_kill"""
+node,event_post,0x00006e50,,,"code: rom/code/tf_decompiled.c, header ""// ==== 00006e50 event_post"""
+node,event_hook_add,0x00006da8,,,"code: rom/code/tf_decompiled.c, header ""// ==== 00006da8 event_hook_add"""
+node,switch_dispatch_debounce,0x0000dc44,,,"code: rom/code/tf_decompiled.c, header ""// ==== 0000dc44 switch_dispatch_debounce"""
+node,adj_get,0x00000340,,,"code: rom/code/tf_decompiled.c, header ""// ==== 00000340 adj_get"""
+node,audit_add,0x00000c3c,,,"code: rom/code/tf_decompiled.c, header ""// ==== 00000c3c audit_add"""
+node,nvram_unlock,0x00009ec8,,,"code: rom/code/tf_decompiled.c, header ""// ==== 00009ec8 nvram_unlock"""
+node,random_below,0x0000ba94,,,"code: rom/code/tf_decompiled.c, header ""// ==== 0000ba94 random_below"""
+node,bag_weighted_pick,0x0000bae8,,,"code: rom/code/tf_decompiled.c, header ""// ==== 0000bae8 bag_weighted_pick"""
+node,error_log,0x00004f78,,,"code: rom/code/tf_decompiled.c, header ""// ==== 00004f78 error_log"""
+node,FUN_0000a4d0,0x0000a4d0,,,"code: rom/code/tf_decompiled.c, header ""// ==== 0000a4d0 FUN_0000a4d0"""
+node,memset,0x0002fd80,,,"code: rom/code/tf_decompiled.c, header ""// ==== 0002fd80 memset"""
+node,FUN_0000a794,0x0000a794,,,"code: rom/code/tf_decompiled.c, header ""// ==== 0000a794 FUN_0000a794"""
+node,FUN_00001bdc,0x00001bdc,,,"code: rom/code/tf_decompiled.c, header ""// ==== 00001bdc FUN_00001bdc"""
+node,FUN_0000b648,0x0000b648,,,"code: rom/code/tf_decompiled.c, header ""// ==== 0000b648 FUN_0000b648"""
+node,FUN_0002bdb8,0x0002bdb8,,,"code: rom/code/tf_decompiled.c, header ""// ==== 0002bdb8 FUN_0002bdb8"""
+node,FUN_0002bd48,0x0002bd48,,,"code: rom/code/tf_decompiled.c, header ""// ==== 0002bd48 FUN_0002bd48"""
+node,FUN_00014f1c,0x00014f1c,,,"code: rom/code/tf_decompiled.c, header ""// ==== 00014f1c FUN_00014f1c"""
+node,default,0x00004ef4,,,"code: rom/code/tf_decompiled.c, header ""// ==== 00004ef4 default"""
+node,thunk_FUN_000100d0,0x000001d8,,,"code: rom/code/tf_decompiled.c, header ""// ==== 000001d8 thunk_FUN_000100d0"""
+node,FUN_0000ad64,0x0000ad64,,,"code: rom/code/tf_decompiled.c, header ""// ==== 0000ad64 FUN_0000ad64"""
+node,FUN_0000a9bc,0x0000a9bc,,,"code: rom/code/tf_decompiled.c, header ""// ==== 0000a9bc FUN_0000a9bc"""
+node,fatal_halt,0x00004f58,,,"code: rom/code/tf_decompiled.c, header ""// ==== 00004f58 fatal_halt"""
+node,FUN_0002fb1c,0x0002fb1c,,,"code: rom/code/tf_decompiled.c, header ""// ==== 0002fb1c FUN_0002fb1c"""
+node,FUN_0000d2d4,0x0000d2d4,,,"code: rom/code/tf_decompiled.c, header ""// ==== 0000d2d4 FUN_0000d2d4"""
+node,FUN_0000d700,0x0000d700,,,"code: rom/code/tf_decompiled.c, header ""// ==== 0000d700 FUN_0000d700"""
+node,FUN_000003d8,0x000003d8,,,"code: rom/code/tf_decompiled.c, header ""// ==== 000003d8 FUN_000003d8"""
+node,FUN_0001436c,0x0001436c,,,"code: rom/code/tf_decompiled.c, header ""// ==== 0001436c FUN_0001436c"""
+node,FUN_00000ad0,0x00000ad0,,,"code: rom/code/tf_decompiled.c, header ""// ==== 00000ad0 FUN_00000ad0"""
+node,FUN_00001c50,0x00001c50,,,"code: rom/code/tf_decompiled.c, header ""// ==== 00001c50 FUN_00001c50"""
+node,FUN_0001485c,0x0001485c,,,"code: rom/code/tf_decompiled.c, header ""// ==== 0001485c FUN_0001485c"""
+node,FUN_00009f3c,0x00009f3c,,,"code: rom/code/tf_decompiled.c, header ""// ==== 00009f3c FUN_00009f3c"""
+node,FUN_0000ba64,0x0000ba64,,,"code: rom/code/tf_decompiled.c, header ""// ==== 0000ba64 FUN_0000ba64"""
+node,FUN_0000e374,0x0000e374,,,"code: rom/code/tf_decompiled.c, header ""// ==== 0000e374 FUN_0000e374"""
+node,FUN_0000e3a0,0x0000e3a0,,,"code: rom/code/tf_decompiled.c, header ""// ==== 0000e3a0 FUN_0000e3a0"""
+edge,switch_dispatch_debounce,0x0000dc44,task_create,0x0000aa04,code: call to task_create in the body of switch_dispatch_debounce (0x0000dc44)
+edge,switch_dispatch_debounce,0x0000dc44,event_post,0x00006e50,code: call to event_post in the body of switch_dispatch_debounce (0x0000dc44)
+edge,audit_add,0x00000c3c,nvram_unlock,0x00009ec8,code: call to nvram_unlock in the body of audit_add (0x00000c3c)
+edge,bag_weighted_pick,0x0000bae8,random_below,0x0000ba94,code: call to random_below in the body of bag_weighted_pick (0x0000bae8)
+edge,task_create,0x0000aa04,error_log,0x00004f78,code: call to error_log in the body of task_create (0x0000aa04)
+edge,task_create,0x0000aa04,FUN_0000a4d0,0x0000a4d0,code: call to FUN_0000a4d0 in the body of task_create (0x0000aa04)
+edge,task_create,0x0000aa04,memset,0x0002fd80,code: call to memset in the body of task_create (0x0000aa04)
+edge,task_create,0x0000aa04,FUN_0000a794,0x0000a794,code: call to FUN_0000a794 in the body of task_create (0x0000aa04)
+edge,task_sleep,0x0000acfc,FUN_00001bdc,0x00001bdc,code: call to FUN_00001bdc in the body of task_sleep (0x0000acfc)
+edge,task_sleep,0x0000acfc,FUN_0000b648,0x0000b648,code: call to FUN_0000b648 in the body of task_sleep (0x0000acfc)
+edge,task_sleep,0x0000acfc,FUN_0002bdb8,0x0002bdb8,code: call to FUN_0002bdb8 in the body of task_sleep (0x0000acfc)
+edge,task_sleep,0x0000acfc,FUN_0002bd48,0x0002bd48,code: call to FUN_0002bd48 in the body of task_sleep (0x0000acfc)
+edge,task_sleep,0x0000acfc,FUN_00014f1c,0x00014f1c,code: call to FUN_00014f1c in the body of task_sleep (0x0000acfc)
+edge,task_sleep,0x0000acfc,default,0x00004ef4,code: call to default in the body of task_sleep (0x0000acfc)
+edge,task_sleep,0x0000acfc,thunk_FUN_000100d0,0x000001d8,code: call to thunk_FUN_000100d0 in the body of task_sleep (0x0000acfc)
+edge,task_kill,0x0000ae1c,FUN_0000ad64,0x0000ad64,code: call to FUN_0000ad64 in the body of task_kill (0x0000ae1c)
+edge,task_kill,0x0000ae1c,FUN_0000a9bc,0x0000a9bc,code: call to FUN_0000a9bc in the body of task_kill (0x0000ae1c)
+edge,event_post,0x00006e50,fatal_halt,0x00004f58,code: call to fatal_halt in the body of event_post (0x00006e50)
+edge,event_hook_add,0x00006da8,FUN_0002fb1c,0x0002fb1c,code: call to FUN_0002fb1c in the body of event_hook_add (0x00006da8)
+edge,event_hook_add,0x00006da8,fatal_halt,0x00004f58,code: call to fatal_halt in the body of event_hook_add (0x00006da8)
+edge,switch_dispatch_debounce,0x0000dc44,FUN_0000d2d4,0x0000d2d4,code: call to FUN_0000d2d4 in the body of switch_dispatch_debounce (0x0000dc44)
+edge,switch_dispatch_debounce,0x0000dc44,FUN_0000d700,0x0000d700,code: call to FUN_0000d700 in the body of switch_dispatch_debounce (0x0000dc44)
+edge,adj_get,0x00000340,error_log,0x00004f78,code: call to error_log in the body of adj_get (0x00000340)
+edge,adj_get,0x00000340,FUN_00001bdc,0x00001bdc,code: call to FUN_00001bdc in the body of adj_get (0x00000340)
+edge,adj_get,0x00000340,FUN_000003d8,0x000003d8,code: call to FUN_000003d8 in the body of adj_get (0x00000340)
+edge,audit_add,0x00000c3c,error_log,0x00004f78,code: call to error_log in the body of audit_add (0x00000c3c)
+edge,audit_add,0x00000c3c,FUN_0001436c,0x0001436c,code: call to FUN_0001436c in the body of audit_add (0x00000c3c)
+edge,audit_add,0x00000c3c,FUN_00000ad0,0x00000ad0,code: call to FUN_00000ad0 in the body of audit_add (0x00000c3c)
+edge,audit_add,0x00000c3c,memset,0x0002fd80,code: call to memset in the body of audit_add (0x00000c3c)
+edge,audit_add,0x00000c3c,FUN_00001c50,0x00001c50,code: call to FUN_00001c50 in the body of audit_add (0x00000c3c)
+edge,audit_add,0x00000c3c,FUN_0001485c,0x0001485c,code: call to FUN_0001485c in the body of audit_add (0x00000c3c)
+edge,audit_add,0x00000c3c,FUN_00009f3c,0x00009f3c,code: call to FUN_00009f3c in the body of audit_add (0x00000c3c)
+edge,random_below,0x0000ba94,FUN_0000ba64,0x0000ba64,code: call to FUN_0000ba64 in the body of random_below (0x0000ba94)
+edge,bag_weighted_pick,0x0000bae8,FUN_0000e374,0x0000e374,code: call to FUN_0000e374 in the body of bag_weighted_pick (0x0000bae8)
+edge,bag_weighted_pick,0x0000bae8,FUN_0000e3a0,0x0000e3a0,code: call to FUN_0000e3a0 in the body of bag_weighted_pick (0x0000bae8)
