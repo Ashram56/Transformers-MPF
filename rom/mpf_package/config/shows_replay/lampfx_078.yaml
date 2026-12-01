@@ -1,0 +1,53 @@
+#show_version=6
+# ROM lamp effect (leff) 78, from the ROM code run in Unicorn (replay, tools/replay/leff_replay.py). ends by itself after 4736 ms.
+# Colors: ffffff = on (both planes), 7f7f7f = one plane only (dim), 000000 = off. 16 ms per tick (inferred). No coils (not yet decoded).
+- duration: 96ms
+  lights:
+    l_allspark_purple: "ffffff"
+- duration: 96ms
+  lights:
+    l_allspark_red: "ffffff"
+- duration: 96ms
+  lights:
+    l_left_orbit_purple: "ffffff"
+- duration: 96ms
+  lights:
+    l_left_orbit_red: "ffffff"
+- duration: 96ms
+  lights:
+    l_left_ramp_purple: "ffffff"
+- duration: 96ms
+  lights:
+    l_left_ramp_red: "ffffff"
+- duration: 96ms
+  lights:
+    l_center_lane_purple: "ffffff"
+- duration: 96ms
+  lights:
+    l_center_lane_red: "ffffff"
+- duration: 96ms
+  lights:
+    l_right_ramp_purple: "ffffff"
+- duration: 96ms
+  lights:
+    l_right_ramp_red: "ffffff"
+- duration: 96ms
+  lights:
+    l_right_orbit_purple: "ffffff"
+- duration: 112ms
+  lights:
+    l_right_orbit_red: "ffffff"
+- duration: 3472ms
+  lights:
+    l_allspark_purple: "000000"
+    l_allspark_red: "000000"
+    l_center_lane_purple: "000000"
+    l_center_lane_red: "000000"
+    l_left_orbit_purple: "000000"
+    l_left_orbit_red: "000000"
+    l_left_ramp_purple: "000000"
+    l_left_ramp_red: "000000"
+    l_right_orbit_purple: "000000"
+    l_right_orbit_red: "000000"
+    l_right_ramp_purple: "000000"
+    l_right_ramp_red: "000000"

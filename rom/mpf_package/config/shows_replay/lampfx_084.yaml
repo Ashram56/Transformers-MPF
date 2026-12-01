@@ -1,0 +1,27 @@
+#show_version=6
+# ROM lamp effect (leff) 84, from the ROM code run in Unicorn (replay, tools/replay/leff_replay.py). loops in the ROM (period 1024 ms).
+# Colors: ffffff = on (both planes), 7f7f7f = one plane only (dim), 000000 = off. 16 ms per tick (inferred). No coils (not yet decoded).
+- duration: 128ms
+  lights:
+    l_allspark_x: "ffffff"
+- duration: 128ms
+  lights:
+    l_allspark_purple: "ffffff"
+- duration: 128ms
+  lights:
+    l_allspark_red: "ffffff"
+- duration: 128ms
+  lights:
+    l_allspark_orange: "ffffff"
+- duration: 128ms
+  lights:
+    l_allspark_x: "000000"
+- duration: 128ms
+  lights:
+    l_allspark_purple: "000000"
+- duration: 128ms
+  lights:
+    l_allspark_red: "000000"
+- duration: 128ms
+  lights:
+    l_allspark_orange: "000000"

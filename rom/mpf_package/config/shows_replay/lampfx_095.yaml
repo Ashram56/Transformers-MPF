@@ -1,0 +1,63 @@
+#show_version=6
+# ROM lamp effect (leff) 95, from the ROM code run in Unicorn (replay, tools/replay/leff_replay.py). loops in the ROM (period 768 ms).
+# Colors: ffffff = on (both planes), 7f7f7f = one plane only (dim), 000000 = off. 16 ms per tick (inferred). No coils (not yet decoded).
+- duration: 256ms
+  lights:
+    l_allspark_purple: "7f7f7f"
+    l_blackout: "7f7f7f"
+    l_center_lane_purple: "7f7f7f"
+    l_devastator: "7f7f7f"
+    l_left_orbit_purple: "7f7f7f"
+    l_left_outlane: "7f7f7f"
+    l_left_ramp_purple: "7f7f7f"
+    l_left_return_lane: "7f7f7f"
+    l_megatron: "7f7f7f"
+    l_shockwave: "7f7f7f"
+    l_starscream: "7f7f7f"
+    l_top_lane_purple_bot: "7f7f7f"
+    l_top_lane_purple_top: "7f7f7f"
+- duration: 128ms
+  lights:
+    l_allspark_purple: "ffffff"
+    l_blackout: "ffffff"
+    l_center_lane_purple: "ffffff"
+    l_devastator: "ffffff"
+    l_left_orbit_purple: "ffffff"
+    l_left_outlane: "ffffff"
+    l_left_ramp_purple: "ffffff"
+    l_left_return_lane: "ffffff"
+    l_megatron: "ffffff"
+    l_shockwave: "ffffff"
+    l_starscream: "ffffff"
+    l_top_lane_purple_bot: "ffffff"
+    l_top_lane_purple_top: "ffffff"
+- duration: 256ms
+  lights:
+    l_allspark_purple: "7f7f7f"
+    l_blackout: "7f7f7f"
+    l_center_lane_purple: "7f7f7f"
+    l_devastator: "7f7f7f"
+    l_left_orbit_purple: "7f7f7f"
+    l_left_outlane: "7f7f7f"
+    l_left_ramp_purple: "7f7f7f"
+    l_left_return_lane: "7f7f7f"
+    l_megatron: "7f7f7f"
+    l_shockwave: "7f7f7f"
+    l_starscream: "7f7f7f"
+    l_top_lane_purple_bot: "7f7f7f"
+    l_top_lane_purple_top: "7f7f7f"
+- duration: 128ms
+  lights:
+    l_allspark_purple: "000000"
+    l_blackout: "000000"
+    l_center_lane_purple: "000000"
+    l_devastator: "000000"
+    l_left_orbit_purple: "000000"
+    l_left_outlane: "000000"
+    l_left_ramp_purple: "000000"
+    l_left_return_lane: "000000"
+    l_megatron: "000000"
+    l_shockwave: "000000"
+    l_starscream: "000000"
+    l_top_lane_purple_bot: "000000"
+    l_top_lane_purple_top: "000000"
