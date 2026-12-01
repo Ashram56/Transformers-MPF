@@ -153,7 +153,7 @@ flowchart LR
   n00005a38["game_flag_clear\n0x00005a38"]:::named
   n010121f4["tasks_0xaa_to_0xab_running\n0x010121f4"]:::gen
   n00017650["request_music_refresh\n0x00017650"]:::gen
-  n01012144["sub_01012144\n0x01012144"]:::gen
+  n01012144["record_accessor_0c67d0_x6\n0x01012144"]:::gen
   n00019e44 --> n0000b248
   n00019e44 --> n00006e50
   n00019e44 --> n0000b4b0

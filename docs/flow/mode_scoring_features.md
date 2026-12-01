@@ -88,7 +88,7 @@ flowchart LR
   n0100462c["tasks_0xac_to_0xae_running\n0x0100462c"]:::gen
   n00020a90["deff_is_active\n0x00020a90"]:::gen
   n0103070c["coil_8_pulse_by_level\n0x0103070c"]:::gen
-  n01004050["sub_01004050\n0x01004050"]:::gen
+  n01004050["record_accessor_0c5da0_x3\n0x01004050"]:::gen
   n0000aa04["task_create\n0x0000aa04"]:::named
   n0000aaf8["task_create_if_not_running\n0x0000aaf8"]:::gen
   n01019058["game_flag_0x1e_test\n0x01019058"]:::gen
