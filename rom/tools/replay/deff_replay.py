@@ -42,7 +42,7 @@ def tournament_record():
     checksum 0x1c50; type u32 at +0x124 = 4 is what the attract pages 0x276a8.. test). Test inputs chosen by us, not ROM data: +0x28 = 1, +0x2c = 1, +0x31 = 2, +0x34 = "TEST", +0x4c = 5.
     Set with env DEFF_TOURN=1 (the pages of effect 1 that return at once without a tournament)."""
     r = bytearray(0x12a)
-    struct.pack_into('<I', r, 0x124, 4); struct.pack_into('<I', r, 0x28, 1); struct.pack_into('<I', r, 0x2c, 1); r[0x31] = 2; r[0x34:0x38] = b'TEST'; struct.pack_into('<I', r, 0x4c, 5); struct.pack_into('<I', r, 0x10c, 5 * 86400)   # +0x10c = duration in seconds (page 0x277e8: end = +0xfc + +0x10c, shown as days left)
+    struct.pack_into('<I', r, 0x124, 4); struct.pack_into('<I', r, 0x28, 1); struct.pack_into('<I', r, 0x2c, 1); r[0x31] = 2; r[0x34:0x38] = b'TEST'; struct.pack_into('<I', r, 0x4c, 5); struct.pack_into('<I', r, 0x10c, 367372800 + 5 * 86400)   # page 0x277e8: end = +0xfc (start 0) + +0x10c; the clock without RTC reads 2011-08-03 23:00 = 367372800 s (FUN_0000c624 default, FUN_0000c29c); end = now + 5 days
     c = 0
     for b in r[:0x128]: c = (((b + (c & 0xffff)) * 0x10000) & 0xffffffff)
     c = 0
@@ -236,6 +236,12 @@ def main():
         for k in range(39):
             c, t = struct.unpack_from('<II', ROM, 0x30d10 + 8 * k)
             for r in (1, 2): jobs.append((1, t, {0x30: r}, 'deff_001/page_%02d_r%d' % (k, r), 'cond=%#x' % c))
+    elif args and args[0] == 'words':
+        # words ID off=val,off=val ... one job per spec: the caller's task words (task+0x30, +0x34 ...) of effects that return when they are 0 (50, 51, 124, 125)
+        for spec in args[1:]:
+            i, _, kv = spec.partition(':'); w = {int(a, 0): int(b, 0) for a, b in (x.split('=') for x in kv.split(','))}
+            fn, fl, pr = struct.unpack_from('<IHB', ROM, DEFF_TABLE + 8 * int(i))
+            jobs.append((int(i), fn, w, 'deff_%03d_%s' % (int(i), kv.replace('=', '').replace(',', '_')), 'words ' + kv))
     else:
         for i in ([int(x) for x in args] or list(range(1, 0x9b))):
             fn, fl, pr = struct.unpack_from('<IHB', ROM, DEFF_TABLE + 8 * i)
