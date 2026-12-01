@@ -42,7 +42,7 @@ def tournament_record():
     checksum 0x1c50; type u32 at +0x124 = 4 is what the attract pages 0x276a8.. test). Test inputs chosen by us, not ROM data: +0x28 = 1, +0x2c = 1, +0x31 = 2, +0x34 = "TEST", +0x4c = 5.
     Set with env DEFF_TOURN=1 (the pages of effect 1 that return at once without a tournament)."""
     r = bytearray(0x12a)
-    struct.pack_into('<I', r, 0x124, 4); struct.pack_into('<I', r, 0x28, 1); struct.pack_into('<I', r, 0x2c, 1); r[0x31] = 2; r[0x34:0x38] = b'TEST'; struct.pack_into('<I', r, 0x4c, 5)
+    struct.pack_into('<I', r, 0x124, 4); struct.pack_into('<I', r, 0x28, 1); struct.pack_into('<I', r, 0x2c, 1); r[0x31] = 2; r[0x34:0x38] = b'TEST'; struct.pack_into('<I', r, 0x4c, 5); struct.pack_into('<I', r, 0x10c, 5 * 86400)   # +0x10c = duration in seconds (page 0x277e8: end = +0xfc + +0x10c, shown as days left)
     c = 0
     for b in r[:0x128]: c = (((b + (c & 0xffff)) * 0x10000) & 0xffffffff)
     c = 0
@@ -61,6 +61,7 @@ def nvram_inputs():
     struct.pack_into('<H', r, 0x128, (~c) & 0xffff); out.append((0x02100000 + 300, bytes(r)))
     m = bytearray(0x43); m[0:11] = b'HELLO\nWORLD'; m[0x41] = 1; m[0x42] = (~sum(m[:0x42])) & 0xff
     out.append((0x02110040, bytes(m)))
+    out.append((0x02110984, struct.pack('<4I', 1000000, 2000000, 3000000, 4000000)))   # last score of player 1 for pages 1-4 (FUN_0001c174 0x1c174: (&DAT_02110984)[(page-1) + (current_player-1) x 5])
     return out
 
 SNAP = None
