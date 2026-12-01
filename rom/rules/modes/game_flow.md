@@ -151,7 +151,7 @@ Outlanes call ball_save_try(1/2) for an early save (code, not traced). Multiball
 
 ### 5.3 Ball search (OS)
 10 s (620 ticks) without a valid/force switch or score → search (audit 37), coils pulsed; 15 s after a tilt;
-5th search with adj 63 = 1 → deff 13 "PINBALL MISSING / PLEASE WAIT", ball re-served. Observed: audit 37 at
+search rounds repeat up to 4 times per ball-search start (docs/mode_verification.md), then with adj 63 = 1 → deff 13 "PINBALL MISSING / PLEASE WAIT", ball re-served. Observed: audit 37 at
 t 40.65 (10.06 s after sw12 at 30.59).
 
 ### 5.4 Tilt [0x0001da8c] [0x0001db40] [0x0001dc14] [0x0001d534]
