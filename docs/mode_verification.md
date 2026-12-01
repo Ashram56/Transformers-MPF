@@ -48,3 +48,14 @@ Start FUN_0101adc8 [0x0101adc8], hit FUN_0101afbc [0x0101afbc], level pattern FU
 - Level (0x02111e6c) 1 at reset, pattern = word table 0x040c6b3c[level]; when (mask & 0x3f) == 0: 1 -> 2, 2 -> 3, 3 -> 4, 4 stays 4, new pattern lit, timer task restarted [0x0101afbc, 0x0101ab5c]. Spec confirmed (pattern words themselves: from the spec table, not re-read here).
 - Timer: initial adj_get(0x4d) (77); after a level-up the timer becomes max(current, adj 77); extension adds 15 (or the argument), capped 0x5a = 90 [0x0101af10]. The spec's "restarts at max" is confirmed.
 - Not read from code: timer task body LAB_0101acfc (no function in Ghidra).
+
+## Mudflap & Skids (battles.md 5.7), checked in the decompile 2026-12-01
+
+Start FUN_01019150 [0x01019150], hit FUN_01019294 [0x01019294], value FUN_010190e0 [0x010190e0], end FUN_01019518, one-ball end portal_mb_down_to_one_ball [0x01019550], revive FUN_01019594 [0x01019594]. Label: code.
+
+- Start: multiball_start(balls in play + 1 or 2, 1, adj_get(0x4e) x 0x3e, 0xbb, 0); on success hits (0x35058) = 0, lit mask 0x3f, total = 100,000, flag 0x1e set, flag 0x1d cleared, started count C++ [0x01019150]. Spec confirmed (ball save adj 78 x 62 ticks).
+- Flag 0x14: FUN_01019150 sets flag 0x1e, then tests any_multiball_running [0x01006704], whose first term FUN_01019058 is the test of flag 0x1e (just set); so the result is always true and flag 0x14 is never cleared there. Spec statement confirmed from code (the trace only agrees).
+- Value = min(0x30d40 + (hits + C) x 0xc350, 0x7a120) = 200,000 + 50,000 x (hits + C), capped at 500,000, hits incremented before the value is read [0x01019294, 0x010190e0]. Spec confirmed (first hit 250,000 with C = 0).
+- Unlit hit 25,000 flat, no m [0x01019294]. Lit hit m x value, mask bit cleared; mask 0 relights 0x3f.
+- Shots left (0x02111e64) decrements per lit hit, reset to 0xb = 11 when it reaches 0 [0x01018fac]. Completion only when flag 0x1d is clear and the counter was 1: flag 0x1d set, FUN_01035af0(8,2), FUN_010230d0(0x40) [0x01019294]; the multiball goes on. Spec confirmed.
+- End: down to one ball clears flag 0x1e and starts task 0xa9 (LAB_01019504, grace then total FUN_010194ac) [0x01019550]; ADD-A-BALL while 0xa9 runs kills it and sets flag 0x1e again [0x01019594]. Spec confirmed.
