@@ -74,3 +74,6 @@ address,name,origin_status,proposed_neutral_name
 00006eb8,nop_stub,"code: tests param_2 & 1 and returns either way (empty body)",
 0000efb8,counter_record_init,"code: sets word0 = 0, word1 = 0 and byte +12 = 1 of a 16-byte record",
 0000efd0,service_buttons_counters_init,"inferred: calls counter_record_init on 0x36ac0 / 0x36ad0 / 0x36ae0, the three counters the lamp test FUN_0104a6c8 reads (exit, down, up)",
+0002fdac,sprintf,"code: builds a va_list from its 3rd and 4th arguments and calls vsprintf(param_1, param_2, args); 160 callers",
+0001a928,player_number_checked,"code: returns param_1 & 0xff when it is 1..4, else error_log(0x13) and returns 1",
+000203d0,dispatch_call_table_cf044,"code: id 1..11 calls the function stored at 0x040cf044 + id x 8 with the word at +4 (unless it is Reset); any other id appends a 6-byte record (type 2, code 0x25, 8-bit sum checksum via sum8_bytes) to the 10-entry ring at 0x02110084",
