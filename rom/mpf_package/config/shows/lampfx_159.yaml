@@ -1,11 +1,11 @@
 #show_version=6
-# ROM lamp effect (leff) 159, captured in the emulator (tools/emu/lfx.cpp). loops in the ROM (period 162 ms).
-# Colors: ffffff = on, 7f7f7f = second plane only (dim / blink phase), 000000 = off.
-- duration: 81ms
+# ROM lamp effect (leff) 159, from the ROM code run in Unicorn (replay, tools/replay/leff_replay.py). loops in the ROM (period 160 ms).
+# Colors: ffffff = on (both planes), 7f7f7f = one plane only (dim), 000000 = off. 16 ms per tick (inferred). Coils: coil_pulse 0x5e20 / coil_pulse_fn 0x5e70 calls of the effect (ms = 2nd argument).
+- duration: 80ms
   lights:
     l_right_2_bank_target_bot: "ffffff"
     l_right_2_bank_target_top: "ffffff"
-- duration: 81ms
+- duration: 80ms
   lights:
     l_right_2_bank_target_bot: "000000"
     l_right_2_bank_target_top: "000000"

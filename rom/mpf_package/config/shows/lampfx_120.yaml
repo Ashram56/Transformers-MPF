@@ -1,73 +1,7 @@
 #show_version=6
-# ROM lamp effect (leff) 120, captured in the emulator (tools/emu/lfx.cpp). ends by itself after 823 ms.
-# Colors: ffffff = on, 7f7f7f = second plane only (dim / blink phase), 000000 = off.
-- duration: 33ms
-  lights:
-    l_allspark_orange: "ffffff"
-    l_allspark_purple: "ffffff"
-    l_allspark_red: "ffffff"
-    l_allspark_x: "ffffff"
-    l_center_lane_orange: "000000"
-    l_center_lane_purple: "000000"
-    l_center_lane_red: "000000"
-    l_center_lane_x: "000000"
-    l_left_orbit_orange: "000000"
-    l_left_orbit_purple: "000000"
-    l_left_orbit_red: "000000"
-    l_left_orbit_x: "000000"
-    l_left_ramp_orange: "000000"
-    l_left_ramp_purple: "000000"
-    l_left_ramp_red: "000000"
-    l_left_ramp_x: "000000"
-    l_right_orbit_orange: "000000"
-    l_right_orbit_purple: "000000"
-    l_right_orbit_red: "000000"
-    l_right_orbit_x: "000000"
-    l_right_ramp_orange: "000000"
-    l_right_ramp_purple: "000000"
-    l_right_ramp_red: "000000"
-    l_right_ramp_x: "000000"
-    l_top_lane_purple_bot: "ffffff"
-    l_top_lane_purple_top: "ffffff"
-    l_top_lane_red_bot: "000000"
-    l_top_lane_red_top: "000000"
+# ROM lamp effect (leff) 120, from the ROM code run in Unicorn (replay, tools/replay/leff_replay.py). ends by itself after 816 ms.
+# Colors: ffffff = on (both planes), 7f7f7f = one plane only (dim), 000000 = off. 16 ms per tick (inferred). Coils: coil_pulse 0x5e20 / coil_pulse_fn 0x5e70 calls of the effect (ms = 2nd argument).
 - duration: 32ms
-  lights:
-    l_allspark_orange: "000000"
-    l_allspark_purple: "000000"
-    l_allspark_red: "000000"
-    l_allspark_x: "000000"
-- duration: 33ms
-  lights:
-    l_allspark_orange: "ffffff"
-    l_allspark_purple: "ffffff"
-    l_allspark_red: "ffffff"
-    l_allspark_x: "ffffff"
-    l_top_lane_purple_bot: "000000"
-    l_top_lane_purple_top: "000000"
-- duration: 32ms
-  lights:
-    l_allspark_orange: "000000"
-    l_allspark_purple: "000000"
-    l_allspark_red: "000000"
-    l_allspark_x: "000000"
-- duration: 16ms
-  lights:
-    l_allspark_orange: "ffffff"
-    l_allspark_purple: "ffffff"
-    l_allspark_red: "ffffff"
-    l_allspark_x: "ffffff"
-- duration: 17ms
-  lights:
-    l_top_lane_purple_bot: "ffffff"
-    l_top_lane_purple_top: "ffffff"
-- duration: 32ms
-  lights:
-    l_allspark_orange: "000000"
-    l_allspark_purple: "000000"
-    l_allspark_red: "000000"
-    l_allspark_x: "000000"
-- duration: 33ms
   lights:
     l_allspark_orange: "ffffff"
     l_allspark_purple: "ffffff"
@@ -79,25 +13,7 @@
     l_allspark_purple: "000000"
     l_allspark_red: "000000"
     l_allspark_x: "000000"
-    l_top_lane_purple_bot: "000000"
-    l_top_lane_purple_top: "000000"
-- duration: 33ms
-  lights:
-    l_allspark_orange: "ffffff"
-    l_allspark_purple: "ffffff"
-    l_allspark_red: "ffffff"
-    l_allspark_x: "ffffff"
-- duration: 16ms
-  lights:
-    l_allspark_orange: "000000"
-    l_allspark_purple: "000000"
-    l_allspark_red: "000000"
-    l_allspark_x: "000000"
-- duration: 16ms
-  lights:
-    l_top_lane_purple_bot: "ffffff"
-    l_top_lane_purple_top: "ffffff"
-- duration: 33ms
+- duration: 32ms
   lights:
     l_allspark_orange: "ffffff"
     l_allspark_purple: "ffffff"
@@ -109,37 +25,7 @@
     l_allspark_purple: "000000"
     l_allspark_red: "000000"
     l_allspark_x: "000000"
-- duration: 33ms
-  lights:
-    l_allspark_orange: "ffffff"
-    l_allspark_purple: "ffffff"
-    l_allspark_red: "ffffff"
-    l_allspark_x: "ffffff"
-    l_top_lane_purple_bot: "000000"
-    l_top_lane_purple_top: "000000"
 - duration: 32ms
-  lights:
-    l_allspark_orange: "000000"
-    l_allspark_purple: "000000"
-    l_allspark_red: "000000"
-    l_allspark_x: "000000"
-- duration: 16ms
-  lights:
-    l_allspark_orange: "ffffff"
-    l_allspark_purple: "ffffff"
-    l_allspark_red: "ffffff"
-    l_allspark_x: "ffffff"
-- duration: 17ms
-  lights:
-    l_top_lane_purple_bot: "ffffff"
-    l_top_lane_purple_top: "ffffff"
-- duration: 32ms
-  lights:
-    l_allspark_orange: "000000"
-    l_allspark_purple: "000000"
-    l_allspark_red: "000000"
-    l_allspark_x: "000000"
-- duration: 33ms
   lights:
     l_allspark_orange: "ffffff"
     l_allspark_purple: "ffffff"
@@ -151,25 +37,7 @@
     l_allspark_purple: "000000"
     l_allspark_red: "000000"
     l_allspark_x: "000000"
-    l_top_lane_purple_bot: "000000"
-    l_top_lane_purple_top: "000000"
-- duration: 33ms
-  lights:
-    l_allspark_orange: "ffffff"
-    l_allspark_purple: "ffffff"
-    l_allspark_red: "ffffff"
-    l_allspark_x: "ffffff"
-- duration: 16ms
-  lights:
-    l_allspark_orange: "000000"
-    l_allspark_purple: "000000"
-    l_allspark_red: "000000"
-    l_allspark_x: "000000"
-- duration: 16ms
-  lights:
-    l_top_lane_purple_bot: "ffffff"
-    l_top_lane_purple_top: "ffffff"
-- duration: 33ms
+- duration: 32ms
   lights:
     l_allspark_orange: "ffffff"
     l_allspark_purple: "ffffff"
@@ -181,14 +49,96 @@
     l_allspark_purple: "000000"
     l_allspark_red: "000000"
     l_allspark_x: "000000"
-- duration: 33ms
+- duration: 32ms
   lights:
     l_allspark_orange: "ffffff"
     l_allspark_purple: "ffffff"
     l_allspark_red: "ffffff"
     l_allspark_x: "ffffff"
-    l_top_lane_purple_bot: "000000"
-    l_top_lane_purple_top: "000000"
+- duration: 32ms
+  lights:
+    l_allspark_orange: "000000"
+    l_allspark_purple: "000000"
+    l_allspark_red: "000000"
+    l_allspark_x: "000000"
+- duration: 32ms
+  lights:
+    l_allspark_orange: "ffffff"
+    l_allspark_purple: "ffffff"
+    l_allspark_red: "ffffff"
+    l_allspark_x: "ffffff"
+- duration: 32ms
+  lights:
+    l_allspark_orange: "000000"
+    l_allspark_purple: "000000"
+    l_allspark_red: "000000"
+    l_allspark_x: "000000"
+- duration: 32ms
+  lights:
+    l_allspark_orange: "ffffff"
+    l_allspark_purple: "ffffff"
+    l_allspark_red: "ffffff"
+    l_allspark_x: "ffffff"
+- duration: 32ms
+  lights:
+    l_allspark_orange: "000000"
+    l_allspark_purple: "000000"
+    l_allspark_red: "000000"
+    l_allspark_x: "000000"
+- duration: 32ms
+  lights:
+    l_allspark_orange: "ffffff"
+    l_allspark_purple: "ffffff"
+    l_allspark_red: "ffffff"
+    l_allspark_x: "ffffff"
+- duration: 32ms
+  lights:
+    l_allspark_orange: "000000"
+    l_allspark_purple: "000000"
+    l_allspark_red: "000000"
+    l_allspark_x: "000000"
+- duration: 32ms
+  lights:
+    l_allspark_orange: "ffffff"
+    l_allspark_purple: "ffffff"
+    l_allspark_red: "ffffff"
+    l_allspark_x: "ffffff"
+- duration: 32ms
+  lights:
+    l_allspark_orange: "000000"
+    l_allspark_purple: "000000"
+    l_allspark_red: "000000"
+    l_allspark_x: "000000"
+- duration: 32ms
+  lights:
+    l_allspark_orange: "ffffff"
+    l_allspark_purple: "ffffff"
+    l_allspark_red: "ffffff"
+    l_allspark_x: "ffffff"
+- duration: 32ms
+  lights:
+    l_allspark_orange: "000000"
+    l_allspark_purple: "000000"
+    l_allspark_red: "000000"
+    l_allspark_x: "000000"
+- duration: 32ms
+  lights:
+    l_allspark_orange: "ffffff"
+    l_allspark_purple: "ffffff"
+    l_allspark_red: "ffffff"
+    l_allspark_x: "ffffff"
+- duration: 32ms
+  lights:
+    l_allspark_orange: "000000"
+    l_allspark_purple: "000000"
+    l_allspark_red: "000000"
+    l_allspark_x: "000000"
+- duration: 32ms
+  lights:
+    l_allspark_orange: "ffffff"
+    l_allspark_purple: "ffffff"
+    l_allspark_red: "ffffff"
+    l_allspark_x: "ffffff"
 - duration: 32ms
   lights:
     l_allspark_orange: "000000"
@@ -201,7 +151,3 @@
     l_allspark_purple: "ffffff"
     l_allspark_red: "ffffff"
     l_allspark_x: "ffffff"
-- duration: 27ms
-  lights:
-    l_top_lane_purple_bot: "ffffff"
-    l_top_lane_purple_top: "ffffff"

@@ -1,6 +1,6 @@
 #show_version=6
 # ROM lamp effect (leff) 102, from the ROM code run in Unicorn (replay, tools/replay/leff_replay.py). ends by itself after 784 ms.
-# Colors: ffffff = on (both planes), 7f7f7f = one plane only (dim), 000000 = off. 16 ms per tick (inferred). No coils (not yet decoded).
+# Colors: ffffff = on (both planes), 7f7f7f = one plane only (dim), 000000 = off. 16 ms per tick (inferred). Coils: coil_pulse 0x5e20 / coil_pulse_fn 0x5e70 calls of the effect (ms = 2nd argument).
 - duration: 32ms
   lights:
     l_right_outlane: "ffffff"

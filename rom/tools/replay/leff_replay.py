@@ -68,7 +68,13 @@ def run(i, fn, flags, grp, prio):
         if st['tick'] > 6000 or len(st['snap']) > 800: st['stop'] = 'cap'; uc.emu_stop(); return
         uc.reg_write(UC_ARM_REG_PC, uc.reg_read(UC_ARM_REG_LR))
     mu.hook_add(UC_HOOK_CODE, sleep, begin=D.TASK_SLEEP, end=D.TASK_SLEEP)
-    for a in D.SOUND + (0x5e20, 0x5e70): mu.hook_add(UC_HOOK_CODE, lambda uc, ad, sz, ud: uc.reg_write(UC_ARM_REG_PC, uc.reg_read(UC_ARM_REG_LR)), begin=a, end=a)
+    def pulse(name):
+        def h(uc, ad, sz, ud):   # coil_pulse 0x5e20(coil, ms) / coil_pulse_fn 0x5e70(coil, p2, p3): logged, not run (rom_data/io/coil_pulse_calls.csv)
+            st['ev'].append((st['tick'], name, uc.reg_read(UC_ARM_REG_R0), uc.reg_read(UC_ARM_REG_R1), uc.reg_read(UC_ARM_REG_R2)))
+            uc.reg_write(UC_ARM_REG_PC, uc.reg_read(UC_ARM_REG_LR))
+        return h
+    mu.hook_add(UC_HOOK_CODE, pulse('coil_pulse'), begin=0x5e20, end=0x5e20); mu.hook_add(UC_HOOK_CODE, pulse('coil_pulse_fn'), begin=0x5e70, end=0x5e70)
+    for a in D.SOUND: mu.hook_add(UC_HOOK_CODE, lambda uc, ad, sz, ud: uc.reg_write(UC_ARM_REG_PC, uc.reg_read(UC_ARM_REG_LR)), begin=a, end=a)
     mu.hook_add(UC_HOOK_CODE, lambda uc, ad, sz, ud: (st.__setitem__('stop', 'returned'), uc.emu_stop()), begin=0x800000, end=0x800003)
     mu.reg_write(UC_ARM_REG_SP, 0x0080f000); mu.reg_write(UC_ARM_REG_LR, 0x00800000)
     try: mu.emu_start(fn, 0x00800000, count=20_000_000)
@@ -94,7 +100,7 @@ def main():
     if sys.argv[1] == 'map': D.ROM = open(sys.argv[2], 'rb').read(); return lamp_matrix_map(sys.argv[3])
     rom, out = sys.argv[1:3]; D.ROM = open(rom, 'rb').read()
     ids = [int(x) for x in sys.argv[3:]] or range(1, 0xb3)
-    summ = []
+    summ = []; coils = []
     with open(out, 'w', newline='') as fh:
         w = csv.writer(fh); w.writerow(['leff', 'seq', 'tick', 'lamp_bits_b0p0_b1p0_b0p1_b1p1'])
         for i in ids:
@@ -104,7 +110,10 @@ def main():
             last = None; k = 0
             for tick, bits in st['snap']:
                 if bits != last: w.writerow([i, k, tick, bits]); k += 1; last = bits
+            coils += [(i,) + e for e in st['ev']]
             summ.append((i, hex(fn), grp, st['stop'], len(st['snap']), k, st['tick'])); print(summ[-1], flush=True)
+    with open(out.replace('.csv', '_coils.csv'), 'w', newline='') as fh:
+        w = csv.writer(fh); w.writerow(['leff', 'tick', 'api', 'r0_coil', 'r1', 'r2']); w.writerows(coils)
     with open(out.replace('.csv', '_summary.csv'), 'w', newline='') as fh:
         w = csv.writer(fh); w.writerow(['leff', 'fn', 'lamp_group', 'end', 'snapshots', 'distinct_states', 'ticks']); w.writerows(summ)
 if __name__ == '__main__': main()
