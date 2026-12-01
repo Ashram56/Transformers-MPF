@@ -50,6 +50,19 @@ def tournament_record():
     struct.pack_into('<H', r, 0x128, (~c) & 0xffff)
     return bytes(r)
 
+def nvram_inputs():
+    """Test inputs written to NVRAM (ours, not ROM data; the checks that read them are code): tournament record 0 (type 4), record 1 (type 2, read by FUN_0001ec8c 0x1ec8c
+    for the pages 0x27a70.., valid checksum 0x1c50) and the custom message block at 0x02110040 (FUN_00004d08 0x4d08: 0x40 text bytes, +0x40 = 0, +0x41 flag != 0, +0x42 = ~(8-bit sum of
+    the first 0x42 bytes), FUN_00001bdc)."""
+    out = [(0x02100000, tournament_record())]
+    r = bytearray(0x12a); struct.pack_into('<I', r, 0x124, 2); r[0x31] = 3; r[0x34:0x38] = b'TEST'
+    c = 0
+    for b in r[:0x128]: c = (b + c) & 0xffff
+    struct.pack_into('<H', r, 0x128, (~c) & 0xffff); out.append((0x02100000 + 300, bytes(r)))
+    m = bytearray(0x43); m[0:11] = b'HELLO\nWORLD'; m[0x41] = 1; m[0x42] = (~sum(m[:0x42])) & 0xff
+    out.append((0x02110040, bytes(m)))
+    return out
+
 SNAP = None
 def boot_snapshot():
     """Factory state (code): FUN_00023758 0x00023758 (image heap header at 0x01098000, as Iron Man's image_heap_init 0x2725c) then factory_reset_state FUN_000265e8 0x000265e8
@@ -77,7 +90,8 @@ def run(deff_id, fn, words=None, seed=None):
     st = {'tick': 0, 'stop': None, 'draws': [], 'flips': [], 'sleeps': 0}
     if not os.environ.get('DEFF_NOBOOT'):
         sn = boot_snapshot(); mu.mem_write(0x34058, sn[0]); mu.mem_write(0x02000000, sn[1]); mu.mem_write(0x01098000, sn[2])
-    if os.environ.get('DEFF_TOURN'): mu.mem_write(0x02100000, tournament_record())
+    if os.environ.get('DEFF_TOURN'):
+        for a, b in nvram_inputs(): mu.mem_write(a, b)
     mu.mem_write(FAKE_TASK, bytes(0x70)); mu.mem_write(FAKE_TASK + 0x24, struct.pack('<H', deff_id)); mu.mem_write(TASKPTR, struct.pack('<I', FAKE_TASK))
     for off, v in (words or {}).items(): mu.mem_write(FAKE_TASK + off, struct.pack('<I', v & 0xffffffff))
     if seed is not None: mu.mem_write(SEED, struct.pack('<I', seed & 0xffffffff))     # LCG state of FUN_0000ba64 (x = x * 0x19660d + 1), read by random_below 0xba94
