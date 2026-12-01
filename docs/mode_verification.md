@@ -82,3 +82,14 @@ Energon hit FUN_010309a4 [0x010309a4], set value FUN_01030934, multiball test FU
 - Weight rules read: no repeat (weight 0 if item == last award) [0x01024808]; Add-a-Ball weight = base + 1000 only if a multiball runs (FUN_01006760) and flag 0x14 clear, award sets flag 0x14 and notifies the five multiballs [0x01024a20, 0x01024a60]; Add More Time weight = base + 1000 only if a timed mode runs and flag 0x13 clear, award extends all ten timers and sets flag 0x13 [0x01024ad4, 0x01024b14]; Shot Multiplier forced when the competition step is 5 [0x01024d80]. Spec confirmed.
 - Correction to the spec: bag_run_award adds the audit only when the award function returns non-zero [0x0000bc2c]; the spec said it always bumps it.
 - Not read here: the competition sequence of the other weight functions (inferred in the spec), deff 51 callers (still open).
+
+## Combos (combos_and_multipliers.md section 4), checked in the decompile 2026-12-01
+
+FUN_01002f0c [0x01002f0c] (combo shot), FUN_01002be4 [0x01002be4] (window start), FUN_01002b5c [0x01002b5c] (window task), FUN_01002c7c [0x01002c7c] (value), FUN_01002918 [0x01002918] (best), FUN_01002ac8 [0x01002ac8] (shot table 0x040c5c7c, 6 entries x 3 words). Label: code.
+
+- Value = shot multiplier x (way x 25,000 + 100,000), with way already incremented [0x01002c7c, 0x01002f0c]. Spec confirmed (2-way 150,000).
+- No window running (tasks 0x92-0x93 absent, FUN_01002b28): way = 1, no award. Window running and the shot's bit in the mask 0x34b88: way++, combo_total++ (stops at 0xffff), best = way << 16 | multiplier if greater [0x01002918], leff 0x23, audit 0x9a. Spec confirmed. Shot not in the mask: way kept.
+- Afterwards tasks 0x92-0x93 are killed; if no multiball (FUN_01002afc = not any_multiball_running) mask = 0x3f, minus the shot when its mask is 1 or 4 (eject, left ramp), ticks = 0x138 = 312, task 0x92 restarted if the mask is not 0 [0x01002f0c]. Spec confirmed.
+- Window task: sleeps 7 ticks, subtracts 7 (floor 0); the countdown is held (an extra 7-tick sleep, no subtraction) while FUN_0103a4f0(3) returns 0 [0x01002b5c, 0x01002b40]. Spec says "not counting while it reports the ball held": the polarity (0 = held) is read from the code, the meaning of FUN_0103a4f0(3) itself is not.
+- Not confirmed by code: the 124-tick task 0x93 grace. Ghidra's decompile of FUN_01002b5c breaks after the loop (task-switch code merged in); 0x7c appears in it as a task field write but the sleep is not shown. The 124 ticks stay "observed". To fix in Ghidra before relying on it.
+- The spec's "no combo starts during a multiball" is read in FUN_01002be4 and FUN_01002f0c (the restart is guarded by FUN_01002afc). Confirmed.
