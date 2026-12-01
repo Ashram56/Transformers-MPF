@@ -1,0 +1,3 @@
+# Random part of four DMD effects (replay metadata)
+
+Effects 25, 27, 46 and 134 reach `random_below` 0xba94 (LCG of `FUN_0000ba64`: x = x * 0x19660d + 1, state at 0x000314b4; code). Their frames in this folder were replayed from the factory boot snapshot (`factory_reset_state` 0x000265e8) with the generator state **0 (fixed, reproducible)**: no seed is written, the state is the all-zero RAM below 0x34058. A different draw gives other frames (the replay with `seed_a` = 12345 and `seed_b` = 0xdeadbeef is in `rom_data/dmd_durations*.csv` notes). The seed is test input, not ROM data; the ROM seeds the generator from its own timer at run time.
