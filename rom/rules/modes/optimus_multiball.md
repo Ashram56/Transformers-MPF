@@ -165,4 +165,4 @@ PRIME CHALLENGE (D Optimus). Lit shots flash (inferred). Lamp 22 OPTIMUS PRIME s
 - The Optimus position logic (0x0100e798, target 0x2b) and when exactly it rises / lowers were only seen as motor
   runs; the watch address for the target did not change.
 - Second argument of `multiball_start` (1 here, 0 for Megatron / wizard).
-- 0x02111f90 and the 25,000 jackpot term are never incremented: dead features or set elsewhere by direct writes.
+- 0x02111f90 is only ever written with 0; the 25,000 jackpot term has an increment function (FUN_01027754) without a direct caller (docs/mode_verification.md).
