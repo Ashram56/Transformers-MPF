@@ -70,3 +70,15 @@ Start FUN_01012318 [0x01012318], hit FUN_01012508 [0x01012508], double shot FUN_
 - Shots left (0x02111e2c) reset to 0xb = 11 [line 58400]; the hit where it was 1 completes: C++, FUN_01035af0(9,2), FUN_010230d0(0x80), end FUN_010127c8 -> total FUN_01012770 [0x01012508]. Spec confirmed.
 - Timer: adj_get(0x4f) (79) at start; extension +15 (or the argument), cap 0x5a = 90 [0x0101245c].
 - Not read from code: timer task LAB_0101224c.
+
+## Energon, Allspark and the mystery award (allspark_and_energon.md), checked in the decompile 2026-12-01
+
+Energon hit FUN_010309a4 [0x010309a4], set value FUN_01030934, multiball test FUN_0103096c, bank FUN_0102402c / reset FUN_01023fc8, mystery award FUN_010243b4, bag_weighted_pick [0x0000bae8], bag_run_award [0x0000bc2c]. Label: code.
+
+- Energon: multiball running (any_multiball_running = false in FUN_0103096c) -> leff 0x8b, sound 0x25c, 5,000, no state change, no 0xb0 test. Else if task 0xb0 runs: nothing. Lit target hit again (and not all lit): leff 0x8d, sound 0x25d, 10,000. New target: lit bit, deff 0x7c, leff 0x8c, sound 0x25e, task 0x97, 75,000. Third target (or the mask was already 7): sets++ (stops at 255), reset mask [0x010308a8], value FUN_01030934(sets before the increment) = 0x3d090 + sets x 25,000 = 250,000 + 25,000 x sets, capped 0xb71b0 = 750,000; deff 0x7d, leff 0x8e arg 0x87, sound 0x260, score_add, FUN_0100af0c, bank +1 [0x0102402c], task 0xb0 for 10 ticks [0x010309a4]. Spec confirmed in every row (the 0xb0 debounce only applies outside multiballs).
+- Reset at game start: bank 0, last award 0, competition step 9 [0x01023fc8]. Spec confirmed.
+- Mystery award: only if the bank > 0 (FUN_01024058); kills task 0x5e, bag_weighted_pick over the list at 0x00030c68, creates task 0x5e (FUN_01024388), runs the award, stores last award (0x02111f48), bank -1 (not below 0), competition step: 0 -> 10 then -1 [0x010243b4]. Spec confirmed.
+- bag_weighted_pick: weights stored per item; if the highest weight is below 1000 a random pick weighted by the sum, else the first highest item wins outright (strict "<" keeps the first on a tie) [0x0000bae8]. Spec confirmed.
+- Weight rules read: no repeat (weight 0 if item == last award) [0x01024808]; Add-a-Ball weight = base + 1000 only if a multiball runs (FUN_01006760) and flag 0x14 clear, award sets flag 0x14 and notifies the five multiballs [0x01024a20, 0x01024a60]; Add More Time weight = base + 1000 only if a timed mode runs and flag 0x13 clear, award extends all ten timers and sets flag 0x13 [0x01024ad4, 0x01024b14]; Shot Multiplier forced when the competition step is 5 [0x01024d80]. Spec confirmed.
+- Correction to the spec: bag_run_award adds the audit only when the award function returns non-zero [0x0000bc2c]; the spec said it always bumps it.
+- Not read here: the competition sequence of the other weight functions (inferred in the spec), deff 51 callers (still open).
