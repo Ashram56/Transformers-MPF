@@ -31,3 +31,8 @@ Pages of deff 1 start with state checks. `DEFF_TOURN=1` writes NVRAM test inputs
 
 ## Clock and task words (2026-12-01)
 Page 19 (0x277e8) now draws: without an RTC the clock reads 2011-08-03 23:00 (`FUN_0000c624` default, `FUN_0000c29c` = 367372800 s), the record's end (+0x10c) is set to now + 5 days: **76 of 78 attract pages draw**; page 34 (0x10001e4, 116 flips, no text or bitmap draw) is an animation. The 154 effects rerun with these inputs are unchanged (`DEFF_TOURN=1`). Effects that returned at once because of their task words, run with `deff_replay.py ROM OUT words ID:off=val,...` (`rom/rom_data/dmd_replay_words/`): 50 (+0x30 = 1, +0x34 = 2 or 3), 51 (+0x30 = 1, +0x34 = 2), 124 (+0x34 = 1, 2, 4), 125 (+0x30 = 1, 2, 4) all draw; 22 is an empty function in the code (`deff_022` = `return`) and 8 is empty, 1 is the attract driver. The task words are what the callers store after `deff_start`; which caller stores which value is not traced yet (the values above are the ones the effects test).
+
+## Caller arguments of the leffs (code, 2026-12-01)
+
+The 133 `leff_start` call sites of `rom/code/tf_decompiled.c` were listed. 32 store an argument in the new task (`task+0x30`); constant ones replayed with `LEFF_ARG`:
+leff 0xa9 and 0xaa (0x28, FUN_01025de4), 0x8e (0x87, FUN_010309a4), 0x0d (pointer 0x000375e8, FUN_0103aba4): `rom_data/leff_replay_const_args.csv` (leff 0xa9: 2 states, 0x8e: 25 states, 0x0d: 801 states instead of 1 without argument). Variable arguments (the lamp number of leffs 3, 5, 6, 7 from the table at 0x00031316 / loop index; `param_1` or `param_2` of callers) stay to be fed from the caller's own loop: not replayed yet.
