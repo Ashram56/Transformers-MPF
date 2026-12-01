@@ -59,7 +59,7 @@ address,name,origin_status,proposed_neutral_name
 00019d30,ball_start,OS function named by matching Tron's decompile (same OS): inferred,
 0001a94c,num_players,OS function named by matching Tron's decompile (same OS): inferred,
 0001aa40,current_player,OS function named by matching Tron's decompile (same OS): inferred,
-0001aa74,task_set_id,OS function named by matching Tron's decompile (same OS): inferred,
+0001aa74,set_current_player,"code: stores its argument (1-4) in the current-player byte 0x32438, error log otherwise; the name task_set_id borrowed from the Tron match was wrong: code",
 0001abb4,next_up,OS function named by matching Tron's decompile (same OS): inferred,
 0001b6ec,score_award_check,OS function named by matching Tron's decompile (same OS): inferred,
 0001c410,replay_award,OS function named by matching Tron's decompile (same OS): inferred,
