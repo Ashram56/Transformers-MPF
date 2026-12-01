@@ -77,3 +77,6 @@ address,name,origin_status,proposed_neutral_name
 0002fdac,sprintf,"code: builds a va_list from its 3rd and 4th arguments and calls vsprintf(param_1, param_2, args); 160 callers",
 0001a928,player_number_checked,"code: returns param_1 & 0xff when it is 1..4, else error_log(0x13) and returns 1",
 000203d0,dispatch_call_table_cf044,"code: id 1..11 calls the function stored at 0x040cf044 + id x 8 with the word at +4 (unless it is Reset); any other id appends a 6-byte record (type 2, code 0x25, 8-bit sum checksum via sum8_bytes) to the 10-entry ring at 0x02110084",
+00005b58,flag_bit_test,"code: id 1..0x4d (else error_log(0x15), returns 0); returns byte (id >> 3) of the bit array at DAT_00031454 masked with 1 << (id & 7)",
+00007200,lamp_layer_alloc,"code: takes a 0x28-byte record from the free list at 0x31484 (error 0x2d when empty), clears it, sets its lamp group mask via FUN_000086d4(group, +0x14), +0x1e = param_2, +0x20 = task_current, links it into the layer chain 0x31480 that lamp_compositor_tick walks",
+0002d1b4,udiv32,"code: unsigned 32-bit division by shift and subtract; divisor 0 calls FUN_0002c758",
