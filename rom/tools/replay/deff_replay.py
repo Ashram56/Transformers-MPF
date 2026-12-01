@@ -1,0 +1,125 @@
+#!/usr/bin/env python3
+"""Replay of the display effects of Transformers Pro 1.80 (tf_180): the ROM's own code run in Unicorn (ARM7), source label `replay`
+(knowledge/rom_replay.md in Stern-SAM-Decryption). Port of Iron-Man-Vault tools/deff_render.py; NOT a PinMAME capture.
+
+What runs (executed, nothing skipped): the effect function of the deff table (file 0xce7c4 + id*8: u32 fn, u16 flags, u8 priority; code, decompile
+deff_start_core 0x00020498), the drawing routines bitmap_draw 0x23d28 / bitmap_blit, text_draw_str 0x21878 (fonts), dmd_flip 0x201bc, dmd_page_alloc.
+What is replaced (stubs, the state is ours): task_sleep 0x0000acfc (returns at once, its argument is logged, OS tick = running sum, max(n,1));
+the flash bank register 0x02580000 (FUN_00011274 writes it, reads 0x01180000 & 15) is modelled; the sound start 0x24ae4 returns.
+Frame = one call of dmd_show_pages 0x00020134 (fg page R0, bg page R1; it writes the registers 0x01100020 / 0x01100022): the two pages
+(0x01080000 + page x 0x1000, 128 x 32 bytes, low nibble = level, high nibble = mask) are read and mixed dot = (bg & m) | (fg & ~m), m = fg >> 4
+(mixer rule: hardware, not in the ROM, tag inferred, same as the other SAM games).
+Initial state: RAM = ROM image up to 0x34058 (boot), zero above; task block of the effect at task_current (0x314b0) with +0x24 = effect id.
+Limits: one path per run (state = factory zeros, no NVRAM, no game state); tasks do not interleave; ticks are the code's sleeps, not measured.
+Usage: deff_replay.py ROM OUTDIR [ids...]   -> OUTDIR/deff_NNN/{frames.npz, frames.csv, draws.csv}, OUTDIR/summary.csv"""
+import sys, os, struct, csv, hashlib, hashlib
+import numpy as np
+from unicorn import *
+from unicorn.arm_const import *
+
+TASK_SLEEP = 0xacfc; SHOW_PAGES = 0x20134; BITMAP_DRAW = 0x23d28; TEXT_DRAW_STR = 0x21878; SOUND = (0x24ae4,)
+TASKPTR = 0x314b0; FAKE_TASK = 0x00800400; PAGE_BASE = 0x01080000; DEFF_TABLE = 0xce7c4
+TICK_CAP = int(os.environ.get('RENDER_TICKS', 3000)); FRAME_CAP = 1500; CAP = int(os.environ.get('DEFF_CAP', 40_000_000))
+ROM = None
+
+def make():
+    mu = Uc(UC_ARCH_ARM, UC_MODE_ARM)
+    mu.mem_map(0x0, 0x100000); mu.mem_write(0x0, ROM[:0x34058])
+    mu.mem_map(0x01000000, 0x80000); mu.mem_write(0x01000000, ROM[0x40000:0x40000 + 0x6f090])
+    mu.mem_map(0x04000000, 0x800000); mu.mem_write(0x04000000, ROM[:0x800000])
+    mu.mem_map(0x04800000, 0x800000); mu.mem_write(0x04800000, ROM[:0x800000])
+    for a, n in ((0x02000000, 0x200000), (0x02580000, 0x1000), (0x01180000, 0x1000), (0x01100000, 0x10000), (0x01080000, 0x80000), (0x02400000, 0x1000),
+                 (0xfffe0000, 0x20000), (0xffe00000, 0x1000), (0x00800000, 0x10000)):
+        mu.mem_map(a, n)
+    return mu
+
+def mix(fg, bg):
+    m = fg >> 4
+    return (((bg & m) | (fg & ~m)) & 0x0f).astype(np.uint8)
+
+def run(deff_id, fn, words=None):
+    mu = make(); R = lambda n: mu.reg_read(UC_ARM_REG_R0 + n)
+    st = {'tick': 0, 'stop': None, 'draws': [], 'flips': [], 'sleeps': 0}
+    mu.mem_write(FAKE_TASK, bytes(0x70)); mu.mem_write(FAKE_TASK + 0x24, struct.pack('<H', deff_id)); mu.mem_write(TASKPTR, struct.pack('<I', FAKE_TASK))
+    for off, v in (words or {}).items(): mu.mem_write(FAKE_TASK + off, struct.pack('<I', v & 0xffffffff))
+    mu.reg_write(UC_ARM_REG_SP, 0x0080f000); mu.reg_write(UC_ARM_REG_LR, 0x00800000)
+    def unm(uc, access, addr, size, value, ud):
+        try: uc.mem_map(addr & ~0xfff, 0x1000)
+        except UcError: return False
+        return True
+    mu.hook_add(UC_HOOK_MEM_UNMAPPED, unm)
+    bank = {'cur': 0}
+    def bankw(uc, access, addr, size, value, ud):      # FUN_00011274: *0x02580000 = bank; returns *0x01180000 & 15 (the current bank, to restore it)
+        uc.mem_write(0x01180000, struct.pack('<H', value & 0xf))
+        if value != bank['cur'] and value * 0x800000 < len(ROM):
+            bank['cur'] = value; blk = ROM[value * 0x800000:(value + 1) * 0x800000]
+            uc.mem_write(0x04800000, blk + bytes(0x800000 - len(blk)))
+    mu.hook_add(UC_HOOK_MEM_WRITE, bankw, begin=0x02580000, end=0x02580003)
+    def hook_sleep(uc, addr, size, ud):
+        n = R(0); st['sleeps'] += 1; st['tick'] += max(n, 1)
+        if st['tick'] > TICK_CAP: st['stop'] = 'tick_cap'; uc.emu_stop(); return
+        uc.reg_write(UC_ARM_REG_PC, uc.reg_read(UC_ARM_REG_LR))
+    def hook_show(uc, addr, size, ud):
+        fgp, bgp = R(0), R(1)
+        if fgp < 0x1e and bgp < 0x1e:
+            st['flips'].append((st['tick'], fgp, bgp, uc.reg_read(UC_ARM_REG_LR) - 4, bytes(uc.mem_read(PAGE_BASE + fgp * 0x1000, 0x1000)), bytes(uc.mem_read(PAGE_BASE + bgp * 0x1000, 0x1000))))
+            if len(st['flips']) > FRAME_CAP: st['stop'] = 'frame_cap'; uc.emu_stop()
+    def hook_draw(uc, addr, size, ud):
+        sp = uc.reg_read(UC_ARM_REG_SP); a = [R(0), R(1), R(2), R(3)] + list(struct.unpack('<3i', bytes(uc.mem_read(sp, 12))))
+        lr = uc.reg_read(UC_ARM_REG_LR) - 4
+        if addr == TEXT_DRAW_STR:
+            s = bytearray(); p = a[0]
+            try:
+                while len(s) < 200:
+                    b = bytes(uc.mem_read(p, 1))[0]
+                    if b == 0: break
+                    s.append(b); p += 1
+            except UcError: pass
+            st['draws'].append((st['tick'], 'text', bytes(s).decode('latin1'), (a[1] - PAGE_BASE) // 0x1000, a[4], a[5], a[2], a[3], a[6], lr, len(st['flips'])))
+        else:
+            st['draws'].append((st['tick'], 'image', a[0], a[1], a[2], a[3], a[4], '', '', lr, len(st['flips'])))
+    mu.hook_add(UC_HOOK_CODE, hook_sleep, begin=TASK_SLEEP, end=TASK_SLEEP)
+    mu.hook_add(UC_HOOK_CODE, hook_show, begin=SHOW_PAGES, end=SHOW_PAGES)
+    for a in (TEXT_DRAW_STR, BITMAP_DRAW): mu.hook_add(UC_HOOK_CODE, hook_draw, begin=a, end=a)
+    for a in SOUND: mu.hook_add(UC_HOOK_CODE, lambda uc, ad, sz, ud: uc.reg_write(UC_ARM_REG_PC, uc.reg_read(UC_ARM_REG_LR)), begin=a, end=a)
+    mu.hook_add(UC_HOOK_CODE, lambda uc, ad, sz, ud: (st.__setitem__('stop', 'returned'), uc.emu_stop()), begin=0x800000, end=0x800003)
+    try: mu.emu_start(fn, 0x00800000, count=CAP)
+    except UcError as e: st['stop'] = st['stop'] or 'error:%s pc=%x' % (e, mu.reg_read(UC_ARM_REG_PC))
+    if st['stop'] is None: st['stop'] = 'returned' if mu.reg_read(UC_ARM_REG_PC) == 0x00800000 else 'cap'
+    return st
+
+def pack(flips):
+    uniq = {}; frames = []; runs = []
+    for tick, fgp, bgp, site, fgb, bgb in flips:
+        fg = np.frombuffer(fgb, np.uint8).reshape(32, 128); bg = np.frombuffer(bgb, np.uint8).reshape(32, 128)
+        fr = mix(fg, bg); h = hashlib.sha1(fr.tobytes()).hexdigest()
+        if h not in uniq: uniq[h] = len(frames); frames.append(fr)
+        runs.append({'tick': tick, 'dur': 0, 'frame': uniq[h], 'site': hex(site), 'fg': fgp, 'bg': bgp, 'mask': int((fg >> 4).any())})
+    for a, b in zip(runs, runs[1:]): a['dur'] = b['tick'] - a['tick']
+    return frames, runs
+
+def main():
+    global ROM
+    rom, out = sys.argv[1:3]; ROM = open(rom, 'rb').read()
+    assert hashlib.sha1(ROM).hexdigest() == '62e1328e8462680694157aca266055d57347e904', 'not tf_180'
+    ids = [int(x) for x in sys.argv[3:]] or list(range(1, 0x9b))
+    os.makedirs(out, exist_ok=True); summ = []
+    for i in ids:
+        fn, fl, pr = struct.unpack_from('<IHB', ROM, DEFF_TABLE + 8 * i)
+        if fn == 0: continue
+        st = run(i, fn); frames, runs = pack(st['flips'])
+        d = '%s/deff_%03d' % (out, i); os.makedirs(d, exist_ok=True)
+        if frames: np.savez_compressed(d + '/frames.npz', frames=np.array(frames))
+        with open(d + '/frames.csv', 'w', newline='') as fh:
+            w = csv.writer(fh); w.writerow(['seq', 'tick', 'duration_ticks', 'frame', 'flip_site', 'fg_page', 'bg_page', 'mask_used'])
+            for k, r in enumerate(runs): w.writerow([k, r['tick'], r['dur'], r['frame'], r['site'], r['fg'], r['bg'], r['mask']])
+        with open(d + '/draws.csv', 'w', newline='') as fh:
+            w = csv.writer(fh); w.writerow(['seq', 'tick', 'kind', 'arg', 'page', 'x', 'y', 'p5', 'p6', 'p7', 'caller', 'flips_before'])
+            for k, r in enumerate(st['draws'][:3000]):
+                w.writerow([k] + list(r[:9]) + [hex(r[9]), r[10]])
+        summ.append((i, hex(fn), st['stop'], len(st['flips']), len(frames), st['tick'], len(st['draws'])))
+        print(summ[-1], flush=True)
+    with open(out + '/summary.csv', 'w', newline='') as fh:
+        w = csv.writer(fh); w.writerow(['deff', 'fn', 'end', 'flips', 'unique_frames', 'ticks', 'draws']); w.writerows(summ)
+
+if __name__ == '__main__': main()
