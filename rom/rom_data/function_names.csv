@@ -37,6 +37,7 @@ address,name,origin_status,proposed_neutral_name
 0000b1cc,task_resume,OS function named by matching Tron's decompile (same OS): inferred,
 0000b248,task_running,OS function named by matching Tron's decompile (same OS): inferred,
 0000b2ac,task_running_range,OS function named by matching Tron's decompile (same OS): inferred,
+0000b4b0,task_set_id,"code: body writes its argument into the first halfword of the current task (docs/mode_verification.md, task bodies): code",
 0000b6fc,leff_stop,OS function named by matching Tron's decompile (same OS): inferred,
 0000ba94,random_below,OS function named by matching Tron's decompile (same OS): inferred,
 0000bae8,bag_weighted_pick,OS function named by matching Tron's decompile (same OS): inferred,
