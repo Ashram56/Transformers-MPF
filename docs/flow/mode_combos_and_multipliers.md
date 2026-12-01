@@ -34,7 +34,7 @@ flowchart LR
   n01023a84["sub_01023a84\n0x01023a84"]:::root
   n01023b10["deff_049_multipliers_lit\n0x01023b10"]:::root
   n01023c5c["deff_050\n0x01023c5c"]:::root
-  n01024924["sub_01024924\n0x01024924"]:::root
+  n01024924["start_task_0x5f_return_1\n0x01024924"]:::root
   n0102dad8["sub_0102dad8\n0x0102dad8"]:::root
   n0102db28["lanes_left_hit\n0x0102db28"]:::root
   n0102dd58["sub_0102dd58\n0x0102dd58"]:::root
@@ -127,7 +127,7 @@ flowchart LR
   n000079ac["sub_000079ac\n0x000079ac"]:::gen
   n000077a0["sub_000077a0\n0x000077a0"]:::gen
   n000088d4["sub_000088d4\n0x000088d4"]:::gen
-  n0000b7e4["sub_0000b7e4\n0x0000b7e4"]:::gen
+  n0000b7e4["effect_tasks_kill_by_id\n0x0000b7e4"]:::gen
   n00007578["sub_00007578\n0x00007578"]:::gen
   n0001a94c["num_players\n0x0001a94c"]:::named
   n0102f190["sub_0102f190\n0x0102f190"]:::gen

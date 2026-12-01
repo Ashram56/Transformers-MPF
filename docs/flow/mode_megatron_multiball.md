@@ -101,7 +101,7 @@ flowchart LR
   n0100dd94["sub_0100dd94\n0x0100dd94"]:::gen
   n0100de8c["sub_0100de8c\n0x0100de8c"]:::gen
   n00005b58["game_flag_test\n0x00005b58"]:::gen
-  n01006760["sub_01006760\n0x01006760"]:::gen
+  n01006760["six_mode_tests_or\n0x01006760"]:::gen
   n0103aff4["multiball_start_adding_balls\n0x0103aff4"]:::gen
   n0103096c["no_multiball_running\n0x0103096c"]:::gen
   n010308a8["sub_010308a8\n0x010308a8"]:::gen

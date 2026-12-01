@@ -5,7 +5,7 @@ From the decompile by `rom/tools/gen_flow_modes.py` (tag code): 135 nodes (54 ro
 ```mermaid
 flowchart LR
   n0001cce0["sub_0001cce0\n0x0001cce0"]:::root
-  n010017fc["sub_010017fc\n0x010017fc"]:::root
+  n010017fc["side_byte_from_choice_word\n0x010017fc"]:::root
   n01001a70["bumblebee_letter_hit\n0x01001a70"]:::root
   n010038b0["task_0xc3_running\n0x010038b0"]:::root
   n010038dc["sub_010038dc\n0x010038dc"]:::root
@@ -108,7 +108,7 @@ flowchart LR
   n0001b6ec["score_award_check\n0x0001b6ec"]:::named
   n0102c8b8["sub_0102c8b8\n0x0102c8b8"]:::gen
   n0000b780["sub_0000b780\n0x0000b780"]:::gen
-  n0000b7e4["sub_0000b7e4\n0x0000b7e4"]:::gen
+  n0000b7e4["effect_tasks_kill_by_id\n0x0000b7e4"]:::gen
   n00007f1c["sub_00007f1c\n0x00007f1c"]:::gen
   n00007200["lamp_layer_alloc\n0x00007200"]:::gen
   n00007814["sub_00007814\n0x00007814"]:::gen

@@ -98,9 +98,9 @@ flowchart LR
   n01033adc["sub_01033adc\n0x01033adc"]:::root
   n01033f94["sub_01033f94\n0x01033f94"]:::root
   n01034198["deff_040_use_flippers_to\n0x01034198"]:::root
-  n010359ac["sub_010359ac\n0x010359ac"]:::root
+  n010359ac["call_010359f4_for_1_and_2_return_1\n0x010359ac"]:::root
   n010359f4["sub_010359f4\n0x010359f4"]:::root
-  n01035ad0["sub_01035ad0\n0x01035ad0"]:::root
+  n01035ad0["call_010359f4_for_1_and_2\n0x01035ad0"]:::root
   n01035af0["wizard_requirement_set\n0x01035af0"]:::root
   n01035db4["wizard_side_five_done\n0x01035db4"]:::root
   n01035ea8["sub_01035ea8\n0x01035ea8"]:::root

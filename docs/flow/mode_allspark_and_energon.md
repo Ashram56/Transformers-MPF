@@ -13,7 +13,7 @@ flowchart LR
   n01003a64["sub_01003a64\n0x01003a64"]:::root
   n010047b8["fast_scoring_switch_hook\n0x010047b8"]:::root
   n01006704["any_multiball_running\n0x01006704"]:::root
-  n01006760["sub_01006760\n0x01006760"]:::root
+  n01006760["six_mode_tests_or\n0x01006760"]:::root
   n010067bc["any_timed_mode_running\n0x010067bc"]:::root
   n01007b40["start_task_0x5f_when_000180c8\n0x01007b40"]:::root
   n01008528["sub_01008528\n0x01008528"]:::root
@@ -34,7 +34,7 @@ flowchart LR
   n01024388["sub_01024388\n0x01024388"]:::root
   n010243b4["allspark_mystery_award\n0x010243b4"]:::root
   n01024808["sub_01024808\n0x01024808"]:::root
-  n01024924["sub_01024924\n0x01024924"]:::root
+  n01024924["start_task_0x5f_return_1\n0x01024924"]:::root
   n01024a60["sub_01024a60\n0x01024a60"]:::root
   n01024b14["sub_01024b14\n0x01024b14"]:::root
   n01024e90["sub_01024e90\n0x01024e90"]:::root
@@ -77,7 +77,7 @@ flowchart LR
   n0001caf0["score_add\n0x0001caf0"]:::named
   n000209b4["deff_start\n0x000209b4"]:::named
   n010039a0["double_scoring_start\n0x010039a0"]:::gen
-  n010017fc["sub_010017fc\n0x010017fc"]:::gen
+  n010017fc["side_byte_from_choice_word\n0x010017fc"]:::gen
   n01002ac8["table_c5c7c_record\n0x01002ac8"]:::gen
   n01002b28["tasks_0x92_to_0x93_running\n0x01002b28"]:::gen
   n01023538["shot_multiplier_get\n0x01023538"]:::gen
@@ -101,7 +101,7 @@ flowchart LR
   n01017780["task_0x9c_running\n0x01017780"]:::gen
   n0101e2c8["task_0x9e_running\n0x0101e2c8"]:::gen
   n0101c8a4["task_0xa0_running\n0x0101c8a4"]:::gen
-  n000180c8["sub_000180c8\n0x000180c8"]:::gen
+  n000180c8["stat_counter_increment\n0x000180c8"]:::gen
   n0000ab4c["task_create_replace\n0x0000ab4c"]:::gen
   n000077a0["sub_000077a0\n0x000077a0"]:::gen
   n00007814["sub_00007814\n0x00007814"]:::gen

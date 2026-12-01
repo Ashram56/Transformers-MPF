@@ -27,7 +27,7 @@ flowchart LR
   n01027510["sub_01027510\n0x01027510"]:::root
   n01029558["sub_01029558\n0x01029558"]:::root
   n010359f4["sub_010359f4\n0x010359f4"]:::root
-  n01035ad0["sub_01035ad0\n0x01035ad0"]:::root
+  n01035ad0["call_010359f4_for_1_and_2\n0x01035ad0"]:::root
   n01035af0["wizard_requirement_set\n0x01035af0"]:::root
   n01035d50["wizard_requirements_all_collected\n0x01035d50"]:::root
   n01035db4["wizard_side_five_done\n0x01035db4"]:::root
@@ -38,7 +38,7 @@ flowchart LR
   n010365c4["wizard_mb_hit\n0x010365c4"]:::root
   n010367c4["sub_010367c4\n0x010367c4"]:::root
   n01036814["sub_01036814\n0x01036814"]:::root
-  n0103686c["sub_0103686c\n0x0103686c"]:::root
+  n0103686c["flag_3e_end_when_01036590\n0x0103686c"]:::root
   n01037018["sub_01037018\n0x01037018"]:::root
   n0105233c["parse_dollar_hex_string\n0x0105233c"]:::root
   n0002c75c["sdivmod64_a\n0x0002c75c"]:::gen
@@ -59,7 +59,7 @@ flowchart LR
   n01017780["task_0x9c_running\n0x01017780"]:::gen
   n0101e2c8["task_0x9e_running\n0x0101e2c8"]:::gen
   n0101c8a4["task_0xa0_running\n0x0101c8a4"]:::gen
-  n000180c8["sub_000180c8\n0x000180c8"]:::gen
+  n000180c8["stat_counter_increment\n0x000180c8"]:::gen
   n0000ab4c["task_create_replace\n0x0000ab4c"]:::gen
   n010237ac["deff_0x32_for_award_record\n0x010237ac"]:::gen
   n0000b2ac["task_running_range\n0x0000b2ac"]:::named
@@ -86,7 +86,7 @@ flowchart LR
   n00020a90["deff_is_active\n0x00020a90"]:::gen
   n01022ae8["sub_01022ae8\n0x01022ae8"]:::gen
   n01022aa0["sub_01022aa0\n0x01022aa0"]:::gen
-  n01006760["sub_01006760\n0x01006760"]:::gen
+  n01006760["six_mode_tests_or\n0x01006760"]:::gen
   n0103aff4["multiball_start_adding_balls\n0x0103aff4"]:::gen
   n010176e0["sub_010176e0\n0x010176e0"]:::gen
   n0101e228["sub_0101e228\n0x0101e228"]:::gen
