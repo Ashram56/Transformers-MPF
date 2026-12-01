@@ -15,7 +15,7 @@ flowchart LR
   n01006704["any_multiball_running\n0x01006704"]:::root
   n01006760["sub_01006760\n0x01006760"]:::root
   n010067bc["any_timed_mode_running\n0x010067bc"]:::root
-  n01007b40["sub_01007b40\n0x01007b40"]:::root
+  n01007b40["start_task_0x5f_when_000180c8\n0x01007b40"]:::root
   n01008528["sub_01008528\n0x01008528"]:::root
   n0100a754["sub_0100a754\n0x0100a754"]:::root
   n0100a788["sub_0100a788\n0x0100a788"]:::root
@@ -65,7 +65,7 @@ flowchart LR
   n010363ec["wizard_mb_start\n0x010363ec"]:::root
   n010365c4["wizard_mb_hit\n0x010365c4"]:::root
   n0103aff4["sub_0103aff4\n0x0103aff4"]:::root
-  n0105233c["sub_0105233c\n0x0105233c"]:::root
+  n0105233c["parse_dollar_hex_string\n0x0105233c"]:::root
   n0000e374["sub_0000e374\n0x0000e374"]:::gen
   n0000e3a0["sub_0000e3a0\n0x0000e3a0"]:::gen
   n0000ba94["random_below\n0x0000ba94"]:::named
@@ -78,7 +78,7 @@ flowchart LR
   n000209b4["deff_start\n0x000209b4"]:::named
   n010039a0["double_scoring_start\n0x010039a0"]:::gen
   n010017fc["sub_010017fc\n0x010017fc"]:::gen
-  n01002ac8["sub_01002ac8\n0x01002ac8"]:::gen
+  n01002ac8["table_c5c7c_record\n0x01002ac8"]:::gen
   n01002b28["tasks_0x92_to_0x93_running\n0x01002b28"]:::gen
   n01023538["shot_multiplier_get\n0x01023538"]:::gen
   n00007c10["leff_start\n0x00007c10"]:::named
@@ -102,13 +102,13 @@ flowchart LR
   n0101e2c8["task_0x9e_running\n0x0101e2c8"]:::gen
   n0101c8a4["task_0xa0_running\n0x0101c8a4"]:::gen
   n000180c8["sub_000180c8\n0x000180c8"]:::gen
-  n0000ab4c["sub_0000ab4c\n0x0000ab4c"]:::gen
+  n0000ab4c["task_create_replace\n0x0000ab4c"]:::gen
   n000077a0["sub_000077a0\n0x000077a0"]:::gen
   n00007814["sub_00007814\n0x00007814"]:::gen
   n00009ec8["nvram_unlock\n0x00009ec8"]:::named
-  n0000d464["sub_0000d464\n0x0000d464"]:::gen
+  n0000d464["switch_bit_test_36902\n0x0000d464"]:::gen
   n00001bdc["sum8_bytes\n0x00001bdc"]:::gen
-  n010237ac["sub_010237ac\n0x010237ac"]:::gen
+  n010237ac["deff_0x32_for_award_record\n0x010237ac"]:::gen
   n0000b2ac["task_running_range\n0x0000b2ac"]:::named
   n0000acfc["task_sleep\n0x0000acfc"]:::named
   n0100ae6c["megatron_lock_gate\n0x0100ae6c"]:::gen
@@ -128,7 +128,7 @@ flowchart LR
   n0101fcb4["sub_0101fcb4\n0x0101fcb4"]:::gen
   n01022f64["sub_01022f64\n0x01022f64"]:::gen
   n010363b4["sub_010363b4\n0x010363b4"]:::gen
-  n0000aaf8["sub_0000aaf8\n0x0000aaf8"]:::gen
+  n0000aaf8["task_create_if_not_running\n0x0000aaf8"]:::gen
   n01006350["sub_01006350\n0x01006350"]:::gen
   n0000ae1c["task_kill\n0x0000ae1c"]:::named
   n01000f18["bonus_multiplier_get\n0x01000f18"]:::gen

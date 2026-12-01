@@ -10,7 +10,7 @@ flowchart LR
   n01004644["sub_01004644\n0x01004644"]:::root
   n0103070c["sub_0103070c\n0x0103070c"]:::root
   n010307a0["sub_010307a0\n0x010307a0"]:::root
-  n0105233c["sub_0105233c\n0x0105233c"]:::root
+  n0105233c["parse_dollar_hex_string\n0x0105233c"]:::root
   n00004f78["error_log\n0x00004f78"]:::named
   n00001e50["sub_00001e50\n0x00001e50"]:::gen
   n00001d88["sub_00001d88\n0x00001d88"]:::gen
@@ -28,7 +28,7 @@ flowchart LR
   n00000340["adj_get\n0x00000340"]:::named
   n0002fe30["strcpy\n0x0002fe30"]:::named
   n0002fe4c["strlen\n0x0002fe4c"]:::named
-  n0104fb94["sub_0104fb94\n0x0104fb94"]:::gen
+  n0104fb94["hex_digit_value\n0x0104fb94"]:::gen
   n0002d1b4["udiv32\n0x0002d1b4"]:::gen
   n00001ecc --> n00004f78
   n00002078 --> n00001e50

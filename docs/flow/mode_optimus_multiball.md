@@ -32,11 +32,11 @@ flowchart LR
   n01029fa4["sub_01029fa4\n0x01029fa4"]:::root
   n0102a6e4["sub_0102a6e4\n0x0102a6e4"]:::root
   n01035af0["wizard_requirement_set\n0x01035af0"]:::root
-  n0105233c["sub_0105233c\n0x0105233c"]:::root
-  n0002c75c["sub_0002c75c\n0x0002c75c"]:::gen
-  n0002c124["sub_0002c124\n0x0002c124"]:::gen
-  n0002d24c["sub_0002d24c\n0x0002d24c"]:::gen
-  n01002ac8["sub_01002ac8\n0x01002ac8"]:::gen
+  n0105233c["parse_dollar_hex_string\n0x0105233c"]:::root
+  n0002c75c["sdivmod64_a\n0x0002c75c"]:::gen
+  n0002c124["sdivmod64_b\n0x0002c124"]:::gen
+  n0002d24c["udivmod64\n0x0002d24c"]:::gen
+  n01002ac8["table_c5c7c_record\n0x01002ac8"]:::gen
   n01002b28["tasks_0x92_to_0x93_running\n0x01002b28"]:::gen
   n01023538["shot_multiplier_get\n0x01023538"]:::gen
   n0001aa40["current_player\n0x0001aa40"]:::named
@@ -65,11 +65,11 @@ flowchart LR
   n01027510["sub_01027510\n0x01027510"]:::gen
   n00005a38["game_flag_clear\n0x00005a38"]:::named
   n01025028["sub_01025028\n0x01025028"]:::gen
-  n0000ab4c["sub_0000ab4c\n0x0000ab4c"]:::gen
+  n0000ab4c["task_create_replace\n0x0000ab4c"]:::gen
   n010276e0["sub_010276e0\n0x010276e0"]:::gen
   n01027628["sub_01027628\n0x01027628"]:::gen
   n00025924["snd_call_sample_count\n0x00025924"]:::named
-  n0000aaf8["sub_0000aaf8\n0x0000aaf8"]:::gen
+  n0000aaf8["task_create_if_not_running\n0x0000aaf8"]:::gen
   n0000b248["task_running\n0x0000b248"]:::named
   n00020a90["deff_is_active\n0x00020a90"]:::gen
   n01029558["sub_01029558\n0x01029558"]:::gen
@@ -77,10 +77,10 @@ flowchart LR
   n01029670["sub_01029670\n0x01029670"]:::gen
   n01035d00["sub_01035d00\n0x01035d00"]:::gen
   n00005b58["game_flag_test\n0x00005b58"]:::gen
-  n01007b40["sub_01007b40\n0x01007b40"]:::gen
+  n01007b40["start_task_0x5f_when_000180c8\n0x01007b40"]:::gen
   n0002fe30["strcpy\n0x0002fe30"]:::named
   n0002fe4c["strlen\n0x0002fe4c"]:::named
-  n0104fb94["sub_0104fb94\n0x0104fb94"]:::gen
+  n0104fb94["hex_digit_value\n0x0104fb94"]:::gen
   n0002d1b4["udiv32\n0x0002d1b4"]:::gen
   n0002fef0 --> n0002c75c
   n0002fef0 --> n0002c124

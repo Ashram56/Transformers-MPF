@@ -106,7 +106,7 @@ flowchart LR
   n01035ea8["sub_01035ea8\n0x01035ea8"]:::root
   n010363b4["sub_010363b4\n0x010363b4"]:::root
   n010363ec["wizard_mb_start\n0x010363ec"]:::root
-  n0105233c["sub_0105233c\n0x0105233c"]:::root
+  n0105233c["parse_dollar_hex_string\n0x0105233c"]:::root
   n0000b248["task_running\n0x0000b248"]:::named
   n00006e50["event_post\n0x00006e50"]:::named
   n0000b4b0["task_set_id\n0x0000b4b0"]:::gen
@@ -121,10 +121,10 @@ flowchart LR
   n0000b2ac["task_running_range\n0x0000b2ac"]:::named
   n0001abb4["next_up\n0x0001abb4"]:::named
   n00019d30["ball_start\n0x00019d30"]:::named
-  n0002c75c["sub_0002c75c\n0x0002c75c"]:::gen
-  n0002c124["sub_0002c124\n0x0002c124"]:::gen
-  n0002d24c["sub_0002d24c\n0x0002d24c"]:::gen
-  n01002ac8["sub_01002ac8\n0x01002ac8"]:::gen
+  n0002c75c["sdivmod64_a\n0x0002c75c"]:::gen
+  n0002c124["sdivmod64_b\n0x0002c124"]:::gen
+  n0002d24c["udivmod64\n0x0002d24c"]:::gen
+  n01002ac8["table_c5c7c_record\n0x01002ac8"]:::gen
   n01002b28["tasks_0x92_to_0x93_running\n0x01002b28"]:::gen
   n0001caf0["score_add\n0x0001caf0"]:::named
   n00007c10["leff_start\n0x00007c10"]:::named
@@ -139,14 +139,14 @@ flowchart LR
   n0102970c["game_flag_0x22_test\n0x0102970c"]:::gen
   n0000d8ac["sub_0000d8ac\n0x0000d8ac"]:::gen
   n01006634["tasks_0x5d_to_0x7e_running\n0x01006634"]:::gen
-  n010237ac["sub_010237ac\n0x010237ac"]:::gen
+  n010237ac["deff_0x32_for_award_record\n0x010237ac"]:::gen
   n010365c4["wizard_mb_hit\n0x010365c4"]:::gen
   n01010174["wizard_side_mode_hit\n0x01010174"]:::gen
   n000251f4["snd_play\n0x000251f4"]:::named
   n0100ff58["game_flag_0x3d_test\n0x0100ff58"]:::gen
   n010067bc["any_timed_mode_running\n0x010067bc"]:::named
   n00005a88["game_flag_set\n0x00005a88"]:::named
-  n0000ab4c["sub_0000ab4c\n0x0000ab4c"]:::gen
+  n0000ab4c["task_create_replace\n0x0000ab4c"]:::gen
   n01006480["sub_01006480\n0x01006480"]:::gen
   n010122e0["sub_010122e0\n0x010122e0"]:::gen
   n00000340["adj_get\n0x00000340"]:::named

@@ -8,7 +8,7 @@ flowchart LR
   n01002f0c["combo_shot\n0x01002f0c"]:::root
   n01006704["any_multiball_running\n0x01006704"]:::root
   n010067bc["any_timed_mode_running\n0x010067bc"]:::root
-  n01007b40["sub_01007b40\n0x01007b40"]:::root
+  n01007b40["start_task_0x5f_when_000180c8\n0x01007b40"]:::root
   n0100a788["sub_0100a788\n0x0100a788"]:::root
   n0100bd1c["sub_0100bd1c\n0x0100bd1c"]:::root
   n0100dcc0["sub_0100dcc0\n0x0100dcc0"]:::root
@@ -40,11 +40,11 @@ flowchart LR
   n01036814["sub_01036814\n0x01036814"]:::root
   n0103686c["sub_0103686c\n0x0103686c"]:::root
   n01037018["sub_01037018\n0x01037018"]:::root
-  n0105233c["sub_0105233c\n0x0105233c"]:::root
-  n0002c75c["sub_0002c75c\n0x0002c75c"]:::gen
-  n0002c124["sub_0002c124\n0x0002c124"]:::gen
-  n0002d24c["sub_0002d24c\n0x0002d24c"]:::gen
-  n01002ac8["sub_01002ac8\n0x01002ac8"]:::gen
+  n0105233c["parse_dollar_hex_string\n0x0105233c"]:::root
+  n0002c75c["sdivmod64_a\n0x0002c75c"]:::gen
+  n0002c124["sdivmod64_b\n0x0002c124"]:::gen
+  n0002d24c["udivmod64\n0x0002d24c"]:::gen
+  n01002ac8["table_c5c7c_record\n0x01002ac8"]:::gen
   n01002b28["tasks_0x92_to_0x93_running\n0x01002b28"]:::gen
   n01023538["shot_multiplier_get\n0x01023538"]:::gen
   n0001aa40["current_player\n0x0001aa40"]:::named
@@ -60,8 +60,8 @@ flowchart LR
   n0101e2c8["task_0x9e_running\n0x0101e2c8"]:::gen
   n0101c8a4["task_0xa0_running\n0x0101c8a4"]:::gen
   n000180c8["sub_000180c8\n0x000180c8"]:::gen
-  n0000ab4c["sub_0000ab4c\n0x0000ab4c"]:::gen
-  n010237ac["sub_010237ac\n0x010237ac"]:::gen
+  n0000ab4c["task_create_replace\n0x0000ab4c"]:::gen
+  n010237ac["deff_0x32_for_award_record\n0x010237ac"]:::gen
   n0000b2ac["task_running_range\n0x0000b2ac"]:::named
   n0000acfc["task_sleep\n0x0000acfc"]:::named
   n000251f4["snd_play\n0x000251f4"]:::named
@@ -72,7 +72,7 @@ flowchart LR
   n0100feb4["sub_0100feb4\n0x0100feb4"]:::gen
   n0100fee8["allspark_all_six_counters_reached\n0x0100fee8"]:::named
   n000209b4["deff_start\n0x000209b4"]:::named
-  n0000aaf8["sub_0000aaf8\n0x0000aaf8"]:::gen
+  n0000aaf8["task_create_if_not_running\n0x0000aaf8"]:::gen
   n00005a38["game_flag_clear\n0x00005a38"]:::named
   n00017650["request_music_refresh\n0x00017650"]:::gen
   n0000b598["sub_0000b598\n0x0000b598"]:::gen
@@ -101,7 +101,7 @@ flowchart LR
   n0103657c["game_flag_0x3e_test\n0x0103657c"]:::gen
   n0002fe30["strcpy\n0x0002fe30"]:::named
   n0002fe4c["strlen\n0x0002fe4c"]:::named
-  n0104fb94["sub_0104fb94\n0x0104fb94"]:::gen
+  n0104fb94["hex_digit_value\n0x0104fb94"]:::gen
   n0002d1b4["udiv32\n0x0002d1b4"]:::gen
   n0002fef0 --> n0002c75c
   n0002fef0 --> n0002c124
