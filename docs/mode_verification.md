@@ -59,3 +59,14 @@ Start FUN_01019150 [0x01019150], hit FUN_01019294 [0x01019294], value FUN_010190
 - Unlit hit 25,000 flat, no m [0x01019294]. Lit hit m x value, mask bit cleared; mask 0 relights 0x3f.
 - Shots left (0x02111e64) decrements per lit hit, reset to 0xb = 11 when it reaches 0 [0x01018fac]. Completion only when flag 0x1d is clear and the counter was 1: flag 0x1d set, FUN_01035af0(8,2), FUN_010230d0(0x40) [0x01019294]; the multiball goes on. Spec confirmed.
 - End: down to one ball clears flag 0x1e and starts task 0xa9 (LAB_01019504, grace then total FUN_010194ac) [0x01019550]; ADD-A-BALL while 0xa9 runs kills it and sets flag 0x1e again [0x01019594]. Spec confirmed.
+
+## Ratchet (battles.md 5.8), checked in the decompile 2026-12-01
+
+Start FUN_01012318 [0x01012318], hit FUN_01012508 [0x01012508], double shot FUN_01012178 [0x01012178], base FUN_010122e0 [0x010122e0], timer extension FUN_0101245c, end FUN_010127c8. Label: code.
+
+- Base = min(C x 50,000 + 100,000, 0x7a120 = 500,000) [0x010122e0]. Award = (2 if the shot is the double, else 1) x m x (base + hits x 50,000), hits (0x34f04) reset to 0 at start and incremented after the score, so the first hit adds nothing [0x01012508]. Spec confirmed.
+- Double shot = Allspark (bit 0x01) when lit, else the first shot of the table 0x040c67d0 (stride 3 words, 6 entries) whose mask bit is lit: the lowest-numbered lit shot; recomputed after every hit [0x01012178]. Spec confirmed.
+- Unlit hit 25,000 flat, no m [0x01012508]. Mask 0 -> 0x3f relight. Mask kept per player (0x02111e1c) at start [0x01012318].
+- Shots left (0x02111e2c) reset to 0xb = 11 [line 58400]; the hit where it was 1 completes: C++, FUN_01035af0(9,2), FUN_010230d0(0x80), end FUN_010127c8 -> total FUN_01012770 [0x01012508]. Spec confirmed.
+- Timer: adj_get(0x4f) (79) at start; extension +15 (or the argument), cap 0x5a = 90 [0x0101245c].
+- Not read from code: timer task LAB_0101224c.
