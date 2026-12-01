@@ -116,3 +116,14 @@ Left lanes FUN_0102db28 [0x0102db28], right lanes FUN_0102e208 [0x0102e208], lig
 - FUN_01023538(shot): 3 when task 0xb6 runs and the shot equals 0x351c0 or 0x351c4, else the stored multiplier (table 0x040c6f5c, 5 words per shot, byte per player); an index outside 1-6 logs error 0xb5 and returns 1 [0x01023538]. Spec confirmed.
 - deff 50: sound 0x5b at start, leff 0x26, at frame 0x28 sound 0x5c (2X) or 0x5d (3X) [0x01023c5c]. Spec confirmed.
 - Not re-read: the lane-change rotation (0x01032d5c, 0x01032dac, 0x0102dd58), the roving 3X task body 0x01023650, the reset 0x01023418.
+
+## Megatron lock (megatron_multiball.md sections 3.1, 4.1, 4.2), checked in the decompile 2026-12-01
+
+Game start FUN_0100ada4 [0x0100ada4], lock state FUN_0100acb4 [0x0100acb4], level up FUN_0100ad70 [0x0100ad70], gate FUN_0100ae6c [0x0100ae6c], completion FUN_0100af0c [0x0100af0c], lock entry FUN_0100b130 [0x0100b130], gate FUN_0100b0b8 [0x0100b0b8]. Label: code.
+
+- Game start: level (0x02111d44 + p-1) = adj_get(0x44) = adj 68 [0x0100ada4]. Need per lock: level 0 -> 0, level 1 -> 1, level n >= 2 -> min(n - 1, 5); count = need; lit = 4 if need is 0 else 0; locked = 0 [0x0100acb4]. Spec confirmed.
+- Completion gate: no Megatron A/D (FUN_0100be3c, FUN_0100de78), Optimus A/D (FUN_01027698, FUN_0102970c), All Hail Megatron (FUN_0100ff6c) or wizard multiball (FUN_0103657c), lit == 0 and lit + locked < 4 [0x0100ae6c]. Spec confirmed.
+- Completion: count - 1; not zero -> 5,000. Zero: level < 2 -> lit = 4; else count array := need array (4-byte copy, the all-players ROM bug of the spec) and lit + 1; audit 0x74, deff 0x8b (arg: locked), leff 0xa7, sound 0x293, 10,000 [0x0100af0c]. Spec confirmed, including the bug.
+- Lock entry: gate FUN_0100b0b8 = same multiball tests and lit != 0; lit - 1; locked + 1 < 4 -> locked++, audit 0x75, task 0x73 (deff "BALL n LOCKED", arg n), 25,000; else start the multiball: player_side() == 1 (Autobot) -> FUN_0100c200, otherwise FUN_0100e0bc [0x0100b130]. Spec confirmed.
+- Level up at each multiball start: level + 1 (stops at 0xff), lock state re-derived [0x0100ad70]. Spec confirmed. It also steps two per-player message indexes (0x02111d58: 0x296 -> ... wraps to 0x294 at 0x297; 0x02111d68: 0x297..0x299) and clears 0x02111d78 / 0x02111d88: these (call-out text rotation, set at game start [0x0100ada4] to 0x296 and 0x297 + random(3)) are not in the spec.
+- Not re-read here: ball handling FUN_0100a1f8, back door task 0x4f, multiball start bodies FUN_0100c200 / FUN_0100e0bc, the phase logic of A and D (next).
