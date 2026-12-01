@@ -93,3 +93,14 @@ FUN_01002f0c [0x01002f0c] (combo shot), FUN_01002be4 [0x01002be4] (window start)
 - Window task: sleeps 7 ticks, subtracts 7 (floor 0); the countdown is held (an extra 7-tick sleep, no subtraction) while FUN_0103a4f0(3) returns 0 [0x01002b5c, 0x01002b40]. Spec says "not counting while it reports the ball held": the polarity (0 = held) is read from the code, the meaning of FUN_0103a4f0(3) itself is not.
 - Not confirmed by code: the 124-tick task 0x93 grace. Ghidra's decompile of FUN_01002b5c breaks after the loop (task-switch code merged in); 0x7c appears in it as a task field write but the sleep is not shown. The 124 ticks stay "observed". To fix in Ghidra before relying on it.
 - The spec's "no combo starts during a multiball" is read in FUN_01002be4 and FUN_01002f0c (the restart is guarded by FUN_01002afc). Confirmed.
+
+## Bonus and bonus multiplier (combos_and_multipliers.md section 7), checked in the decompile 2026-12-01
+
+FUN_01000eac [0x01000eac], FUN_01000ee0 [0x01000ee0], FUN_01000f00 [0x01000f00], FUN_01000f38 [0x01000f38], FUN_01000f18, FUN_01000e44 [0x01000e44], FUN_01000dfc [0x01000dfc], FUN_01000f68 [0x01000f68], display FUN_01000ffc [0x01000ffc]. Label: code.
+
+- Base = count (0x34b3c + 2(p-1)) x 0x29e (= 670) + held bonus (0x02111ce0 + 4(p-1)) [0x01000eac, 0x01000ee0, 0x01000f00]; total = base x multiplier (byte 0x02111cf0 + (p-1)) [0x01000f38, 0x01000f18]. Spec confirmed.
+- Count increment: FUN_01000dfc(n) adds n to the per-player count [0x01000dfc]; "every switch handler" rests on callers (not re-counted here).
+- Multiplier: FUN_01000e44(n) adds n, capped at 0x19 = 25 [0x01000e44]. Spec confirmed.
+- Bonus Hold: when game flag 0x4b is set and not in the end state (DAT_00031468 & 0x200 == 0), the held bonus is replaced by the full base (count x 670 + held) [0x01000f68]. Spec confirmed.
+- Display: sound 0x21 when player_side() == 1, else 0x20, then 0x77, 0x78, the multiplier count-up 2..N (8 frames per step below 6, else 4, sound 0x76), 0x79, then the total with 0x7a [0x01000ffc]. The spec's mapping of 0x21 to Autobot rests on the meaning of player_side() == 1, not re-read here.
+- Not re-read here: lanes (section 5), shot multipliers (section 6), whose spec lines still come from the traces plus the earlier code reading; to do next.
