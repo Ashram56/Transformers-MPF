@@ -273,3 +273,9 @@ Slam tilt handler (the function containing line 26760 of tf_decompiled.c, before
 
 - Handler: ignored while state & 0x100, when the switch is not active (FUN_0000d464) or task 0x39 already runs; event 0x55 (veto), state |= 0x200, FUN_000064f0, FUN_00003650, kill tasks with flag 0x1000, event 0x54, kill tasks 0x3a, create task 0x39, deff 0x18 (24 SLAM TILT), leff 0xc (12), sound 0x18, FUN_00017c24(0xf). Spec confirmed (deff 24, leff 12, sound 0x018).
 - Task 0x39: sleep 0xda (218 ticks, 3.5 s), re-tag itself 0x3a, sleep 0x5d (93 ticks), then the no-return call thunk_FUN_000100d0(0) [0x0001d50c]: the machine restarts (the spec's "resets the game"), 311 ticks (5.1 s) after the slam.
+
+## Helper functions read (2026-12-01)
+
+FUN_0100683c [0x0100683c] = timers paused (true when the display-pause test holds, or task 0x59 runs); FUN_010062f0 [0x010062f0] starts task 0x59 (the 156-tick battle-timer pause) or keeps the larger of the pending and new value; FUN_00017650 [0x00017650] sets the music-refresh word 0x315fc; FUN_01023494 [0x01023494] counts shots whose multiplier is below max (2 when some can be raised, 3 when all are at max and the roving 3X is not running); FUN_0103a4f0(n) [0x0103a4f0] = task 0x18 + n is **not** running. Names added to rom_data/function_names_review.csv.
+
+Correction to the combo window note: the countdown is held while FUN_0103a4f0(3) returns 0, i.e. while task 0x1b **is** running (FUN_01002b40 = that test negated and the loop sleeps while it is true). What task 0x1b is (a ball-in-device or display hold) is not yet read; the spec's "ball held" stays inferred.

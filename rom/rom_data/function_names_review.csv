@@ -61,3 +61,8 @@ address,name,origin_status,proposed_neutral_name
 0000b4b0,task_set_id,"code: role read in the decompile, see docs/mode_verification.md",
 00019668,match_run,"code: role read in the decompile, see docs/mode_verification.md",
 0103b5e4,task_ball_search_body,"code: role read in the decompile, see docs/mode_verification.md",
+0100683c,timers_paused,"code: true when FUN_0000d8ac and not FUN_01006634, or task 0x59 runs; docs/mode_verification.md",
+010062f0,pause_timers,"code: starts task 0x59 for the given ticks, or raises the pending value (max) if it already runs; docs/mode_verification.md",
+00017650,request_music_refresh,"code: sets DAT_000315fc = 1; docs/mode_verification.md",
+01023494,shot_multipliers_lightable,"code: returns 2 (and the count of shots below max) if some shot multiplier can be raised, 3 for the roving 3X, 0 if lit or the roving task runs; docs/mode_verification.md",
+0103a4f0,task_slot_idle,"code: returns 1 when task 0x18 + n (n < 5) is NOT running, else 0; error 0x50 for n >= 5; docs/mode_verification.md",
