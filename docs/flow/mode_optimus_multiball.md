@@ -7,7 +7,7 @@ flowchart LR
   n0002fef0["vsprintf\n0x0002fef0"]:::root
   n01002f0c["combo_shot\n0x01002f0c"]:::root
   n01006704["any_multiball_running\n0x01006704"]:::root
-  n0100e798["sub_0100e798\n0x0100e798"]:::root
+  n0100e798["deff_0x2b_when_state_3\n0x0100e798"]:::root
   n01025cf0["optimus_battle_player_reset_at_game_start\n0x01025cf0"]:::root
   n01025d7c["sub_01025d7c\n0x01025d7c"]:::root
   n01025de4["optimus_access_hit\n0x01025de4"]:::root

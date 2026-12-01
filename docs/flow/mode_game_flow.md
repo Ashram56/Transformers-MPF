@@ -21,7 +21,7 @@ flowchart LR
   n0001a94c["num_players\n0x0001a94c"]:::root
   n0001aa40["current_player\n0x0001aa40"]:::root
   n0001abb4["next_up\n0x0001abb4"]:::root
-  n0001cce0["sub_0001cce0\n0x0001cce0"]:::root
+  n0001cce0["set_player_index_checked\n0x0001cce0"]:::root
   n0001d534["sub_0001d534\n0x0001d534"]:::root
   n0001d7a0["sub_0001d7a0\n0x0001d7a0"]:::root
   n0001da38["sub_0001da38\n0x0001da38"]:::root
@@ -30,10 +30,10 @@ flowchart LR
   n0001dc14["task_2e\n0x0001dc14"]:::root
   n0001e328["sub_0001e328\n0x0001e328"]:::root
   n0001e810["sub_0001e810\n0x0001e810"]:::root
-  n01000cd0["sub_01000cd0\n0x01000cd0"]:::root
+  n01000cd0["dmd_bitmap_animation_0x226c_128_frames\n0x01000cd0"]:::root
   n010017fc["side_byte_from_choice_word\n0x010017fc"]:::root
-  n0100414c["sub_0100414c\n0x0100414c"]:::root
-  n0100415c["sub_0100415c\n0x0100415c"]:::root
+  n0100414c["tasks_0xac_0xae_end_return_1_b\n0x0100414c"]:::root
+  n0100415c["tasks_0xac_0xae_end_return_1_a\n0x0100415c"]:::root
   n01005d4c["sub_01005d4c\n0x01005d4c"]:::root
   n01006138["sub_01006138\n0x01006138"]:::root
   n01007b40["start_task_0x5f_when_000180c8\n0x01007b40"]:::root
@@ -111,7 +111,7 @@ flowchart LR
   n0000ba94["random_below\n0x0000ba94"]:::named
   n00000afc["audit_get\n0x00000afc"]:::named
   n0002d1b4["udiv32\n0x0002d1b4"]:::gen
-  n0001cacc["sub_0001cacc\n0x0001cacc"]:::gen
+  n0001cacc["player_word_021109e4\n0x0001cacc"]:::gen
   n00004f78["error_log\n0x00004f78"]:::named
   n00020a90["deff_is_active\n0x00020a90"]:::gen
   n00005a38["game_flag_clear\n0x00005a38"]:::named
@@ -123,8 +123,8 @@ flowchart LR
   n0001aae4["sub_0001aae4\n0x0001aae4"]:::gen
   n00005b58["game_flag_test\n0x00005b58"]:::gen
   n0000b248["task_running\n0x0000b248"]:::named
-  n0000b534["sub_0000b534\n0x0000b534"]:::gen
-  n0000b56c["sub_0000b56c\n0x0000b56c"]:::gen
+  n0000b534["task_get_flags\n0x0000b534"]:::gen
+  n0000b56c["task_set_flags\n0x0000b56c"]:::gen
   n0001cb0c["score_add_player\n0x0001cb0c"]:::named
   n0000b2ac["task_running_range\n0x0000b2ac"]:::named
   n0001a110["sub_0001a110\n0x0001a110"]:::gen
@@ -153,7 +153,7 @@ flowchart LR
   n0001fb94["dmd_clear_fg_page\n0x0001fb94"]:::gen
   n00023d28["bitmap_draw\n0x00023d28"]:::named
   n000201f0["sub_000201f0\n0x000201f0"]:::gen
-  n010049a8["sub_010049a8\n0x010049a8"]:::gen
+  n010049a8["tasks_0xac_0xae_end_when_0100462c\n0x010049a8"]:::gen
   n0000e264 --> n00006eb8
   n0000e264 --> n0000e714
   n0000e264 --> n0000e3dc

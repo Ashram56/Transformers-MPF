@@ -110,8 +110,8 @@ flowchart LR
   n0000b248["task_running\n0x0000b248"]:::named
   n00006e50["event_post\n0x00006e50"]:::named
   n0000b4b0["task_set_id\n0x0000b4b0"]:::gen
-  n0000b534["sub_0000b534\n0x0000b534"]:::gen
-  n0000b56c["sub_0000b56c\n0x0000b56c"]:::gen
+  n0000b534["task_get_flags\n0x0000b534"]:::gen
+  n0000b56c["task_set_flags\n0x0000b56c"]:::gen
   n00000c3c["audit_add\n0x00000c3c"]:::named
   n0000acfc["task_sleep\n0x0000acfc"]:::named
   n0000ae1c["task_kill\n0x0000ae1c"]:::named

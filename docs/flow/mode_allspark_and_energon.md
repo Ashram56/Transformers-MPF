@@ -10,7 +10,7 @@ flowchart LR
   n01000e44["bonus_multiplier_add\n0x01000e44"]:::root
   n01001a70["bumblebee_letter_hit\n0x01001a70"]:::root
   n01002f0c["combo_shot\n0x01002f0c"]:::root
-  n01003a64["sub_01003a64\n0x01003a64"]:::root
+  n01003a64["sounds_0x27c_0x27d_when_010038c4\n0x01003a64"]:::root
   n010047b8["fast_scoring_switch_hook\n0x010047b8"]:::root
   n01006704["any_multiball_running\n0x01006704"]:::root
   n01006760["six_mode_tests_or\n0x01006760"]:::root
@@ -86,11 +86,11 @@ flowchart LR
   n0000aa04["task_create\n0x0000aa04"]:::named
   n010038c4["tasks_0xc3_to_0xc4_running\n0x010038c4"]:::gen
   n000251f4["snd_play\n0x000251f4"]:::named
-  n00024ac8["sub_00024ac8\n0x00024ac8"]:::gen
+  n00024ac8["snd_handle_next\n0x00024ac8"]:::gen
   n00025044["snd_resolve_call\n0x00025044"]:::named
   n0100462c["tasks_0xac_to_0xae_running\n0x0100462c"]:::gen
   n01004050["record_accessor_0c5da0_x3\n0x01004050"]:::gen
-  n01004080["sub_01004080\n0x01004080"]:::gen
+  n01004080["store_disabled_switch_mask_01004080\n0x01004080"]:::gen
   n0000b248["task_running\n0x0000b248"]:::named
   n01019058["game_flag_0x1e_test\n0x01019058"]:::gen
   n01027698["game_flag_0x1f_test\n0x01027698"]:::gen

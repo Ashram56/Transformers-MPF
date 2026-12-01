@@ -30,7 +30,7 @@ flowchart LR
   n0100cee0["sub_0100cee0\n0x0100cee0"]:::root
   n0100e0bc["megatron_mb_d_start\n0x0100e0bc"]:::root
   n0100e29c["megatron_mb_d_hit\n0x0100e29c"]:::root
-  n0100e798["sub_0100e798\n0x0100e798"]:::root
+  n0100e798["deff_0x2b_when_state_3\n0x0100e798"]:::root
   n0100ee0c["sub_0100ee0c\n0x0100ee0c"]:::root
   n0100ff6c["game_flag_0x3c_test\n0x0100ff6c"]:::root
   n01024a60["multiball_start_with_flag_0x14\n0x01024a60"]:::root
@@ -85,7 +85,7 @@ flowchart LR
   n00020220["deff_frame_sleep\n0x00020220"]:::named
   n0103a5ec["balls_in_play\n0x0103a5ec"]:::named
   n0103aec0["multiball_start\n0x0103aec0"]:::named
-  n0100bcc0["sub_0100bcc0\n0x0100bcc0"]:::gen
+  n0100bcc0["shot_mask_state_init_group_1db4\n0x0100bcc0"]:::gen
   n0100c0f8["sub_0100c0f8\n0x0100c0f8"]:::gen
   n00005a88["game_flag_set\n0x00005a88"]:::named
   n0000ab4c["task_create_replace\n0x0000ab4c"]:::gen
@@ -95,7 +95,7 @@ flowchart LR
   n0000aaf8["task_create_if_not_running\n0x0000aaf8"]:::gen
   n0000b2ac["task_running_range\n0x0000b2ac"]:::named
   n00020a90["deff_is_active\n0x00020a90"]:::gen
-  n0100dcc0["sub_0100dcc0\n0x0100dcc0"]:::gen
+  n0100dcc0["shot_mask_state_init_group_1de4\n0x0100dcc0"]:::gen
   n0000abe8["sub_0000abe8\n0x0000abe8"]:::gen
   n0100dec0["flag_0x29_or_tasks_0xbf_to_0xc0_running\n0x0100dec0"]:::gen
   n0100dd94["record_accessor_0c65dc_x8\n0x0100dd94"]:::gen

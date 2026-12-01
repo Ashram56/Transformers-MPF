@@ -4,7 +4,7 @@ From the decompile by `rom/tools/gen_flow_modes.py` (tag code): 148 nodes (51 ro
 
 ```mermaid
 flowchart LR
-  n01000cd0["sub_01000cd0\n0x01000cd0"]:::root
+  n01000cd0["dmd_bitmap_animation_0x226c_128_frames\n0x01000cd0"]:::root
   n01000dfc["sub_01000dfc\n0x01000dfc"]:::root
   n01000e44["bonus_multiplier_add\n0x01000e44"]:::root
   n01000f38["bonus_total\n0x01000f38"]:::root
@@ -131,7 +131,7 @@ flowchart LR
   n00007578["sub_00007578\n0x00007578"]:::gen
   n0001a94c["num_players\n0x0001a94c"]:::named
   n0102f190["sub_0102f190\n0x0102f190"]:::gen
-  n0001cacc["sub_0001cacc\n0x0001cacc"]:::gen
+  n0001cacc["player_word_021109e4\n0x0001cacc"]:::gen
   n0000d8ac["sub_0000d8ac\n0x0000d8ac"]:::gen
   n00006e50["event_post\n0x00006e50"]:::named
   n0001c5fc["replay_check\n0x0001c5fc"]:::named
