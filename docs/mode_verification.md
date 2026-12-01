@@ -197,3 +197,11 @@ Arming FUN_01031928 [0x01031928], top-lane arming FUN_01031518 [0x01031518], sup
 - Top-lane hit on the lit lane while task 0xb2 runs: flag 0x11 clear (hands free): 350,000 + 25,000 x byte 0x021120d3 + p (0x021120d4 + p-1), cap 0x7a120 = 500,000 [0x010315e0], count + 1; flag set: 0x3d090 + 25,000 x byte 0x021120cf + p (0x021120d0 + p-1) = 250,000 + 25,000 x count, cap 500,000 [0x01031590]; deff 0x2a with the lane and the flag. Either way (lit lane or not) both skill tasks are cancelled [0x01031630]. Spec confirmed.
 - Super skill shot: 500,000 + 100,000 x byte 0x021120d7 + p (0x021120d8 + p-1), cap 0xf4240 = 1,000,000; count + 1; deff through task 0x65; both tasks cancelled [0x010317cc, 0x01031848]. Spec confirmed.
 - Not re-read: the end-of-skill-shot switch counters (FUN_010313cc, FUN_01031420, FUN_01031470, objects 0x31400 / 0x3140c), and the OS parts of game_flow.md (game start 0x00019c64, ball start 0x00019d30, ball save 0x00017acc, tilt 0x0001da8c, bonus, match, high scores): those are OS code, same family as Tron, with a Ghidra decompile but not yet re-read against the spec.
+
+## Ball save and tilt warnings (game_flow.md sections 2, 5.2), checked in the decompile 2026-12-01
+
+ball_save_arm [0x00017acc], ball_save_task [0x00017a28], ball_save_try [0x00017b3c], FUN_0001da8c [0x0001da8c]. Label: code.
+
+- Ball save: adj_get(0x26) (adj 38) = 0 -> not armed; else task 0x31 with the seconds in its argument; the task counts down seconds x 0x3e (62 ticks per second) in 6-tick steps, holding while FUN_000179dc says the playfield is not valid; at the end it kills task 0x32, stops leff 0xe, and itself sleeps 0xda = 218 ticks (the 3.54 s grace) [0x00017acc, 0x00017a28]. Spec confirmed.
+- ball_save_try(n): n != 0 kills tasks 0x37-0x38; n = 1 or 2 (outlane left / right) starts task 0x37 / 0x38 for 0x271 = 625 ticks (10.2 s, an early-save window the spec marks "not traced"); if the save is available (FUN_00017b24; for n != 0 also FUN_0103b4ac) -> FUN_00017be4, deff 0x14, leff 0xf, audit 0x2b [0x00017b3c]. Spec confirmed, window length added.
+- Tilt warning: only when FUN_0001da38 (coin door tilt rule, adj 64) allows; if warnings (0x37628) < adj_get(0x20) (adj 32): event 0x68 (message deff/leff/sound), warnings + 1; else tilt() [0x0001da8c]. Spec confirmed (adj 32 = TILT WARNINGS).
