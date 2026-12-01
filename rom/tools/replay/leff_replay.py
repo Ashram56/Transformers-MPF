@@ -51,6 +51,7 @@ def run(i, fn, flags, grp, prio):
     mu.mem_write(FAKE, bytes(0x70)); mu.mem_write(FAKE + 2, struct.pack('<H', 0x22)); mu.mem_write(FAKE + 0x28, struct.pack('<H', i))
     mu.mem_write(FAKE + 0x2a, bytes([prio])); mu.mem_write(FAKE + 0x2c, struct.pack('<H', flags)); mu.mem_write(TASKPTR, struct.pack('<I', FAKE))
     if os.environ.get('LEFF_ARG'): mu.mem_write(FAKE + 0x30, struct.pack('<I', int(os.environ['LEFF_ARG'])) * int(os.environ.get('LEFF_NW', 1)))   # caller argument (task+0x30), e.g. the lamp number of the generic effects
+    if os.environ.get('LEFF_ARGMEM'): ad, val = os.environ['LEFF_ARGMEM'].split(':'); mu.mem_write(int(ad, 0), struct.pack('<I', int(val, 0)))   # value the caller's pointer argument points to (e.g. ball_save_task's local 62 ticks x seconds)
     def unm(uc, a, ad, sz, v, ud):
         try: uc.mem_map(ad & ~0xfff, 0x1000)
         except UcError: return False
