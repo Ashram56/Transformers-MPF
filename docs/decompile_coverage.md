@@ -29,3 +29,10 @@ OS functions were named by matching Tron's decompile (same OS); game functions t
 
 ## State
 Main CPU: `partiel` in `docs/boards_inventory.md`. To become `complet`: (1) fix `FUN_0104ef44` and re-export; (2) a role for each of the 2,538 generic functions, or a documented reason (unreached); (3) rename the Tron-derived names; (4) per-mode functional diagrams (`docs/functional_diagram.md` has the OS, lifecycle, ball and display / sound diagrams only).
+
+## Open decoding items (2026-12-01, after the replay work)
+- **Coil pulse times in play** (`rom_data/io/coils.csv` `mpf_default_pulse_ms` = capture for 17 coils, 13 = ROM coil test time): the ROM's coil driver is a per-coil state machine (descriptor array 0x35b10, 0x28 bytes per coil; start FUN_00002078 -> FUN_00001f10, `coil_pulse` 0x5e20, `coil_pulse_fn` 0x5e70, `coilgroup_pulse` 0x5fd4). Its ms-to-tick conversion and the COIL PULSE POWER adjustment are not decoded yet. `rom_data/io/coil_pulse_calls.csv` lists the literal call sites (29 in the effects, units not confirmed). Open.
+- **Lamp shows**: 27 of 178 effects regenerated from the replay (`mpf_package/config/shows_replay/`); the 111 capture shows stay until the callers' arguments are replayed.
+- **Adjustment labels**: 53 rows keep emulator-formatted labels; replay of the formatter functions open.
+- **Effects 1, 16, 22, 50, 51, 124, 125** (8 is empty code): need game state (tournament, task words).
+- **Main CPU stays `partiel`**: FUN_0104ef44 decompile incomplete (literal pool after `bl 0x1d8`); needs the Ghidra fix before reading.
