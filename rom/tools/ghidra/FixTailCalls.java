@@ -3,7 +3,8 @@
 // Fix: every unconditional branch to the entry of another function gets the flow override CALL_RETURN (call + return). Run before decompiling.
 // Usage: TF_ROM=tf_180.bin TF_SEEDS=function_entries.txt analyzeHeadless PROJDIR NAME -import tf_180.bin -processor ARM:LE:32:v4t -noanalysis -scriptPath DIR -postScript FixTailCalls.java OUT.c [0xADDR ...]
 // TF_SEEDS: one hex function entry per line (the headers of rom/code/tf_decompiled.c: grep -o '^// ==== [0-9a-f]\{8\}' | awk '{print $3}').
-// With addresses as arguments only those functions are decompiled, else all.
+// With addresses as arguments only those functions are decompiled, else all. As -preScript with argument `-` it only sets up the program (memory, functions, names, overrides);
+// the default analysis then identifies the parameters and TfExport.java (-postScript OUT.c) decompiles every function: this is the full pipeline.
 import ghidra.app.script.GhidraScript;
 import ghidra.program.model.address.*;
 import ghidra.program.model.mem.*;
@@ -65,6 +66,7 @@ public class FixTailCalls extends GhidraScript {
       }
     }
     println("tail calls overridden: " + fixed);
+    if (getScriptArgs().length > 0 && getScriptArgs()[0].equals("-")) return;   // used as -preScript: analysis (parameter identification) then TfExport.java as -postScript
     PrintWriter w = new PrintWriter(getScriptArgs()[0]);
     DecompInterface di = new DecompInterface(); di.openProgram(currentProgram);
     if (getScriptArgs().length > 1) {

@@ -205,5 +205,5 @@ Key expected events: see the observed lines in 4.1, 4.2, 5.1, 5.2 and 6.
 - Deff 138 "N MORE TARGET COMPLETIONS TO LIGHT LOCK" (function 0x0100b2f0) has no starter in the code; a
   non-final completion only scores 5,000 silently. Searched for deff_start(0x8a) and task starters.
 - Purpose of task 0x57 (434 ticks) at the A start and of `multiball_start`'s second argument.
-- The re-arm bug (4.1) was read in the disassembly, not triggered with two players.
+- The re-arm bug (4.1) was read in the Ghidra decompile, not triggered with two players.
 - Exact insert-lamp states per phase were not captured.
