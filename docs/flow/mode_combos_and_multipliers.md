@@ -115,9 +115,9 @@ flowchart LR
   n010235d0["player_counter_add_clamped_table_040c6f5c\n0x010235d0"]:::gen
   n00007714["lamp_clear_bit_banks_and_blink\n0x00007714"]:::gen
   n00007858["bitmask_set_two_bits_by_index_7578\n0x00007858"]:::gen
-  n0001fbb0["fault_text_DEFAILLANCE_two_pages_draw\n0x0001fbb0"]:::gen
+  n0001fbb0["dmd_clear_both_pages\n0x0001fbb0"]:::gen
   n00020220["deff_frame_sleep\n0x00020220"]:::named
-  n0001fce0["fault_text_DEFAILLANCE_page_draw_arg\n0x0001fce0"]:::gen
+  n0001fce0["dmd_fill_bg_page\n0x0001fce0"]:::gen
   n00023d28["bitmap_draw\n0x00023d28"]:::named
   n0103058c["dmd_page_loop\n0x0103058c"]:::gen
   n01007b40["start_task_0x5f_when_000180c8\n0x01007b40"]:::gen

@@ -27651,16 +27651,12 @@ void FUN_0001f634(undefined4 param_1)
           iVar6 = *(int *)(iVar7 + 0x40c8dec);
           iVar9 = uVar10 * 8;
           iVar8 = iVar6 + iVar9;
-          FUN_0001fc28("DEFAILLANCE DE L\'APPAREIL\n%s" +
-                       local_2c * 0x1000 + (uint)*(ushort *)(iVar8 + 2) * 8,
-                       "DEFAILLANCE DE L\'APPAREIL\n%s" +
-                       (uint)*(ushort *)(iVar6 + iVar9) * 8 + iVar1,0x80,*(undefined1 *)(iVar8 + 4))
-          ;
-          FUN_0001fc28("DEFAILLANCE DE L\'APPAREIL\n%s" +
-                       local_30 * 0x1000 + (uint)*(ushort *)(iVar8 + 2) * 8,
-                       "DEFAILLANCE DE L\'APPAREIL\n%s" +
-                       (uint)*(ushort *)(iVar6 + iVar9) * 8 + iVar2,0x80,*(undefined1 *)(iVar8 + 4))
-          ;
+          FUN_0001fc28(&DAT_01080000 + local_2c * 0x1000 + (uint)*(ushort *)(iVar8 + 2) * 8,
+                       &DAT_01080000 + (uint)*(ushort *)(iVar6 + iVar9) * 8 + iVar1,0x80,
+                       *(undefined1 *)(iVar8 + 4));
+          FUN_0001fc28(&DAT_01080000 + local_30 * 0x1000 + (uint)*(ushort *)(iVar8 + 2) * 8,
+                       &DAT_01080000 + (uint)*(ushort *)(iVar6 + iVar9) * 8 + iVar2,0x80,
+                       *(undefined1 *)(iVar8 + 4));
           uVar10 = uVar10 + 1;
         } while (uVar10 < *(ushort *)(iVar7 + 0x40c8df0));
       }
@@ -27686,16 +27682,12 @@ void FUN_0001f634(undefined4 param_1)
           iVar7 = *(int *)(iVar1 + 0x40c8e14);
           iVar2 = uVar10 * 8;
           iVar9 = iVar7 + iVar2;
-          FUN_0001fc28("DEFAILLANCE DE L\'APPAREIL\n%s" +
-                       local_2c * 0x1000 + (uint)*(ushort *)(iVar9 + 2) * 8,
-                       "DEFAILLANCE DE L\'APPAREIL\n%s" +
-                       (uint)*(ushort *)(iVar7 + iVar2) * 8 + iVar3,0x80,*(undefined1 *)(iVar9 + 4))
-          ;
-          FUN_0001fc28("DEFAILLANCE DE L\'APPAREIL\n%s" +
-                       local_30 * 0x1000 + (uint)*(ushort *)(iVar9 + 2) * 8,
-                       "DEFAILLANCE DE L\'APPAREIL\n%s" +
-                       (uint)*(ushort *)(iVar7 + iVar2) * 8 + iVar4,0x80,*(undefined1 *)(iVar9 + 4))
-          ;
+          FUN_0001fc28(&DAT_01080000 + local_2c * 0x1000 + (uint)*(ushort *)(iVar9 + 2) * 8,
+                       &DAT_01080000 + (uint)*(ushort *)(iVar7 + iVar2) * 8 + iVar3,0x80,
+                       *(undefined1 *)(iVar9 + 4));
+          FUN_0001fc28(&DAT_01080000 + local_30 * 0x1000 + (uint)*(ushort *)(iVar9 + 2) * 8,
+                       &DAT_01080000 + (uint)*(ushort *)(iVar7 + iVar2) * 8 + iVar4,0x80,
+                       *(undefined1 *)(iVar9 + 4));
           uVar10 = uVar10 + 1;
         } while (uVar10 < *(ushort *)(iVar1 + 0x40c8e18));
       }
@@ -27721,8 +27713,7 @@ void FUN_0001f8bc(uint param_1,undefined4 param_2,undefined4 param_3,undefined4 
 
 {
   if (param_1 < 0x1e) {
-    FUN_0001f910("DEFAILLANCE DE L\'APPAREIL\n%s" + param_1 * 0x1000,param_2,param_3,param_4,param_5
-                 ,param_6);
+    FUN_0001f910(&DAT_01080000 + param_1 * 0x1000,param_2,param_3,param_4,param_5,param_6);
   }
   else {
     error_log(0x20);
@@ -27785,7 +27776,7 @@ void FUN_0001f9c0(uint param_1)
 
 {
   if (param_1 < 0x1e) {
-    dmd_hline_buf("DEFAILLANCE DE L\'APPAREIL\n%s" + param_1 * 0x1000);
+    dmd_hline_buf(&DAT_01080000 + param_1 * 0x1000);
   }
   else {
     error_log(0x20);
@@ -27843,7 +27834,7 @@ void FUN_0001fa78(uint param_1)
 
 {
   if (param_1 < 0x1e) {
-    FUN_0001fabc("DEFAILLANCE DE L\'APPAREIL\n%s" + param_1 * 0x1000);
+    FUN_0001fabc(&DAT_01080000 + param_1 * 0x1000);
   }
   else {
     error_log(0x20);
@@ -27904,7 +27895,7 @@ void FUN_0001fb30(uint param_1)
     error_log(0x20);
     return;
   }
-  FUN_0001fb60("DEFAILLANCE DE L\'APPAREIL\n%s" + param_1 * 0x1000);
+  FUN_0001fb60(&DAT_01080000 + param_1 * 0x1000);
   return;
 }
 
@@ -27933,7 +27924,7 @@ void FUN_0001fb60(undefined2 *param_1)
 void FUN_0001fb78(void)
 
 {
-  FUN_0001fb60("DEFAILLANCE DE L\'APPAREIL\n%s" + _DAT_0003765c * 0x1000);
+  FUN_0001fb60(&DAT_01080000 + _DAT_0003765c * 0x1000);
   return;
 }
 
@@ -27945,7 +27936,7 @@ void FUN_0001fb78(void)
 void FUN_0001fb94(void)
 
 {
-  FUN_0001fb60("DEFAILLANCE DE L\'APPAREIL\n%s" + _DAT_00037660 * 0x1000);
+  FUN_0001fb60(&DAT_01080000 + _DAT_00037660 * 0x1000);
   return;
 }
 
@@ -27957,8 +27948,8 @@ void FUN_0001fb94(void)
 void FUN_0001fbb0(void)
 
 {
-  FUN_0001fb60("DEFAILLANCE DE L\'APPAREIL\n%s" + _DAT_0003765c * 0x1000);
-  FUN_0001fb60("DEFAILLANCE DE L\'APPAREIL\n%s" + _DAT_00037660 * 0x1000);
+  FUN_0001fb60(&DAT_01080000 + _DAT_0003765c * 0x1000);
+  FUN_0001fb60(&DAT_01080000 + _DAT_00037660 * 0x1000);
   return;
 }
 
@@ -27981,8 +27972,7 @@ void FUN_0001fbe8(uint param_1,uint param_2)
     error_log(0x20);
     return;
   }
-  FUN_0001fc28("DEFAILLANCE DE L\'APPAREIL\n%s" + param_1 * 0x1000,
-               "DEFAILLANCE DE L\'APPAREIL\n%s" + param_2 * 0x1000,0x80,0x20);
+  FUN_0001fc28(&DAT_01080000 + param_1 * 0x1000,&DAT_01080000 + param_2 * 0x1000,0x80,0x20);
   return;
 }
 
@@ -28028,7 +28018,7 @@ void FUN_0001fc90(uint param_1,undefined1 param_2)
     error_log(0x20);
     return;
   }
-  FUN_0001fcc4("DEFAILLANCE DE L\'APPAREIL\n%s" + param_1 * 0x1000,param_2);
+  FUN_0001fcc4(&DAT_01080000 + param_1 * 0x1000,param_2);
   return;
 }
 
@@ -28057,7 +28047,7 @@ void FUN_0001fcc4(ushort *param_1,uint param_2)
 void FUN_0001fce0(undefined1 param_1)
 
 {
-  FUN_0001fcc4("DEFAILLANCE DE L\'APPAREIL\n%s" + _DAT_0003765c * 0x1000,param_1);
+  FUN_0001fcc4(&DAT_01080000 + _DAT_0003765c * 0x1000,param_1);
   return;
 }
 
@@ -28069,7 +28059,7 @@ void FUN_0001fce0(undefined1 param_1)
 void FUN_0001fd04(undefined1 param_1)
 
 {
-  FUN_0001fcc4("DEFAILLANCE DE L\'APPAREIL\n%s" + _DAT_00037660 * 0x1000,param_1);
+  FUN_0001fcc4(&DAT_01080000 + _DAT_00037660 * 0x1000,param_1);
   return;
 }
 
@@ -28081,8 +28071,8 @@ void FUN_0001fd04(undefined1 param_1)
 void FUN_0001fd28(undefined1 param_1)
 
 {
-  FUN_0001fcc4("DEFAILLANCE DE L\'APPAREIL\n%s" + _DAT_00037660 * 0x1000,param_1);
-  FUN_0001fcc4("DEFAILLANCE DE L\'APPAREIL\n%s" + _DAT_0003765c * 0x1000,param_1);
+  FUN_0001fcc4(&DAT_01080000 + _DAT_00037660 * 0x1000,param_1);
+  FUN_0001fcc4(&DAT_01080000 + _DAT_0003765c * 0x1000,param_1);
   return;
 }
 
@@ -28094,8 +28084,7 @@ void FUN_0001fd70(uint param_1,undefined4 param_2,undefined4 param_3,undefined4 
 
 {
   if (param_1 < 0x1e) {
-    FUN_0001fdc4("DEFAILLANCE DE L\'APPAREIL\n%s" + param_1 * 0x1000,param_2,param_3,param_4,param_5
-                 ,param_6);
+    FUN_0001fdc4(&DAT_01080000 + param_1 * 0x1000,param_2,param_3,param_4,param_5,param_6);
   }
   else {
     error_log(0x20);
@@ -28193,8 +28182,7 @@ void FUN_0001feb4(uint param_1,undefined4 param_2,undefined4 param_3,undefined4 
 
 {
   if (param_1 < 0x1e) {
-    FUN_0001ff10("DEFAILLANCE DE L\'APPAREIL\n%s" + param_1 * 0x1000,param_2,param_3,param_4,param_5
-                 ,param_6,param_7);
+    FUN_0001ff10(&DAT_01080000 + param_1 * 0x1000,param_2,param_3,param_4,param_5,param_6,param_7);
   }
   else {
     error_log(0x20);
@@ -28661,9 +28649,9 @@ void FUN_000207c8(void)
 
 {
   uint uVar1;
-  char *pcVar2;
+  undefined *puVar2;
   
-  pcVar2 = "DEFAILLANCE DE L\'APPAREIL\n%s";
+  puVar2 = &DAT_01080000;
   _DAT_00037654 = 0;
   _DAT_00037664 = 0;
   _DAT_00037658 = 1;
@@ -28673,8 +28661,8 @@ void FUN_000207c8(void)
   _DAT_0003765c = 2;
   _DAT_00037660 = 3;
   do {
-    FUN_0001fb60(pcVar2);
-    pcVar2 = pcVar2 + 0x1000;
+    FUN_0001fb60(puVar2);
+    puVar2 = puVar2 + 0x1000;
     uVar1 = uVar1 + 1;
   } while (uVar1 <= _DAT_00037658);
   _DAT_00032470 = 0x37670;
@@ -29444,8 +29432,7 @@ void text_draw_msg_page(undefined2 param_1,int param_2,undefined4 param_3,undefi
   undefined4 uVar1;
   
   uVar1 = msg_get(param_1);
-  text_draw_str(uVar1,"DEFAILLANCE DE L\'APPAREIL\n%s" + param_2 * 0x1000,param_3,param_4,param_5,
-                param_6,param_7);
+  text_draw_str(uVar1,&DAT_01080000 + param_2 * 0x1000,param_3,param_4,param_5,param_6,param_7);
   return;
 }
 
@@ -29475,8 +29462,8 @@ void text_printf_msg(undefined2 param_1,int param_2,undefined4 param_3,undefined
   
   __format = (char *)msg_get(param_1);
   vsprintf(acStack_a0,__format,&stack0x0000000c);
-  text_draw_str(acStack_a0,"DEFAILLANCE DE L\'APPAREIL\n%s" + param_2 * 0x1000,param_3,param_4,
-                param_5,param_6,param_7);
+  text_draw_str(acStack_a0,&DAT_01080000 + param_2 * 0x1000,param_3,param_4,param_5,param_6,param_7)
+  ;
   return;
 }
 
@@ -29490,8 +29477,8 @@ void text_draw_msg_fit(undefined2 param_1,int param_2,undefined4 param_3,undefin
   undefined4 uVar1;
   
   uVar1 = msg_get(param_1);
-  text_draw_str_fit(uVar1,"DEFAILLANCE DE L\'APPAREIL\n%s" + param_2 * 0x1000,param_3,param_4,
-                    param_5,param_6,param_7,param_8);
+  text_draw_str_fit(uVar1,&DAT_01080000 + param_2 * 0x1000,param_3,param_4,param_5,param_6,param_7,
+                    param_8);
   return;
 }
 
@@ -29508,8 +29495,8 @@ void text_printf_msg_fit_page
   
   __format = (char *)msg_get(param_1);
   vsprintf(acStack_a0,__format,&stack0x00000010);
-  text_draw_str_fit(acStack_a0,"DEFAILLANCE DE L\'APPAREIL\n%s" + param_2 * 0x1000,param_3,param_4,
-                    param_5,param_6,param_7,param_8);
+  text_draw_str_fit(acStack_a0,&DAT_01080000 + param_2 * 0x1000,param_3,param_4,param_5,param_6,
+                    param_7,param_8);
   return;
 }
 
@@ -29520,8 +29507,7 @@ void text_draw_str_page(undefined4 param_1,int param_2,undefined4 param_3,undefi
                        undefined4 param_5,undefined4 param_6,undefined4 param_7)
 
 {
-  text_draw_str(param_1,"DEFAILLANCE DE L\'APPAREIL\n%s" + param_2 * 0x1000,param_3,param_4,param_5,
-                param_6,param_7);
+  text_draw_str(param_1,&DAT_01080000 + param_2 * 0x1000,param_3,param_4,param_5,param_6,param_7);
   return;
 }
 
@@ -29620,8 +29606,8 @@ void text_printf_page(char *param_1,int param_2,undefined4 param_3,undefined1 pa
   char acStack_a0 [128];
   
   vsprintf(acStack_a0,param_1,&stack0x0000000c);
-  text_draw_str(acStack_a0,"DEFAILLANCE DE L\'APPAREIL\n%s" + param_2 * 0x1000,param_3,param_4,
-                param_5,param_6,param_7);
+  text_draw_str(acStack_a0,&DAT_01080000 + param_2 * 0x1000,param_3,param_4,param_5,param_6,param_7)
+  ;
   return;
 }
 
@@ -29648,8 +29634,8 @@ void text_draw_str_fit_page
                undefined4 param_5,undefined4 param_6,undefined4 param_7,undefined4 param_8)
 
 {
-  text_draw_str_fit(param_1,"DEFAILLANCE DE L\'APPAREIL\n%s" + param_2 * 0x1000,param_3,param_4,
-                    param_5,param_6,param_7,param_8);
+  text_draw_str_fit(param_1,&DAT_01080000 + param_2 * 0x1000,param_3,param_4,param_5,param_6,param_7
+                    ,param_8);
   return;
 }
 
@@ -29754,8 +29740,8 @@ void FUN_00021d00(short *param_1,int param_2,undefined4 param_3,byte param_4,int
         else {
           uVar5 = 3;
         }
-        FUN_0001fdc4("DEFAILLANCE DE L\'APPAREIL\n%s" + param_2 * 0x1000,param_5,param_6 - iVar2,
-                     param_5 + uVar4 + 1,param_6 + 1,uVar5);
+        FUN_0001fdc4(&DAT_01080000 + param_2 * 0x1000,param_5,param_6 - iVar2,param_5 + uVar4 + 1,
+                     param_6 + 1,uVar5);
         puVar8 = local_30;
         if (iVar7 == param_8) {
           puVar8 = local_40;
@@ -31509,8 +31495,7 @@ void FUN_00023c30(undefined4 param_1,int param_2,undefined4 param_3,undefined4 p
 
 {
   if (param_2 < 0x1e) {
-    bitmap_blit_masked(param_1,"DEFAILLANCE DE L\'APPAREIL\n%s" + param_2 * 0x1000,param_3,param_4,
-                       param_5);
+    bitmap_blit_masked(param_1,&DAT_01080000 + param_2 * 0x1000,param_3,param_4,param_5);
   }
   else {
     error_log(0x20);
@@ -31532,8 +31517,8 @@ void bitmap_draw2(uint param_1,int param_2,undefined4 param_3,undefined4 param_4
   if (param_1 < _DAT_00030e84) {
     if (param_2 < 0x1e) {
       uVar1 = FUN_000112a0(*(undefined4 *)(_DAT_00030e88 + param_1 * 4 + 0x4000000),&local_18);
-      bitmap_blit_masked(local_18 + 0x4800000,"DEFAILLANCE DE L\'APPAREIL\n%s" + param_2 * 0x1000,
-                         param_3,param_4,param_5);
+      bitmap_blit_masked(local_18 + 0x4800000,&DAT_01080000 + param_2 * 0x1000,param_3,param_4,
+                         param_5);
       FUN_00011274(uVar1);
     }
     else {
@@ -31561,8 +31546,8 @@ void bitmap_draw(uint param_1,int param_2,undefined4 param_3,undefined4 param_4,
   if (param_1 < _DAT_00030e84) {
     if (param_2 < 0x1e) {
       uVar1 = FUN_000112a0(*(undefined4 *)(_DAT_00030e88 + param_1 * 4 + 0x4000000),&local_18);
-      bitmap_blit(local_18 + 0x4800000,"DEFAILLANCE DE L\'APPAREIL\n%s" + param_2 * 0x1000,param_3,
-                  param_4,param_5,param_6);
+      bitmap_blit(local_18 + 0x4800000,&DAT_01080000 + param_2 * 0x1000,param_3,param_4,param_5,
+                  param_6);
       FUN_00011274(uVar1);
     }
     else {
@@ -38516,10 +38501,11 @@ void FUN_0002b808(uint param_1,uint param_2,int param_3,int param_4)
 
 {
   uint uVar1;
-  char cVar2;
-  int iVar3;
-  char *pcVar4;
+  undefined1 uVar2;
+  char cVar3;
+  int iVar4;
   char *pcVar5;
+  char *pcVar6;
   
   uVar1 = ~param_2 >> 0x1f;
   if (0x7f < param_1) {
@@ -38528,48 +38514,47 @@ void FUN_0002b808(uint param_1,uint param_2,int param_3,int param_4)
   if (uVar1 == 0) {
     return;
   }
-  iVar3 = param_3;
+  iVar4 = param_3;
   if (param_3 != 0) {
-    iVar3 = 1;
+    iVar4 = 1;
   }
   if (0x1f < (int)param_2) {
-    iVar3 = 0;
+    iVar4 = 0;
   }
-  if (iVar3 != 0) {
+  if (iVar4 != 0) {
     if (param_4 == 0) {
       return;
     }
-    pcVar5 = "DEFAILLANCE DE L\'APPAREIL\n%s";
-    iVar3 = _DAT_00037660 * 0x1000 + param_2 * 0x80;
-    pcVar4 = pcVar5 + param_1 + iVar3 + 1;
-    if (pcVar5[param_1 + iVar3] == '\0') {
-      cVar2 = '\x0f';
+    iVar4 = _DAT_00037660 * 0x1000 + param_2 * 0x80;
+    pcVar5 = &DAT_01080000 + param_1 + iVar4 + 1;
+    if ((&DAT_01080000)[param_1 + iVar4] == '\0') {
+      uVar2 = 0xf;
     }
     else {
-      cVar2 = '\0';
+      uVar2 = 0;
     }
-    pcVar5[param_1 + iVar3] = cVar2;
-    iVar3 = param_3 + -1;
-    pcVar5 = pcVar4;
+    (&DAT_01080000)[param_1 + iVar4] = uVar2;
+    iVar4 = param_3 + -1;
+    pcVar6 = pcVar5;
     if (param_3 + -1 != 0) goto LAB_0002b8a4;
     param_4 = param_4 + -1;
     if (param_4 != 0) {
       do {
-        iVar3 = param_3;
-        pcVar5 = pcVar4 + (0x80 - param_3);
+        iVar4 = param_3;
+        pcVar6 = pcVar5 + (0x80 - param_3);
 LAB_0002b8a4:
         do {
-          if (*pcVar5 == '\0') {
-            cVar2 = '\x0f';
+          if (*pcVar6 == '\0') {
+            cVar3 = '\x0f';
           }
           else {
-            cVar2 = '\0';
+            cVar3 = '\0';
           }
-          iVar3 = iVar3 + -1;
-          pcVar4 = pcVar5 + 1;
-          *pcVar5 = cVar2;
-          pcVar5 = pcVar4;
-        } while (iVar3 != 0);
+          iVar4 = iVar4 + -1;
+          pcVar5 = pcVar6 + 1;
+          *pcVar6 = cVar3;
+          pcVar6 = pcVar5;
+        } while (iVar4 != 0);
         param_4 = param_4 + -1;
       } while (param_4 != 0);
       return;
@@ -46194,7 +46179,7 @@ void deff_133_all_targets_00(void)
   do {
     dmd_page_alloc(&DAT_0003765c);
     FUN_0001fb78();
-    FUN_0001fdc4("DEFAILLANCE DE L\'APPAREIL\n%s" + _DAT_0003765c * 0x1000,0x29,0x1a,0x7f,0x1f,0);
+    FUN_0001fdc4(&DAT_01080000 + _DAT_0003765c * 0x1000,0x29,0x1a,0x7f,0x1f,0);
     text_printf_msg(0x6aa,_DAT_0003765c,1,1,0x2a,6,0,DAT_00034c3c);
     text_printf_msg(0x6aa,_DAT_0003765c,1,4,0x7f,6,0,DAT_00034c3c);
     text_printf_msg(0x6ab,_DAT_0003765c,0,2,0x55,0x1f,0,_DAT_00034c38);
@@ -46275,7 +46260,7 @@ void FUN_01005220(void)
       dmd_page_alloc_pair(&DAT_00037660,&DAT_0003765c);
       FUN_0001fb78();
       FUN_0102f200(_DAT_0003765c);
-      FUN_0001fdc4("DEFAILLANCE DE L\'APPAREIL\n%s" + _DAT_0003765c * 0x1000,0x29,0x1a,0x7f,0x1f,0);
+      FUN_0001fdc4(&DAT_01080000 + _DAT_0003765c * 0x1000,0x29,0x1a,0x7f,0x1f,0);
       FUN_0001fbe8(_DAT_00037660,0x12);
       FUN_0001fc90(0x12,0xff);
       text_printf_msg(0x6aa,_DAT_0003765c,1,1,0x2a,6,0,DAT_00034c3c);
@@ -46453,7 +46438,7 @@ void deff_136_all_targets_00(void)
     if (uVar4 == 10) {
       snd_play(0x28f);
     }
-    FUN_0001fdc4("DEFAILLANCE DE L\'APPAREIL\n%s" + _DAT_0003765c * 0x1000,0x29,0x1a,0x7f,0x1f,0);
+    FUN_0001fdc4(&DAT_01080000 + _DAT_0003765c * 0x1000,0x29,0x1a,0x7f,0x1f,0);
     text_printf_msg(0x6aa,_DAT_0003765c,1,1,0x2a,6,0,DAT_00034c3c);
     text_printf_msg(0x6aa,_DAT_0003765c,1,4,0x7f,6,0,DAT_00034c3c);
     text_printf_msg(0x6ab,_DAT_0003765c,0,2,0x55,0x1f,0,_DAT_00034c38);
@@ -48568,8 +48553,7 @@ void FUN_0100807c(short param_1,uint param_2,char param_3,uint param_4)
       uVar3 = uVar3 + 1 & 0xff;
     } while (uVar3 <= param_2);
   }
-  FUN_0001fdc4("DEFAILLANCE DE L\'APPAREIL\n%s" + ((uint)((int)param_1 << 0x10) >> 4),0x28,0,0x28,
-               0x1f,0xf);
+  FUN_0001fdc4(&DAT_01080000 + ((uint)((int)param_1 << 0x10) >> 4),0x28,0,0x28,0x1f,0xf);
   return;
 }
 
@@ -48613,7 +48597,7 @@ void FUN_01008080(undefined4 param_1,uint param_2,char param_3,uint param_4)
       uVar4 = uVar4 + 1 & 0xff;
     } while (uVar4 <= param_2);
   }
-  FUN_0001fdc4("DEFAILLANCE DE L\'APPAREIL\n%s" + ((uVar1 << 0x10) >> 4),0x28,0,0x28,0x1f,0xf);
+  FUN_0001fdc4(&DAT_01080000 + ((uVar1 << 0x10) >> 4),0x28,0,0x28,0x1f,0xf);
   return;
 }
 
@@ -57568,7 +57552,7 @@ void deff_122(void)
       bVar9 = 0xf;
     }
     FUN_00023e70(auStack_40,bVar8,bVar9,0xf);
-    FUN_01006cf4("DEFAILLANCE DE L\'APPAREIL\n%s" + _DAT_0003765c * 0x1000,0x29,6,0x7f,0x19);
+    FUN_01006cf4(&DAT_01080000 + _DAT_0003765c * 0x1000,0x29,6,0x7f,0x19);
     puVar7 = auStack_30;
     if ((uVar3 & 1) == 0) {
       puVar7 = (undefined1 *)0x0;
@@ -58842,7 +58826,7 @@ void deff_110(void)
       bVar9 = 0xf;
     }
     FUN_00023e70(auStack_40,bVar8,bVar9,0xf);
-    FUN_01006cf4("DEFAILLANCE DE L\'APPAREIL\n%s" + _DAT_0003765c * 0x1000,0x29,6,0x7f,0x19);
+    FUN_01006cf4(&DAT_01080000 + _DAT_0003765c * 0x1000,0x29,6,0x7f,0x19);
     puVar7 = auStack_30;
     if ((uVar3 & 1) == 0) {
       puVar7 = (undefined1 *)0x0;
@@ -60096,7 +60080,7 @@ void deff_106(void)
       bVar8 = 0xf;
     }
     FUN_00023e70(auStack_40,bVar7,bVar8,0xf);
-    FUN_01006cf4("DEFAILLANCE DE L\'APPAREIL\n%s" + _DAT_0003765c * 0x1000,0x29,6,0x7f,0x19);
+    FUN_01006cf4(&DAT_01080000 + _DAT_0003765c * 0x1000,0x29,6,0x7f,0x19);
     puVar6 = auStack_30;
     if ((uVar3 & 1) == 0) {
       puVar6 = (undefined1 *)0x0;
@@ -61216,7 +61200,7 @@ void deff_094(void)
       bVar7 = 0xf;
     }
     FUN_00023e70(auStack_40,bVar6,bVar7,0xf);
-    FUN_01006cf4("DEFAILLANCE DE L\'APPAREIL\n%s" + _DAT_0003765c * 0x1000,0x29,6,0x7f,0x19);
+    FUN_01006cf4(&DAT_01080000 + _DAT_0003765c * 0x1000,0x29,6,0x7f,0x19);
     puVar5 = auStack_30;
     if ((uVar3 & 1) == 0) {
       puVar5 = (undefined1 *)0x0;
@@ -62437,7 +62421,7 @@ void deff_118(void)
       bVar9 = 0xf;
     }
     FUN_00023e70(auStack_40,bVar8,bVar9,0xf);
-    FUN_01006cf4("DEFAILLANCE DE L\'APPAREIL\n%s" + _DAT_0003765c * 0x1000,0x29,6,0x7f,0x19);
+    FUN_01006cf4(&DAT_01080000 + _DAT_0003765c * 0x1000,0x29,6,0x7f,0x19);
     puVar7 = auStack_30;
     if ((uVar3 & 1) == 0) {
       puVar7 = (undefined1 *)0x0;
@@ -63729,7 +63713,7 @@ void deff_114(void)
       bVar9 = 0xf;
     }
     FUN_00023e70(auStack_40,bVar8,bVar9,0xf);
-    FUN_01006cf4("DEFAILLANCE DE L\'APPAREIL\n%s" + _DAT_0003765c * 0x1000,0x29,6,0x7f,0x19);
+    FUN_01006cf4(&DAT_01080000 + _DAT_0003765c * 0x1000,0x29,6,0x7f,0x19);
     puVar7 = auStack_30;
     if ((uVar3 & 1) == 0) {
       puVar7 = (undefined1 *)0x0;
@@ -64915,7 +64899,7 @@ void deff_102(void)
       bVar8 = 0xf;
     }
     FUN_00023e70(auStack_40,bVar7,bVar8,0xf);
-    FUN_01006cf4("DEFAILLANCE DE L\'APPAREIL\n%s" + _DAT_0003765c * 0x1000,0x29,6,0x7f,0x19);
+    FUN_01006cf4(&DAT_01080000 + _DAT_0003765c * 0x1000,0x29,6,0x7f,0x19);
     puVar6 = auStack_30;
     if ((uVar3 & 1) == 0) {
       puVar6 = (undefined1 *)0x0;
@@ -66116,7 +66100,7 @@ void deff_098(void)
       bVar9 = 0xf;
     }
     FUN_00023e70(auStack_40,bVar8,bVar9,0xf);
-    FUN_01006cf4("DEFAILLANCE DE L\'APPAREIL\n%s" + _DAT_0003765c * 0x1000,0x29,6,0x7f,0x19);
+    FUN_01006cf4(&DAT_01080000 + _DAT_0003765c * 0x1000,0x29,6,0x7f,0x19);
     puVar7 = auStack_30;
     if ((uVar3 & 1) == 0) {
       puVar7 = (undefined1 *)0x0;
@@ -76066,7 +76050,7 @@ void FUN_0102ce70(void)
         dmd_page_alloc_pair(&DAT_00037660,&DAT_0003765c);
         FUN_0001fb78();
         bitmap_draw2(uVar4 + 0x1f59,_DAT_0003765c,0x29,0,0);
-        FUN_01006bb8("DEFAILLANCE DE L\'APPAREIL\n%s" + _DAT_0003765c * 0x1000,0x29,0x19,0x7f,0x1f);
+        FUN_01006bb8(&DAT_01080000 + _DAT_0003765c * 0x1000,0x29,0x19,0x7f,0x1f);
         FUN_0102f200(_DAT_0003765c);
         FUN_0001fbe8(_DAT_00037660,0x12);
         FUN_0001fc90(0x12,0xff);
@@ -77898,7 +77882,7 @@ void FUN_0102f200(int param_1)
           iVar9 = uVar5 * 8 + -7;
           iVar10 = uVar5 * 8 + -2;
         }
-        FUN_0001fdc4("DEFAILLANCE DE L\'APPAREIL\n%s" + iVar7,0,iVar9,0x27,iVar10,0);
+        FUN_0001fdc4(&DAT_01080000 + iVar7,0,iVar9,0x27,iVar10,0);
       }
     }
     else {
@@ -77907,11 +77891,11 @@ void FUN_0102f200(int param_1)
       uVar5 = FUN_0002d71c(_DAT_021120b0,iVar9 * 2 + 0x3e);
       if (0x3e < uVar5) {
         FUN_0002d1b4((uVar5 - 0x3e) * 0xc,iVar9 * 2);
-        FUN_0001fdc4("DEFAILLANCE DE L\'APPAREIL\n%s" + iVar7,0);
+        FUN_0001fdc4(&DAT_01080000 + iVar7,0);
       }
     }
   }
-  FUN_0001fdc4("DEFAILLANCE DE L\'APPAREIL\n%s" + iVar7,0x28,0,0x28,0x1f,0xf);
+  FUN_0001fdc4(&DAT_01080000 + iVar7,0x28,0,0x28,0x1f,0xf);
   if (_DAT_021120a8 < 0x5e) {
     iVar7 = FUN_0102f1b0();
     if (((uint)(iVar7 * 0x10000) < 0x10001) || ((_DAT_00031468 & 0x11) != 0)) {
@@ -82021,7 +82005,7 @@ void deff_040_use_flippers_to(void)
 LAB_01034334:
       bitmap_draw(uVar6,_DAT_0003765c,0x29,0,0,0xff);
     }
-    FUN_01006bb8("DEFAILLANCE DE L\'APPAREIL\n%s" + _DAT_0003765c * 0x1000,0x29,0x19,0x7f,0x1f);
+    FUN_01006bb8(&DAT_01080000 + _DAT_0003765c * 0x1000,0x29,0x19,0x7f,0x1f);
     text_draw_msg_page(local_3c + 0x686,_DAT_00037660,uVar3,2,0x54,0x1e,local_30);
     if ((((_DAT_00031468 & 0x10) == 0) && (iVar8 != 0)) && (iVar8 = iVar8 + -1, iVar8 == 0)) {
       iVar8 = 0x7d;
@@ -82209,16 +82193,12 @@ void FUN_01034758(undefined4 param_1)
         do {
           iVar3 = _DAT_00037654;
           if (*(char *)(uVar12 + uVar14 * 8 + 0x40c76e8) == '\0') {
-            "DEFAILLANCE DE L\'APPAREIL\n%s"[iVar8] =
-                 "DEFAILLANCE DE L\'APPAREIL\n%s"[iVar5 + iVar13 + _DAT_00037658 * 0x1000];
-            "DEFAILLANCE DE L\'APPAREIL\n%s"[iVar9] =
-                 "DEFAILLANCE DE L\'APPAREIL\n%s"[iVar5 + iVar13 + iVar3 * 0x1000];
+            (&DAT_01080000)[iVar8] = (&DAT_01080000)[iVar5 + iVar13 + _DAT_00037658 * 0x1000];
+            (&DAT_01080000)[iVar9] = (&DAT_01080000)[iVar5 + iVar13 + iVar3 * 0x1000];
           }
           else {
-            "DEFAILLANCE DE L\'APPAREIL\n%s"[iVar10] =
-                 ("DEFAILLANCE DE L\'APPAREIL\n%s" + iVar1)[iVar5 + iVar13];
-            "DEFAILLANCE DE L\'APPAREIL\n%s"[iVar11] =
-                 ("DEFAILLANCE DE L\'APPAREIL\n%s" + iVar2)[iVar5 + iVar13];
+            (&DAT_01080000)[iVar10] = (&DAT_01080000 + iVar1)[iVar5 + iVar13];
+            (&DAT_01080000)[iVar11] = (&DAT_01080000 + iVar2)[iVar5 + iVar13];
           }
           uVar12 = uVar12 + 1;
           if (7 < uVar12) {
@@ -82248,10 +82228,8 @@ void FUN_01034758(undefined4 param_1)
       task_sleep(param_1);
       uVar14 = uVar6;
     } while (uVar6 < 7);
-    FUN_0001fc28("DEFAILLANCE DE L\'APPAREIL\n%s" + local_2c * 0x1000,
-                 "DEFAILLANCE DE L\'APPAREIL\n%s" + iVar1,0x80,0x20);
-    FUN_0001fc28("DEFAILLANCE DE L\'APPAREIL\n%s" + local_30 * 0x1000,
-                 "DEFAILLANCE DE L\'APPAREIL\n%s" + iVar2,0x80,0x20);
+    FUN_0001fc28(&DAT_01080000 + local_2c * 0x1000,&DAT_01080000 + iVar1,0x80,0x20);
+    FUN_0001fc28(&DAT_01080000 + local_30 * 0x1000,&DAT_01080000 + iVar2,0x80,0x20);
     dmd_show_pages(local_2c,local_30);
     task_sleep(param_1);
   }
@@ -82294,14 +82272,10 @@ void FUN_010349c0(undefined4 param_1)
       FUN_0001fd70(local_2c,0,0,0x28,0x1f,0);
       FUN_0102f200(local_2c);
       iVar5 = iVar9 * 8;
-      FUN_0001fc28("FALLA DISPOSITIVO\n%s" + iVar5 + local_2c * 0x1000 + 9,
-                   "FALLA DISPOSITIVO\n%s" + iVar1 + 9,iVar7,0x20);
-      FUN_0001fc28("FALLA DISPOSITIVO\n%s" + iVar5 + local_30 * 0x1000 + 9,
-                   "FALLA DISPOSITIVO\n%s" + iVar2 + 9,iVar7,0x20);
-      FUN_0001fc28("FALLA DISPOSITIVO\n%s" + local_2c * 0x1000 + 9,
-                   "DEFAILLANCE DE L\'APPAREIL\n%s" + (iVar3 - iVar8),iVar5,0x20);
-      FUN_0001fc28("FALLA DISPOSITIVO\n%s" + local_30 * 0x1000 + 9,
-                   "DEFAILLANCE DE L\'APPAREIL\n%s" + (iVar4 - iVar8),iVar5,0x20);
+      FUN_0001fc28(local_2c * 0x1000 + 0x1080029 + iVar5,iVar1 + 0x1080029,iVar7,0x20);
+      FUN_0001fc28(local_30 * 0x1000 + 0x1080029 + iVar5,iVar2 + 0x1080029,iVar7,0x20);
+      FUN_0001fc28(local_2c * 0x1000 + 0x1080029,&DAT_01080000 + (iVar3 - iVar8),iVar5,0x20);
+      FUN_0001fc28(local_30 * 0x1000 + 0x1080029,&DAT_01080000 + (iVar4 - iVar8),iVar5,0x20);
       cVar6 = dmd_show_pages(local_2c,local_30);
       if (cVar6 != '\0') {
         local_30 = local_28;
@@ -82352,14 +82326,10 @@ void FUN_01034b68(undefined4 param_1)
       FUN_0001fd70(local_2c,0,0,0x28,0x1f,0);
       FUN_0102f200(local_2c);
       iVar5 = iVar8 * 8;
-      FUN_0001fc28("FALLA DISPOSITIVO\n%s" + local_2c * 0x1000 + 9,
-                   "FALLA DISPOSITIVO\n%s" + iVar5 + iVar1 + 9,iVar7,0x20);
-      FUN_0001fc28("FALLA DISPOSITIVO\n%s" + local_30 * 0x1000 + 9,
-                   "FALLA DISPOSITIVO\n%s" + iVar5 + iVar2 + 9,iVar7,0x20);
-      FUN_0001fc28(&UNK_01080080 + iVar8 * -8 + local_2c * 0x1000,
-                   "FALLA DISPOSITIVO\n%s" + iVar3 + 9,iVar5,0x20);
-      FUN_0001fc28(&UNK_01080080 + iVar8 * -8 + local_30 * 0x1000,
-                   "FALLA DISPOSITIVO\n%s" + iVar4 + 9,iVar5,0x20);
+      FUN_0001fc28(local_2c * 0x1000 + 0x1080029,iVar1 + 0x1080029 + iVar5,iVar7,0x20);
+      FUN_0001fc28(local_30 * 0x1000 + 0x1080029,iVar2 + 0x1080029 + iVar5,iVar7,0x20);
+      FUN_0001fc28(local_2c * 0x1000 + 0x1080080 + iVar8 * -8,iVar3 + 0x1080029,iVar5,0x20);
+      FUN_0001fc28(local_30 * 0x1000 + 0x1080080 + iVar8 * -8,iVar4 + 0x1080029,iVar5,0x20);
       cVar6 = dmd_show_pages(local_2c,local_30);
       if (cVar6 != '\0') {
         local_30 = local_28;
@@ -82409,14 +82379,10 @@ void FUN_01034d04(undefined4 param_1)
     do {
       FUN_0001fd70(local_2c,0,0,0x28,0x1f,0);
       FUN_0102f200(local_2c);
-      FUN_0001fc28("FALLA DISPOSITIVO\n%s" + local_2c * 0x1000 + 9,
-                   "FALLA DISPOSITIVO\n%s" + iVar6 * 0x200 + iVar1 + 9,0x57,iVar7);
-      FUN_0001fc28("FALLA DISPOSITIVO\n%s" + local_30 * 0x1000 + 9,
-                   "FALLA DISPOSITIVO\n%s" + iVar6 * 0x200 + iVar2 + 9,0x57,iVar7);
-      FUN_0001fc28("FALLA DISPOSITIVO\n%s" + iVar8 + local_2c * 0x1000 + 9,
-                   "FALLA DISPOSITIVO\n%s" + iVar3 + 9,0x57,iVar6 << 2);
-      FUN_0001fc28("FALLA DISPOSITIVO\n%s" + iVar8 + local_30 * 0x1000 + 9,
-                   "FALLA DISPOSITIVO\n%s" + iVar4 + 9,0x57,iVar6 << 2);
+      FUN_0001fc28(local_2c * 0x1000 + 0x1080029,iVar1 + 0x1080029 + iVar6 * 0x200,0x57,iVar7);
+      FUN_0001fc28(local_30 * 0x1000 + 0x1080029,iVar2 + 0x1080029 + iVar6 * 0x200,0x57,iVar7);
+      FUN_0001fc28(local_2c * 0x1000 + 0x1080029 + iVar8,iVar3 + 0x1080029,0x57,iVar6 << 2);
+      FUN_0001fc28(local_30 * 0x1000 + 0x1080029 + iVar8,iVar4 + 0x1080029,0x57,iVar6 << 2);
       cVar5 = dmd_show_pages(local_2c,local_30);
       if (cVar5 != '\0') {
         local_30 = local_28;
@@ -82444,12 +82410,11 @@ void FUN_01034ea8(undefined4 param_1)
 {
   int iVar1;
   int iVar2;
-  int iVar3;
-  char cVar4;
+  char cVar3;
+  int iVar4;
   int iVar5;
-  char *pcVar6;
-  char *pcVar7;
-  int iVar8;
+  int iVar6;
+  int iVar7;
   int local_30;
   int local_2c;
   int local_28;
@@ -82457,36 +82422,34 @@ void FUN_01034ea8(undefined4 param_1)
   
   iVar1 = _DAT_00037658 * 0x1000;
   iVar2 = _DAT_00037654 * 0x1000;
-  iVar3 = _DAT_00037660 * 0x1000;
-  iVar8 = _DAT_0003765c * 0x1000;
-  cVar4 = dmd_page_alloc_pair(&local_24,&local_28);
-  if ((cVar4 != '\0') && (cVar4 = dmd_page_alloc_pair(&local_2c,&local_30), cVar4 != '\0')) {
-    iVar5 = 1;
-    pcVar7 = "SIE KENNZEICHNETEN" + iVar8 + 0x11;
-    iVar8 = 0x1c;
-    pcVar6 = "SIE KENNZEICHNETEN" + iVar3 + 0x11;
+  iVar5 = _DAT_00037660 * 0x1000;
+  iVar6 = _DAT_0003765c * 0x1000;
+  cVar3 = dmd_page_alloc_pair(&local_24,&local_28);
+  if ((cVar3 != '\0') && (cVar3 = dmd_page_alloc_pair(&local_2c,&local_30), cVar3 != '\0')) {
+    iVar4 = 1;
+    iVar6 = iVar6 + 0x1080e29;
+    iVar7 = 0x1c;
+    iVar5 = iVar5 + 0x1080e29;
     do {
       FUN_0001fd70(local_2c,0,0,0x28,0x1f,0);
       FUN_0102f200(local_2c);
-      FUN_0001fc28("FALLA DISPOSITIVO\n%s" + iVar5 * 0x200 + local_2c * 0x1000 + 9,
-                   "FALLA DISPOSITIVO\n%s" + iVar1 + 9,0x57,iVar8);
-      FUN_0001fc28("FALLA DISPOSITIVO\n%s" + iVar5 * 0x200 + local_30 * 0x1000 + 9,
-                   "FALLA DISPOSITIVO\n%s" + iVar2 + 9,0x57,iVar8);
-      FUN_0001fc28("FALLA DISPOSITIVO\n%s" + local_2c * 0x1000 + 9,pcVar6,0x57,iVar5 << 2);
-      FUN_0001fc28("FALLA DISPOSITIVO\n%s" + local_30 * 0x1000 + 9,pcVar7,0x57,iVar5 << 2);
-      cVar4 = dmd_show_pages(local_2c,local_30);
-      if (cVar4 != '\0') {
+      FUN_0001fc28(local_2c * 0x1000 + 0x1080029 + iVar4 * 0x200,iVar1 + 0x1080029,0x57,iVar7);
+      FUN_0001fc28(local_30 * 0x1000 + 0x1080029 + iVar4 * 0x200,iVar2 + 0x1080029,0x57,iVar7);
+      FUN_0001fc28(local_2c * 0x1000 + 0x1080029,iVar5,0x57,iVar4 << 2);
+      FUN_0001fc28(local_30 * 0x1000 + 0x1080029,iVar6,0x57,iVar4 << 2);
+      cVar3 = dmd_show_pages(local_2c,local_30);
+      if (cVar3 != '\0') {
         local_30 = local_28;
         local_2c = local_24;
         local_24 = _DAT_00037658;
         local_28 = _DAT_00037654;
       }
       task_sleep(param_1);
-      pcVar7 = pcVar7 + -0x200;
-      pcVar6 = pcVar6 + -0x200;
-      iVar8 = iVar8 + -4;
-      iVar5 = iVar5 + 1;
-    } while (iVar5 < 9);
+      iVar6 = iVar6 + -0x200;
+      iVar5 = iVar5 + -0x200;
+      iVar7 = iVar7 + -4;
+      iVar4 = iVar4 + 1;
+    } while (iVar4 < 9);
   }
   dmd_page_alloc_pair(&DAT_00037660,&DAT_0003765c);
   return;
@@ -82523,14 +82486,10 @@ void FUN_01035058(undefined4 param_1)
     do {
       FUN_0001fd70(local_2c,0,0,0x28,0x1f,0);
       FUN_0102f200(local_2c);
-      FUN_0001fc28("FALLA DISPOSITIVO\n%s" + local_2c * 0x1000 + 9,
-                   "FALLA DISPOSITIVO\n%s" + iVar1 + 9,iVar6,0x20);
-      FUN_0001fc28("FALLA DISPOSITIVO\n%s" + local_30 * 0x1000 + 9,
-                   "FALLA DISPOSITIVO\n%s" + iVar2 + 9,iVar6,0x20);
-      FUN_0001fc28(&UNK_01080080 + iVar7 * -8 + local_2c * 0x1000,
-                   "FALLA DISPOSITIVO\n%s" + iVar3 + 9,iVar7 * 8,0x20);
-      FUN_0001fc28(&UNK_01080080 + iVar7 * -8 + local_30 * 0x1000,
-                   "FALLA DISPOSITIVO\n%s" + iVar4 + 9,iVar7 * 8,0x20);
+      FUN_0001fc28(local_2c * 0x1000 + 0x1080029,iVar1 + 0x1080029,iVar6,0x20);
+      FUN_0001fc28(local_30 * 0x1000 + 0x1080029,iVar2 + 0x1080029,iVar6,0x20);
+      FUN_0001fc28(local_2c * 0x1000 + 0x1080080 + iVar7 * -8,iVar3 + 0x1080029,iVar7 * 8,0x20);
+      FUN_0001fc28(local_30 * 0x1000 + 0x1080080 + iVar7 * -8,iVar4 + 0x1080029,iVar7 * 8,0x20);
       cVar5 = dmd_show_pages(local_2c,local_30);
       if (cVar5 != '\0') {
         local_30 = local_28;
@@ -82582,14 +82541,10 @@ void FUN_010351ec(undefined4 param_1)
       FUN_0001fd70(local_2c,0,0,0x28,0x1f,0);
       FUN_0102f200(local_2c);
       iVar5 = iVar9 * 8;
-      FUN_0001fc28("FALLA DISPOSITIVO\n%s" + iVar5 + local_2c * 0x1000 + 9,
-                   "FALLA DISPOSITIVO\n%s" + iVar5 + iVar1 + 9,iVar7,0x20);
-      FUN_0001fc28("FALLA DISPOSITIVO\n%s" + iVar5 + local_30 * 0x1000 + 9,
-                   "FALLA DISPOSITIVO\n%s" + iVar5 + iVar2 + 9,iVar7,0x20);
-      FUN_0001fc28("FALLA DISPOSITIVO\n%s" + local_2c * 0x1000 + 9,
-                   "DEFAILLANCE DE L\'APPAREIL\n%s" + (iVar3 - iVar8),iVar5,0x20);
-      FUN_0001fc28("FALLA DISPOSITIVO\n%s" + local_30 * 0x1000 + 9,
-                   "DEFAILLANCE DE L\'APPAREIL\n%s" + (iVar4 - iVar8),iVar5,0x20);
+      FUN_0001fc28(local_2c * 0x1000 + 0x1080029 + iVar5,iVar1 + 0x1080029 + iVar5,iVar7,0x20);
+      FUN_0001fc28(local_30 * 0x1000 + 0x1080029 + iVar5,iVar2 + 0x1080029 + iVar5,iVar7,0x20);
+      FUN_0001fc28(local_2c * 0x1000 + 0x1080029,&DAT_01080000 + (iVar3 - iVar8),iVar5,0x20);
+      FUN_0001fc28(local_30 * 0x1000 + 0x1080029,&DAT_01080000 + (iVar4 - iVar8),iVar5,0x20);
       cVar6 = dmd_show_pages(local_2c,local_30);
       if (cVar6 != '\0') {
         local_30 = local_28;
@@ -82640,14 +82595,10 @@ void FUN_0103539c(undefined4 param_1)
     do {
       FUN_0001fd70(local_2c,0,0,0x28,0x1f,0);
       FUN_0102f200(local_2c);
-      FUN_0001fc28("FALLA DISPOSITIVO\n%s" + local_2c * 0x1000 + 9,
-                   "FALLA DISPOSITIVO\n%s" + iVar1 + 9,0x57,iVar6);
-      FUN_0001fc28("FALLA DISPOSITIVO\n%s" + local_30 * 0x1000 + 9,
-                   "FALLA DISPOSITIVO\n%s" + iVar2 + 9,0x57,iVar6);
-      FUN_0001fc28("FALLA DISPOSITIVO\n%s" + iVar7 + local_2c * 0x1000 + 9,
-                   "FALLA DISPOSITIVO\n%s" + iVar3 + 9,0x57,iVar8 << 2);
-      FUN_0001fc28("FALLA DISPOSITIVO\n%s" + iVar7 + local_30 * 0x1000 + 9,
-                   "FALLA DISPOSITIVO\n%s" + iVar4 + 9,0x57,iVar8 << 2);
+      FUN_0001fc28(local_2c * 0x1000 + 0x1080029,iVar1 + 0x1080029,0x57,iVar6);
+      FUN_0001fc28(local_30 * 0x1000 + 0x1080029,iVar2 + 0x1080029,0x57,iVar6);
+      FUN_0001fc28(local_2c * 0x1000 + 0x1080029 + iVar7,iVar3 + 0x1080029,0x57,iVar8 << 2);
+      FUN_0001fc28(local_30 * 0x1000 + 0x1080029 + iVar7,iVar4 + 0x1080029,0x57,iVar8 << 2);
       cVar5 = dmd_show_pages(local_2c,local_30);
       if (cVar5 != '\0') {
         local_30 = local_28;
@@ -82678,8 +82629,8 @@ void FUN_0103553c(undefined4 param_1)
   int iVar3;
   char cVar4;
   int iVar5;
-  char *pcVar6;
-  char *pcVar7;
+  int iVar6;
+  int iVar7;
   int iVar8;
   int local_30;
   int local_2c;
@@ -82688,24 +82639,22 @@ void FUN_0103553c(undefined4 param_1)
   
   iVar1 = _DAT_00037658 * 0x1000;
   iVar2 = _DAT_00037654 * 0x1000;
-  iVar3 = _DAT_00037660 * 0x1000;
-  iVar8 = _DAT_0003765c * 0x1000;
+  iVar6 = _DAT_00037660 * 0x1000;
+  iVar7 = _DAT_0003765c * 0x1000;
   cVar4 = dmd_page_alloc_pair(&local_24,&local_28);
   if ((cVar4 != '\0') && (cVar4 = dmd_page_alloc_pair(&local_2c,&local_30), cVar4 != '\0')) {
     iVar5 = 1;
-    pcVar7 = "SIE KENNZEICHNETEN" + iVar8 + 0x11;
+    iVar7 = iVar7 + 0x1080e29;
     iVar8 = 0x1c;
-    pcVar6 = "SIE KENNZEICHNETEN" + iVar3 + 0x11;
+    iVar6 = iVar6 + 0x1080e29;
     do {
       FUN_0001fd70(local_2c,0,0,0x28,0x1f,0);
       FUN_0102f200(local_2c);
       iVar3 = iVar5 * 0x200;
-      FUN_0001fc28("FALLA DISPOSITIVO\n%s" + iVar3 + local_2c * 0x1000 + 9,
-                   "FALLA DISPOSITIVO\n%s" + iVar3 + iVar1 + 9,0x57,iVar8);
-      FUN_0001fc28("FALLA DISPOSITIVO\n%s" + iVar3 + local_30 * 0x1000 + 9,
-                   "FALLA DISPOSITIVO\n%s" + iVar3 + iVar2 + 9,0x57,iVar8);
-      FUN_0001fc28("FALLA DISPOSITIVO\n%s" + local_2c * 0x1000 + 9,pcVar6,0x57,iVar5 << 2);
-      FUN_0001fc28("FALLA DISPOSITIVO\n%s" + local_30 * 0x1000 + 9,pcVar7,0x57,iVar5 << 2);
+      FUN_0001fc28(local_2c * 0x1000 + 0x1080029 + iVar3,iVar1 + 0x1080029 + iVar3,0x57,iVar8);
+      FUN_0001fc28(local_30 * 0x1000 + 0x1080029 + iVar3,iVar2 + 0x1080029 + iVar3,0x57,iVar8);
+      FUN_0001fc28(local_2c * 0x1000 + 0x1080029,iVar6,0x57,iVar5 << 2);
+      FUN_0001fc28(local_30 * 0x1000 + 0x1080029,iVar7,0x57,iVar5 << 2);
       cVar4 = dmd_show_pages(local_2c,local_30);
       if (cVar4 != '\0') {
         local_30 = local_28;
@@ -82714,8 +82663,8 @@ void FUN_0103553c(undefined4 param_1)
         local_28 = _DAT_00037654;
       }
       task_sleep(param_1);
-      pcVar7 = pcVar7 + -0x200;
-      pcVar6 = pcVar6 + -0x200;
+      iVar7 = iVar7 + -0x200;
+      iVar6 = iVar6 + -0x200;
       iVar8 = iVar8 + -4;
       iVar5 = iVar5 + 1;
     } while (iVar5 < 9);
@@ -82766,14 +82715,12 @@ void FUN_010356f4(undefined4 param_1)
           iVar6 = *(int *)(iVar7 + 0x40c7738);
           iVar9 = uVar10 * 8;
           iVar8 = iVar6 + iVar9;
-          FUN_0001fc28("FALLA DISPOSITIVO\n%s" +
-                       (uint)*(ushort *)(iVar8 + 2) * 8 + local_2c * 0x1000 + 9,
-                       "FALLA DISPOSITIVO\n%s" + iVar1 + (uint)*(ushort *)(iVar6 + iVar9) * 8 + 9,
-                       0x57,*(undefined1 *)(iVar8 + 4));
-          FUN_0001fc28("FALLA DISPOSITIVO\n%s" +
-                       (uint)*(ushort *)(iVar8 + 2) * 8 + local_30 * 0x1000 + 9,
-                       "FALLA DISPOSITIVO\n%s" + iVar2 + (uint)*(ushort *)(iVar6 + iVar9) * 8 + 9,
-                       0x57,*(undefined1 *)(iVar8 + 4));
+          FUN_0001fc28((uint)*(ushort *)(iVar8 + 2) * 8 + local_2c * 0x1000 + 0x1080029,
+                       iVar1 + (uint)*(ushort *)(iVar6 + iVar9) * 8 + 0x1080029,0x57,
+                       *(undefined1 *)(iVar8 + 4));
+          FUN_0001fc28((uint)*(ushort *)(iVar8 + 2) * 8 + local_30 * 0x1000 + 0x1080029,
+                       iVar2 + (uint)*(ushort *)(iVar6 + iVar9) * 8 + 0x1080029,0x57,
+                       *(undefined1 *)(iVar8 + 4));
           uVar10 = uVar10 + 1;
         } while (uVar10 < *(uint *)(iVar7 + 0x40c773c));
       }
@@ -82800,14 +82747,12 @@ void FUN_010356f4(undefined4 param_1)
           iVar7 = *(int *)(iVar1 + 0x40c7760);
           iVar2 = uVar10 * 8;
           iVar9 = iVar7 + iVar2;
-          FUN_0001fc28("FALLA DISPOSITIVO\n%s" +
-                       (uint)*(ushort *)(iVar9 + 2) * 8 + local_2c * 0x1000 + 9,
-                       "FALLA DISPOSITIVO\n%s" + iVar3 + (uint)*(ushort *)(iVar7 + iVar2) * 8 + 9,
-                       0x57,*(undefined1 *)(iVar9 + 4));
-          FUN_0001fc28("FALLA DISPOSITIVO\n%s" +
-                       (uint)*(ushort *)(iVar9 + 2) * 8 + local_30 * 0x1000 + 9,
-                       "FALLA DISPOSITIVO\n%s" + iVar4 + (uint)*(ushort *)(iVar7 + iVar2) * 8 + 9,
-                       0x57,*(undefined1 *)(iVar9 + 4));
+          FUN_0001fc28((uint)*(ushort *)(iVar9 + 2) * 8 + local_2c * 0x1000 + 0x1080029,
+                       iVar3 + (uint)*(ushort *)(iVar7 + iVar2) * 8 + 0x1080029,0x57,
+                       *(undefined1 *)(iVar9 + 4));
+          FUN_0001fc28((uint)*(ushort *)(iVar9 + 2) * 8 + local_30 * 0x1000 + 0x1080029,
+                       iVar4 + (uint)*(ushort *)(iVar7 + iVar2) * 8 + 0x1080029,0x57,
+                       *(undefined1 *)(iVar9 + 4));
           uVar10 = uVar10 + 1;
         } while (uVar10 < *(uint *)(iVar1 + 0x40c7764));
       }
@@ -88430,9 +88375,9 @@ void FUN_0103d838(void)
           else {
             uVar7 = 0;
           }
-          FUN_0001fdc4("DEFAILLANCE DE L\'APPAREIL\n%s" + _DAT_00037660 * 0x1000,
-                       *(undefined4 *)(iVar8 + 0x10),*(undefined4 *)(iVar8 + 0x14),
-                       *(undefined4 *)(iVar8 + 0x18),*(undefined4 *)(iVar8 + 0x1c),uVar7);
+          FUN_0001fdc4(&DAT_01080000 + _DAT_00037660 * 0x1000,*(undefined4 *)(iVar8 + 0x10),
+                       *(undefined4 *)(iVar8 + 0x14),*(undefined4 *)(iVar8 + 0x18),
+                       *(undefined4 *)(iVar8 + 0x1c),uVar7);
           if (iVar9 == 0) {
             iVar9 = 7;
             local_30 = (uint)(local_30 == 0);
@@ -88443,17 +88388,15 @@ void FUN_0103d838(void)
             unaff_r6 = unaff_r6 + 1;
           }
           if (local_34 == 0) {
-            FUN_0001fdc4("DEFAILLANCE DE L\'APPAREIL\n%s" + _DAT_00037660 * 0x1000,
-                         *(undefined4 *)(iVar8 + 0x10),unaff_r6,*(undefined4 *)(iVar8 + 0x18),
-                         *(undefined4 *)(iVar8 + 0x1c),0);
+            FUN_0001fdc4(&DAT_01080000 + _DAT_00037660 * 0x1000,*(undefined4 *)(iVar8 + 0x10),
+                         unaff_r6,*(undefined4 *)(iVar8 + 0x18),*(undefined4 *)(iVar8 + 0x1c),0);
             if ((iVar9 == 0) && (*(int *)(iVar8 + 0x1c) <= unaff_r6)) {
               bVar1 = true;
             }
           }
           else {
-            FUN_0001fdc4("DEFAILLANCE DE L\'APPAREIL\n%s" + _DAT_00037660 * 0x1000,
-                         *(undefined4 *)(iVar8 + 0x10),*(undefined4 *)(iVar8 + 0x14),
-                         *(undefined4 *)(iVar8 + 0x18),unaff_r6,0);
+            FUN_0001fdc4(&DAT_01080000 + _DAT_00037660 * 0x1000,*(undefined4 *)(iVar8 + 0x10),
+                         *(undefined4 *)(iVar8 + 0x14),*(undefined4 *)(iVar8 + 0x18),unaff_r6,0);
             if ((iVar9 == 0) && (*(int *)(iVar8 + 0x1c) <= unaff_r6)) {
               unaff_r6 = *(int *)(iVar8 + 0x14);
               local_34 = 0;
@@ -89318,7 +89261,7 @@ LAB_0103f148:
       }
       uVar9 = FUN_0002c124((int)((ulonglong)local_88 * 0x7e),
                            (int)((ulonglong)local_88 * 0x7e >> 0x20),local_8c,0);
-      FUN_0001ff10("DEFAILLANCE DE L\'APPAREIL\n%s" + _DAT_00037660 * 0x1000,1,0xf,uVar9,0x17,2,0);
+      FUN_0001ff10(&DAT_01080000 + _DAT_00037660 * 0x1000,1,0xf,uVar9,0x17,2,0);
     }
     uVar7 = 0;
     uVar15 = 0;
@@ -92354,8 +92297,7 @@ void FUN_01044cf8(void)
       iVar2 = *piVar3;
       text_draw_msg_page((short)piVar3[1],_DAT_00037660,2,2,0x40,iVar2,0);
       if (uVar4 == uVar5) {
-        FUN_0001ff10("DEFAILLANCE DE L\'APPAREIL\n%s" + _DAT_00037660 * 0x1000,0,iVar2 + -5,0x7f,
-                     iVar2 + 1,2,0);
+        FUN_0001ff10(&DAT_01080000 + _DAT_00037660 * 0x1000,0,iVar2 + -5,0x7f,iVar2 + 1,2,0);
       }
       piVar3 = piVar3 + 3;
       uVar4 = uVar4 + 1;
@@ -93807,7 +93749,7 @@ void FUN_0104743c(void)
         }
         iVar3 = 0;
         iVar6 = iVar6 + 1;
-        pcVar1 = "DEFAILLANCE DE L\'APPAREIL\n%s" + _DAT_00037660 * 0x1000;
+        pcVar1 = &DAT_01080000 + _DAT_00037660 * 0x1000;
         do {
           iVar3 = iVar3 + 1;
           iVar5 = 0x7f;
@@ -94103,7 +94045,7 @@ LAB_01047c48:
         cVar3 = -1;
       }
       iVar6 = 0;
-      pcVar1 = "DEFAILLANCE DE L\'APPAREIL\n%s" + _DAT_00037660 * 0x1000;
+      pcVar1 = &DAT_01080000 + _DAT_00037660 * 0x1000;
       do {
         iVar6 = iVar6 + 1;
         iVar4 = 0x7f;
@@ -94399,7 +94341,7 @@ LAB_01048204:
     FUN_0001f9c0(_DAT_00037660,0,6,0x80,3);
     if (!bVar3) {
       text_draw_msg_page(0x241,_DAT_00037660,2,2,0x40,0xe,0);
-      FUN_0001ff10("DEFAILLANCE DE L\'APPAREIL\n%s" + _DAT_00037660 * 0x1000,0,9,0x7f,0xf,2,0);
+      FUN_0001ff10(&DAT_01080000 + _DAT_00037660 * 0x1000,0,9,0x7f,0xf,2,0);
       text_printf_msg(0x242,_DAT_00037660,2,2,0x40,0x16,0,sVar8);
       if (bVar5) {
         if (!bVar5) goto switchD_010484a8_default;
@@ -94413,7 +94355,7 @@ LAB_01048204:
     }
     if (!bVar3) goto switchD_010484a8_default;
     text_draw_msg_page(0x245,_DAT_00037660,2,2,0x40,0xe,0);
-    FUN_0001ff10("DEFAILLANCE DE L\'APPAREIL\n%s" + _DAT_00037660 * 0x1000,0,9,0x7f,0xf,2,0);
+    FUN_0001ff10(&DAT_01080000 + _DAT_00037660 * 0x1000,0,9,0x7f,0xf,2,0);
     iVar12 = FUN_00023998(0xa8);
     FUN_0000d974(*(undefined1 *)(iVar9 + 0x16),auStack_64);
     uVar13 = text_width(auStack_64,2);
@@ -94576,7 +94518,7 @@ void FUN_010487ac(void)
     if (iVar5 != 0) {
       uVar6 = FUN_000098a4(*(undefined4 *)(iVar5 + 0xc));
       text_draw_str_page(uVar6,_DAT_00037660,2,2,0x40,0xe,0);
-      FUN_0001ff10("DEFAILLANCE DE L\'APPAREIL\n%s" + _DAT_00037660 * 0x1000,0,9,0x7f,0xf,2,0);
+      FUN_0001ff10(&DAT_01080000 + _DAT_00037660 * 0x1000,0,9,0x7f,0xf,2,0);
     }
     iVar5 = uVar4 - 1;
     uVar6 = 0x23d;
@@ -97855,7 +97797,7 @@ switchD_0104dfc4_caseD_6:
       goto LAB_0104e4f0;
     case 7:
       text_draw_str_page(auStack_60,_DAT_00037660,0,2,0x40,0xc,0);
-      FUN_0001ff10("DEFAILLANCE DE L\'APPAREIL\n%s" + _DAT_00037660 * 0x1000,0,7,0x7f,0xd,1,0);
+      FUN_0001ff10(&DAT_01080000 + _DAT_00037660 * 0x1000,0,7,0x7f,0xd,1,0);
       text_draw_msg_page(0x166,_DAT_00037660,uVar6,2,0x40,0x13,0);
       text_draw_msg_page(0x167,_DAT_00037660,uVar6,2,0x40,0x19,0);
       uVar4 = 0x168;
@@ -98126,7 +98068,7 @@ switchD_0104e834_caseD_6:
       break;
     case 7:
       text_draw_str_page(auStack_60,_DAT_00037660,0,2,0x40,0xc,0);
-      FUN_0001ff10("DEFAILLANCE DE L\'APPAREIL\n%s" + _DAT_00037660 * 0x1000,0,7,0x7f,0xd,1,0);
+      FUN_0001ff10(&DAT_01080000 + _DAT_00037660 * 0x1000,0,7,0x7f,0xd,1,0);
       text_draw_msg_page(0x181,_DAT_00037660,uVar8,2,0x40,0x13,0);
       text_draw_msg_page(0x182,_DAT_00037660,uVar8,2,0x40,0x19,0);
       uVar5 = 0x183;
@@ -98135,14 +98077,14 @@ switchD_0104e834_caseD_6:
     case 8:
     case 9:
       text_draw_str_page(auStack_60,_DAT_00037660,0,2,0x40,0xc,0);
-      FUN_0001ff10("DEFAILLANCE DE L\'APPAREIL\n%s" + _DAT_00037660 * 0x1000,0,7,0x7f,0xd,1,0);
+      FUN_0001ff10(&DAT_01080000 + _DAT_00037660 * 0x1000,0,7,0x7f,0xd,1,0);
       FUN_0001f8bc(_DAT_00037660,0,0xe,0x7f,0x18,0xf);
       uVar7 = piVar4[0xcb];
       iVar3 = piVar4[0xcd];
       text_printf_msg(0x187,_DAT_00037660,2,2,0x40,0x15,0,uVar7,iVar3);
       lVar1 = (ulonglong)uVar7 * 0x7e;
       uVar5 = FUN_0002c124((int)lVar1,(int)((ulonglong)lVar1 >> 0x20),iVar3,0);
-      FUN_0001ff10("DEFAILLANCE DE L\'APPAREIL\n%s" + _DAT_00037660 * 0x1000,1,0xf,uVar5,0x17,2,0);
+      FUN_0001ff10(&DAT_01080000 + _DAT_00037660 * 0x1000,1,0xf,uVar5,0x17,2,0);
       uVar5 = 0x188;
       uVar6 = 0x1e;
       break;

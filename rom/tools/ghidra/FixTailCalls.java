@@ -24,8 +24,16 @@ public class FixTailCalls extends GhidraScript {
     for (MemoryBlock b : mem.getBlocks()) mem.removeBlock(b, monitor);
     MemoryBlock m = mem.createInitializedBlock("OS", toAddr(0), new ByteArrayInputStream(rom, 0, 0x30aa0), 0x30aa0, monitor, false);
     m.setRead(true); m.setWrite(false); m.setExecute(true);   // read-only: the literal-pool loads fold to constants
-    byte[] g = new byte[0x100000]; System.arraycopy(rom, 0x40000, g, 0, 0x100000);
-    m = mem.createInitializedBlock("GAME", toAddr(0x01000000L), new ByteArrayInputStream(g), 0x100000, monitor, false);
+    // The game space is split around the DMD page buffers (RAM, 30 pages of 0x1000 bytes at 0x01080000): that range is an
+    // uninitialized block, so that the constant 0x01080000 used as a page base is not read as a pointer to whatever bytes the
+    // file image holds there (a message string, printed as the base of every page access).
+    byte[] g = new byte[0x80000]; System.arraycopy(rom, 0x40000, g, 0, 0x80000);
+    m = mem.createInitializedBlock("GAME", toAddr(0x01000000L), new ByteArrayInputStream(g), 0x80000, monitor, false);
+    m.setRead(true); m.setWrite(false); m.setExecute(true);
+    m = mem.createUninitializedBlock("DMD_PAGES", toAddr(0x01080000L), 0x1e000, false);
+    m.setRead(true); m.setWrite(true); m.setExecute(false);
+    byte[] g2 = new byte[0x62000]; System.arraycopy(rom, 0x40000 + 0x9e000, g2, 0, 0x62000);
+    m = mem.createInitializedBlock("GAME2", toAddr(0x0109e000L), new ByteArrayInputStream(g2), 0x62000, monitor, false);
     m.setRead(true); m.setWrite(false); m.setExecute(true);
     Listing lst = currentProgram.getListing();
     // no-return halts (see docs/decompile_coverage.md)
