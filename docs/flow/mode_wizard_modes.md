@@ -10,15 +10,15 @@ flowchart LR
   n010067bc["any_timed_mode_running\n0x010067bc"]:::root
   n01007b40["start_task_0x5f_when_000180c8\n0x01007b40"]:::root
   n0100a788["sub_0100a788\n0x0100a788"]:::root
-  n0100bd1c["sub_0100bd1c\n0x0100bd1c"]:::root
+  n0100bd1c["clear_34dba_player_u16_2111dd4\n0x0100bd1c"]:::root
   n0100dcc0["shot_mask_state_init_group_1de4\n0x0100dcc0"]:::root
   n0100ff58["game_flag_0x3d_test\n0x0100ff58"]:::root
   n0100ff80["side_mode_gate\n0x0100ff80"]:::root
   n0100fff0["wizard_side_mode_start\n0x0100fff0"]:::root
-  n01010100["sub_01010100\n0x01010100"]:::root
+  n01010100["value_500000_plus_50000_sum_bytes_of_6_records_040c66e8\n0x01010100"]:::root
   n01010174["wizard_side_mode_hit\n0x01010174"]:::root
-  n01010330["sub_01010330\n0x01010330"]:::root
-  n010103c0["sub_010103c0\n0x010103c0"]:::root
+  n01010330["start_task_0x8f_or_0x7b_arg_00034ecc_unless_attract\n0x01010330"]:::root
+  n010103c0["flag_0x3c_clear_start_01010330_arg_if_0100ff6c\n0x010103c0"]:::root
   n010103f8["flag_0x3c_clear_call_01010330_if_0100ff6c\n0x010103f8"]:::root
   n01010544["deff_081_complete_all_shots\n0x01010544"]:::root
   n01010958["gated_by_task_0x79_deff_0x51_of_0100ff6c\n0x01010958"]:::root

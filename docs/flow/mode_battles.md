@@ -11,7 +11,7 @@ flowchart LR
   n01006704["any_multiball_running\n0x01006704"]:::root
   n0100683c["timers_paused\n0x0100683c"]:::root
   n0100a788["sub_0100a788\n0x0100a788"]:::root
-  n0100b058["sub_0100b058\n0x0100b058"]:::root
+  n0100b058["player_byte_2111d53_get\n0x0100b058"]:::root
   n0100ff80["side_mode_gate\n0x0100ff80"]:::root
   n0100fff0["wizard_side_mode_start\n0x0100fff0"]:::root
   n01012178["first_table_040c67d0_mask_match\n0x01012178"]:::root
@@ -20,7 +20,7 @@ flowchart LR
   n0101245c["timer_add_seconds_cap_90_task_0xaa\n0x0101245c"]:::root
   n01012508["sub_01012508\n0x01012508"]:::root
   n010127c8["end_mode_tasks_0xaa_0xab_if_010121f4\n0x010127c8"]:::root
-  n010141a4["sub_010141a4\n0x010141a4"]:::root
+  n010141a4["timer_task_0xa4_countdown_value_34f70_then_total\n0x010141a4"]:::root
   n010142dc["sub_010142dc\n0x010142dc"]:::root
   n0101449c["mode_start_state_if_player_dword_2111e34_eq1\n0x0101449c"]:::root
   n0101456c["sub_0101456c\n0x0101456c"]:::root
