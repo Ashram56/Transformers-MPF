@@ -275,7 +275,7 @@ def main():
             for k, r in enumerate(runs): w.writerow([k, r['tick'], r['dur'], r['frame'], r['site'], r['fg'], r['bg'], r['mask']])
         with open(d + '/draws.csv', 'w', newline='') as fh:
             w = csv.writer(fh); w.writerow(['seq', 'tick', 'kind', 'arg', 'page', 'x', 'y', 'p5', 'p6', 'p7', 'caller', 'flips_before'])
-            for k, r in enumerate(st['draws'][:3000]):
+            for k, r in enumerate(st['draws'][:int(os.environ.get('DEFF_DRAWCAP', 3000))]):
                 w.writerow([k] + list(r[:9]) + [hex(r[9]), r[10]])
         with open(d + '/events.csv', 'w', newline='') as fh:
             w = csv.writer(fh); w.writerow(['tick', 'kind', 'arg', 'caller'])
