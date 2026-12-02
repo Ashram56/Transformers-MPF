@@ -31,7 +31,7 @@ flowchart LR
   n01023650["sub_01023650\n0x01023650"]:::root
   n010236e8["shot_multipliers_light\n0x010236e8"]:::root
   n010237ac["deff_0x32_for_award_record\n0x010237ac"]:::root
-  n01023a84["sub_01023a84\n0x01023a84"]:::root
+  n01023a84["lamps_by_table_040c6f58_player_byte_vs_limit\n0x01023a84"]:::root
   n01023b10["deff_049_multipliers_lit\n0x01023b10"]:::root
   n01023c5c["deff_050\n0x01023c5c"]:::root
   n01024924["start_task_0x5f_return_1\n0x01024924"]:::root
@@ -107,12 +107,12 @@ flowchart LR
   n0101fdac["sub_0101fdac\n0x0101fdac"]:::gen
   n0101fcb4["record_accessor_0c6d00_x5\n0x0101fcb4"]:::gen
   n000209b4["deff_start\n0x000209b4"]:::named
-  n01022fc4["sub_01022fc4\n0x01022fc4"]:::gen
+  n01022fc4["record_check_returns_mask\n0x01022fc4"]:::gen
   n0000b248["task_running\n0x0000b248"]:::named
   n00004f78["error_log\n0x00004f78"]:::named
   n01023494["shot_multipliers_lightable\n0x01023494"]:::gen
   n0000aaf8["task_create_if_not_running\n0x0000aaf8"]:::gen
-  n010235d0["sub_010235d0\n0x010235d0"]:::gen
+  n010235d0["player_counter_add_clamped_table_040c6f5c\n0x010235d0"]:::gen
   n00007714["lamp_clear_bit_banks_and_blink\n0x00007714"]:::gen
   n00007858["sub_00007858\n0x00007858"]:::gen
   n0001fbb0["sub_0001fbb0\n0x0001fbb0"]:::gen

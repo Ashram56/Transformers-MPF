@@ -84,12 +84,12 @@ flowchart LR
   n000215ac["text_draw_msg_page\n0x000215ac"]:::named
   n0000b248["task_running\n0x0000b248"]:::named
   n00020a90["deff_is_active\n0x00020a90"]:::gen
-  n01022ae8["sub_01022ae8\n0x01022ae8"]:::gen
+  n01022ae8["record_clear_mask_2111eac_set_2111ebc\n0x01022ae8"]:::gen
   n01022aa0["lit_battle_set_for_player\n0x01022aa0"]:::gen
   n01006760["six_mode_tests_or\n0x01006760"]:::gen
   n0103aff4["multiball_start_adding_balls\n0x0103aff4"]:::gen
   n010176e0["sub_010176e0\n0x010176e0"]:::gen
-  n0101e228["sub_0101e228\n0x0101e228"]:::gen
+  n0101e228["player_u16_2111e9c_set_0xb\n0x0101e228"]:::gen
   n01035d00["wizard_requirements_done_count\n0x01035d00"]:::gen
   n00000340["adj_get\n0x00000340"]:::named
   n00004f78["error_log\n0x00004f78"]:::named
