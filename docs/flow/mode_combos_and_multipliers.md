@@ -127,7 +127,7 @@ flowchart LR
   n0000b7e4["effect_tasks_kill_by_id\n0x0000b7e4"]:::gen
   n00008ce0["sub_00008ce0\n0x00008ce0"]:::gen
   n0001a94c["num_players\n0x0001a94c"]:::named
-  n0102f190["sub_0102f190\n0x0102f190"]:::gen
+  n0102f190["get_dword_021120b4\n0x0102f190"]:::gen
   n0001cacc["player_word_021109e4\n0x0001cacc"]:::gen
   n0000d8ac["sub_0000d8ac\n0x0000d8ac"]:::gen
   n000068ec["sub_000068ec\n0x000068ec"]:::gen
