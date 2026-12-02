@@ -15,7 +15,7 @@ flowchart LR
   n0100ff80["side_mode_gate\n0x0100ff80"]:::root
   n0100fff0["wizard_side_mode_start\n0x0100fff0"]:::root
   n01012178["first_table_040c67d0_mask_match\n0x01012178"]:::root
-  n0101224c["sub_0101224c\n0x0101224c"]:::root
+  n0101224c["timer_task_countdown_34f14_then_total_0xab\n0x0101224c"]:::root
   n01012318["sub_01012318\n0x01012318"]:::root
   n0101245c["timer_add_seconds_cap_90_task_0xaa\n0x0101245c"]:::root
   n01012508["sub_01012508\n0x01012508"]:::root
@@ -92,9 +92,9 @@ flowchart LR
   n010332e4["start_mode_level_by_FUN_0000febc_7_else_01033244\n0x010332e4"]:::root
   n01033354["sub_01033354\n0x01033354"]:::root
   n01033488["award_audit_0x42_mode_level5_start_all_modes\n0x01033488"]:::root
-  n01033530["sub_01033530\n0x01033530"]:::root
-  n01033824["sub_01033824\n0x01033824"]:::root
-  n01033918["sub_01033918\n0x01033918"]:::root
+  n01033530["ball_end_step_by_FUN_0000febc_7_9_calls_01033488\n0x01033530"]:::root
+  n01033824["award_audit_0x43_level2_3_start_all_modes_score_0x492\n0x01033824"]:::root
+  n01033918["award_audit_0x44_level4_5_start_all_modes_score_0x492\n0x01033918"]:::root
   n01033adc["award_audit_0x47_score_0x1e\n0x01033adc"]:::root
   n01033f94["player_side_init\n0x01033f94"]:::root
   n01034198["deff_040_use_flippers_to\n0x01034198"]:::root

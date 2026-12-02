@@ -35,7 +35,7 @@ flowchart LR
   n0100414c["tasks_0xac_0xae_end_return_1_b\n0x0100414c"]:::root
   n0100415c["tasks_0xac_0xae_end_return_1_a\n0x0100415c"]:::root
   n01005e98["start_task_0x99_LAB_01005e80_return_1\n0x01005e98"]:::root
-  n01006138["sub_01006138\n0x01006138"]:::root
+  n01006138["sound_0x24_wait_task_sleep_0x7c_snd_0x4b\n0x01006138"]:::root
   n01006200["FUN_0000ff00_6_0xea6_start_task_0x9b\n0x01006200"]:::root
   n01007b40["start_task_0x5f_when_000180c8\n0x01007b40"]:::root
   n01007b74["if_FUN_00018090_FUN_00018204_0_deff_0x36\n0x01007b74"]:::root
@@ -118,7 +118,7 @@ flowchart LR
   n00005a38["game_flag_clear\n0x00005a38"]:::named
   n00005a88["game_flag_set\n0x00005a88"]:::named
   n00020be4["deff_stop\n0x00020be4"]:::named
-  n00025e6c["sub_00025e6c\n0x00025e6c"]:::gen
+  n00025e6c["call_00025e30_for_0_to_7\n0x00025e6c"]:::gen
   n0000ae1c["task_kill\n0x0000ae1c"]:::named
   n00005870["sub_00005870\n0x00005870"]:::gen
   n0001aae4["sub_0001aae4\n0x0001aae4"]:::gen
@@ -147,7 +147,7 @@ flowchart LR
   n00006668["sub_00006668\n0x00006668"]:::gen
   n0000d2d4["sub_0000d2d4\n0x0000d2d4"]:::gen
   n00009ec8["nvram_unlock\n0x00009ec8"]:::named
-  n0002fea8["sub_0002fea8\n0x0002fea8"]:::gen
+  n0002fea8["strncpy\n0x0002fea8"]:::gen
   n0001e8c0["tournament_get_type\n0x0001e8c0"]:::named
   n0001ec30["tournament_get\n0x0001ec30"]:::named
   n010017fc["side_byte_from_choice_word\n0x010017fc"]:::gen

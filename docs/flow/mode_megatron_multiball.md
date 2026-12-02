@@ -10,7 +10,7 @@ flowchart LR
   n0100a1f8["sub_0100a1f8\n0x0100a1f8"]:::root
   n0100a31c["level6_start_modes_score_0x1400_unless_task_0x4f\n0x0100a31c"]:::root
   n0100a3b8["sub_0100a3b8\n0x0100a3b8"]:::root
-  n0100ab5c["sub_0100ab5c\n0x0100ab5c"]:::root
+  n0100ab5c["player_dwords_2111d58_0x294_2111d68_0x297_clear_78_88\n0x0100ab5c"]:::root
   n0100acb4["megatron_lock_state_init\n0x0100acb4"]:::root
   n0100ad70["megatron_level_up\n0x0100ad70"]:::root
   n0100ada4["megatron_game_start\n0x0100ada4"]:::root
