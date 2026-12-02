@@ -70,7 +70,7 @@ flowchart LR
   n01031928["skill_shot_arm\n0x01031928"]:::root
   n0103196c["side_choice_cursor_shift_down\n0x0103196c"]:::root
   n010319b0["side_choice_cursor_shift_up\n0x010319b0"]:::root
-  n01031a04["leff_092\n0x01031a04"]:::root
+  n01031a04["lamp_bits_two_arrays_apply_by_index_x2_0x3570c\n0x01031a04"]:::root
   n01031aa4["deff_042_body_leff_0x5d_snd_0x165\n0x01031aa4"]:::root
   n01032484["player_word_21120dc_set_0x9c4_or_clear_flag_1c\n0x01032484"]:::root
   n010324dc["player_byte_02112103_clear_flag_4c\n0x010324dc"]:::root
