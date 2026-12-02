@@ -88,7 +88,7 @@ flowchart LR
   n00000c3c["audit_add\n0x00000c3c"]:::named
   n00007f1c["sub_00007f1c\n0x00007f1c"]:::gen
   n00007200["lamp_layer_alloc\n0x00007200"]:::gen
-  n000076d0["sub_000076d0\n0x000076d0"]:::gen
+  n000076d0["lamp_bit_clear\n0x000076d0"]:::gen
   n010307a0["adj_0x60_threshold_then_0103070c\n0x010307a0"]:::gen
   n0000ba94["random_below\n0x0000ba94"]:::named
   n00023e58["palette_identity\n0x00023e58"]:::named
@@ -134,8 +134,8 @@ flowchart LR
   n0000d464["switch_bit_test_36902\n0x0000d464"]:::gen
   n0103196c["side_choice_cursor_shift_down\n0x0103196c"]:::gen
   n010319b0["side_choice_cursor_shift_up\n0x010319b0"]:::gen
-  n0000febc["sub_0000febc\n0x0000febc"]:::gen
-  n0000ff00["sub_0000ff00\n0x0000ff00"]:::gen
+  n0000febc["table_040cfd20_get_first_word\n0x0000febc"]:::gen
+  n0000ff00["table_040cfd20_set_4_words\n0x0000ff00"]:::gen
   n01033244["award_audit_0x41_mode_level1_start_all_modes\n0x01033244"]:::gen
   n0102bc48["vcall_0x14_after_0102bc28\n0x0102bc48"]:::named
   n01033f54["side_choice_finish_deff_0x29\n0x01033f54"]:::gen
