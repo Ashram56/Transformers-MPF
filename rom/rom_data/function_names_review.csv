@@ -1516,3 +1516,7 @@ address,name,origin_status,proposed_neutral_name
 01050e64,pick_u16_0x16_else_u32_0x24,"code: 0x01050e64: returns ushort at +0x16 or, when 0, uint at +0x24",
 01050dfc,pick_u16_0x13_else_u32_0x20,"code: 0x01050dfc: returns ushort at +0x13 or, when 0, uint at +0x20",
 01050580,text_buffer_0x384d0_next_line_to_0x386d0,"code: 0x01050580: copies non-NUL bytes from 0x384d0+index (_DAT_00033878) to 0x386d0 until CR, returns 0x386d0; 0 past 0x100",
+01049ff8,bit_index_to_char_0x48_plus,"code: 0x01049ff8: shifts 0x80 right by (param-1)&7 then left until bit7 set, returns count+0x48",
+010469e0,task_current_run_exit_handler_0x34,code: 0x010469e0: handler at (task_current(0x314b0)+0x34)+4; if it is Reset calls FUN_00002160 with task id +0x30 else calls it,
+01040f70,sum_field_1_over_players_0x30c74_objects,"code: 0x01040f70: loops 1.._DAT_040c4600, FUN_0000e3a0(0x30c74,i) then FUN_0001b074 record, sums its +4 when +0 non-zero",
+0103be8c,any_of_players_0x40b76d4_call_0x103bdd8,"code: 0x0103be8c: loops 1..count (_DAT_040b76d4) calling FUN_0103bdd8(i,p1,p2), flag set if any returns non-zero",
