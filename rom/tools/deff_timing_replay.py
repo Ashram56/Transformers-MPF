@@ -5,7 +5,7 @@ ended_ms), the source declared "replay". 1 replay tick = 16 ms (inferred standar
 text: str / font (a2) / flags (a3) / color (stack arg) / x / y / page from text_draw_str 0x21878; helper, call_site, msg_id and source (the ROM's format) from the text helper
 logged just before it (draws.csv kind `helper`; msg_id -> tables.msg). image: bitmap_draw 0x23d28 / bitmap_draw2 0x23c7c.
 Usage: TF_ROM=tf_180.bin deff_timing_replay.py REPLAY_DIR OUT_DIR   (OUT_DIR/deff_NNN/timing.json, frames/)"""
-import sys, os, csv, json, struct
+import sys, os, csv, json, struct, shutil
 import numpy as np
 from PIL import Image
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
@@ -63,5 +63,13 @@ def main(rep, out):
     for i in sorted(summ):
         s = os.path.join(rep, 'deff_%03d' % i)
         if os.path.isdir(s): convert(s, os.path.join(out, 'deff_%03d' % i), i, summ); n += 1
+    # runs with test inputs for the callers' state (rom_data/dmd_replay_state/, replay README): they replace the factory-state run of the same effect
+    st = os.path.join(os.path.dirname(rep.rstrip('/')), 'dmd_replay_state')
+    if os.path.exists(os.path.join(st, 'summary.csv')):
+        for r in csv.DictReader(open(os.path.join(st, 'summary.csv'))):
+            m = re.match(r'deff_(\d+)_', r['deff'])
+            if m and os.path.isdir(os.path.join(st, r['deff'])):
+                i = int(m.group(1)); shutil.rmtree(os.path.join(out, 'deff_%03d' % i), ignore_errors=True)
+                convert(os.path.join(st, r['deff']), os.path.join(out, 'deff_%03d' % i), i, {i: r}); print('effect', i, 'from', r['deff'])
     print(n, 'effects')
 if __name__ == '__main__': main(*sys.argv[1:3])

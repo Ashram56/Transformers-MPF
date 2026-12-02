@@ -5,11 +5,1389 @@
  "priority": 238,
  "background": false,
  "source": "replay: the ROM code run in Unicorn (tools/replay/deff_replay.py), end returned",
- "ended_ms": 0,
- "window_ms": 0,
+ "ended_ms": 2048,
+ "window_ms": 2048,
  "note": "frames are the two display pages mixed as the hardware does (rule inferred); ticks are the code's sleeps, 16 ms each (inferred)",
- "frames": [],
- "pages": [],
+ "frames": [
+  {
+   "i": 0,
+   "t_ms": 0,
+   "dur_ms": 64
+  },
+  {
+   "i": 1,
+   "t_ms": 64,
+   "dur_ms": 64
+  },
+  {
+   "i": 0,
+   "t_ms": 128,
+   "dur_ms": 64
+  },
+  {
+   "i": 1,
+   "t_ms": 192,
+   "dur_ms": 64
+  },
+  {
+   "i": 0,
+   "t_ms": 256,
+   "dur_ms": 64
+  },
+  {
+   "i": 1,
+   "t_ms": 320,
+   "dur_ms": 64
+  },
+  {
+   "i": 0,
+   "t_ms": 384,
+   "dur_ms": 64
+  },
+  {
+   "i": 1,
+   "t_ms": 448,
+   "dur_ms": 64
+  },
+  {
+   "i": 0,
+   "t_ms": 512,
+   "dur_ms": 64
+  },
+  {
+   "i": 1,
+   "t_ms": 576,
+   "dur_ms": 64
+  },
+  {
+   "i": 0,
+   "t_ms": 640,
+   "dur_ms": 64
+  },
+  {
+   "i": 1,
+   "t_ms": 704,
+   "dur_ms": 64
+  },
+  {
+   "i": 0,
+   "t_ms": 768,
+   "dur_ms": 64
+  },
+  {
+   "i": 1,
+   "t_ms": 832,
+   "dur_ms": 64
+  },
+  {
+   "i": 0,
+   "t_ms": 896,
+   "dur_ms": 64
+  },
+  {
+   "i": 1,
+   "t_ms": 960,
+   "dur_ms": 64
+  },
+  {
+   "i": 0,
+   "t_ms": 1024,
+   "dur_ms": 64
+  },
+  {
+   "i": 1,
+   "t_ms": 1088,
+   "dur_ms": 64
+  },
+  {
+   "i": 0,
+   "t_ms": 1152,
+   "dur_ms": 64
+  },
+  {
+   "i": 1,
+   "t_ms": 1216,
+   "dur_ms": 64
+  },
+  {
+   "i": 0,
+   "t_ms": 1280,
+   "dur_ms": 64
+  },
+  {
+   "i": 1,
+   "t_ms": 1344,
+   "dur_ms": 64
+  },
+  {
+   "i": 0,
+   "t_ms": 1408,
+   "dur_ms": 64
+  },
+  {
+   "i": 1,
+   "t_ms": 1472,
+   "dur_ms": 64
+  },
+  {
+   "i": 0,
+   "t_ms": 1536,
+   "dur_ms": 64
+  },
+  {
+   "i": 1,
+   "t_ms": 1600,
+   "dur_ms": 64
+  },
+  {
+   "i": 0,
+   "t_ms": 1664,
+   "dur_ms": 64
+  },
+  {
+   "i": 1,
+   "t_ms": 1728,
+   "dur_ms": 64
+  },
+  {
+   "i": 0,
+   "t_ms": 1792,
+   "dur_ms": 64
+  },
+  {
+   "i": 1,
+   "t_ms": 1856,
+   "dur_ms": 64
+  },
+  {
+   "i": 0,
+   "t_ms": 1920,
+   "dur_ms": 64
+  },
+  {
+   "i": 1,
+   "t_ms": 1984,
+   "dur_ms": 16
+  }
+ ],
+ "pages": [
+  {
+   "t_ms": 0,
+   "fg": 0,
+   "bg": 0,
+   "images": [],
+   "texts": [
+    {
+     "t_ms": 0,
+     "str": "TOURNAMENT GAME",
+     "font": 15,
+     "flags": 2,
+     "x": 64,
+     "y": 26,
+     "color": 0,
+     "width": -1,
+     "page": 0,
+     "call_site": "103df3c",
+     "helper": "text_draw_msg_page",
+     "msg_id": 1232,
+     "source": "TOURNAMENT GAME"
+    },
+    {
+     "t_ms": 0,
+     "str": "0 CREDITS FOR A",
+     "font": 15,
+     "flags": 1,
+     "x": 7,
+     "y": 14,
+     "color": 0,
+     "width": -1,
+     "page": 0,
+     "call_site": "103dfc8",
+     "helper": "text_printf_msg_page",
+     "msg_id": 1230,
+     "source": "%d CREDIT%P1//S/% FOR A"
+    }
+   ]
+  },
+  {
+   "t_ms": 64,
+   "fg": 1,
+   "bg": 2,
+   "images": [],
+   "texts": [
+    {
+     "t_ms": 64,
+     "str": "TOURNAMENT GAME",
+     "font": 15,
+     "flags": 2,
+     "x": 64,
+     "y": 26,
+     "color": 0,
+     "width": -1,
+     "page": 1,
+     "call_site": "103df3c",
+     "helper": "text_draw_msg_page",
+     "msg_id": 1232,
+     "source": "TOURNAMENT GAME"
+    },
+    {
+     "t_ms": 64,
+     "str": "CREDITS FOR A",
+     "font": 15,
+     "flags": 1,
+     "x": 21,
+     "y": 14,
+     "color": 0,
+     "width": -1,
+     "page": 1,
+     "call_site": "103df7c",
+     "helper": "text_printf_msg_page",
+     "msg_id": 1231,
+     "source": "CREDIT%P1//S/% FOR A"
+    }
+   ]
+  },
+  {
+   "t_ms": 128,
+   "fg": 3,
+   "bg": 4,
+   "images": [],
+   "texts": [
+    {
+     "t_ms": 128,
+     "str": "TOURNAMENT GAME",
+     "font": 15,
+     "flags": 2,
+     "x": 64,
+     "y": 26,
+     "color": 0,
+     "width": -1,
+     "page": 3,
+     "call_site": "103df3c",
+     "helper": "text_draw_msg_page",
+     "msg_id": 1232,
+     "source": "TOURNAMENT GAME"
+    },
+    {
+     "t_ms": 128,
+     "str": "0 CREDITS FOR A",
+     "font": 15,
+     "flags": 1,
+     "x": 7,
+     "y": 14,
+     "color": 0,
+     "width": -1,
+     "page": 3,
+     "call_site": "103dfc8",
+     "helper": "text_printf_msg_page",
+     "msg_id": 1230,
+     "source": "%d CREDIT%P1//S/% FOR A"
+    }
+   ]
+  },
+  {
+   "t_ms": 192,
+   "fg": 5,
+   "bg": 6,
+   "images": [],
+   "texts": [
+    {
+     "t_ms": 192,
+     "str": "TOURNAMENT GAME",
+     "font": 15,
+     "flags": 2,
+     "x": 64,
+     "y": 26,
+     "color": 0,
+     "width": -1,
+     "page": 5,
+     "call_site": "103df3c",
+     "helper": "text_draw_msg_page",
+     "msg_id": 1232,
+     "source": "TOURNAMENT GAME"
+    },
+    {
+     "t_ms": 192,
+     "str": "CREDITS FOR A",
+     "font": 15,
+     "flags": 1,
+     "x": 21,
+     "y": 14,
+     "color": 0,
+     "width": -1,
+     "page": 5,
+     "call_site": "103df7c",
+     "helper": "text_printf_msg_page",
+     "msg_id": 1231,
+     "source": "CREDIT%P1//S/% FOR A"
+    }
+   ]
+  },
+  {
+   "t_ms": 256,
+   "fg": 7,
+   "bg": 8,
+   "images": [],
+   "texts": [
+    {
+     "t_ms": 256,
+     "str": "TOURNAMENT GAME",
+     "font": 15,
+     "flags": 2,
+     "x": 64,
+     "y": 26,
+     "color": 0,
+     "width": -1,
+     "page": 7,
+     "call_site": "103df3c",
+     "helper": "text_draw_msg_page",
+     "msg_id": 1232,
+     "source": "TOURNAMENT GAME"
+    },
+    {
+     "t_ms": 256,
+     "str": "0 CREDITS FOR A",
+     "font": 15,
+     "flags": 1,
+     "x": 7,
+     "y": 14,
+     "color": 0,
+     "width": -1,
+     "page": 7,
+     "call_site": "103dfc8",
+     "helper": "text_printf_msg_page",
+     "msg_id": 1230,
+     "source": "%d CREDIT%P1//S/% FOR A"
+    }
+   ]
+  },
+  {
+   "t_ms": 320,
+   "fg": 9,
+   "bg": 10,
+   "images": [],
+   "texts": [
+    {
+     "t_ms": 320,
+     "str": "TOURNAMENT GAME",
+     "font": 15,
+     "flags": 2,
+     "x": 64,
+     "y": 26,
+     "color": 0,
+     "width": -1,
+     "page": 9,
+     "call_site": "103df3c",
+     "helper": "text_draw_msg_page",
+     "msg_id": 1232,
+     "source": "TOURNAMENT GAME"
+    },
+    {
+     "t_ms": 320,
+     "str": "CREDITS FOR A",
+     "font": 15,
+     "flags": 1,
+     "x": 21,
+     "y": 14,
+     "color": 0,
+     "width": -1,
+     "page": 9,
+     "call_site": "103df7c",
+     "helper": "text_printf_msg_page",
+     "msg_id": 1231,
+     "source": "CREDIT%P1//S/% FOR A"
+    }
+   ]
+  },
+  {
+   "t_ms": 384,
+   "fg": 11,
+   "bg": 12,
+   "images": [],
+   "texts": [
+    {
+     "t_ms": 384,
+     "str": "TOURNAMENT GAME",
+     "font": 15,
+     "flags": 2,
+     "x": 64,
+     "y": 26,
+     "color": 0,
+     "width": -1,
+     "page": 11,
+     "call_site": "103df3c",
+     "helper": "text_draw_msg_page",
+     "msg_id": 1232,
+     "source": "TOURNAMENT GAME"
+    },
+    {
+     "t_ms": 384,
+     "str": "0 CREDITS FOR A",
+     "font": 15,
+     "flags": 1,
+     "x": 7,
+     "y": 14,
+     "color": 0,
+     "width": -1,
+     "page": 11,
+     "call_site": "103dfc8",
+     "helper": "text_printf_msg_page",
+     "msg_id": 1230,
+     "source": "%d CREDIT%P1//S/% FOR A"
+    }
+   ]
+  },
+  {
+   "t_ms": 448,
+   "fg": 13,
+   "bg": 14,
+   "images": [],
+   "texts": [
+    {
+     "t_ms": 448,
+     "str": "TOURNAMENT GAME",
+     "font": 15,
+     "flags": 2,
+     "x": 64,
+     "y": 26,
+     "color": 0,
+     "width": -1,
+     "page": 13,
+     "call_site": "103df3c",
+     "helper": "text_draw_msg_page",
+     "msg_id": 1232,
+     "source": "TOURNAMENT GAME"
+    },
+    {
+     "t_ms": 448,
+     "str": "CREDITS FOR A",
+     "font": 15,
+     "flags": 1,
+     "x": 21,
+     "y": 14,
+     "color": 0,
+     "width": -1,
+     "page": 13,
+     "call_site": "103df7c",
+     "helper": "text_printf_msg_page",
+     "msg_id": 1231,
+     "source": "CREDIT%P1//S/% FOR A"
+    }
+   ]
+  },
+  {
+   "t_ms": 512,
+   "fg": 15,
+   "bg": 16,
+   "images": [],
+   "texts": [
+    {
+     "t_ms": 512,
+     "str": "TOURNAMENT GAME",
+     "font": 15,
+     "flags": 2,
+     "x": 64,
+     "y": 26,
+     "color": 0,
+     "width": -1,
+     "page": 15,
+     "call_site": "103df3c",
+     "helper": "text_draw_msg_page",
+     "msg_id": 1232,
+     "source": "TOURNAMENT GAME"
+    },
+    {
+     "t_ms": 512,
+     "str": "0 CREDITS FOR A",
+     "font": 15,
+     "flags": 1,
+     "x": 7,
+     "y": 14,
+     "color": 0,
+     "width": -1,
+     "page": 15,
+     "call_site": "103dfc8",
+     "helper": "text_printf_msg_page",
+     "msg_id": 1230,
+     "source": "%d CREDIT%P1//S/% FOR A"
+    }
+   ]
+  },
+  {
+   "t_ms": 576,
+   "fg": 17,
+   "bg": 0,
+   "images": [],
+   "texts": [
+    {
+     "t_ms": 576,
+     "str": "TOURNAMENT GAME",
+     "font": 15,
+     "flags": 2,
+     "x": 64,
+     "y": 26,
+     "color": 0,
+     "width": -1,
+     "page": 17,
+     "call_site": "103df3c",
+     "helper": "text_draw_msg_page",
+     "msg_id": 1232,
+     "source": "TOURNAMENT GAME"
+    },
+    {
+     "t_ms": 576,
+     "str": "CREDITS FOR A",
+     "font": 15,
+     "flags": 1,
+     "x": 21,
+     "y": 14,
+     "color": 0,
+     "width": -1,
+     "page": 17,
+     "call_site": "103df7c",
+     "helper": "text_printf_msg_page",
+     "msg_id": 1231,
+     "source": "CREDIT%P1//S/% FOR A"
+    }
+   ]
+  },
+  {
+   "t_ms": 640,
+   "fg": 1,
+   "bg": 2,
+   "images": [],
+   "texts": [
+    {
+     "t_ms": 640,
+     "str": "TOURNAMENT GAME",
+     "font": 15,
+     "flags": 2,
+     "x": 64,
+     "y": 26,
+     "color": 0,
+     "width": -1,
+     "page": 1,
+     "call_site": "103df3c",
+     "helper": "text_draw_msg_page",
+     "msg_id": 1232,
+     "source": "TOURNAMENT GAME"
+    },
+    {
+     "t_ms": 640,
+     "str": "0 CREDITS FOR A",
+     "font": 15,
+     "flags": 1,
+     "x": 7,
+     "y": 14,
+     "color": 0,
+     "width": -1,
+     "page": 1,
+     "call_site": "103dfc8",
+     "helper": "text_printf_msg_page",
+     "msg_id": 1230,
+     "source": "%d CREDIT%P1//S/% FOR A"
+    }
+   ]
+  },
+  {
+   "t_ms": 704,
+   "fg": 3,
+   "bg": 4,
+   "images": [],
+   "texts": [
+    {
+     "t_ms": 704,
+     "str": "TOURNAMENT GAME",
+     "font": 15,
+     "flags": 2,
+     "x": 64,
+     "y": 26,
+     "color": 0,
+     "width": -1,
+     "page": 3,
+     "call_site": "103df3c",
+     "helper": "text_draw_msg_page",
+     "msg_id": 1232,
+     "source": "TOURNAMENT GAME"
+    },
+    {
+     "t_ms": 704,
+     "str": "CREDITS FOR A",
+     "font": 15,
+     "flags": 1,
+     "x": 21,
+     "y": 14,
+     "color": 0,
+     "width": -1,
+     "page": 3,
+     "call_site": "103df7c",
+     "helper": "text_printf_msg_page",
+     "msg_id": 1231,
+     "source": "CREDIT%P1//S/% FOR A"
+    }
+   ]
+  },
+  {
+   "t_ms": 768,
+   "fg": 5,
+   "bg": 6,
+   "images": [],
+   "texts": [
+    {
+     "t_ms": 768,
+     "str": "TOURNAMENT GAME",
+     "font": 15,
+     "flags": 2,
+     "x": 64,
+     "y": 26,
+     "color": 0,
+     "width": -1,
+     "page": 5,
+     "call_site": "103df3c",
+     "helper": "text_draw_msg_page",
+     "msg_id": 1232,
+     "source": "TOURNAMENT GAME"
+    },
+    {
+     "t_ms": 768,
+     "str": "0 CREDITS FOR A",
+     "font": 15,
+     "flags": 1,
+     "x": 7,
+     "y": 14,
+     "color": 0,
+     "width": -1,
+     "page": 5,
+     "call_site": "103dfc8",
+     "helper": "text_printf_msg_page",
+     "msg_id": 1230,
+     "source": "%d CREDIT%P1//S/% FOR A"
+    }
+   ]
+  },
+  {
+   "t_ms": 832,
+   "fg": 7,
+   "bg": 8,
+   "images": [],
+   "texts": [
+    {
+     "t_ms": 832,
+     "str": "TOURNAMENT GAME",
+     "font": 15,
+     "flags": 2,
+     "x": 64,
+     "y": 26,
+     "color": 0,
+     "width": -1,
+     "page": 7,
+     "call_site": "103df3c",
+     "helper": "text_draw_msg_page",
+     "msg_id": 1232,
+     "source": "TOURNAMENT GAME"
+    },
+    {
+     "t_ms": 832,
+     "str": "CREDITS FOR A",
+     "font": 15,
+     "flags": 1,
+     "x": 21,
+     "y": 14,
+     "color": 0,
+     "width": -1,
+     "page": 7,
+     "call_site": "103df7c",
+     "helper": "text_printf_msg_page",
+     "msg_id": 1231,
+     "source": "CREDIT%P1//S/% FOR A"
+    }
+   ]
+  },
+  {
+   "t_ms": 896,
+   "fg": 9,
+   "bg": 10,
+   "images": [],
+   "texts": [
+    {
+     "t_ms": 896,
+     "str": "TOURNAMENT GAME",
+     "font": 15,
+     "flags": 2,
+     "x": 64,
+     "y": 26,
+     "color": 0,
+     "width": -1,
+     "page": 9,
+     "call_site": "103df3c",
+     "helper": "text_draw_msg_page",
+     "msg_id": 1232,
+     "source": "TOURNAMENT GAME"
+    },
+    {
+     "t_ms": 896,
+     "str": "0 CREDITS FOR A",
+     "font": 15,
+     "flags": 1,
+     "x": 7,
+     "y": 14,
+     "color": 0,
+     "width": -1,
+     "page": 9,
+     "call_site": "103dfc8",
+     "helper": "text_printf_msg_page",
+     "msg_id": 1230,
+     "source": "%d CREDIT%P1//S/% FOR A"
+    }
+   ]
+  },
+  {
+   "t_ms": 960,
+   "fg": 11,
+   "bg": 12,
+   "images": [],
+   "texts": [
+    {
+     "t_ms": 960,
+     "str": "TOURNAMENT GAME",
+     "font": 15,
+     "flags": 2,
+     "x": 64,
+     "y": 26,
+     "color": 0,
+     "width": -1,
+     "page": 11,
+     "call_site": "103df3c",
+     "helper": "text_draw_msg_page",
+     "msg_id": 1232,
+     "source": "TOURNAMENT GAME"
+    },
+    {
+     "t_ms": 960,
+     "str": "CREDITS FOR A",
+     "font": 15,
+     "flags": 1,
+     "x": 21,
+     "y": 14,
+     "color": 0,
+     "width": -1,
+     "page": 11,
+     "call_site": "103df7c",
+     "helper": "text_printf_msg_page",
+     "msg_id": 1231,
+     "source": "CREDIT%P1//S/% FOR A"
+    }
+   ]
+  },
+  {
+   "t_ms": 1024,
+   "fg": 13,
+   "bg": 14,
+   "images": [],
+   "texts": [
+    {
+     "t_ms": 1024,
+     "str": "TOURNAMENT GAME",
+     "font": 15,
+     "flags": 2,
+     "x": 64,
+     "y": 26,
+     "color": 0,
+     "width": -1,
+     "page": 13,
+     "call_site": "103df3c",
+     "helper": "text_draw_msg_page",
+     "msg_id": 1232,
+     "source": "TOURNAMENT GAME"
+    },
+    {
+     "t_ms": 1024,
+     "str": "0 CREDITS FOR A",
+     "font": 15,
+     "flags": 1,
+     "x": 7,
+     "y": 14,
+     "color": 0,
+     "width": -1,
+     "page": 13,
+     "call_site": "103dfc8",
+     "helper": "text_printf_msg_page",
+     "msg_id": 1230,
+     "source": "%d CREDIT%P1//S/% FOR A"
+    }
+   ]
+  },
+  {
+   "t_ms": 1088,
+   "fg": 15,
+   "bg": 16,
+   "images": [],
+   "texts": [
+    {
+     "t_ms": 1088,
+     "str": "TOURNAMENT GAME",
+     "font": 15,
+     "flags": 2,
+     "x": 64,
+     "y": 26,
+     "color": 0,
+     "width": -1,
+     "page": 15,
+     "call_site": "103df3c",
+     "helper": "text_draw_msg_page",
+     "msg_id": 1232,
+     "source": "TOURNAMENT GAME"
+    },
+    {
+     "t_ms": 1088,
+     "str": "CREDITS FOR A",
+     "font": 15,
+     "flags": 1,
+     "x": 21,
+     "y": 14,
+     "color": 0,
+     "width": -1,
+     "page": 15,
+     "call_site": "103df7c",
+     "helper": "text_printf_msg_page",
+     "msg_id": 1231,
+     "source": "CREDIT%P1//S/% FOR A"
+    }
+   ]
+  },
+  {
+   "t_ms": 1152,
+   "fg": 17,
+   "bg": 0,
+   "images": [],
+   "texts": [
+    {
+     "t_ms": 1152,
+     "str": "TOURNAMENT GAME",
+     "font": 15,
+     "flags": 2,
+     "x": 64,
+     "y": 26,
+     "color": 0,
+     "width": -1,
+     "page": 17,
+     "call_site": "103df3c",
+     "helper": "text_draw_msg_page",
+     "msg_id": 1232,
+     "source": "TOURNAMENT GAME"
+    },
+    {
+     "t_ms": 1152,
+     "str": "0 CREDITS FOR A",
+     "font": 15,
+     "flags": 1,
+     "x": 7,
+     "y": 14,
+     "color": 0,
+     "width": -1,
+     "page": 17,
+     "call_site": "103dfc8",
+     "helper": "text_printf_msg_page",
+     "msg_id": 1230,
+     "source": "%d CREDIT%P1//S/% FOR A"
+    }
+   ]
+  },
+  {
+   "t_ms": 1216,
+   "fg": 1,
+   "bg": 2,
+   "images": [],
+   "texts": [
+    {
+     "t_ms": 1216,
+     "str": "TOURNAMENT GAME",
+     "font": 15,
+     "flags": 2,
+     "x": 64,
+     "y": 26,
+     "color": 0,
+     "width": -1,
+     "page": 1,
+     "call_site": "103df3c",
+     "helper": "text_draw_msg_page",
+     "msg_id": 1232,
+     "source": "TOURNAMENT GAME"
+    },
+    {
+     "t_ms": 1216,
+     "str": "CREDITS FOR A",
+     "font": 15,
+     "flags": 1,
+     "x": 21,
+     "y": 14,
+     "color": 0,
+     "width": -1,
+     "page": 1,
+     "call_site": "103df7c",
+     "helper": "text_printf_msg_page",
+     "msg_id": 1231,
+     "source": "CREDIT%P1//S/% FOR A"
+    }
+   ]
+  },
+  {
+   "t_ms": 1280,
+   "fg": 3,
+   "bg": 4,
+   "images": [],
+   "texts": [
+    {
+     "t_ms": 1280,
+     "str": "TOURNAMENT GAME",
+     "font": 15,
+     "flags": 2,
+     "x": 64,
+     "y": 26,
+     "color": 0,
+     "width": -1,
+     "page": 3,
+     "call_site": "103df3c",
+     "helper": "text_draw_msg_page",
+     "msg_id": 1232,
+     "source": "TOURNAMENT GAME"
+    },
+    {
+     "t_ms": 1280,
+     "str": "0 CREDITS FOR A",
+     "font": 15,
+     "flags": 1,
+     "x": 7,
+     "y": 14,
+     "color": 0,
+     "width": -1,
+     "page": 3,
+     "call_site": "103dfc8",
+     "helper": "text_printf_msg_page",
+     "msg_id": 1230,
+     "source": "%d CREDIT%P1//S/% FOR A"
+    }
+   ]
+  },
+  {
+   "t_ms": 1344,
+   "fg": 5,
+   "bg": 6,
+   "images": [],
+   "texts": [
+    {
+     "t_ms": 1344,
+     "str": "TOURNAMENT GAME",
+     "font": 15,
+     "flags": 2,
+     "x": 64,
+     "y": 26,
+     "color": 0,
+     "width": -1,
+     "page": 5,
+     "call_site": "103df3c",
+     "helper": "text_draw_msg_page",
+     "msg_id": 1232,
+     "source": "TOURNAMENT GAME"
+    },
+    {
+     "t_ms": 1344,
+     "str": "CREDITS FOR A",
+     "font": 15,
+     "flags": 1,
+     "x": 21,
+     "y": 14,
+     "color": 0,
+     "width": -1,
+     "page": 5,
+     "call_site": "103df7c",
+     "helper": "text_printf_msg_page",
+     "msg_id": 1231,
+     "source": "CREDIT%P1//S/% FOR A"
+    }
+   ]
+  },
+  {
+   "t_ms": 1408,
+   "fg": 7,
+   "bg": 8,
+   "images": [],
+   "texts": [
+    {
+     "t_ms": 1408,
+     "str": "TOURNAMENT GAME",
+     "font": 15,
+     "flags": 2,
+     "x": 64,
+     "y": 26,
+     "color": 0,
+     "width": -1,
+     "page": 7,
+     "call_site": "103df3c",
+     "helper": "text_draw_msg_page",
+     "msg_id": 1232,
+     "source": "TOURNAMENT GAME"
+    },
+    {
+     "t_ms": 1408,
+     "str": "0 CREDITS FOR A",
+     "font": 15,
+     "flags": 1,
+     "x": 7,
+     "y": 14,
+     "color": 0,
+     "width": -1,
+     "page": 7,
+     "call_site": "103dfc8",
+     "helper": "text_printf_msg_page",
+     "msg_id": 1230,
+     "source": "%d CREDIT%P1//S/% FOR A"
+    }
+   ]
+  },
+  {
+   "t_ms": 1472,
+   "fg": 9,
+   "bg": 10,
+   "images": [],
+   "texts": [
+    {
+     "t_ms": 1472,
+     "str": "TOURNAMENT GAME",
+     "font": 15,
+     "flags": 2,
+     "x": 64,
+     "y": 26,
+     "color": 0,
+     "width": -1,
+     "page": 9,
+     "call_site": "103df3c",
+     "helper": "text_draw_msg_page",
+     "msg_id": 1232,
+     "source": "TOURNAMENT GAME"
+    },
+    {
+     "t_ms": 1472,
+     "str": "CREDITS FOR A",
+     "font": 15,
+     "flags": 1,
+     "x": 21,
+     "y": 14,
+     "color": 0,
+     "width": -1,
+     "page": 9,
+     "call_site": "103df7c",
+     "helper": "text_printf_msg_page",
+     "msg_id": 1231,
+     "source": "CREDIT%P1//S/% FOR A"
+    }
+   ]
+  },
+  {
+   "t_ms": 1536,
+   "fg": 11,
+   "bg": 12,
+   "images": [],
+   "texts": [
+    {
+     "t_ms": 1536,
+     "str": "TOURNAMENT GAME",
+     "font": 15,
+     "flags": 2,
+     "x": 64,
+     "y": 26,
+     "color": 0,
+     "width": -1,
+     "page": 11,
+     "call_site": "103df3c",
+     "helper": "text_draw_msg_page",
+     "msg_id": 1232,
+     "source": "TOURNAMENT GAME"
+    },
+    {
+     "t_ms": 1536,
+     "str": "0 CREDITS FOR A",
+     "font": 15,
+     "flags": 1,
+     "x": 7,
+     "y": 14,
+     "color": 0,
+     "width": -1,
+     "page": 11,
+     "call_site": "103dfc8",
+     "helper": "text_printf_msg_page",
+     "msg_id": 1230,
+     "source": "%d CREDIT%P1//S/% FOR A"
+    }
+   ]
+  },
+  {
+   "t_ms": 1600,
+   "fg": 13,
+   "bg": 14,
+   "images": [],
+   "texts": [
+    {
+     "t_ms": 1600,
+     "str": "TOURNAMENT GAME",
+     "font": 15,
+     "flags": 2,
+     "x": 64,
+     "y": 26,
+     "color": 0,
+     "width": -1,
+     "page": 13,
+     "call_site": "103df3c",
+     "helper": "text_draw_msg_page",
+     "msg_id": 1232,
+     "source": "TOURNAMENT GAME"
+    },
+    {
+     "t_ms": 1600,
+     "str": "CREDITS FOR A",
+     "font": 15,
+     "flags": 1,
+     "x": 21,
+     "y": 14,
+     "color": 0,
+     "width": -1,
+     "page": 13,
+     "call_site": "103df7c",
+     "helper": "text_printf_msg_page",
+     "msg_id": 1231,
+     "source": "CREDIT%P1//S/% FOR A"
+    }
+   ]
+  },
+  {
+   "t_ms": 1664,
+   "fg": 15,
+   "bg": 16,
+   "images": [],
+   "texts": [
+    {
+     "t_ms": 1664,
+     "str": "TOURNAMENT GAME",
+     "font": 15,
+     "flags": 2,
+     "x": 64,
+     "y": 26,
+     "color": 0,
+     "width": -1,
+     "page": 15,
+     "call_site": "103df3c",
+     "helper": "text_draw_msg_page",
+     "msg_id": 1232,
+     "source": "TOURNAMENT GAME"
+    },
+    {
+     "t_ms": 1664,
+     "str": "0 CREDITS FOR A",
+     "font": 15,
+     "flags": 1,
+     "x": 7,
+     "y": 14,
+     "color": 0,
+     "width": -1,
+     "page": 15,
+     "call_site": "103dfc8",
+     "helper": "text_printf_msg_page",
+     "msg_id": 1230,
+     "source": "%d CREDIT%P1//S/% FOR A"
+    }
+   ]
+  },
+  {
+   "t_ms": 1728,
+   "fg": 17,
+   "bg": 0,
+   "images": [],
+   "texts": [
+    {
+     "t_ms": 1728,
+     "str": "TOURNAMENT GAME",
+     "font": 15,
+     "flags": 2,
+     "x": 64,
+     "y": 26,
+     "color": 0,
+     "width": -1,
+     "page": 17,
+     "call_site": "103df3c",
+     "helper": "text_draw_msg_page",
+     "msg_id": 1232,
+     "source": "TOURNAMENT GAME"
+    },
+    {
+     "t_ms": 1728,
+     "str": "CREDITS FOR A",
+     "font": 15,
+     "flags": 1,
+     "x": 21,
+     "y": 14,
+     "color": 0,
+     "width": -1,
+     "page": 17,
+     "call_site": "103df7c",
+     "helper": "text_printf_msg_page",
+     "msg_id": 1231,
+     "source": "CREDIT%P1//S/% FOR A"
+    }
+   ]
+  },
+  {
+   "t_ms": 1792,
+   "fg": 1,
+   "bg": 2,
+   "images": [],
+   "texts": [
+    {
+     "t_ms": 1792,
+     "str": "TOURNAMENT GAME",
+     "font": 15,
+     "flags": 2,
+     "x": 64,
+     "y": 26,
+     "color": 0,
+     "width": -1,
+     "page": 1,
+     "call_site": "103df3c",
+     "helper": "text_draw_msg_page",
+     "msg_id": 1232,
+     "source": "TOURNAMENT GAME"
+    },
+    {
+     "t_ms": 1792,
+     "str": "0 CREDITS FOR A",
+     "font": 15,
+     "flags": 1,
+     "x": 7,
+     "y": 14,
+     "color": 0,
+     "width": -1,
+     "page": 1,
+     "call_site": "103dfc8",
+     "helper": "text_printf_msg_page",
+     "msg_id": 1230,
+     "source": "%d CREDIT%P1//S/% FOR A"
+    }
+   ]
+  },
+  {
+   "t_ms": 1856,
+   "fg": 3,
+   "bg": 4,
+   "images": [],
+   "texts": [
+    {
+     "t_ms": 1856,
+     "str": "TOURNAMENT GAME",
+     "font": 15,
+     "flags": 2,
+     "x": 64,
+     "y": 26,
+     "color": 0,
+     "width": -1,
+     "page": 3,
+     "call_site": "103df3c",
+     "helper": "text_draw_msg_page",
+     "msg_id": 1232,
+     "source": "TOURNAMENT GAME"
+    },
+    {
+     "t_ms": 1856,
+     "str": "CREDITS FOR A",
+     "font": 15,
+     "flags": 1,
+     "x": 21,
+     "y": 14,
+     "color": 0,
+     "width": -1,
+     "page": 3,
+     "call_site": "103df7c",
+     "helper": "text_printf_msg_page",
+     "msg_id": 1231,
+     "source": "CREDIT%P1//S/% FOR A"
+    }
+   ]
+  },
+  {
+   "t_ms": 1920,
+   "fg": 5,
+   "bg": 6,
+   "images": [],
+   "texts": [
+    {
+     "t_ms": 1920,
+     "str": "TOURNAMENT GAME",
+     "font": 15,
+     "flags": 2,
+     "x": 64,
+     "y": 26,
+     "color": 0,
+     "width": -1,
+     "page": 5,
+     "call_site": "103df3c",
+     "helper": "text_draw_msg_page",
+     "msg_id": 1232,
+     "source": "TOURNAMENT GAME"
+    },
+    {
+     "t_ms": 1920,
+     "str": "0 CREDITS FOR A",
+     "font": 15,
+     "flags": 1,
+     "x": 7,
+     "y": 14,
+     "color": 0,
+     "width": -1,
+     "page": 5,
+     "call_site": "103dfc8",
+     "helper": "text_printf_msg_page",
+     "msg_id": 1230,
+     "source": "%d CREDIT%P1//S/% FOR A"
+    }
+   ]
+  },
+  {
+   "t_ms": 1984,
+   "fg": 7,
+   "bg": 8,
+   "images": [],
+   "texts": [
+    {
+     "t_ms": 1984,
+     "str": "TOURNAMENT GAME",
+     "font": 15,
+     "flags": 2,
+     "x": 64,
+     "y": 26,
+     "color": 0,
+     "width": -1,
+     "page": 7,
+     "call_site": "103df3c",
+     "helper": "text_draw_msg_page",
+     "msg_id": 1232,
+     "source": "TOURNAMENT GAME"
+    },
+    {
+     "t_ms": 1984,
+     "str": "CREDITS FOR A",
+     "font": 15,
+     "flags": 1,
+     "x": 21,
+     "y": 14,
+     "color": 0,
+     "width": -1,
+     "page": 7,
+     "call_site": "103df7c",
+     "helper": "text_printf_msg_page",
+     "msg_id": 1231,
+     "source": "CREDIT%P1//S/% FOR A"
+    }
+   ]
+  }
+ ],
  "sounds": [],
  "leffs": [],
  "events": []

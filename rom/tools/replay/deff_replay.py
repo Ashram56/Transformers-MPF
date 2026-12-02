@@ -93,6 +93,8 @@ def run(deff_id, fn, words=None, seed=None):
         sn = boot_snapshot(); mu.mem_write(0x34058, sn[0]); mu.mem_write(0x02000000, sn[1]); mu.mem_write(0x01098000, sn[2])
     if os.environ.get('DEFF_TOURN'):
         for a, b in nvram_inputs(): mu.mem_write(a, b)
+    for spec in filter(None, os.environ.get('DEFF_RAM', '').split(',')):      # test inputs (ours): ADDR:SIZE:VALUE written after the factory state, e.g. the queue words a caller fills (0x353cc:2:1)
+        a, n, v = (int(x, 0) for x in spec.split(':')); mu.mem_write(a, v.to_bytes(n, 'little'))
     mu.mem_write(FAKE_TASK, bytes(0x70)); mu.mem_write(FAKE_TASK + 0x24, struct.pack('<H', deff_id)); mu.mem_write(TASKPTR, struct.pack('<I', FAKE_TASK))
     for off, v in (words or {}).items(): mu.mem_write(FAKE_TASK + off, struct.pack('<I', v & 0xffffffff))
     if seed is not None: mu.mem_write(SEED, struct.pack('<I', seed & 0xffffffff))     # LCG state of FUN_0000ba64 (x = x * 0x19660d + 1), read by random_below 0xba94
