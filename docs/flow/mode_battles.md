@@ -97,7 +97,7 @@ flowchart LR
   n01033918["award_audit_0x44_level4_5_start_all_modes_score_0x492\n0x01033918"]:::root
   n01033adc["award_audit_0x47_score_0x1e\n0x01033adc"]:::root
   n01033f94["player_side_init\n0x01033f94"]:::root
-  n01034198["deff_body\n0x01034198"]:::root
+  n01034198["deff_040_body\n0x01034198"]:::root
   n010359ac["call_010359f4_for_1_and_2_return_1\n0x010359ac"]:::root
   n010359f4["per_player_loop_11_records_0x0211210c_init_mode_chain\n0x010359f4"]:::root
   n01035ad0["call_010359f4_for_1_and_2\n0x01035ad0"]:::root
