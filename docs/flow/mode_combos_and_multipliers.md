@@ -42,14 +42,14 @@ flowchart LR
   n0102f1c0["set_word_021120ac_clear_021120a8\n0x0102f1c0"]:::root
   n0102f1f0["set_word_021120ae\n0x0102f1f0"]:::root
   n0102f200["sub_0102f200\n0x0102f200"]:::root
-  n01032d2c["sub_01032d2c\n0x01032d2c"]:::root
+  n01032d2c["score_add_unless_attract\n0x01032d2c"]:::root
   n01032d5c["sub_01032d5c\n0x01032d5c"]:::root
   n01032dac["sub_01032dac\n0x01032dac"]:::root
   n010332e4["sub_010332e4\n0x010332e4"]:::root
   n01033488["sub_01033488\n0x01033488"]:::root
   n01033530["sub_01033530\n0x01033530"]:::root
-  n010335d0["sub_010335d0\n0x010335d0"]:::root
-  n0103361c["sub_0103361c\n0x0103361c"]:::root
+  n010335d0["award_pause_0x9c_score_0xa00_leff_0x33\n0x010335d0"]:::root
+  n0103361c["award_pause_0x9c_score_0xa00_leff_0x34\n0x0103361c"]:::root
   n01033824["sub_01033824\n0x01033824"]:::root
   n01033918["sub_01033918\n0x01033918"]:::root
   n01033b3c["sub_01033b3c\n0x01033b3c"]:::root

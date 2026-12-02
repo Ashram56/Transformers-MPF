@@ -31,7 +31,7 @@ flowchart LR
   n0001e328["sub_0001e328\n0x0001e328"]:::root
   n0001e810["sub_0001e810\n0x0001e810"]:::root
   n01000d58["sub_01000d58\n0x01000d58"]:::root
-  n01001880["sub_01001880\n0x01001880"]:::root
+  n01001880["player_dword_02111cf8_from_adj_0x46\n0x01001880"]:::root
   n0100414c["tasks_0xac_0xae_end_return_1_b\n0x0100414c"]:::root
   n0100415c["tasks_0xac_0xae_end_return_1_a\n0x0100415c"]:::root
   n01005e98["sub_01005e98\n0x01005e98"]:::root
@@ -53,9 +53,9 @@ flowchart LR
   n01027fc4["sub_01027fc4\n0x01027fc4"]:::root
   n0102a0a8["sub_0102a0a8\n0x0102a0a8"]:::root
   n0102b898["sub_0102b898\n0x0102b898"]:::root
-  n0102d1ec["sub_0102d1ec\n0x0102d1ec"]:::root
+  n0102d1ec["player_dword_02112054_3000_or_clear_flag_0x40\n0x0102d1ec"]:::root
   n0102d244["super_pops_level_reset\n0x0102d244"]:::root
-  n0102e8f8["sub_0102e8f8\n0x0102e8f8"]:::root
+  n0102e8f8["player_byte_0211208f_from_adj_0x52\n0x0102e8f8"]:::root
   n010313cc["switch_timeouts_add_for_switch\n0x010313cc"]:::root
   n01031420["switch_timeouts_expire_for_switch\n0x01031420"]:::root
   n01031470["switch_timeout_dispatch\n0x01031470"]:::root
@@ -72,7 +72,7 @@ flowchart LR
   n010319b0["side_choice_cursor_shift_up\n0x010319b0"]:::root
   n01031a04["leff_092\n0x01031a04"]:::root
   n01031aa4["deff_042_hands_free\n0x01031aa4"]:::root
-  n01032484["sub_01032484\n0x01032484"]:::root
+  n01032484["player_word_21120dc_set_0x9c4_or_clear_flag_1c\n0x01032484"]:::root
   n010324dc["player_byte_02112103_clear_flag_4c\n0x010324dc"]:::root
   n01033488["sub_01033488\n0x01033488"]:::root
   n010359d4["sub_010359d4\n0x010359d4"]:::root
