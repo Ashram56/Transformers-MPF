@@ -168,4 +168,4 @@ Four ways an effect is started, all read in the decompile:
 
 No starter found for 14 effects: [51, 138, 48, 49, 155, 153, 127, 130, 152, 143, 145, 22, 9, 8].
 
-These are probably chosen by index from a data table or by the test/diagnostic menu (`0x000210d8` parses `atoi` ids typed on a console). Closing them needs the table xrefs from Ghidra (not yet exported); they stay open, not guessed.
+Update 2026-12-02: six task entries that Ghidra showed as `LAB_` labels (0x01005e44, 0x01005e80, 0x010060f4, 0x0102e1e8, 0x000100e4, 0x00012b00) were created as functions (`rom/rom_data/ghidra_table_entries.txt`, export regenerated, 3,282 functions, 0 bad instruction): none of them starts an effect (sounds, audit clears, an AIC handler). Every `deff_start`, wrapper (`0x01006350/0x01006480/0x0100664c`), registration (`FUN_00017748/00017834`) and packed-word call site passes a constant, so the 14 effects have no static starter in the code. `0x000210d8` (`atoi` ids from a diagnostic console command) can start any effect number, which is the only dynamic path found. They stay open: no reading of a data table is claimed without a code xref.

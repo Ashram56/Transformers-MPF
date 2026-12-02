@@ -64,65 +64,11 @@ void Reset(void)
 
 // ==== 00000004 UndefinedInstruction
 
-/* WARNING: Globals starting with '_' overlap smaller symbols at the same address */
-
 void UndefinedInstruction(void)
 
 {
-  undefined4 *puVar1;
-  int *piVar3;
-  int iVar5;
-  undefined4 *puVar6;
-  int *piVar7;
-  undefined4 *puVar2;
-  int *piVar4;
-  
-  puVar1 = (undefined4 *)0x0;
-  puVar6 = (undefined4 *)&DAT_00300000;
-  do {
-    puVar2 = puVar1 + 1;
-    *puVar6 = *puVar1;
-    puVar1 = puVar2;
-    puVar6 = puVar6 + 1;
-  } while (puVar2 < (undefined4 *)0x34058);
-  piVar3 = (int *)0x0;
-  piVar7 = (int *)&DAT_00300000;
-  do {
-    piVar4 = piVar3 + 1;
-    if (*piVar3 != *piVar7) {
-      do {
-                    /* WARNING: Do nothing block with infinite loop */
-      } while( true );
-    }
-    piVar3 = piVar4;
-    piVar7 = piVar7 + 1;
-  } while (piVar4 < (int *)0x34058);
-  _DAT_00300000 = 0xe59ff0b0;
-  _DAT_00300004 = 0xe59ff158;
-  _DAT_00300008 = 0xe59ff164;
-  _DAT_0030000c = 0xe59ff168;
-  _DAT_00300010 = 0xe59ff174;
-  _DAT_00300014 = 0xe1a00000;
-  _DAT_00300018 = 0xe51fff20;
-  _DAT_0030001c = 0xe51fff20;
-  _DAT_ffe00000 = 0x4003131;
-  _DAT_ffe00004 = 0x200212e;
-  _DAT_ffe00008 = 0x300312e;
-  _DAT_ffe0000c = 0x1003121;
-  _DAT_ffe00010 = 0x50000000;
-  _DAT_ffe00014 = 0x60000000;
-  _DAT_ffe00018 = 0x70000000;
-  _DAT_ffe0001c = 0x80000000;
-  _DAT_ffe00020 = 1;
-  _DAT_ffe00024 = 0;
-  memset((void *)0x34058,0,0x4fec);
-  memcpy(deff_017_insert_coins,(void *)0x4040000,0x6f090);
-  iVar5 = memcmp(deff_017_insert_coins,(void *)0x4040000,0x6f090);
-  do {
-  } while (iVar5 != 0);
-  FUN_00000308(0,0);
-                    /* WARNING: Subroutine does not return */
-  thunk_FUN_000100d0();
+  Reset();
+  return;
 }
 
 
@@ -263,65 +209,11 @@ void FUN_00000084(void)
 
 // ==== 00000194 Reset
 
-/* WARNING: Globals starting with '_' overlap smaller symbols at the same address */
-
 void Reset(void)
 
 {
-  undefined4 *puVar1;
-  int *piVar3;
-  int iVar5;
-  undefined4 *puVar6;
-  int *piVar7;
-  undefined4 *puVar2;
-  int *piVar4;
-  
-  puVar1 = (undefined4 *)0x0;
-  puVar6 = (undefined4 *)&DAT_00300000;
-  do {
-    puVar2 = puVar1 + 1;
-    *puVar6 = *puVar1;
-    puVar1 = puVar2;
-    puVar6 = puVar6 + 1;
-  } while (puVar2 < (undefined4 *)0x34058);
-  piVar3 = (int *)0x0;
-  piVar7 = (int *)&DAT_00300000;
-  do {
-    piVar4 = piVar3 + 1;
-    if (*piVar3 != *piVar7) {
-      do {
-                    /* WARNING: Do nothing block with infinite loop */
-      } while( true );
-    }
-    piVar3 = piVar4;
-    piVar7 = piVar7 + 1;
-  } while (piVar4 < (int *)0x34058);
-  _DAT_00300000 = 0xe59ff0b0;
-  _DAT_00300004 = 0xe59ff158;
-  _DAT_00300008 = 0xe59ff164;
-  _DAT_0030000c = 0xe59ff168;
-  _DAT_00300010 = 0xe59ff174;
-  _DAT_00300014 = 0xe1a00000;
-  _DAT_00300018 = 0xe51fff20;
-  _DAT_0030001c = 0xe51fff20;
-  _DAT_ffe00000 = 0x4003131;
-  _DAT_ffe00004 = 0x200212e;
-  _DAT_ffe00008 = 0x300312e;
-  _DAT_ffe0000c = 0x1003121;
-  _DAT_ffe00010 = 0x50000000;
-  _DAT_ffe00014 = 0x60000000;
-  _DAT_ffe00018 = 0x70000000;
-  _DAT_ffe0001c = 0x80000000;
-  _DAT_ffe00020 = 1;
-  _DAT_ffe00024 = 0;
-  memset((void *)0x34058,0,0x4fec);
-  memcpy(deff_017_insert_coins,(void *)0x4040000,0x6f090);
-  iVar5 = memcmp(deff_017_insert_coins,(void *)0x4040000,0x6f090);
-  do {
-  } while (iVar5 != 0);
-  FUN_00000308(0,0);
-                    /* WARNING: Subroutine does not return */
-  thunk_FUN_000100d0();
+  Reset();
+  return;
 }
 
 
@@ -14876,6 +14768,25 @@ void FUN_000100d4(void)
 }
 
 
+// ==== 000100e4 FUN_000100e4
+
+undefined4 FUN_000100e4(void)
+
+{
+  int iVar1;
+  uint uVar2;
+  
+  uVar2 = 0;
+  DAT_021121e8 = 0;
+  do {
+    iVar1 = uVar2 * 4;
+    uVar2 = uVar2 + 1;
+    *(undefined4 *)(iVar1 + 0x21121ec) = 0;
+  } while (uVar2 < 5);
+  return 1;
+}
+
+
 // ==== 00010120 FUN_00010120
 
 /* WARNING: Globals starting with '_' overlap smaller symbols at the same address */
@@ -14952,7 +14863,7 @@ void FUN_00010260(int param_1,int param_2)
       FUN_00006eb8(0x36b00,2);
     }
     else {
-      event_hook_add(0x36b00,0x25,&LAB_000100e4,0);
+      event_hook_add(0x36b00,0x25,FUN_000100e4,0);
       FUN_0000e778(0x36b04,0x40c88ec,0x40c88f0,FUN_00010164,FUN_00010240,0);
     }
   }
@@ -16772,7 +16683,7 @@ void FUN_000128c4(void)
   cVar2 = event_post(0x3e,0);
   if (cVar2 != '\0') {
     _DAT_fffff130 = 1;
-    _DAT_fffff134 = &LAB_00012b00;
+    _DAT_fffff134 = FUN_00012b00;
     FUN_00015ffc(0x40c8b30,6,0x60,FUN_00023f00);
     FUN_0002b30c();
     FUN_000157f8(&DAT_040c8ad0,0x4000,0,0);
@@ -16801,6 +16712,19 @@ void FUN_000128c4(void)
   }
   FUN_00012c0c(uVar3);
   return;
+}
+
+
+// ==== 00012b00 FUN_00012b00
+
+/* WARNING: Globals starting with '_' overlap smaller symbols at the same address */
+
+undefined4 FUN_00012b00(undefined4 param_1)
+
+{
+  _DAT_00031540 = _DAT_00031540 + 1;
+  _DAT_fffff130 = 0xfffff000;
+  return param_1;
 }
 
 
@@ -46992,13 +46916,35 @@ void FUN_01005dfc(void)
 }
 
 
+// ==== 01005e44 FUN_01005e44
+
+void FUN_01005e44(void)
+
+{
+  task_sleep(0x1f);
+  snd_play(0x52);
+  return;
+}
+
+
 // ==== 01005e5c FUN_01005e5c
 
 undefined4 FUN_01005e5c(void)
 
 {
-  FUN_0000ab4c(0x98,&LAB_01005e44,0,0x300);
+  FUN_0000ab4c(0x98,FUN_01005e44,0,0x300);
   return 1;
+}
+
+
+// ==== 01005e80 FUN_01005e80
+
+void FUN_01005e80(void)
+
+{
+  task_sleep(0x3e);
+  snd_play(0x53);
+  return;
 }
 
 
@@ -47007,7 +46953,7 @@ undefined4 FUN_01005e5c(void)
 undefined4 FUN_01005e98(void)
 
 {
-  FUN_0000ab4c(0x99,&LAB_01005e80,0,0x300);
+  FUN_0000ab4c(0x99,FUN_01005e80,0,0x300);
   return 1;
 }
 
@@ -47204,12 +47150,24 @@ undefined4 FUN_010060e0(void)
 }
 
 
+// ==== 010060f4 FUN_010060f4
+
+void FUN_010060f4(void)
+
+{
+  snd_play(0x51);
+  task_sleep(0x1f);
+  snd_play(0x50);
+  return;
+}
+
+
 // ==== 01006114 FUN_01006114
 
 undefined4 FUN_01006114(void)
 
 {
-  FUN_0000ab4c(0x9a,&LAB_010060f4,0,0x300);
+  FUN_0000ab4c(0x9a,FUN_010060f4,0,0x300);
   return 1;
 }
 
@@ -49212,24 +49170,13 @@ void FUN_01008aac(undefined4 param_1,undefined4 param_2,undefined4 param_3)
 void FUN_01008ad4(undefined1 param_1,char param_2)
 
 {
-  int iVar1;
-  uint uStack_c;
-  
   if (param_2 != '\0') {
     FUN_000077a0(param_1,0x36374,0xff);
-    iVar1 = FUN_00007578(param_1,&uStack_c);
-    if (iVar1 != 0) {
-      *(byte *)((uStack_c >> 3) + 0x36388) =
-           *(byte *)((uStack_c >> 3) + 0x36388) | (byte)(0x80 >> (uStack_c & 7));
-    }
+    FUN_00007814(param_1,0x36388);
     return;
   }
   FUN_0000765c(param_1,0x36374,0xff);
-  iVar1 = FUN_00007578(param_1,&uStack_c);
-  if (iVar1 != 0) {
-    *(byte *)((uStack_c >> 3) + 0x36388) =
-         *(byte *)((uStack_c >> 3) + 0x36388) & ~(byte)(0x80 >> (uStack_c & 7));
-  }
+  FUN_000076d0(param_1,0x36388);
   return;
 }
 
@@ -77079,6 +77026,16 @@ void FUN_0102e1b8(void)
 }
 
 
+// ==== 0102e1e8 FUN_0102e1e8
+
+undefined4 FUN_0102e1e8(void)
+
+{
+  FUN_000084cc(0x4d,0x36374,0xff);
+  return 1;
+}
+
+
 // ==== 0102e208 FUN_0102e208
 
 undefined4 FUN_0102e208(char param_1,char param_2)
@@ -77414,7 +77371,7 @@ void FUN_0102e804(int param_1)
   }
   if (param_1 != 0) {
     event_hook_add(0x35680,0x26,FUN_0102e1b8,0);
-    event_hook_add(0x35684,0x13,&LAB_0102e1e8,0);
+    event_hook_add(0x35684,0x13,FUN_0102e1e8,0);
     return;
   }
   FUN_00006eb8(0x35684,2);
