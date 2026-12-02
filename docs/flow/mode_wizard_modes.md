@@ -9,7 +9,7 @@ flowchart LR
   n01006704["any_multiball_running\n0x01006704"]:::root
   n010067bc["any_timed_mode_running\n0x010067bc"]:::root
   n01007b40["start_task_0x5f_when_000180c8\n0x01007b40"]:::root
-  n0100a788["sub_0100a788\n0x0100a788"]:::root
+  n0100a788["mode_switch_case_2_status_0x310_audit_0x45_init_chain\n0x0100a788"]:::root
   n0100bd1c["clear_34dba_player_u16_2111dd4\n0x0100bd1c"]:::root
   n0100dcc0["shot_mask_state_init_group_1de4\n0x0100dcc0"]:::root
   n0100ff58["game_flag_0x3d_test\n0x0100ff58"]:::root
@@ -26,7 +26,7 @@ flowchart LR
   n01024a60["multiball_start_with_flag_0x14\n0x01024a60"]:::root
   n01027510["shot_mask_state_init_group_1fc0\n0x01027510"]:::root
   n01029558["shot_mask_state_init_group_2010\n0x01029558"]:::root
-  n010359f4["sub_010359f4\n0x010359f4"]:::root
+  n010359f4["per_player_loop_11_records_0x0211210c_init_mode_chain\n0x010359f4"]:::root
   n01035ad0["call_010359f4_for_1_and_2\n0x01035ad0"]:::root
   n01035af0["wizard_requirement_set\n0x01035af0"]:::root
   n01035d50["wizard_requirements_all_collected\n0x01035d50"]:::root

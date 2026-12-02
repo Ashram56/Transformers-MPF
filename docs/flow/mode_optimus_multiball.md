@@ -9,7 +9,7 @@ flowchart LR
   n01006704["any_multiball_running\n0x01006704"]:::root
   n0100e798["deff_0x2b_when_state_3\n0x0100e798"]:::root
   n01025cf0["optimus_battle_player_reset_at_game_start\n0x01025cf0"]:::root
-  n01025d7c["sub_01025d7c\n0x01025d7c"]:::root
+  n01025d7c["allowed_if_no_modes_01027698_0102970c_0100be3c_0100de78_0100ff6c_0103657c_010260c4\n0x01025d7c"]:::root
   n01025de4["optimus_access_hit\n0x01025de4"]:::root
   n010260d8["optimus_battle_gate\n0x010260d8"]:::root
   n010261cc["optimus_battle_set_hits_needed\n0x010261cc"]:::root
