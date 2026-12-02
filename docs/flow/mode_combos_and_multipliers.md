@@ -20,7 +20,7 @@ flowchart LR
   n01002d54["select_best_matching_entry_table_0x40c5cc0_stride_0x10\n0x01002d54"]:::root
   n01002f0c["combo_shot\n0x01002f0c"]:::root
   n01003104["leff_034\n0x01003104"]:::root
-  n01003354["deff_048_0_way_combo\n0x01003354"]:::root
+  n01003354["deff_body\n0x01003354"]:::root
   n01006704["any_multiball_running\n0x01006704"]:::root
   n0100a788["mode_switch_case_2_status_0x310_audit_0x45_init_chain\n0x0100a788"]:::root
   n0101795c["timed_battle_start_tasks_0x9c_0x68\n0x0101795c"]:::root
@@ -32,8 +32,8 @@ flowchart LR
   n010236e8["shot_multipliers_light\n0x010236e8"]:::root
   n010237ac["deff_0x32_for_award_record\n0x010237ac"]:::root
   n01023a84["lamps_by_table_040c6f58_player_byte_vs_limit\n0x01023a84"]:::root
-  n01023b10["deff_049_multipliers_lit\n0x01023b10"]:::root
-  n01023c5c["deff_050\n0x01023c5c"]:::root
+  n01023b10["deff_body_leff_0x24\n0x01023b10"]:::root
+  n01023c5c["deff_body_leff_0x26_snd_0x5b_0x5c_0x5d\n0x01023c5c"]:::root
   n01024924["start_task_0x5f_return_1\n0x01024924"]:::root
   n0102dad8["clear_player_u16_02112080\n0x0102dad8"]:::root
   n0102db28["lanes_left_hit\n0x0102db28"]:::root
@@ -62,7 +62,7 @@ flowchart LR
   n01000f18["bonus_multiplier_get\n0x01000f18"]:::gen
   n0000b598["object_slot_add_table_0x48_0x4c_error_log_0x12\n0x0000b598"]:::gen
   n01033e30["player_side\n0x01033e30"]:::named
-  n000251f4["snd_play\n0x000251f4"]:::named
+  n000251f4["fn\n0x000251f4"]:::named
   n0001ffd4["dmd_page_alloc\n0x0001ffd4"]:::named
   n0001fb78["dmd_clear_bg_page\n0x0001fb78"]:::gen
   n00023c7c["bitmap_draw2\n0x00023c7c"]:::named
@@ -83,9 +83,9 @@ flowchart LR
   n0002d1b4["udiv32\n0x0002d1b4"]:::gen
   n0002d71c["unsigned_divide_shift_subtract\n0x0002d71c"]:::gen
   n01002ac8["table_c5c7c_record\n0x01002ac8"]:::gen
-  n0001caf0["score_add\n0x0001caf0"]:::named
-  n00007c10["leff_start\n0x00007c10"]:::named
-  n00000c3c["audit_add\n0x00000c3c"]:::named
+  n0001caf0["fn\n0x0001caf0"]:::named
+  n00007c10["fn\n0x00007c10"]:::named
+  n00000c3c["fn\n0x00000c3c"]:::named
   n00007f1c["current_task_call_7f60_if_flag_0x20\n0x00007f1c"]:::gen
   n00007200["lamp_layer_alloc\n0x00007200"]:::gen
   n000076d0["lamp_bit_clear\n0x000076d0"]:::gen
@@ -106,7 +106,7 @@ flowchart LR
   n0000ab4c["task_create_replace\n0x0000ab4c"]:::gen
   n0101fdac["clu_start_allowed_and_player_side_mask_0x2111ebc_nibbles\n0x0101fdac"]:::gen
   n0101fcb4["record_accessor_0c6d00_x5\n0x0101fcb4"]:::gen
-  n000209b4["deff_start\n0x000209b4"]:::named
+  n000209b4["fn\n0x000209b4"]:::named
   n01022fc4["record_check_returns_mask\n0x01022fc4"]:::gen
   n0000b248["task_running\n0x0000b248"]:::named
   n00004f78["error_log\n0x00004f78"]:::named

@@ -64,19 +64,19 @@ flowchart LR
   n0001aa40["current_player\n0x0001aa40"]:::named
   n00000340["adj_get\n0x00000340"]:::named
   n010018b4["return_true_a\n0x010018b4"]:::gen
-  n0001caf0["score_add\n0x0001caf0"]:::named
-  n000209b4["deff_start\n0x000209b4"]:::named
+  n0001caf0["fn\n0x0001caf0"]:::named
+  n000209b4["fn\n0x000209b4"]:::named
   n0000b248["task_running\n0x0000b248"]:::named
   n0000acfc["task_sleep\n0x0000acfc"]:::named
-  n000251f4["snd_play\n0x000251f4"]:::named
+  n000251f4["fn\n0x000251f4"]:::named
   n0000b4b0["task_set_id\n0x0000b4b0"]:::gen
   n00017650["request_music_refresh\n0x00017650"]:::gen
   n0000b2ac["task_running_range\n0x0000b2ac"]:::named
   n0000af20["task_kill_range\n0x0000af20"]:::named
   n0000ab4c["task_create_replace\n0x0000ab4c"]:::gen
   n0000b598["object_slot_add_table_0x48_0x4c_error_log_0x12\n0x0000b598"]:::gen
-  n00007c10["leff_start\n0x00007c10"]:::named
-  n00000c3c["audit_add\n0x00000c3c"]:::named
+  n00007c10["fn\n0x00007c10"]:::named
+  n00000c3c["fn\n0x00000c3c"]:::named
   n00005a38["game_flag_clear\n0x00005a38"]:::named
   n010038c4["tasks_0xc3_to_0xc4_running\n0x010038c4"]:::gen
   n0000ae1c["task_kill\n0x0000ae1c"]:::named

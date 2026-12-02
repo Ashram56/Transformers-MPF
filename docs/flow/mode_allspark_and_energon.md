@@ -5,7 +5,7 @@ From the decompile by `rom/tools/gen_flow_modes.py` (tag code): 150 nodes (63 ro
 ```mermaid
 flowchart LR
   n0000bae8["bag_weighted_pick\n0x0000bae8"]:::root
-  n0000bc2c["bag_run_award\n0x0000bc2c"]:::root
+  n0000bc2c["fn\n0x0000bc2c"]:::root
   n00017ea0["is_adj_0x2a_eq_1_or_game_flag_0xf\n0x00017ea0"]:::root
   n01000e44["bonus_multiplier_add\n0x01000e44"]:::root
   n01001a70["bumblebee_letter_hit\n0x01001a70"]:::root
@@ -70,23 +70,23 @@ flowchart LR
   n0000e374["pointer_field_plus4_or_null\n0x0000e374"]:::gen
   n0000e3a0["array_get_checked\n0x0000e3a0"]:::gen
   n0000ba94["random_below\n0x0000ba94"]:::named
-  n00000c3c["audit_add\n0x00000c3c"]:::named
+  n00000c3c["fn\n0x00000c3c"]:::named
   n00000340["adj_get\n0x00000340"]:::named
   n00005b58["game_flag_test\n0x00005b58"]:::gen
   n0001aa40["current_player\n0x0001aa40"]:::named
   n010018b4["return_true_a\n0x010018b4"]:::gen
-  n0001caf0["score_add\n0x0001caf0"]:::named
-  n000209b4["deff_start\n0x000209b4"]:::named
+  n0001caf0["fn\n0x0001caf0"]:::named
+  n000209b4["fn\n0x000209b4"]:::named
   n010039a0["double_scoring_start\n0x010039a0"]:::gen
   n010017fc["side_byte_from_choice_word\n0x010017fc"]:::gen
   n01002ac8["table_c5c7c_record\n0x01002ac8"]:::gen
   n01002b28["tasks_0x92_to_0x93_running\n0x01002b28"]:::gen
   n01023538["shot_multiplier_get\n0x01023538"]:::gen
-  n00007c10["leff_start\n0x00007c10"]:::named
+  n00007c10["fn\n0x00007c10"]:::named
   n0000af20["task_kill_range\n0x0000af20"]:::named
   n0000aa04["task_create\n0x0000aa04"]:::named
   n010038c4["tasks_0xc3_to_0xc4_running\n0x010038c4"]:::gen
-  n000251f4["snd_play\n0x000251f4"]:::named
+  n000251f4["fn\n0x000251f4"]:::named
   n0100462c["tasks_0xac_to_0xae_running\n0x0100462c"]:::gen
   n01004050["record_accessor_0c5da0_x3\n0x01004050"]:::gen
   n01004080["store_disabled_switch_mask_01004080\n0x01004080"]:::gen

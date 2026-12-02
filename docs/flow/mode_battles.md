@@ -97,7 +97,7 @@ flowchart LR
   n01033918["award_audit_0x44_level4_5_start_all_modes_score_0x492\n0x01033918"]:::root
   n01033adc["award_audit_0x47_score_0x1e\n0x01033adc"]:::root
   n01033f94["player_side_init\n0x01033f94"]:::root
-  n01034198["deff_040_use_flippers_to\n0x01034198"]:::root
+  n01034198["deff_body\n0x01034198"]:::root
   n010359ac["call_010359f4_for_1_and_2_return_1\n0x010359ac"]:::root
   n010359f4["per_player_loop_11_records_0x0211210c_init_mode_chain\n0x010359f4"]:::root
   n01035ad0["call_010359f4_for_1_and_2\n0x01035ad0"]:::root
@@ -112,22 +112,22 @@ flowchart LR
   n0000b4b0["task_set_id\n0x0000b4b0"]:::gen
   n0000b534["task_get_flags\n0x0000b534"]:::gen
   n0000b56c["task_set_flags\n0x0000b56c"]:::gen
-  n00000c3c["audit_add\n0x00000c3c"]:::named
+  n00000c3c["fn\n0x00000c3c"]:::named
   n0000acfc["task_sleep\n0x0000acfc"]:::named
   n0000ae1c["task_kill\n0x0000ae1c"]:::named
-  n000209b4["deff_start\n0x000209b4"]:::named
+  n000209b4["fn\n0x000209b4"]:::named
   n0001aa40["current_player\n0x0001aa40"]:::named
   n0001cb0c["score_add_player\n0x0001cb0c"]:::named
   n0000b2ac["task_running_range\n0x0000b2ac"]:::named
   n0001abb4["next_up\n0x0001abb4"]:::named
-  n00019d30["ball_start\n0x00019d30"]:::named
+  n00019d30["starts_deff_0x1a_0x13_leff_0x10\n0x00019d30"]:::named
   n0002c75c["sdivmod64_a\n0x0002c75c"]:::gen
   n0002c124["sdivmod64_b\n0x0002c124"]:::gen
   n0002d24c["udivmod64\n0x0002d24c"]:::gen
   n01002ac8["table_c5c7c_record\n0x01002ac8"]:::gen
   n01002b28["tasks_0x92_to_0x93_running\n0x01002b28"]:::gen
-  n0001caf0["score_add\n0x0001caf0"]:::named
-  n00007c10["leff_start\n0x00007c10"]:::named
+  n0001caf0["fn\n0x0001caf0"]:::named
+  n00007c10["fn\n0x00007c10"]:::named
   n0000af20["task_kill_range\n0x0000af20"]:::named
   n0000aa04["task_create\n0x0000aa04"]:::named
   n01019058["game_flag_0x1e_test\n0x01019058"]:::gen
@@ -138,7 +138,7 @@ flowchart LR
   n010237ac["deff_0x32_for_award_record\n0x010237ac"]:::gen
   n010365c4["wizard_mb_hit\n0x010365c4"]:::gen
   n01010174["wizard_side_mode_hit\n0x01010174"]:::gen
-  n000251f4["snd_play\n0x000251f4"]:::named
+  n000251f4["fn\n0x000251f4"]:::named
   n0100ff58["game_flag_0x3d_test\n0x0100ff58"]:::gen
   n010067bc["any_timed_mode_running\n0x010067bc"]:::named
   n00005a88["game_flag_set\n0x00005a88"]:::named
