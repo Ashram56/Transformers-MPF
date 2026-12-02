@@ -86,7 +86,7 @@ flowchart LR
   n0000e714["noop_bit0_check\n0x0000e714"]:::gen
   n0000e3dc["hook_node_alloc_fatal_halt_5\n0x0000e3dc"]:::gen
   n00006da8["event_hook_add\n0x00006da8"]:::named
-  n00007c10["fn\n0x00007c10"]:::named
+  n00007c10["leff_start\n0x00007c10"]:::named
   n0000acfc["task_sleep\n0x0000acfc"]:::named
   n000179dc["post_events_0x0a_0x0b_flag_from_0000d8ac\n0x000179dc"]:::gen
   n0000b4b0["task_set_id\n0x0000b4b0"]:::gen
@@ -97,11 +97,11 @@ flowchart LR
   n0000abe8["task_create_with_arg\n0x0000abe8"]:::gen
   n00017b24["tasks_0x31_to_0x32_running\n0x00017b24"]:::gen
   n0103b4ac["serve_ball_2_when_device_ready\n0x0103b4ac"]:::gen
-  n000209b4["fn\n0x000209b4"]:::named
-  n00000c3c["fn\n0x00000c3c"]:::named
+  n000209b4["deff_start\n0x000209b4"]:::named
+  n00000c3c["audit_add\n0x00000c3c"]:::named
   n000182ac["extra_ball_event_0x22_post_and_lamp_update\n0x000182ac"]:::gen
   n0001803c["player_count_below_adj_0x1a\n0x0001803c"]:::gen
-  n0001caf0["fn\n0x0001caf0"]:::named
+  n0001caf0["score_add\n0x0001caf0"]:::named
   n000183ac["extra_ball_lamp_refresh_from_DAT_30e9a\n0x000183ac"]:::gen
   n0002fd80["memset\n0x0002fd80"]:::named
   n00018644["all_list_records_checksum_ok\n0x00018644"]:::gen
@@ -139,7 +139,7 @@ flowchart LR
   n000064f0["call_000064ac_for_each_0_to_3145c_if_31458\n0x000064f0"]:::gen
   n00003650["init_tables_then_loop_players_3330\n0x00003650"]:::gen
   n0000aa04["task_create\n0x0000aa04"]:::named
-  n000251f4["fn\n0x000251f4"]:::named
+  n000251f4["snd_play\n0x000251f4"]:::named
   n0001d668["player_count_below_adj_0x16\n0x0001d668"]:::gen
   n000041a0["lookup_3c60_then_3d40\n0x000041a0"]:::gen
   n00019378["set_375cc_add_375d0_adj_0x2c\n0x00019378"]:::gen

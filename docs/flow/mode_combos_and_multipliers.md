@@ -62,7 +62,7 @@ flowchart LR
   n01000f18["bonus_multiplier_get\n0x01000f18"]:::gen
   n0000b598["object_slot_add_table_0x48_0x4c_error_log_0x12\n0x0000b598"]:::gen
   n01033e30["player_side\n0x01033e30"]:::named
-  n000251f4["fn\n0x000251f4"]:::named
+  n000251f4["snd_play\n0x000251f4"]:::named
   n0001ffd4["dmd_page_alloc\n0x0001ffd4"]:::named
   n0001fb78["dmd_clear_bg_page\n0x0001fb78"]:::gen
   n00023c7c["bitmap_draw2\n0x00023c7c"]:::named
@@ -83,9 +83,9 @@ flowchart LR
   n0002d1b4["udiv32\n0x0002d1b4"]:::gen
   n0002d71c["unsigned_divide_shift_subtract\n0x0002d71c"]:::gen
   n01002ac8["table_c5c7c_record\n0x01002ac8"]:::gen
-  n0001caf0["fn\n0x0001caf0"]:::named
-  n00007c10["fn\n0x00007c10"]:::named
-  n00000c3c["fn\n0x00000c3c"]:::named
+  n0001caf0["score_add\n0x0001caf0"]:::named
+  n00007c10["leff_start\n0x00007c10"]:::named
+  n00000c3c["audit_add\n0x00000c3c"]:::named
   n00007f1c["current_task_call_7f60_if_flag_0x20\n0x00007f1c"]:::gen
   n00007200["lamp_layer_alloc\n0x00007200"]:::gen
   n000076d0["lamp_bit_clear\n0x000076d0"]:::gen
@@ -106,7 +106,7 @@ flowchart LR
   n0000ab4c["task_create_replace\n0x0000ab4c"]:::gen
   n0101fdac["clu_start_allowed_and_player_side_mask_0x2111ebc_nibbles\n0x0101fdac"]:::gen
   n0101fcb4["record_accessor_0c6d00_x5\n0x0101fcb4"]:::gen
-  n000209b4["fn\n0x000209b4"]:::named
+  n000209b4["deff_start\n0x000209b4"]:::named
   n01022fc4["record_check_returns_mask\n0x01022fc4"]:::gen
   n0000b248["task_running\n0x0000b248"]:::named
   n00004f78["error_log\n0x00004f78"]:::named

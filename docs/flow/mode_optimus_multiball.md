@@ -40,9 +40,9 @@ flowchart LR
   n01002b28["tasks_0x92_to_0x93_running\n0x01002b28"]:::gen
   n01023538["shot_multiplier_get\n0x01023538"]:::gen
   n0001aa40["current_player\n0x0001aa40"]:::named
-  n0001caf0["fn\n0x0001caf0"]:::named
-  n00007c10["fn\n0x00007c10"]:::named
-  n00000c3c["fn\n0x00000c3c"]:::named
+  n0001caf0["score_add\n0x0001caf0"]:::named
+  n00007c10["leff_start\n0x00007c10"]:::named
+  n00000c3c["audit_add\n0x00000c3c"]:::named
   n0000af20["task_kill_range\n0x0000af20"]:::named
   n0000aa04["task_create\n0x0000aa04"]:::named
   n01019058["game_flag_0x1e_test\n0x01019058"]:::gen
@@ -51,9 +51,9 @@ flowchart LR
   n0100de8c["flag_0x29_or_tasks_0xbf_running\n0x0100de8c"]:::gen
   n00000340["adj_get\n0x00000340"]:::named
   n0100be3c["game_flag_0x25_test\n0x0100be3c"]:::gen
-  n000251f4["fn\n0x000251f4"]:::named
+  n000251f4["snd_play\n0x000251f4"]:::named
   n01025ccc["clear_player_byte_2111f7b\n0x01025ccc"]:::gen
-  n000209b4["fn\n0x000209b4"]:::named
+  n000209b4["deff_start\n0x000209b4"]:::named
   n010260c4["game_flag_0x46_test\n0x010260c4"]:::gen
   n00005a88["game_flag_set\n0x00005a88"]:::named
   n00017650["request_music_refresh\n0x00017650"]:::gen
