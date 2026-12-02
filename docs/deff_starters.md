@@ -175,3 +175,7 @@ Update 2026-12-02 (c), the descriptor table and the "default display" bit (hint 
 ## Update 2026-12-02 (d): two of the 14 effects have an empty body
 
 Read in the export (code): `deff_022` at 0x0103dcf8 and `deff_008` at 0x0103ed5c are `void f(void){return;}`. Effects 22 and 8 therefore draw nothing by themselves; whatever shows while they are the active effect is the default display (descriptor bit 0, see update (c)) or what other tasks draw. Their starters are still unknown.
+
+## Update 2026-12-02 (e): more negatives for the 12 unknown starters
+
+Checked in the export and the ROM image (label: code): (1) no deff_start call with a non-literal id other than the ones already listed (0x000178b0, 0x0001da8c, 0x0001db40, 0x0102e9c0, wrappers 0x01006350 / 0x01006480 / 0x0100664c with literal ids); the console command at 0x000210d8 takes an id from text (`atoi`) and only serves a test console. (2) The `FUN_0000b7e4(id)` kills seen near 0x30, 0x31, 0x33, 0x7f, 0x8a, 0x99 are lamp-effect task kills (it matches tasks with flag 0x20 and id at +0x28, the same test as `leff_start` [0x00007c10]), not display-effect kills, so they say nothing about deff 48, 49, 51, 127, 138, 153. (3) The body entry points of the 14 effects appear nowhere else in the ROM as a word, outside the descriptor table (two hits at 0x01c156a0 and 0x0196083c are in the media area, not code). (4) Effects 22 and 8 have empty bodies (update d). The first start of the twelve stays open; the remaining route is a data table holding effect ids, not found yet.
