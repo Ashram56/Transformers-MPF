@@ -21,7 +21,7 @@ flowchart LR
   n01004520["add_1000_to_34c38_cap_50000_deff_0x87\n0x01004520"]:::root
   n0100457c["timer_add_seconds_adj_0x51_cap_90_34c3c\n0x0100457c"]:::root
   n01004618["task_0xac_running\n0x01004618"]:::root
-  n01004644["sub_01004644\n0x01004644"]:::root
+  n01004644["queue_push_0x34c40_score_snd_0x28d_deff_0x86\n0x01004644"]:::root
   n010047b8["fast_scoring_switch_hook\n0x010047b8"]:::root
   n01004950["start_task_0x88_arg_00034c6c_unless_attract\n0x01004950"]:::root
   n010049a8["tasks_0xac_0xae_end_when_0100462c\n0x010049a8"]:::root
@@ -45,7 +45,7 @@ flowchart LR
   n0102e8f8["player_byte_0211208f_from_adj_0x52\n0x0102e8f8"]:::root
   n0102e994["no_multiball_no_timed_mode\n0x0102e994"]:::root
   n0102e9c0["twobank_hit\n0x0102e9c0"]:::root
-  n010320a4["sub_010320a4\n0x010320a4"]:::root
+  n010320a4["award_player_dword_21120ec_deff_0x94_0x93_snd_0x270\n0x010320a4"]:::root
   n01032294["sub_01032294\n0x01032294"]:::root
   n01032344["deff_145_right_spinner\n0x01032344"]:::root
   n01032484["player_word_21120dc_set_0x9c4_or_clear_flag_1c\n0x01032484"]:::root
@@ -74,7 +74,7 @@ flowchart LR
   n0000b2ac["task_running_range\n0x0000b2ac"]:::named
   n0000af20["task_kill_range\n0x0000af20"]:::named
   n0000ab4c["task_create_replace\n0x0000ab4c"]:::gen
-  n0000b598["sub_0000b598\n0x0000b598"]:::gen
+  n0000b598["object_slot_add_table_0x48_0x4c_error_log_0x12\n0x0000b598"]:::gen
   n00007c10["leff_start\n0x00007c10"]:::named
   n00000c3c["audit_add\n0x00000c3c"]:::named
   n00005a38["game_flag_clear\n0x00005a38"]:::named

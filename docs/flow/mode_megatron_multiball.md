@@ -70,7 +70,7 @@ flowchart LR
   n000209b4["deff_start\n0x000209b4"]:::named
   n00017650["request_music_refresh\n0x00017650"]:::gen
   n01033e30["player_side\n0x01033e30"]:::named
-  n0000b598["sub_0000b598\n0x0000b598"]:::gen
+  n0000b598["object_slot_add_table_0x48_0x4c_error_log_0x12\n0x0000b598"]:::gen
   n00009888["sub_00009888\n0x00009888"]:::gen
   n0001fb94["dmd_clear_fg_page\n0x0001fb94"]:::gen
   n00021660["text_printf_msg\n0x00021660"]:::named

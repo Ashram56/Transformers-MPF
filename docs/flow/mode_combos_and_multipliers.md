@@ -24,7 +24,7 @@ flowchart LR
   n01006704["any_multiball_running\n0x01006704"]:::root
   n0100a788["sub_0100a788\n0x0100a788"]:::root
   n0101795c["timed_battle_start_tasks_0x9c_0x68\n0x0101795c"]:::root
-  n01020074["sub_01020074\n0x01020074"]:::root
+  n01020074["check_mode_record_score_x_0101fd34_deff_0x5b\n0x01020074"]:::root
   n01023048["battles_call_01022fc4_for_running\n0x01023048"]:::root
   n01023418["award_records_reset_for_player\n0x01023418"]:::root
   n01023538["shot_multiplier_get\n0x01023538"]:::root
@@ -60,7 +60,7 @@ flowchart LR
   n00005a38["game_flag_clear\n0x00005a38"]:::named
   n01000f00["sum_01000eac_01000ee0\n0x01000f00"]:::gen
   n01000f18["bonus_multiplier_get\n0x01000f18"]:::gen
-  n0000b598["sub_0000b598\n0x0000b598"]:::gen
+  n0000b598["object_slot_add_table_0x48_0x4c_error_log_0x12\n0x0000b598"]:::gen
   n01033e30["player_side\n0x01033e30"]:::named
   n000251f4["snd_play\n0x000251f4"]:::named
   n0001ffd4["dmd_page_alloc\n0x0001ffd4"]:::named

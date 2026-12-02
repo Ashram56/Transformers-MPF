@@ -75,7 +75,7 @@ flowchart LR
   n000209b4["deff_start\n0x000209b4"]:::named
   n0000aaf8["task_create_if_not_running\n0x0000aaf8"]:::gen
   n00005a38["game_flag_clear\n0x00005a38"]:::named
-  n0000b598["sub_0000b598\n0x0000b598"]:::gen
+  n0000b598["object_slot_add_table_0x48_0x4c_error_log_0x12\n0x0000b598"]:::gen
   n00009818["adj_get_7_if_31494_eq_5\n0x00009818"]:::gen
   n010307a0["adj_0x60_threshold_then_0103070c\n0x010307a0"]:::gen
   n01033e30["player_side\n0x01033e30"]:::named

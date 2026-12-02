@@ -451,3 +451,8 @@ address,name,origin_status,proposed_neutral_name
 00009818,adj_get_7_if_31494_eq_5,"code: 0x00009818: when _DAT_00031494 == 5, adj_get(7)",
 00006668,call_000065c4_for_each_0_to_3145c,"code: 0x00006668: FUN_000065c4(i) for i < _DAT_0003145c",
 000064f0,call_000064ac_for_each_0_to_3145c_if_31458,"code: 0x000064f0: when _DAT_00031458 != 0: FUN_000064ac(i) for i < _DAT_0003145c",
+01004644,queue_push_0x34c40_score_snd_0x28d_deff_0x86,"code: 0x01004644: score_add(_DAT_00034c38), push into queue 0x34c40 (head 0x34c68), snd_play(0x28d), deff_start(0x86)",
+010320a4,award_player_dword_21120ec_deff_0x94_0x93_snd_0x270,"code: 0x010320a4: score_add(player dword 0x21120ec), deff_start(0x94/0x93), leff_start(0x9b), snd_play(0x270)",
+01020074,check_mode_record_score_x_0101fd34_deff_0x5b,"code: 0x01020074: score_add(value*FUN_0101fd34()), deff_start(0x5b)",
+0000b598,object_slot_add_table_0x48_0x4c_error_log_0x12,"code: 0x0000b598: adds object in slot table at +0x48/+0x4c, error_log(0x12) on full",
+01022854,lamp_refresh_from_table_0x040c6d00,"code: 0x01022854: refreshes lamps from table 0x040c6d00",
