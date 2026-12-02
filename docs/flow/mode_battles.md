@@ -88,10 +88,10 @@ flowchart LR
   n010260d8["optimus_battle_gate\n0x010260d8"]:::root
   n0103096c["no_multiball_running\n0x0103096c"]:::root
   n01032f8c["sub_01032f8c\n0x01032f8c"]:::root
-  n01033244["sub_01033244\n0x01033244"]:::root
-  n010332e4["sub_010332e4\n0x010332e4"]:::root
+  n01033244["award_audit_0x41_mode_level1_start_all_modes\n0x01033244"]:::root
+  n010332e4["start_mode_level_by_FUN_0000febc_7_else_01033244\n0x010332e4"]:::root
   n01033354["sub_01033354\n0x01033354"]:::root
-  n01033488["sub_01033488\n0x01033488"]:::root
+  n01033488["award_audit_0x42_mode_level5_start_all_modes\n0x01033488"]:::root
   n01033530["sub_01033530\n0x01033530"]:::root
   n01033824["sub_01033824\n0x01033824"]:::root
   n01033918["sub_01033918\n0x01033918"]:::root

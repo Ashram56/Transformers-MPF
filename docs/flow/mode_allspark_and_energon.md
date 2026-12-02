@@ -30,16 +30,16 @@ flowchart LR
   n010236e8["shot_multipliers_light\n0x010236e8"]:::root
   n01023fc8["allspark_game_start\n0x01023fc8"]:::root
   n0102402c["allspark_bank_add\n0x0102402c"]:::root
-  n01024058["sub_01024058\n0x01024058"]:::root
-  n01024388["sub_01024388\n0x01024388"]:::root
+  n01024058["player_byte_2111f4f_nonzero\n0x01024058"]:::root
+  n01024388["FUN_01006350_0x34_0xea6_0x9f\n0x01024388"]:::root
   n010243b4["allspark_mystery_award\n0x010243b4"]:::root
-  n01024808["sub_01024808\n0x01024808"]:::root
+  n01024808["zero_if_u16_2111f48_equals_arg\n0x01024808"]:::root
   n01024924["start_task_0x5f_return_1\n0x01024924"]:::root
   n01024a60["multiball_start_with_flag_0x14\n0x01024a60"]:::root
   n01024b14["sub_01024b14\n0x01024b14"]:::root
-  n01024e90["sub_01024e90\n0x01024e90"]:::root
+  n01024e90["call_010325bc_return_1\n0x01024e90"]:::root
   n01024f24["sub_01024f24\n0x01024f24"]:::root
-  n01024fe8["sub_01024fe8\n0x01024fe8"]:::root
+  n01024fe8["set_flag_0x48_u16_2111f54_0x145_unless_set\n0x01024fe8"]:::root
   n01027b74["optimus_mb_a_hit\n0x01027b74"]:::root
   n01029bf4["optimus_mb_d_hit\n0x01029bf4"]:::root
   n0102c624["pops_grow\n0x0102c624"]:::root
@@ -106,7 +106,7 @@ flowchart LR
   n000077a0["lamp_set_bit_banks\n0x000077a0"]:::gen
   n00007814["lamp_set_bit\n0x00007814"]:::gen
   n0000d464["switch_bit_test_36902\n0x0000d464"]:::gen
-  n01039ad8["sub_01039ad8\n0x01039ad8"]:::gen
+  n01039ad8["dispatch_table_040d181c_handler_0x31634\n0x01039ad8"]:::gen
   n010237ac["deff_0x32_for_award_record\n0x010237ac"]:::gen
   n0000b2ac["task_running_range\n0x0000b2ac"]:::named
   n0000acfc["task_sleep\n0x0000acfc"]:::named
@@ -130,7 +130,7 @@ flowchart LR
   n01006350["sub_01006350\n0x01006350"]:::gen
   n0000ae1c["task_kill\n0x0000ae1c"]:::named
   n01000f18["bonus_multiplier_get\n0x01000f18"]:::gen
-  n0102c54c["sub_0102c54c\n0x0102c54c"]:::gen
+  n0102c54c["player_dword_02112054_get\n0x0102c54c"]:::gen
   n01017a78["timed_battle_add_seconds_0x9c\n0x01017a78"]:::gen
   n0101e528["timed_battle_add_seconds_0x9e\n0x0101e528"]:::gen
   n000177a4["leff_rule_dtor\n0x000177a4"]:::named

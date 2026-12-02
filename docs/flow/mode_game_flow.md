@@ -30,7 +30,7 @@ flowchart LR
   n0001dc14["task_2e\n0x0001dc14"]:::root
   n0001e328["sub_0001e328\n0x0001e328"]:::root
   n0001e810["sub_0001e810\n0x0001e810"]:::root
-  n01000d58["sub_01000d58\n0x01000d58"]:::root
+  n01000d58["player_init_flags_0x4a_0x4b_dword_2111ce0_0x1e848\n0x01000d58"]:::root
   n01001880["player_dword_02111cf8_from_adj_0x46\n0x01001880"]:::root
   n0100414c["tasks_0xac_0xae_end_return_1_b\n0x0100414c"]:::root
   n0100415c["tasks_0xac_0xae_end_return_1_a\n0x0100415c"]:::root
@@ -48,11 +48,11 @@ flowchart LR
   n01023130["sub_01023130\n0x01023130"]:::root
   n01023140["sub_01023140\n0x01023140"]:::root
   n01023418["award_records_reset_for_player\n0x01023418"]:::root
-  n010248b0["sub_010248b0\n0x010248b0"]:::root
+  n010248b0["call_01008528_return_1\n0x010248b0"]:::root
   n01024924["start_task_0x5f_return_1\n0x01024924"]:::root
   n01027fc4["flag_0x1f_clear_kill_0xb7_0xb8_if_010276e0\n0x01027fc4"]:::root
   n0102a0a8["flag_0x22_clear_kill_0xb9_0xba_if_01029754\n0x0102a0a8"]:::root
-  n0102b898["sub_0102b898\n0x0102b898"]:::root
+  n0102b898["call_each_object_method_0x94_list_000315f0\n0x0102b898"]:::root
   n0102d1ec["player_dword_02112054_3000_or_clear_flag_0x40\n0x0102d1ec"]:::root
   n0102d244["super_pops_level_reset\n0x0102d244"]:::root
   n0102e8f8["player_byte_0211208f_from_adj_0x52\n0x0102e8f8"]:::root
@@ -74,7 +74,7 @@ flowchart LR
   n01031aa4["deff_042_hands_free\n0x01031aa4"]:::root
   n01032484["player_word_21120dc_set_0x9c4_or_clear_flag_1c\n0x01032484"]:::root
   n010324dc["player_byte_02112103_clear_flag_4c\n0x010324dc"]:::root
-  n01033488["sub_01033488\n0x01033488"]:::root
+  n01033488["award_audit_0x42_mode_level5_start_all_modes\n0x01033488"]:::root
   n010359d4["if_adj_0x56_is_1_call_010359f4\n0x010359d4"]:::root
   n01035af0["wizard_requirement_set\n0x01035af0"]:::root
   n0103621c["wizard_clear_word_021121bc_all_players\n0x0103621c"]:::root
