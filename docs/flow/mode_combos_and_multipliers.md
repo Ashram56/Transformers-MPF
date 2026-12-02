@@ -100,8 +100,8 @@ flowchart LR
   n010365c4["wizard_mb_hit\n0x010365c4"]:::gen
   n01010174["wizard_side_mode_hit\n0x01010174"]:::gen
   n0000b2ac["task_running_range\n0x0000b2ac"]:::named
-  n010177ec["sub_010177ec\n0x010177ec"]:::gen
-  n01017924["sub_01017924\n0x01017924"]:::gen
+  n010177ec["word_35010_from_table_040c6a40_index_313c0\n0x010177ec"]:::gen
+  n01017924["value_100000_12500n_cap_500000\n0x01017924"]:::gen
   n00000340["adj_get\n0x00000340"]:::named
   n0000ab4c["task_create_replace\n0x0000ab4c"]:::gen
   n0101fdac["sub_0101fdac\n0x0101fdac"]:::gen
