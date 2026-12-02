@@ -1,6 +1,6 @@
 # Mode diagram: optimus_multiball
 
-From the decompile by `rom/tools/gen_flow_modes.py` (tag code): 78 nodes (29 roots = functions containing the addresses cited by `rom/rules/modes/optimus_multiball.md`), 122 edges, each node one ROM address, each edge a call in the caller body (roots and their direct callees; at most 3 unnamed callees per function, 150 nodes). Orange = root, blue = named, grey = unnamed. The rules text and values are in the spec; this diagram is the code structure behind it.
+From the decompile by `rom/tools/gen_flow_modes.py` (tag code): 78 nodes (29 roots = functions containing the addresses cited by `rom/rules/modes/optimus_multiball.md`), 123 edges, each node one ROM address, each edge a call in the caller body (roots and their direct callees; at most 3 unnamed callees per function, 150 nodes). Orange = root, blue = named, grey = unnamed. The rules text and values are in the spec; this diagram is the code structure behind it.
 
 ```mermaid
 flowchart LR
@@ -138,6 +138,7 @@ flowchart LR
   n010262f0 --> n00007c10
   n010262f0 --> n000251f4
   n01026418 --> n0001aa40
+  n01026418 --> n01025ccc
   n0102779c --> n0001aa40
   n0102781c --> n0102779c
   n01027874 --> n0001aa40

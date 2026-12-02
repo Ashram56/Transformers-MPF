@@ -25,19 +25,20 @@ flowchart LR
   n0001dc14["task_2e\n0x0001dc14"]:::root
   n0001e328["sub_0001e328\n0x0001e328"]:::root
   n0001e810["sub_0001e810\n0x0001e810"]:::root
-  n01000cd0["dmd_bitmap_animation_0x226c_128_frames\n0x01000cd0"]:::root
-  n010017fc["side_byte_from_choice_word\n0x010017fc"]:::root
+  n01000d58["sub_01000d58\n0x01000d58"]:::root
+  n01001880["sub_01001880\n0x01001880"]:::root
   n0100414c["tasks_0xac_0xae_end_return_1_b\n0x0100414c"]:::root
   n0100415c["tasks_0xac_0xae_end_return_1_a\n0x0100415c"]:::root
-  n01005d4c["sub_01005d4c\n0x01005d4c"]:::root
+  n01005e98["sub_01005e98\n0x01005e98"]:::root
   n01006138["sub_01006138\n0x01006138"]:::root
+  n01006200["sub_01006200\n0x01006200"]:::root
   n01007b40["start_task_0x5f_when_000180c8\n0x01007b40"]:::root
   n01007b74["sub_01007b74\n0x01007b74"]:::root
   n01008528["sub_01008528\n0x01008528"]:::root
   n01008684["sub_01008684\n0x01008684"]:::root
   n0100c8dc["sub_0100c8dc\n0x0100c8dc"]:::root
   n0100e768["sub_0100e768\n0x0100e768"]:::root
-  n0100fe5c["sub_0100fe5c\n0x0100fe5c"]:::root
+  n0100fea0["sub_0100fea0\n0x0100fea0"]:::root
   n01010428["sub_01010428\n0x01010428"]:::root
   n01023130["sub_01023130\n0x01023130"]:::root
   n01023140["sub_01023140\n0x01023140"]:::root
@@ -47,9 +48,9 @@ flowchart LR
   n01027fc4["sub_01027fc4\n0x01027fc4"]:::root
   n0102a0a8["sub_0102a0a8\n0x0102a0a8"]:::root
   n0102b898["sub_0102b898\n0x0102b898"]:::root
-  n0102d138["leff_029\n0x0102d138"]:::root
+  n0102d1ec["sub_0102d1ec\n0x0102d1ec"]:::root
   n0102d244["super_pops_level_reset\n0x0102d244"]:::root
-  n0102e88c["fast_scoring_set_hits_needed\n0x0102e88c"]:::root
+  n0102e8f8["sub_0102e8f8\n0x0102e8f8"]:::root
   n010313cc["switch_timeouts_add_for_switch\n0x010313cc"]:::root
   n01031420["switch_timeouts_expire_for_switch\n0x01031420"]:::root
   n01031470["switch_timeout_dispatch\n0x01031470"]:::root
@@ -66,10 +67,10 @@ flowchart LR
   n010319b0["side_choice_cursor_shift_up\n0x010319b0"]:::root
   n01031a04["leff_092\n0x01031a04"]:::root
   n01031aa4["deff_042_hands_free\n0x01031aa4"]:::root
-  n01032460["leff_152\n0x01032460"]:::root
+  n01032484["sub_01032484\n0x01032484"]:::root
   n010324dc["player_byte_02112103_clear_flag_4c\n0x010324dc"]:::root
   n01033488["sub_01033488\n0x01033488"]:::root
-  n010359ac["call_010359f4_for_1_and_2_return_1\n0x010359ac"]:::root
+  n010359d4["sub_010359d4\n0x010359d4"]:::root
   n01035af0["wizard_requirement_set\n0x01035af0"]:::root
   n0103621c["wizard_clear_word_021121bc_all_players\n0x0103621c"]:::root
   n0103686c["flag_3e_end_when_01036590\n0x0103686c"]:::root
@@ -144,11 +145,10 @@ flowchart LR
   n0002fea8["sub_0002fea8\n0x0002fea8"]:::gen
   n0001e8c0["tournament_get_type\n0x0001e8c0"]:::named
   n0001ec30["tournament_get\n0x0001ec30"]:::named
-  n0001ffd4["dmd_page_alloc\n0x0001ffd4"]:::named
-  n0001fb94["dmd_clear_fg_page\n0x0001fb94"]:::gen
-  n00023d28["bitmap_draw\n0x00023d28"]:::named
-  n000201f0["sub_000201f0\n0x000201f0"]:::gen
+  n010017fc["side_byte_from_choice_word\n0x010017fc"]:::gen
   n010049a8["tasks_0xac_0xae_end_when_0100462c\n0x010049a8"]:::gen
+  n000255d4["sub_000255d4\n0x000255d4"]:::gen
+  n00025854["sub_00025854\n0x00025854"]:::gen
   n0000e264 --> n00006eb8
   n0000e264 --> n0000e714
   n0000e264 --> n0000e3dc
@@ -302,29 +302,32 @@ flowchart LR
   n0001e810 --> n0000acfc
   n0001e810 --> n00020a90
   n0001e810 --> n00009ec8
-  n01000cd0 --> n0001ffd4
-  n01000cd0 --> n0001fb94
-  n01000cd0 --> n00023d28
-  n01000cd0 --> n000201f0
-  n01000cd0 --> n0000acfc
-  n010017fc --> n0001aa40
+  n01000d58 --> n00005b58
+  n01000d58 --> n0001aa40
+  n01000d58 --> n00005a38
+  n01001880 --> n00000340
+  n01001880 --> n0001aa40
+  n01001880 --> n010017fc
   n0100414c --> n010049a8
   n0100415c --> n010049a8
+  n01005e98 --> n0000ab4c
+  n01006138 --> n000255d4
   n01006138 --> n000251f4
   n01006138 --> n0000acfc
+  n01006138 --> n00025854
   n01007b40 --> n000180c8
   n01007b40 --> n0000ab4c
   n01007b74 --> n00018090
   n01007b74 --> n00018204
   n01007b74 --> n000209b4
   n01008528 --> n0000ab4c
-  n01008528 --> n00009ec8
+  n01008528 --> n00000c3c
   n01008684 --> n0001d7a0
   n0100c8dc --> n00005a38
   n0100c8dc --> n0000af20
   n0100e768 --> n00005a38
   n0100e768 --> n0000af20
-  n0100fe5c --> n0001aa40
+  n0100fea0 --> n00005a38
   n01023418 --> n00005b58
   n01023418 --> n0001aa40
   n01023418 --> n00005a38
@@ -334,9 +337,12 @@ flowchart LR
   n01027fc4 --> n0000af20
   n0102a0a8 --> n00005a38
   n0102a0a8 --> n0000af20
-  n0102d138 --> n0000acfc
+  n0102d1ec --> n00005b58
+  n0102d1ec --> n0001aa40
+  n0102d1ec --> n00005a38
   n0102d244 --> n0001aa40
-  n0102e88c --> n0001aa40
+  n0102e8f8 --> n00000340
+  n0102e8f8 --> n0001aa40
   n01031518 --> n0000aa04
   n01031518 --> n00005a38
   n01031590 --> n0001aa40
@@ -353,19 +359,18 @@ flowchart LR
   n01031848 --> n0001aa40
   n010318cc --> n0001aa40
   n01031928 --> n01031518
+  n0103196c --> n00005a88
+  n010319b0 --> n00005a88
   n01031a04 --> n0000acfc
   n01031aa4 --> n00007c10
   n01031aa4 --> n000251f4
-  n01031aa4 --> n0001ffd4
-  n01031aa4 --> n00023d28
+  n01032484 --> n00005b58
+  n01032484 --> n0001aa40
+  n01032484 --> n00005a38
   n010324dc --> n0001aa40
   n010324dc --> n00005a38
   n01033488 --> n00000c3c
-  n01033488 --> n0001aa40
-  n01033488 --> n0001caf0
-  n01033488 --> n00007c10
-  n01033488 --> n0000af20
-  n01033488 --> n0000aa04
+  n010359d4 --> n00000340
   n01035af0 --> n0001aa40
   n01035af0 --> n00000340
   n01035af0 --> n00005b58

@@ -1,6 +1,6 @@
 # Mode diagram: shaker
 
-From the decompile by `rom/tools/gen_flow_modes.py` (tag code): 26 nodes (7 roots = functions containing the addresses cited by `rom/rules/modes/shaker.md`), 25 edges, each node one ROM address, each edge a call in the caller body (roots and their direct callees; at most 3 unnamed callees per function, 150 nodes). Orange = root, blue = named, grey = unnamed. The rules text and values are in the spec; this diagram is the code structure behind it.
+From the decompile by `rom/tools/gen_flow_modes.py` (tag code): 25 nodes (7 roots = functions containing the addresses cited by `rom/rules/modes/shaker.md`), 24 edges, each node one ROM address, each edge a call in the caller body (roots and their direct callees; at most 3 unnamed callees per function, 150 nodes). Orange = root, blue = named, grey = unnamed. The rules text and values are in the spec; this diagram is the code structure behind it.
 
 ```mermaid
 flowchart LR
@@ -16,7 +16,6 @@ flowchart LR
   n00001d88["sub_00001d88\n0x00001d88"]:::gen
   n00001f10["sub_00001f10\n0x00001f10"]:::gen
   n00005e20["coil_pulse\n0x00005e20"]:::named
-  n00001bdc["sum8_bytes\n0x00001bdc"]:::gen
   n0001caf0["score_add\n0x0001caf0"]:::named
   n0001aa40["current_player\n0x0001aa40"]:::named
   n00020a90["deff_is_active\n0x00020a90"]:::gen
@@ -35,7 +34,7 @@ flowchart LR
   n00002078 --> n00001d88
   n00002078 --> n00001f10
   n00005fd4 --> n00005e20
-  n00005fd4 --> n00001bdc
+  n00005fd4 --> n00004f78
   n01004644 --> n0001caf0
   n01004644 --> n0001aa40
   n01004644 --> n00020a90
@@ -44,8 +43,7 @@ flowchart LR
   n01004644 --> n000209b4
   n01004644 --> n000251f4
   n01004644 --> n00007c10
-  n01004644 --> n00000340
-  n01004644 --> n0103070c
+  n01004644 --> n010307a0
   n0103070c --> n00001ecc
   n0103070c --> n00002078
   n0103070c --> n00004f78

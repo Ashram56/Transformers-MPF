@@ -133,6 +133,7 @@ edge,FUN_010262f0,0x010262f0,deff_start,0x000209b4,code: call to deff_start in t
 edge,FUN_010262f0,0x010262f0,leff_start,0x00007c10,code: call to leff_start in the body of FUN_010262f0 (0x010262f0)
 edge,FUN_010262f0,0x010262f0,snd_play,0x000251f4,code: call to snd_play in the body of FUN_010262f0 (0x010262f0)
 edge,FUN_01026418,0x01026418,current_player,0x0001aa40,code: call to current_player in the body of FUN_01026418 (0x01026418)
+edge,FUN_01026418,0x01026418,FUN_01025ccc,0x01025ccc,code: call to FUN_01025ccc in the body of FUN_01026418 (0x01026418)
 edge,FUN_0102779c,0x0102779c,current_player,0x0001aa40,code: call to current_player in the body of FUN_0102779c (0x0102779c)
 edge,FUN_0102781c,0x0102781c,FUN_0102779c,0x0102779c,code: call to FUN_0102779c in the body of FUN_0102781c (0x0102781c)
 edge,FUN_01027874,0x01027874,current_player,0x0001aa40,code: call to current_player in the body of FUN_01027874 (0x01027874)

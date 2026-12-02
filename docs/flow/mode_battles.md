@@ -1,6 +1,6 @@
 # Mode diagram: battles
 
-From the decompile by `rom/tools/gen_flow_modes.py` (tag code): 150 nodes (103 roots = functions containing the addresses cited by `rom/rules/modes/battles.md`), 369 edges, each node one ROM address, each edge a call in the caller body (roots and their direct callees; at most 3 unnamed callees per function, 150 nodes). Orange = root, blue = named, grey = unnamed. The rules text and values are in the spec; this diagram is the code structure behind it.
+From the decompile by `rom/tools/gen_flow_modes.py` (tag code): 150 nodes (103 roots = functions containing the addresses cited by `rom/rules/modes/battles.md`), 346 edges, each node one ROM address, each edge a call in the caller body (roots and their direct callees; at most 3 unnamed callees per function, 150 nodes). Orange = root, blue = named, grey = unnamed. The rules text and values are in the spec; this diagram is the code structure behind it.
 
 ```mermaid
 flowchart LR
@@ -15,7 +15,7 @@ flowchart LR
   n0100ff80["side_mode_gate\n0x0100ff80"]:::root
   n0100fff0["wizard_side_mode_start\n0x0100fff0"]:::root
   n01012178["sub_01012178\n0x01012178"]:::root
-  n01012214["sub_01012214\n0x01012214"]:::root
+  n0101224c["sub_0101224c\n0x0101224c"]:::root
   n01012318["sub_01012318\n0x01012318"]:::root
   n0101245c["sub_0101245c\n0x0101245c"]:::root
   n01012508["sub_01012508\n0x01012508"]:::root
@@ -130,10 +130,6 @@ flowchart LR
   n00007c10["leff_start\n0x00007c10"]:::named
   n0000af20["task_kill_range\n0x0000af20"]:::named
   n0000aa04["task_create\n0x0000aa04"]:::named
-  n00004f78["error_log\n0x00004f78"]:::named
-  n0000a4d0["sub_0000a4d0\n0x0000a4d0"]:::gen
-  n0002fd80["memset\n0x0002fd80"]:::named
-  n0000a794["sub_0000a794\n0x0000a794"]:::gen
   n01019058["game_flag_0x1e_test\n0x01019058"]:::gen
   n01027698["game_flag_0x1f_test\n0x01027698"]:::gen
   n0102970c["game_flag_0x22_test\n0x0102970c"]:::gen
@@ -147,13 +143,17 @@ flowchart LR
   n010067bc["any_timed_mode_running\n0x010067bc"]:::named
   n00005a88["game_flag_set\n0x00005a88"]:::named
   n0000ab4c["task_create_replace\n0x0000ab4c"]:::gen
-  n01006480["sub_01006480\n0x01006480"]:::gen
+  n01006878["wait_display_idle\n0x01006878"]:::named
+  n00020a90["deff_is_active\n0x00020a90"]:::gen
   n010122e0["sub_010122e0\n0x010122e0"]:::gen
   n00000340["adj_get\n0x00000340"]:::named
   n00005a38["game_flag_clear\n0x00005a38"]:::named
   n010121f4["tasks_0xaa_to_0xab_running\n0x010121f4"]:::gen
   n00017650["request_music_refresh\n0x00017650"]:::gen
   n01012144["record_accessor_0c67d0_x6\n0x01012144"]:::gen
+  n00025924["snd_call_sample_count\n0x00025924"]:::named
+  n01012770["sub_01012770\n0x01012770"]:::gen
+  n01014148["sub_01014148\n0x01014148"]:::gen
   n00019e44 --> n0000b248
   n00019e44 --> n00006e50
   n00019e44 --> n0000b4b0
@@ -181,10 +181,7 @@ flowchart LR
   n01002f0c --> n0000af20
   n01002f0c --> n0000aa04
   n010062f0 --> n0000b248
-  n010062f0 --> n00004f78
-  n010062f0 --> n0000a4d0
-  n010062f0 --> n0002fd80
-  n010062f0 --> n0000a794
+  n010062f0 --> n0000aa04
   n01006704 --> n01019058
   n01006704 --> n01027698
   n01006704 --> n0102970c
@@ -212,7 +209,11 @@ flowchart LR
   n0100fff0 --> n0001aa40
   n0100fff0 --> n00000c3c
   n0100fff0 --> n01035af0
-  n01012214 --> n01006480
+  n0101224c --> n01006878
+  n0101224c --> n0000acfc
+  n0101224c --> n0100683c
+  n0101224c --> n00020a90
+  n0101224c --> n0000b4b0
   n01012318 --> n0000b2ac
   n01012318 --> n0000af20
   n01012318 --> n0001aa40
@@ -233,11 +234,15 @@ flowchart LR
   n01012508 --> n0001caf0
   n01012508 --> n0001aa40
   n01012508 --> n000209b4
+  n01012508 --> n00025924
   n010127c8 --> n010121f4
   n010127c8 --> n0000af20
+  n010127c8 --> n01012770
   n010141a4 --> n0000b248
   n010141a4 --> n0000acfc
+  n010141a4 --> n01006878
   n010141a4 --> n0100683c
+  n010141a4 --> n01014148
   n010141a4 --> n0000b4b0
   n010142dc --> n0000b2ac
   n010142dc --> n0000af20
@@ -258,6 +263,7 @@ flowchart LR
   n01014638 --> n0001caf0
   n01014638 --> n0001aa40
   n01014638 --> n000209b4
+  n01014638 --> n00025924
   n01014638 --> n0000af20
   n01014970 --> n0000af20
   n01015dc0 --> n0000b2ac
@@ -275,16 +281,16 @@ flowchart LR
   n01015f8c --> n0001caf0
   n01015f8c --> n0001aa40
   n01015f8c --> n000209b4
+  n01015f8c --> n00025924
   n01015f8c --> n00000340
   n01015f8c --> n0000ae1c
   n010161e4 --> n00007c10
-  n010161e4 --> n0001aa40
-  n010161e4 --> n00004f78
-  n010161e4 --> n00006e50
-  n010161e4 --> n00005a38
+  n010161e4 --> n0001caf0
   n0101633c --> n0000af20
+  n01017824 --> n01006878
   n01017824 --> n0000acfc
   n01017824 --> n0100683c
+  n01017824 --> n00020a90
   n01017824 --> n0001aa40
   n0101795c --> n0000b2ac
   n0101795c --> n0000af20
@@ -301,9 +307,11 @@ flowchart LR
   n01017b24 --> n0001caf0
   n01017b24 --> n0001aa40
   n01017b24 --> n000209b4
+  n01017b24 --> n00025924
   n01017d98 --> n0000af20
   n01017d98 --> n01017d40
   n01018884 --> n0000b248
+  n01018884 --> n00020a90
   n010190e0 --> n0001aa40
   n01019150 --> n00000340
   n01019150 --> n0001caf0
@@ -316,6 +324,7 @@ flowchart LR
   n01019294 --> n0001caf0
   n01019294 --> n0001aa40
   n01019294 --> n000209b4
+  n01019294 --> n00025924
   n01019294 --> n00005a88
   n01019518 --> n01019058
   n01019518 --> n00005a38
@@ -344,6 +353,7 @@ flowchart LR
   n0101afbc --> n0001caf0
   n0101afbc --> n0001aa40
   n0101afbc --> n000209b4
+  n0101afbc --> n00025924
   n0101afbc --> n0000af20
   n0101afbc --> n00000340
   n0101b328 --> n0000af20
@@ -364,6 +374,7 @@ flowchart LR
   n0101cc6c --> n0001caf0
   n0101cc6c --> n0001aa40
   n0101cc6c --> n000209b4
+  n0101cc6c --> n00025924
   n0101ceb8 --> n0000af20
   n0101e400 --> n0000b2ac
   n0101e400 --> n0000af20
@@ -381,6 +392,7 @@ flowchart LR
   n0101e5d4 --> n0001caf0
   n0101e5d4 --> n0001aa40
   n0101e5d4 --> n000209b4
+  n0101e5d4 --> n00025924
   n0101e8ac --> n0000af20
   n0101fd34 --> n0001aa40
   n0101fdac --> n01022ca8
@@ -411,6 +423,7 @@ flowchart LR
   n01022cf8 --> n01022ca8
   n01022cf8 --> n0001aa40
   n01022cf8 --> n010229ec
+  n01022cf8 --> n00017650
   n01022d7c --> n0001aa40
   n01022dbc --> n0001aa40
   n01022e08 --> n0001aa40
@@ -418,11 +431,7 @@ flowchart LR
   n01022e08 --> n00000c3c
   n01022e08 --> n01035af0
   n01022e08 --> n010229ec
-  n01022f34 --> n0001aa40
-  n01022f34 --> n0101fe98
-  n01022f34 --> n00000c3c
-  n01022f34 --> n01035af0
-  n01022f34 --> n010229ec
+  n01022f34 --> n01022e08
   n01023048 --> n00017650
   n01023058 --> n00000c3c
   n01023058 --> n0001aa40
@@ -432,7 +441,6 @@ flowchart LR
   n01023150 --> n0001aa40
   n01023538 --> n0000b248
   n01023538 --> n0001aa40
-  n01023538 --> n00004f78
   n01024b14 --> n010067bc
   n01024b14 --> n01017a78
   n01024b14 --> n0101e528
@@ -448,55 +456,25 @@ flowchart LR
   n01033244 --> n010237ac
   n01033244 --> n010365c4
   n01033244 --> n01010174
-  n01033244 --> n0001aa40
-  n01033244 --> n0001caf0
-  n01033244 --> n00007c10
-  n01033244 --> n0000af20
-  n01033244 --> n0000aa04
   n010332e4 --> n01033244
   n01033354 --> n01033244
   n01033354 --> n01006704
-  n01033354 --> n0001aa40
-  n01033354 --> n00004f78
-  n01033354 --> n00006e50
-  n01033354 --> n00005a38
   n01033488 --> n00000c3c
   n01033488 --> n010237ac
   n01033488 --> n010365c4
   n01033488 --> n01010174
-  n01033488 --> n0001aa40
-  n01033488 --> n0001caf0
-  n01033488 --> n00007c10
-  n01033488 --> n0000af20
-  n01033488 --> n0000aa04
   n01033530 --> n0000b248
   n01033530 --> n0000ae1c
-  n01033530 --> n0001aa40
-  n01033530 --> n00004f78
-  n01033530 --> n00006e50
-  n01033530 --> n00005a38
   n01033824 --> n00000c3c
   n01033824 --> n010237ac
   n01033824 --> n010365c4
   n01033824 --> n01010174
-  n01033824 --> n0001aa40
-  n01033824 --> n00004f78
-  n01033824 --> n00006e50
-  n01033824 --> n00005a38
   n01033918 --> n00000c3c
   n01033918 --> n010237ac
   n01033918 --> n010365c4
   n01033918 --> n01010174
-  n01033918 --> n0001aa40
-  n01033918 --> n00004f78
-  n01033918 --> n00006e50
-  n01033918 --> n00005a38
   n01033adc --> n00000c3c
   n01033adc --> n01022cf8
-  n01033adc --> n0001aa40
-  n01033adc --> n00004f78
-  n01033adc --> n00006e50
-  n01033adc --> n00005a38
   n01033f94 --> n00000340
   n01033f94 --> n0001aa40
   n01034198 --> n0001aa40
@@ -510,7 +488,6 @@ flowchart LR
   n01035af0 --> n00000340
   n01035af0 --> n00005a88
   n01035af0 --> n00000c3c
-  n01035af0 --> n00004f78
   n01035db4 --> n0001aa40
   n01035ea8 --> n0001aa40
   n010363b4 --> n01006704

@@ -11,7 +11,6 @@ node,FUN_00001e50,0x00001e50,,,"code: rom/code/tf_decompiled.c header ""// ==== 
 node,FUN_00001d88,0x00001d88,,,"code: rom/code/tf_decompiled.c header ""// ==== 00001d88 FUN_00001d88"""
 node,FUN_00001f10,0x00001f10,,,"code: rom/code/tf_decompiled.c header ""// ==== 00001f10 FUN_00001f10"""
 node,coil_pulse,0x00005e20,,,"code: rom/code/tf_decompiled.c header ""// ==== 00005e20 coil_pulse"""
-node,FUN_00001bdc,0x00001bdc,,,"code: rom/code/tf_decompiled.c header ""// ==== 00001bdc FUN_00001bdc"""
 node,score_add,0x0001caf0,,,"code: rom/code/tf_decompiled.c header ""// ==== 0001caf0 score_add"""
 node,current_player,0x0001aa40,,,"code: rom/code/tf_decompiled.c header ""// ==== 0001aa40 current_player"""
 node,FUN_00020a90,0x00020a90,,,"code: rom/code/tf_decompiled.c header ""// ==== 00020a90 FUN_00020a90"""
@@ -30,7 +29,7 @@ edge,FUN_00002078,0x00002078,FUN_00001e50,0x00001e50,code: call to FUN_00001e50 
 edge,FUN_00002078,0x00002078,FUN_00001d88,0x00001d88,code: call to FUN_00001d88 in the body of FUN_00002078 (0x00002078)
 edge,FUN_00002078,0x00002078,FUN_00001f10,0x00001f10,code: call to FUN_00001f10 in the body of FUN_00002078 (0x00002078)
 edge,coilgroup_pulse,0x00005fd4,coil_pulse,0x00005e20,code: call to coil_pulse in the body of coilgroup_pulse (0x00005fd4)
-edge,coilgroup_pulse,0x00005fd4,FUN_00001bdc,0x00001bdc,code: call to FUN_00001bdc in the body of coilgroup_pulse (0x00005fd4)
+edge,coilgroup_pulse,0x00005fd4,error_log,0x00004f78,code: call to error_log in the body of coilgroup_pulse (0x00005fd4)
 edge,FUN_01004644,0x01004644,score_add,0x0001caf0,code: call to score_add in the body of FUN_01004644 (0x01004644)
 edge,FUN_01004644,0x01004644,current_player,0x0001aa40,code: call to current_player in the body of FUN_01004644 (0x01004644)
 edge,FUN_01004644,0x01004644,FUN_00020a90,0x00020a90,code: call to FUN_00020a90 in the body of FUN_01004644 (0x01004644)
@@ -39,8 +38,7 @@ edge,FUN_01004644,0x01004644,any_multiball_running,0x01006704,code: call to any_
 edge,FUN_01004644,0x01004644,deff_start,0x000209b4,code: call to deff_start in the body of FUN_01004644 (0x01004644)
 edge,FUN_01004644,0x01004644,snd_play,0x000251f4,code: call to snd_play in the body of FUN_01004644 (0x01004644)
 edge,FUN_01004644,0x01004644,leff_start,0x00007c10,code: call to leff_start in the body of FUN_01004644 (0x01004644)
-edge,FUN_01004644,0x01004644,adj_get,0x00000340,code: call to adj_get in the body of FUN_01004644 (0x01004644)
-edge,FUN_01004644,0x01004644,FUN_0103070c,0x0103070c,code: call to FUN_0103070c in the body of FUN_01004644 (0x01004644)
+edge,FUN_01004644,0x01004644,FUN_010307a0,0x010307a0,code: call to FUN_010307a0 in the body of FUN_01004644 (0x01004644)
 edge,FUN_0103070c,0x0103070c,FUN_00001ecc,0x00001ecc,code: call to FUN_00001ecc in the body of FUN_0103070c (0x0103070c)
 edge,FUN_0103070c,0x0103070c,FUN_00002078,0x00002078,code: call to FUN_00002078 in the body of FUN_0103070c (0x0103070c)
 edge,FUN_0103070c,0x0103070c,error_log,0x00004f78,code: call to error_log in the body of FUN_0103070c (0x0103070c)

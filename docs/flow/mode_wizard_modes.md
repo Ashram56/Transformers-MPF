@@ -1,6 +1,6 @@
 # Mode diagram: wizard_modes
 
-From the decompile by `rom/tools/gen_flow_modes.py` (tag code): 99 nodes (37 roots = functions containing the addresses cited by `rom/rules/modes/wizard_modes.md`), 134 edges, each node one ROM address, each edge a call in the caller body (roots and their direct callees; at most 3 unnamed callees per function, 150 nodes). Orange = root, blue = named, grey = unnamed. The rules text and values are in the spec; this diagram is the code structure behind it.
+From the decompile by `rom/tools/gen_flow_modes.py` (tag code): 99 nodes (37 roots = functions containing the addresses cited by `rom/rules/modes/wizard_modes.md`), 135 edges, each node one ROM address, each edge a call in the caller body (roots and their direct callees; at most 3 unnamed callees per function, 150 nodes). Orange = root, blue = named, grey = unnamed. The rules text and values are in the spec; this diagram is the code structure behind it.
 
 ```mermaid
 flowchart LR
@@ -61,6 +61,7 @@ flowchart LR
   n0101c8a4["task_0xa0_running\n0x0101c8a4"]:::gen
   n000180c8["stat_counter_increment\n0x000180c8"]:::gen
   n0000ab4c["task_create_replace\n0x0000ab4c"]:::gen
+  n00017650["request_music_refresh\n0x00017650"]:::gen
   n010237ac["deff_0x32_for_award_record\n0x010237ac"]:::gen
   n0000b2ac["task_running_range\n0x0000b2ac"]:::named
   n0000acfc["task_sleep\n0x0000acfc"]:::named
@@ -74,7 +75,6 @@ flowchart LR
   n000209b4["deff_start\n0x000209b4"]:::named
   n0000aaf8["task_create_if_not_running\n0x0000aaf8"]:::gen
   n00005a38["game_flag_clear\n0x00005a38"]:::named
-  n00017650["request_music_refresh\n0x00017650"]:::gen
   n0000b598["sub_0000b598\n0x0000b598"]:::gen
   n00009818["sub_00009818\n0x00009818"]:::gen
   n010307a0["adj_0x60_threshold_then_0103070c\n0x010307a0"]:::gen
@@ -123,6 +123,7 @@ flowchart LR
   n010067bc --> n0101c8a4
   n01007b40 --> n000180c8
   n01007b40 --> n0000ab4c
+  n01007b40 --> n00017650
   n0100a788 --> n00000c3c
   n0100a788 --> n010237ac
   n0100a788 --> n010365c4

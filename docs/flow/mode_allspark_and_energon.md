@@ -1,6 +1,6 @@
 # Mode diagram: allspark_and_energon
 
-From the decompile by `rom/tools/gen_flow_modes.py` (tag code): 150 nodes (62 roots = functions containing the addresses cited by `rom/rules/modes/allspark_and_energon.md`), 249 edges, each node one ROM address, each edge a call in the caller body (roots and their direct callees; at most 3 unnamed callees per function, 150 nodes). Orange = root, blue = named, grey = unnamed. The rules text and values are in the spec; this diagram is the code structure behind it.
+From the decompile by `rom/tools/gen_flow_modes.py` (tag code): 150 nodes (63 roots = functions containing the addresses cited by `rom/rules/modes/allspark_and_energon.md`), 247 edges, each node one ROM address, each edge a call in the caller body (roots and their direct callees; at most 3 unnamed callees per function, 150 nodes). Orange = root, blue = named, grey = unnamed. The rules text and values are in the spec; this diagram is the code structure behind it.
 
 ```mermaid
 flowchart LR
@@ -50,6 +50,7 @@ flowchart LR
   n01030908["player_byte_021120cb_clear_store_switch_mask\n0x01030908"]:::root
   n01030934["energon_set_value\n0x01030934"]:::root
   n0103096c["no_multiball_running\n0x0103096c"]:::root
+  n01030984["sub_01030984\n0x01030984"]:::root
   n010309a4["energon_hit\n0x010309a4"]:::root
   n01030f80["lamps_040c7630_update\n0x01030f80"]:::root
   n010312e4["sub_010312e4\n0x010312e4"]:::root
@@ -67,7 +68,7 @@ flowchart LR
   n0103aff4["multiball_start_adding_balls\n0x0103aff4"]:::root
   n0105233c["parse_dollar_hex_string\n0x0105233c"]:::root
   n0000e374["sub_0000e374\n0x0000e374"]:::gen
-  n0000e3a0["sub_0000e3a0\n0x0000e3a0"]:::gen
+  n0000e3a0["array_get_checked\n0x0000e3a0"]:::gen
   n0000ba94["random_below\n0x0000ba94"]:::named
   n00000c3c["audit_add\n0x00000c3c"]:::named
   n00000340["adj_get\n0x00000340"]:::named
@@ -86,8 +87,6 @@ flowchart LR
   n0000aa04["task_create\n0x0000aa04"]:::named
   n010038c4["tasks_0xc3_to_0xc4_running\n0x010038c4"]:::gen
   n000251f4["snd_play\n0x000251f4"]:::named
-  n00024ac8["snd_handle_next\n0x00024ac8"]:::gen
-  n00025044["snd_resolve_call\n0x00025044"]:::named
   n0100462c["tasks_0xac_to_0xae_running\n0x0100462c"]:::gen
   n01004050["record_accessor_0c5da0_x3\n0x01004050"]:::gen
   n01004080["store_disabled_switch_mask_01004080\n0x01004080"]:::gen
@@ -103,16 +102,15 @@ flowchart LR
   n0101c8a4["task_0xa0_running\n0x0101c8a4"]:::gen
   n000180c8["stat_counter_increment\n0x000180c8"]:::gen
   n0000ab4c["task_create_replace\n0x0000ab4c"]:::gen
+  n00017650["request_music_refresh\n0x00017650"]:::gen
   n000077a0["lamp_set_bit_banks\n0x000077a0"]:::gen
   n00007814["lamp_set_bit\n0x00007814"]:::gen
-  n00009ec8["nvram_unlock\n0x00009ec8"]:::named
   n0000d464["switch_bit_test_36902\n0x0000d464"]:::gen
-  n00001bdc["sum8_bytes\n0x00001bdc"]:::gen
+  n01039ad8["sub_01039ad8\n0x01039ad8"]:::gen
   n010237ac["deff_0x32_for_award_record\n0x010237ac"]:::gen
   n0000b2ac["task_running_range\n0x0000b2ac"]:::named
   n0000acfc["task_sleep\n0x0000acfc"]:::named
   n0100ae6c["megatron_lock_gate\n0x0100ae6c"]:::gen
-  n00017650["request_music_refresh\n0x00017650"]:::gen
   n0100be84["flag_0x25_or_tasks_0xbb_to_0xbc_running\n0x0100be84"]:::gen
   n0100bdcc["record_accessor_0c63e4_x7\n0x0100bdcc"]:::gen
   n00025924["snd_call_sample_count\n0x00025924"]:::named
@@ -151,9 +149,11 @@ flowchart LR
   n01004394["fast_scoring_start\n0x01004394"]:::gen
   n0102e88c["fast_scoring_set_hits_needed\n0x0102e88c"]:::gen
   n0000d480["sw_is_disabled\n0x0000d480"]:::named
+  n01006ae0["sub_01006ae0\n0x01006ae0"]:::gen
   n00007714["lamp_clear_bit_banks_and_blink\n0x00007714"]:::gen
   n00017728["sub_00017728\n0x00017728"]:::gen
   n00017500["sub_00017500\n0x00017500"]:::gen
+  n01032510["mode_value_from_byte_02112103\n0x01032510"]:::gen
   n0000bae8 --> n0000e374
   n0000bae8 --> n0000e3a0
   n0000bae8 --> n0000ba94
@@ -179,8 +179,6 @@ flowchart LR
   n01002f0c --> n0000aa04
   n01003a64 --> n010038c4
   n01003a64 --> n000251f4
-  n01003a64 --> n00024ac8
-  n01003a64 --> n00025044
   n010047b8 --> n0100462c
   n010047b8 --> n01004050
   n010047b8 --> n01004080
@@ -199,12 +197,13 @@ flowchart LR
   n010067bc --> n0101c8a4
   n01007b40 --> n000180c8
   n01007b40 --> n0000ab4c
+  n01007b40 --> n00017650
   n01008528 --> n000077a0
   n01008528 --> n00007814
   n01008528 --> n0000ab4c
-  n01008528 --> n00009ec8
+  n01008528 --> n00000c3c
   n0100a754 --> n0000d464
-  n0100a754 --> n00001bdc
+  n0100a754 --> n01039ad8
   n0100a788 --> n00000c3c
   n0100a788 --> n010237ac
   n0100a788 --> n010365c4
@@ -273,6 +272,7 @@ flowchart LR
   n010236e8 --> n00017650
   n01023fc8 --> n0001aa40
   n0102402c --> n0001aa40
+  n0102402c --> n00017650
   n01024058 --> n0001aa40
   n01024388 --> n01006350
   n010243b4 --> n01024058
@@ -345,6 +345,8 @@ flowchart LR
   n01030908 --> n0001aa40
   n01030908 --> n010308a8
   n0103096c --> n01006704
+  n01030984 --> n0000acfc
+  n01030984 --> n01006ae0
   n010309a4 --> n0103096c
   n010309a4 --> n00007c10
   n010309a4 --> n000251f4
@@ -363,35 +365,31 @@ flowchart LR
   n010312e4 --> n00006da8
   n010312e4 --> n00017500
   n01032280 --> n00005b58
+  n010325bc --> n01032510
   n010325bc --> n0001aa40
   n010325bc --> n00005a88
   n010325bc --> n0000aa04
-  n010325bc --> n00009ec8
-  n01032d2c --> n0001aa40
+  n010325bc --> n00000c3c
+  n01032d2c --> n0001caf0
   n01032f8c --> n0000aaf8
   n01032f8c --> n0000b248
   n01032f8c --> n00000c3c
   n01033a28 --> n010047b8
   n01033a28 --> n01003a64
   n01033a28 --> n010309a4
-  n01033a28 --> n0001aa40
   n01033a64 --> n010047b8
   n01033a64 --> n01003a64
   n01033a64 --> n010309a4
-  n01033a64 --> n0001aa40
   n01033aa0 --> n010047b8
   n01033aa0 --> n01003a64
   n01033aa0 --> n010309a4
-  n01033aa0 --> n0001aa40
   n01033adc --> n00000c3c
   n01033adc --> n010047b8
   n01033adc --> n01003a64
-  n01033adc --> n0001aa40
   n01033d3c --> n0000b248
   n01033d3c --> n010237ac
   n01033d3c --> n01029bf4
   n01033d3c --> n0100e29c
-  n01033d3c --> n0001aa40
   n010363ec --> n010363b4
   n010363ec --> n01006704
   n010363ec --> n00005a88
