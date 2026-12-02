@@ -13634,6 +13634,25 @@ void FUN_0000ee24(void)
 }
 
 
+// ==== 0000eeb0 FUN_0000eeb0
+
+void FUN_0000eeb0(void)
+
+{
+  char cVar1;
+  
+  event_post(0x62,0);
+  deff_start(2,0,0);
+  while( true ) {
+    cVar1 = FUN_00020a90(2);
+    if (cVar1 == '\0') break;
+    task_sleep(1);
+  }
+  event_post(99);
+  return;
+}
+
+
 // ==== 0000eef8 FUN_0000eef8
 
 /* WARNING: Globals starting with '_' overlap smaller symbols at the same address */
@@ -13825,7 +13844,7 @@ switchD_0000f060_caseD_3:
       cVar2 = FUN_00020a90(2);
       if (cVar2 == '\0') {
         task_kill(0xb,0x3fff,0x1f82,0x300,unaff_r4,unaff_r5);
-        uVar5 = task_create(0xb,&UNK_0000eeb0,0x1f82,0x300);
+        uVar5 = task_create(0xb,FUN_0000eeb0,0x1f82,0x300);
         return uVar5;
       }
       uVar5 = FUN_00025cd0();
