@@ -144,7 +144,7 @@ Four ways an effect is started, all read in the decompile:
 | 87 | 0x01036d50 | background entry:  (bg_entry_eval table via FUN_00017748/17834 +0x10=deff id): registered in 010378c4(FUN_010378c4) node 0x35a7c condition 0x01037018, registered in 010378c4(FUN_ |
 | 12 | 0x0103c3e8 | started by (deff_start with constant id found in decompile): 010383a8(starts_deff_0xc), 010387ac(fn), 01038b80(fn), 010391a0(fn) |
 | 13 | 0x0103c508 | started by (deff_start with constant id found in decompile): 0103b8e0(starts_deff_0xd_audit_0x26) |
-| 1 | 0x0103c584 | started via variable assigned a constant then deff_start(var): 0102e9c0(twobank_hit) |
+| 1 | 0x0103c584 | started by: 00000a84(attract_start) / started via variable assigned a constant then deff_start(var): 0102e9c0(twobank_hit) |
 | 14 | 0x0103c6f8 | started by (deff_start with constant id found in decompile): 00026608(sound_op_param_2_flags_local_4_bytes) |
 | 11 | 0x0103c714 | started by (deff_start with constant id found in decompile): 0103b5e4(task_ball_search_body) |
 | 33 | 0x0103d0e4 | started by (deff_start with constant id found in decompile): 00018c04(starts_deff_0x21_audit_0x10) |
@@ -158,14 +158,14 @@ Four ways an effect is started, all read in the decompile:
 | 18 | 0x0103dff0 | started by (deff_start with constant id found in decompile): 0001a6fc(starts_deff_0x12_audit_0x12_0x27) |
 | 37 | 0x0103e980 | started by (deff_start with constant id found in decompile): 0001e328(tournament_compare_player_scores_event_0x33_0x34_0x35_deff_0x23) / background entry:  (bg_entry_eval table via FUN_00017748/17834 +0x10=deff id): registered in 01023ea0(FUN_01023ea0) node 0x3518c condition 0x0102378c |
 | 34 | 0x0103ea20 | started by (deff_start with constant id found in decompile): 0001e810(tournament_type_4_start_deff_0x22_status_0x40) |
-| 7 | 0x0103ebd0 | **no starter found in the decompile (data table?)** |
+| 7 | 0x0103ebd0 | started by: 00005630(FUN_00005630) |
 | 9 | 0x0103ec9c | **no starter found in the decompile (data table?)** |
 | 8 | 0x0103ed5c | **no starter found in the decompile (data table?)** |
-| 5 | 0x0103ef30 | **no starter found in the decompile (data table?)** |
+| 5 | 0x0103ef30 | started by: 00006ecc(FUN_00006ecc) |
 | 6 | 0x0103f3ec | started by (deff_start with constant id found in decompile): 00005604(starts_deff_6) |
-| 3 | 0x0103f960 | **no starter found in the decompile (data table?)** |
-| 2 | 0x01040050 | **no starter found in the decompile (data table?)** |
+| 3 | 0x0103f960 | started by: 0000ed90(FUN_0000ed90) |
+| 2 | 0x01040050 | started by: 0000ee1c(FUN_0000ee1c), 0000f2a8(FUN_0000f2a8) |
 
-No starter found for 18 effects: [51, 138, 48, 49, 155, 153, 127, 130, 152, 143, 145, 22, 7, 9, 8, 5, 3, 2].
+No starter found for 14 effects: [51, 138, 48, 49, 155, 153, 127, 130, 152, 143, 145, 22, 9, 8].
 
 These are probably chosen by index from a data table or by the test/diagnostic menu (`0x000210d8` parses `atoi` ids typed on a console). Closing them needs the table xrefs from Ghidra (not yet exported); they stay open, not guessed.
