@@ -1,6 +1,6 @@
 # Mode diagram: game_flow
 
-From the decompile by `rom/tools/gen_flow_modes.py` (tag code): 150 nodes (78 roots = functions containing the addresses cited by `rom/rules/modes/game_flow.md`), 236 edges, each node one ROM address, each edge a call in the caller body (roots and their direct callees; at most 3 unnamed callees per function, 150 nodes). Orange = root, blue = named, grey = unnamed. The rules text and values are in the spec; this diagram is the code structure behind it.
+From the decompile by `rom/tools/gen_flow_modes.py` (tag code): 150 nodes (78 roots = functions containing the addresses cited by `rom/rules/modes/game_flow.md`), 237 edges, each node one ROM address, each edge a call in the caller body (roots and their direct callees; at most 3 unnamed callees per function, 150 nodes). Orange = root, blue = named, grey = unnamed. The rules text and values are in the spec; this diagram is the code structure behind it.
 
 ```mermaid
 flowchart LR
@@ -89,7 +89,7 @@ flowchart LR
   n00007c10["leff_start\n0x00007c10"]:::named
   n0000acfc["task_sleep\n0x0000acfc"]:::named
   n000179dc["post_events_0x0a_0x0b_flag_from_0000d8ac\n0x000179dc"]:::gen
-  n0000b4b0["task_set_id\n0x0000b4b0"]:::gen
+  n0000b4b0["task_set_id\n0x0000b4b0"]:::named
   n0000b7e4["effect_tasks_kill_by_id\n0x0000b7e4"]:::gen
   n00000340["adj_get\n0x00000340"]:::named
   n0000ab4c["task_create_replace\n0x0000ab4c"]:::gen
@@ -126,6 +126,7 @@ flowchart LR
   n0000b248["task_running\n0x0000b248"]:::named
   n0000b534["task_get_flags\n0x0000b534"]:::gen
   n0000b56c["task_set_flags\n0x0000b56c"]:::gen
+  n00006668["call_000065c4_for_each_0_to_3145c\n0x00006668"]:::gen
   n0001cb0c["score_add_player\n0x0001cb0c"]:::named
   n0000b2ac["task_running_range\n0x0000b2ac"]:::named
   n0001a110["wait_until_status_bit_0x100_clear\n0x0001a110"]:::gen
@@ -144,7 +145,6 @@ flowchart LR
   n000041a0["lookup_3c60_then_3d40\n0x000041a0"]:::gen
   n00019378["set_375cc_add_375d0_adj_0x2c\n0x00019378"]:::gen
   n0000d8c4["switch_timeout_expire_314d8\n0x0000d8c4"]:::gen
-  n00006668["call_000065c4_for_each_0_to_3145c\n0x00006668"]:::gen
   n0000d2d4["switch_record_get\n0x0000d2d4"]:::gen
   n00009ec8["nvram_unlock\n0x00009ec8"]:::named
   n0002fea8["strncpy\n0x0002fea8"]:::gen
@@ -224,6 +224,7 @@ flowchart LR
   n00019e44 --> n0000b4b0
   n00019e44 --> n0000b534
   n00019e44 --> n0000b56c
+  n00019e44 --> n00006668
   n00019e44 --> n00000c3c
   n00019e44 --> n0000acfc
   n00019e44 --> n0000ae1c

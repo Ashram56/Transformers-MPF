@@ -1,6 +1,6 @@
 # Mode diagram: scoring_features
 
-From the decompile by `rom/tools/gen_flow_modes.py` (tag code): 121 nodes (56 roots = functions containing the addresses cited by `rom/rules/modes/scoring_features.md`), 215 edges, each node one ROM address, each edge a call in the caller body (roots and their direct callees; at most 3 unnamed callees per function, 150 nodes). Orange = root, blue = named, grey = unnamed. The rules text and values are in the spec; this diagram is the code structure behind it.
+From the decompile by `rom/tools/gen_flow_modes.py` (tag code): 121 nodes (56 roots = functions containing the addresses cited by `rom/rules/modes/scoring_features.md`), 216 edges, each node one ROM address, each edge a call in the caller body (roots and their direct callees; at most 3 unnamed callees per function, 150 nodes). Orange = root, blue = named, grey = unnamed. The rules text and values are in the spec; this diagram is the code structure behind it.
 
 ```mermaid
 flowchart LR
@@ -69,7 +69,7 @@ flowchart LR
   n0000b248["task_running\n0x0000b248"]:::named
   n0000acfc["task_sleep\n0x0000acfc"]:::named
   n000251f4["snd_play\n0x000251f4"]:::named
-  n0000b4b0["task_set_id\n0x0000b4b0"]:::gen
+  n0000b4b0["task_set_id\n0x0000b4b0"]:::named
   n00017650["request_music_refresh\n0x00017650"]:::gen
   n0000b2ac["task_running_range\n0x0000b2ac"]:::named
   n0000af20["task_kill_range\n0x0000af20"]:::named
@@ -99,7 +99,7 @@ flowchart LR
   n0000d8ac["wrapper_call_10008_arg_0x314d8\n0x0000d8ac"]:::gen
   n01006634["tasks_0x5d_to_0x7e_running\n0x01006634"]:::gen
   n00005b58["game_flag_test\n0x00005b58"]:::gen
-  n01033e30["player_side\n0x01033e30"]:::named
+  n01033e30["game_fn_01033e30\n0x01033e30"]:::named
   n0102c8b8["wrapper_of_0102c8a4\n0x0102c8b8"]:::gen
   n0000b780["other_leff_task_running_with_id\n0x0000b780"]:::gen
   n0000b7e4["effect_tasks_kill_by_id\n0x0000b7e4"]:::gen
@@ -167,6 +167,7 @@ flowchart LR
   n01004220 --> n0000acfc
   n01004220 --> n0000b4b0
   n01004220 --> n00017650
+  n01004220 --> n01004950
   n01004394 --> n0000b2ac
   n01004394 --> n0000af20
   n01004394 --> n00000340

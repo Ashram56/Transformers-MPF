@@ -64,7 +64,7 @@ node,FUN_0100be3c,0x0100be3c,,,"code: rom/code/tf_decompiled.c header ""// ==== 
 node,FUN_0100de78,0x0100de78,,,"code: rom/code/tf_decompiled.c header ""// ==== 0100de78 FUN_0100de78"""
 node,deff_start,0x000209b4,,,"code: rom/code/tf_decompiled.c header ""// ==== 000209b4 deff_start"""
 node,FUN_00017650,0x00017650,,,"code: rom/code/tf_decompiled.c header ""// ==== 00017650 FUN_00017650"""
-node,player_side,0x01033e30,,,"code: rom/code/tf_decompiled.c header ""// ==== 01033e30 player_side"""
+node,game_fn_01033e30,0x01033e30,,,"code: rom/code/tf_decompiled.c header ""// ==== 01033e30 game_fn_01033e30"""
 node,FUN_0000b598,0x0000b598,,,"code: rom/code/tf_decompiled.c header ""// ==== 0000b598 FUN_0000b598"""
 node,FUN_00009888,0x00009888,,,"code: rom/code/tf_decompiled.c header ""// ==== 00009888 FUN_00009888"""
 node,FUN_0001fb94,0x0001fb94,,,"code: rom/code/tf_decompiled.c header ""// ==== 0001fb94 FUN_0001fb94"""
@@ -165,7 +165,7 @@ edge,FUN_0100b130,0x0100b130,current_player,0x0001aa40,code: call to current_pla
 edge,FUN_0100b130,0x0100b130,audit_add,0x00000c3c,code: call to audit_add in the body of FUN_0100b130 (0x0100b130)
 edge,FUN_0100b130,0x0100b130,task_create,0x0000aa04,code: call to task_create in the body of FUN_0100b130 (0x0100b130)
 edge,FUN_0100b130,0x0100b130,score_add,0x0001caf0,code: call to score_add in the body of FUN_0100b130 (0x0100b130)
-edge,FUN_0100b130,0x0100b130,player_side,0x01033e30,code: call to player_side in the body of FUN_0100b130 (0x0100b130)
+edge,FUN_0100b130,0x0100b130,game_fn_01033e30,0x01033e30,code: call to game_fn_01033e30 in the body of FUN_0100b130 (0x0100b130)
 edge,FUN_0100b130,0x0100b130,FUN_0100c200,0x0100c200,code: call to FUN_0100c200 in the body of FUN_0100b130 (0x0100b130)
 edge,FUN_0100b130,0x0100b130,FUN_0100e0bc,0x0100e0bc,code: call to FUN_0100e0bc in the body of FUN_0100b130 (0x0100b130)
 edge,deff_138_0_more,0x0100b2f0,FUN_0000b598,0x0000b598,code: call to FUN_0000b598 in the body of deff_138_0_more (0x0100b2f0)

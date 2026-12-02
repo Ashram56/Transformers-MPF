@@ -78,7 +78,7 @@ flowchart LR
   n0000b598["object_slot_add_table_0x48_0x4c_error_log_0x12\n0x0000b598"]:::gen
   n00009818["adj_get_7_if_31494_eq_5\n0x00009818"]:::gen
   n010307a0["adj_0x60_threshold_then_0103070c\n0x010307a0"]:::gen
-  n01033e30["player_side\n0x01033e30"]:::named
+  n01033e30["game_fn_01033e30\n0x01033e30"]:::named
   n0001ffd4["dmd_page_alloc\n0x0001ffd4"]:::named
   n00023c7c["bitmap_draw2\n0x00023c7c"]:::named
   n000215ac["text_draw_msg_page\n0x000215ac"]:::named

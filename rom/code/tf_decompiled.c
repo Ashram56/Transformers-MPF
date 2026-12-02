@@ -10216,11 +10216,11 @@ undefined2 FUN_0000b478(void)
 }
 
 
-// ==== 0000b4b0 FUN_0000b4b0
+// ==== 0000b4b0 task_set_id
 
 /* WARNING: Globals starting with '_' overlap smaller symbols at the same address */
 
-void FUN_0000b4b0(undefined2 param_1)
+void task_set_id(undefined2 param_1)
 
 {
   if (_DAT_000314b0 == (undefined2 *)0x0) {
@@ -10251,7 +10251,7 @@ void FUN_0000b4dc(undefined2 param_1)
   cVar1 = task_running(param_1);
   piVar3 = _DAT_00037108;
   if (cVar1 == '\0') {
-    FUN_0000b4b0(param_1);
+    task_set_id(param_1);
     return;
   }
   if (_DAT_000314b0 != 0) {
@@ -20887,7 +20887,7 @@ void ball_save_task(void)
     local_8[0] = local_8[0] - 6;
   }
   local_8[0] = uVar3 & 0xff;
-  FUN_0000b4b0(0x32);
+  task_set_id(0x32);
   FUN_0000b7e4(0xe);
   task_sleep(0xda);
   return;
@@ -22948,7 +22948,7 @@ void FUN_00019e44(void)
     cVar2 = event_post(0x1e,uVar6);
     if (cVar2 != '\0') {
       _DAT_00031468 = _DAT_00031468 | 4;
-      FUN_0000b4b0(0x2a);
+      task_set_id(0x2a);
       uVar3 = FUN_0000b534();
       FUN_0000b56c(uVar3 & 0xfb7f);
       event_post(0x1d,uVar6);
@@ -23149,7 +23149,7 @@ uint FUN_0001a6e4(void)
   if ((uVar7 & 0xff) != 0) {
     return uVar7;
   }
-  FUN_0000b4b0(0x2c);
+  task_set_id(0x2c);
   uVar7 = FUN_00019988(DAT_00030e9e);
   uVar7 = uVar7 & 0xff;
   uVar8 = FUN_00004464(DAT_00030e9e);
@@ -23163,7 +23163,7 @@ uint FUN_0001a6e4(void)
   bVar2 = true;
 LAB_0001a538:
   uVar5 = uVar5 & 0x10;
-  if ((uVar5 != 0) && (uVar8 = arcade_weight_more_time(), (uVar8 & 0xff) == 0)) {
+  if ((uVar5 != 0) && (uVar8 = game_fn_0103b5b4(), (uVar8 & 0xff) == 0)) {
     return uVar8;
   }
   if (!bVar2) {
@@ -23239,7 +23239,7 @@ LAB_0001a538:
     _DAT_00031468 = _DAT_00031468 | 0x20;
     uVar5 = FUN_0000b534();
     FUN_0000b56c(uVar5 | 0x1f80);
-    FUN_0000b4b0(0x29);
+    task_set_id(0x29);
     FUN_0000434c(DAT_00030e9e,uVar7);
     if (bVar2) {
       audit_add(0x11,1);
@@ -23314,7 +23314,7 @@ uint FUN_0001a6fc(void)
   if ((uVar7 & 0xff) != 0) {
     return uVar7;
   }
-  FUN_0000b4b0(0x2c);
+  task_set_id(0x2c);
   uVar7 = FUN_000199bc(DAT_00030e9e);
   uVar7 = uVar7 & 0xff;
   uVar8 = tournament_get_type();
@@ -23330,7 +23330,7 @@ uint FUN_0001a6fc(void)
   iVar6 = 1;
 LAB_0001a538:
   uVar4 = uVar4 & 0x10;
-  if ((uVar4 != 0) && (uVar8 = arcade_weight_more_time(), (uVar8 & 0xff) == 0)) {
+  if ((uVar4 != 0) && (uVar8 = game_fn_0103b5b4(), (uVar8 & 0xff) == 0)) {
     return uVar8;
   }
   iVar9 = iVar6;
@@ -23419,7 +23419,7 @@ LAB_0001a538:
     _DAT_00031468 = _DAT_00031468 | 0x20;
     uVar4 = FUN_0000b534();
     FUN_0000b56c(uVar4 | 0x1f80);
-    FUN_0000b4b0(0x29);
+    task_set_id(0x29);
     FUN_0000434c(DAT_00030e9e,uVar7);
     if (iVar6 != 0) {
       FUN_0001ed68();
@@ -23629,9 +23629,9 @@ byte current_player(void)
 }
 
 
-// ==== 0001aa74 task_set_id
+// ==== 0001aa74 set_current_player
 
-void task_set_id(byte param_1)
+void set_current_player(byte param_1)
 
 {
   if (3 < param_1 - 1) {
@@ -23772,7 +23772,7 @@ LAB_0001ac64:
   if (bVar4 != false) {
     FUN_0001a760(cVar1);
     FUN_00005bb0(cVar1);
-    task_set_id(bVar3);
+    set_current_player(bVar3);
     FUN_0001a7b4(bVar3);
     FUN_00005bf4(bVar3);
   }
@@ -25781,7 +25781,7 @@ void FUN_0001d178(void)
         uVar7 = (uint)bVar3;
         if ((*(code **)(iVar1 + 0x40e251c) != Reset) &&
            (cVar5 = (**(code **)(iVar1 + 0x40e251c))(), cVar5 != '\0')) {
-          FUN_0000b4b0(*(undefined2 *)(iVar1 + 0x40e2520));
+          task_set_id(*(undefined2 *)(iVar1 + 0x40e2520));
           cVar5 = FUN_0000d464(uVar2);
           if (cVar5 == '\0') {
             task_sleep(1);
@@ -25900,7 +25900,7 @@ void FUN_0001d50c(void)
 
 {
   task_sleep(0xda);
-  FUN_0000b4b0(0x3a);
+  task_set_id(0x3a);
   task_sleep(0x5d);
                     /* WARNING: Subroutine does not return */
   thunk_FUN_000100d0(0);
@@ -25913,7 +25913,7 @@ void FUN_0001d510(void)
 
 {
   task_sleep();
-  FUN_0000b4b0(0x3a);
+  task_set_id(0x3a);
   task_sleep(0x5d);
                     /* WARNING: Subroutine does not return */
   thunk_FUN_000100d0(0);
@@ -42617,11 +42617,11 @@ void FUN_01000120(void)
 }
 
 
-// ==== 010001e4 attr_page_logo_scroll
+// ==== 010001e4 game_fn_010001e4
 
 /* WARNING: Globals starting with '_' overlap smaller symbols at the same address */
 
-void attr_page_logo_scroll(void)
+void game_fn_010001e4(void)
 
 {
   int iVar1;
@@ -43006,11 +43006,11 @@ void FUN_01000898(uint param_1,undefined4 param_2)
 }
 
 
-// ==== 01000af4 attr_page_last_score
+// ==== 01000af4 game_fn_01000af4
 
 /* WARNING: Globals starting with '_' overlap smaller symbols at the same address */
 
-void attr_page_last_score(undefined4 param_1)
+void game_fn_01000af4(undefined4 param_1)
 
 {
   char cVar1;
@@ -43313,7 +43313,7 @@ void FUN_01000ffc(void)
   iVar6 = 0x2d;
   FUN_0000b598(_DAT_000314b0,FUN_01000ff8,0,1);
   iVar2 = FUN_01000f00();
-  cVar1 = player_side();
+  cVar1 = game_fn_01033e30();
   if (cVar1 == '\x01') {
     uVar3 = 0x21;
   }
@@ -44053,9 +44053,9 @@ void leff_150(void)
 }
 
 
-// ==== 010024dc arcade_lamp_rule
+// ==== 010024dc game_fn_010024dc
 
-void arcade_lamp_rule(void)
+void game_fn_010024dc(void)
 
 {
   char cVar1;
@@ -44122,7 +44122,7 @@ void FUN_01002600(int param_1,int param_2)
     }
     else {
       event_hook_add(0x34b54,0x26,FUN_01001880,0);
-      FUN_00017500(0x34b58,4,arcade_lamp_rule,0x20,0,0);
+      FUN_00017500(0x34b58,4,game_fn_010024dc,0x20,0,0);
       FUN_00017748(0x34b64,3,FUN_010018bc,0x97,0x20,0,0);
     }
   }
@@ -44397,7 +44397,7 @@ void FUN_01002b5c(void)
       }
     } while (_DAT_00034b8c != 0);
   }
-  FUN_0000b4b0(0x93);
+  task_set_id(0x93);
   FUN_00017650();
   task_sleep(0x7d);
   return;
@@ -44944,7 +44944,7 @@ void FUN_010038dc(void)
     }
   }
   snd_play(0x286);
-  FUN_0000b4b0(0xc4);
+  task_set_id(0xc4);
   FUN_00017650();
   task_sleep(0x7d);
   return;
@@ -45408,7 +45408,7 @@ void FUN_01004220(void)
     if (DAT_00034c3c == '\0') break;
     DAT_00034c3c = DAT_00034c3c + -1;
   }
-  FUN_0000b4b0(0xae);
+  task_set_id(0xae);
   FUN_00017650();
   task_sleep(0xfa);
   FUN_01004950();
@@ -45451,9 +45451,9 @@ bool FUN_010042ec(void)
 }
 
 
-// ==== 01004334 zfs_ready_unused
+// ==== 01004334 game_fn_01004334
 
-bool zfs_ready_unused(void)
+bool game_fn_01004334(void)
 
 {
   char cVar1;
@@ -47541,10 +47541,10 @@ void FUN_010068e4(undefined2 *param_1,undefined2 *param_2)
   char cVar1;
   undefined2 uVar2;
   
-  cVar1 = side_choice_running();
+  cVar1 = game_fn_01033e84();
   if (cVar1 == '\0') {
     *param_1 = 0x13;
-    cVar1 = player_side();
+    cVar1 = game_fn_01033e30();
     uVar2 = 0x1d;
     if (cVar1 == '\x01') {
       uVar2 = 0x1c;
@@ -47552,18 +47552,18 @@ void FUN_010068e4(undefined2 *param_1,undefined2 *param_2)
   }
   else {
     *param_1 = 0x28;
-    cVar1 = player_side();
+    cVar1 = game_fn_01033e30();
     uVar2 = 0x1a;
     if (cVar1 != '\x01') {
       uVar2 = 0x1b;
     }
   }
   *param_2 = uVar2;
-  cVar1 = dbattle_can_progress();
+  cVar1 = game_fn_010260d8();
   if (cVar1 == '\0') {
     return;
   }
-  cVar1 = player_side();
+  cVar1 = game_fn_01033e30();
   if (cVar1 == '\x01') {
     *param_2 = 0x31;
   }
@@ -47592,15 +47592,15 @@ void FUN_01006970(undefined2 *param_1,undefined2 *param_2)
   undefined2 uVar2;
   
   *param_1 = 0x13;
-  cVar1 = player_side();
+  cVar1 = game_fn_01033e30();
   uVar2 = 0x1f;
   if (cVar1 == '\x01') {
     uVar2 = 0x1e;
   }
   *param_2 = uVar2;
-  cVar1 = dbattle_can_progress();
+  cVar1 = game_fn_010260d8();
   if (cVar1 != '\0') {
-    cVar1 = player_side();
+    cVar1 = game_fn_01033e30();
     if (cVar1 == '\x01') {
       *param_2 = 0x31;
     }
@@ -50513,7 +50513,7 @@ bool FUN_0100aa44(void)
 {
   char cVar1;
   
-  portal_mb_down_to_one_ball();
+  game_fn_01019550();
   FUN_01027f44();
   FUN_0102a028();
   FUN_0100c814();
@@ -50867,7 +50867,7 @@ undefined1 FUN_0100b130(void)
       uVar2 = 1;
     }
     else {
-      cVar1 = player_side();
+      cVar1 = game_fn_01033e30();
       if (cVar1 == '\x01') {
         uVar2 = FUN_0100c200();
       }
@@ -51204,7 +51204,7 @@ void deff_140_locked(void)
   if (iVar5 == 0) {
     FUN_00020e84(0x20);
   }
-  cVar1 = player_side();
+  cVar1 = game_fn_01033e30();
   if (cVar1 == '\x01') {
     uVar6 = current_player();
     uVar6 = *(uint *)(((uVar6 & 0xff) - 1) * 4 + 0x2111d58) & 0xffff;
@@ -51645,7 +51645,7 @@ void FUN_0100c10c(void)
     bVar1 = DAT_00034dac < 3;
   }
   task_sleep(0xfa);
-  FUN_0000b4b0(0xbe);
+  task_set_id(0xbe);
   FUN_00017650();
   task_sleep(0x3e);
   FUN_0100c0f8();
@@ -51930,7 +51930,7 @@ void FUN_0100c7e8(void)
 
 {
   task_sleep(0x9c);
-  FUN_0000b4b0(0xbc);
+  task_set_id(0xbc);
   FUN_00017650();
   task_sleep(0x3e);
   FUN_00017650();
@@ -53572,7 +53572,7 @@ void FUN_0100e674(void)
 
 {
   task_sleep(0x9c);
-  FUN_0000b4b0(0xc0);
+  task_set_id(0xc0);
   FUN_00017650();
   task_sleep(0x3e);
   FUN_00017650();
@@ -54905,11 +54905,11 @@ int FUN_0100feb4(uint param_1)
 }
 
 
-// ==== 0100fee8 portal_mb_all_shots_done
+// ==== 0100fee8 game_fn_0100fee8
 
 /* WARNING: Globals starting with '_' overlap smaller symbols at the same address */
 
-undefined4 portal_mb_all_shots_done(void)
+undefined4 game_fn_0100fee8(void)
 
 {
   char cVar1;
@@ -54968,9 +54968,9 @@ undefined1 FUN_0100ff70(void)
 }
 
 
-// ==== 0100ff80 zuse_qualify_enabled
+// ==== 0100ff80 game_fn_0100ff80
 
-undefined4 zuse_qualify_enabled(void)
+undefined4 game_fn_0100ff80(void)
 
 {
   char cVar1;
@@ -55014,7 +55014,7 @@ undefined4 FUN_0100fff0(void)
   undefined4 uVar5;
   
   uVar5 = 0;
-  cVar1 = zuse_qualify_enabled();
+  cVar1 = game_fn_0100ff80();
   if (cVar1 != '\0') {
     uVar2 = 0;
     puVar4 = (undefined4 *)&DAT_040c66e8;
@@ -55114,7 +55114,7 @@ int FUN_01010174(int param_1)
         uVar4 = FUN_01023538();
         uVar4 = uVar4 & 0xff;
       }
-      if ((param_1 == 0) && (cVar1 = portal_mb_all_shots_done(), cVar1 != '\0')) {
+      if ((param_1 == 0) && (cVar1 = game_fn_0100fee8(), cVar1 != '\0')) {
         iVar2 = score_add(uVar4 * _DAT_00034eac);
         iVar5 = FUN_0000ab4c(0x7a,FUN_01010148,2,0x300);
         if (iVar5 != 0) {
@@ -55359,7 +55359,7 @@ void deff_081_complete_all_shots(void)
   iVar2 = FUN_00009818();
   uVar3 = *(undefined4 *)(iVar2 * 4 + 0x40c6758);
   FUN_010307a0(3,1);
-  cVar1 = player_side();
+  cVar1 = game_fn_01033e30();
   if (cVar1 == '\x02') {
     uVar4 = 0x11a;
   }
@@ -55367,7 +55367,7 @@ void deff_081_complete_all_shots(void)
     uVar4 = 0x119;
   }
   snd_play(uVar4);
-  cVar1 = player_side();
+  cVar1 = game_fn_01033e30();
   if (cVar1 == '\x02') {
     iVar6 = 0x26f9;
     iVar2 = 0x2707;
@@ -55488,13 +55488,13 @@ void deff_082_all_hail_megatron(void)
   do {
     FUN_0001fb94();
     FUN_0102f200(_DAT_00037660);
-    cVar1 = player_side();
+    cVar1 = game_fn_01033e30();
     uVar2 = 0x5c9;
     if (cVar1 == '\x02') {
       uVar2 = 0x5c8;
     }
     text_draw_msg_page(uVar2,_DAT_00037660,1,2,0x54,8,0);
-    cVar1 = portal_mb_all_shots_done();
+    cVar1 = game_fn_0100fee8();
     if (cVar1 == '\0') {
       uVar2 = FUN_01010100();
       text_printf_msg(0x5ca,_DAT_00037660,1,2,0x54,0x17,0,uVar2);
@@ -55570,7 +55570,7 @@ void leff_079(void)
   do {
     while( true ) {
       while( true ) {
-        cVar4 = portal_mb_all_shots_done();
+        cVar4 = game_fn_0100fee8();
         if (iVar8 == 0) {
           uVar5 = FUN_00007f1c();
           iVar8 = FUN_00007200(0,uVar5);
@@ -55893,7 +55893,7 @@ void deff_083_soundwave(void)
   if (0xb < *(ushort *)(_DAT_000314b0 + 0x34)) {
     uVar7 = 0xb;
   }
-  cVar1 = player_side();
+  cVar1 = game_fn_01033e30();
   if (cVar1 == '\x02') {
     iVar2 = 0x40c6770;
   }
@@ -55912,14 +55912,14 @@ void deff_083_soundwave(void)
     memcpy(auStack_48,(void *)0x40c66d4,0xc);
     uVar4 = uVar7 & 0xffff;
     if (uVar4 < 6) {
-      cVar1 = player_side();
+      cVar1 = game_fn_01033e30();
       if (cVar1 == '\x02') {
         uVar5 = auStack_3c[uVar4];
       }
       else {
         uVar5 = auStack_48[uVar4];
       }
-      cVar1 = player_side();
+      cVar1 = game_fn_01033e30();
       if (cVar1 == '\x02') {
         uVar8 = 0x66;
       }
@@ -55927,7 +55927,7 @@ void deff_083_soundwave(void)
         uVar8 = 0x45;
       }
       text_draw_msg_page(uVar5,_DAT_00037660,3,2,uVar8,6,0);
-      cVar1 = player_side();
+      cVar1 = game_fn_01033e30();
       if (cVar1 == '\x02') {
         uVar8 = 0x66;
       }
@@ -56114,7 +56114,7 @@ void deff_084_all_hail_megatron(void)
   leff_start(0x52);
   snd_play(0x128);
   FUN_010307a0(3,1);
-  cVar1 = player_side();
+  cVar1 = game_fn_01033e30();
   if (cVar1 == '\x02') {
     uVar2 = 0x12a;
   }
@@ -56124,7 +56124,7 @@ void deff_084_all_hail_megatron(void)
   snd_play(uVar2);
   palette_identity(auStack_30);
   FUN_00023e70(auStack_30,0,1);
-  cVar1 = player_side();
+  cVar1 = game_fn_01033e30();
   if (cVar1 == '\x02') {
     iVar5 = 0x26dd;
     iVar6 = 0x26f8;
@@ -56158,7 +56158,7 @@ void deff_084_all_hail_megatron(void)
     do {
       dmd_page_alloc(&DAT_00037660);
       FUN_0001fd04(0xff);
-      cVar1 = player_side();
+      cVar1 = game_fn_01033e30();
       if (cVar1 == '\x02') {
         text_draw_msg_page(0x5dd,_DAT_00037660,1,2,0x54,8,0);
         text_draw_msg_page(0x5de,_DAT_00037660,1,2,0x54,0xe,0);
@@ -56273,13 +56273,13 @@ void deff_085_all_hail_megatron(void)
   do {
     FUN_0001fb94();
     FUN_0102f200(_DAT_00037660);
-    cVar1 = player_side();
+    cVar1 = game_fn_01033e30();
     uVar2 = 0x5df;
     if (cVar1 == '\x02') {
       uVar2 = 0x5e0;
     }
     text_draw_msg_page(uVar2,_DAT_00037660,1,2,0x54,0xb,0);
-    cVar1 = player_side();
+    cVar1 = game_fn_01033e30();
     uVar2 = 0x5e1;
     if (cVar1 == '\x02') {
       uVar2 = 0x5e2;
@@ -56354,11 +56354,11 @@ void FUN_01011ed4(int param_1,int param_2)
       event_hook_add(0x34e38,0x26,FUN_0100fe5c,0);
       event_hook_add(0x34e3c,0x11,FUN_0100fea0,0);
       event_hook_add(0x34e40,0x1d,FUN_01010428,0);
-      FUN_00017748(0x34e44,3,zuse_qualify_enabled,0x4c,0x20,0,0);
-      FUN_00017748(0x34e58,3,zuse_qualify_enabled,0x4d,0x20,0,0);
+      FUN_00017748(0x34e44,3,game_fn_0100ff80,0x4c,0x20,0,0);
+      FUN_00017748(0x34e58,3,game_fn_0100ff80,0x4d,0x20,0,0);
       FUN_00017834(0x34e6c,2,FUN_01010958,0x52,0x3c,0,0x20,0,7);
       FUN_00017748(0x34e84,3,FUN_01010958,0x4f,0x20,0,0);
-      FUN_00017748(0x34e98,3,portal_mb_all_shots_done,0x50,0x20,0,0);
+      FUN_00017748(0x34e98,3,game_fn_0100fee8,0x50,0x20,0,0);
     }
   }
   return;
@@ -56501,7 +56501,7 @@ void FUN_0101224c(void)
     if (DAT_00034f14 == '\0') break;
     DAT_00034f14 = DAT_00034f14 + -1;
   }
-  FUN_0000b4b0(0xab);
+  task_set_id(0xab);
   FUN_00017650();
   task_sleep(0x7d);
   FUN_01012770();
@@ -56534,7 +56534,7 @@ void FUN_01012250(void)
     if (DAT_00034f14 == '\0') break;
     DAT_00034f14 = DAT_00034f14 + -1;
   }
-  FUN_0000b4b0(0xab);
+  task_set_id(0xab);
   FUN_00017650();
   task_sleep(0x7d);
   FUN_01012770();
@@ -57875,7 +57875,7 @@ void FUN_010141a4(void)
     cVar1 = FUN_01014148();
   } while (cVar1 != '\0');
   task_sleep(0x2e);
-  FUN_0000b4b0(0xa5);
+  task_set_id(0xa5);
   FUN_00017650();
   task_sleep(0x7d);
   FUN_01014918();
@@ -57908,7 +57908,7 @@ void FUN_0101421c(void)
     if (DAT_00034f7c == '\0') break;
     DAT_00034f7c = DAT_00034f7c + -1;
   }
-  FUN_0000b4b0(0xa3);
+  task_set_id(0xa3);
   FUN_00017650();
   task_sleep(0x7d);
   FUN_01014918();
@@ -57941,7 +57941,7 @@ void FUN_01014220(void)
     if (DAT_00034f7c == '\0') break;
     DAT_00034f7c = DAT_00034f7c + -1;
   }
-  FUN_0000b4b0(0xa3);
+  task_set_id(0xa3);
   FUN_00017650();
   task_sleep(0x7d);
   FUN_01014918();
@@ -59156,7 +59156,7 @@ void FUN_01015cf4(void)
     if (DAT_00034fcc == '\0') break;
     DAT_00034fcc = DAT_00034fcc + -1;
   }
-  FUN_0000b4b0(0xa3);
+  task_set_id(0xa3);
   FUN_00017650();
   task_sleep(0x7d);
   FUN_010162e4();
@@ -60403,7 +60403,7 @@ void FUN_01017824(void)
       }
     }
   }
-  FUN_0000b4b0(0x9d);
+  task_set_id(0x9d);
   FUN_00017650();
   task_sleep(0x7d);
   FUN_01017d40();
@@ -61675,9 +61675,9 @@ bool FUN_01019518(void)
 }
 
 
-// ==== 01019550 portal_mb_down_to_one_ball
+// ==== 01019550 game_fn_01019550
 
-bool portal_mb_down_to_one_ball(void)
+bool game_fn_01019550(void)
 
 {
   char cVar1;
@@ -62738,7 +62738,7 @@ void FUN_0101acfc(void)
     if (DAT_000350b0 == '\0') break;
     DAT_000350b0 = DAT_000350b0 + -1;
   }
-  FUN_0000b4b0(0xa7);
+  task_set_id(0xa7);
   FUN_00017650();
   task_sleep(0x7d);
   FUN_0101b2d0();
@@ -62771,7 +62771,7 @@ void FUN_0101ad00(void)
     if (DAT_000350b0 == '\0') break;
     DAT_000350b0 = DAT_000350b0 + -1;
   }
-  FUN_0000b4b0(0xa7);
+  task_set_id(0xa7);
   FUN_00017650();
   task_sleep(0x7d);
   FUN_0101b2d0();
@@ -64054,7 +64054,7 @@ void FUN_0101c9d8(void)
     if (DAT_00035104 == '\0') break;
     DAT_00035104 = DAT_00035104 + -1;
   }
-  FUN_0000b4b0(0xa1);
+  task_set_id(0xa1);
   FUN_00017650();
   task_sleep(0x7d);
   FUN_0101ce60();
@@ -65185,7 +65185,7 @@ void FUN_0101e334(void)
     if (DAT_00035150 == '\0') break;
     DAT_00035150 = DAT_00035150 + -1;
   }
-  FUN_0000b4b0(0x9f);
+  task_set_id(0x9f);
   FUN_00017650();
   task_sleep(0x7d);
   FUN_0101e854();
@@ -66358,8 +66358,8 @@ char FUN_0101fdac(void)
   uint uVar3;
   bool bVar4;
   
-  cVar1 = clu_start_allowed();
-  cVar2 = player_side();
+  cVar1 = game_fn_01022ca8();
+  cVar2 = game_fn_01033e30();
   if (cVar2 == '\x01') {
     uVar3 = current_player();
     if ((*(uint *)(&DAT_02111ebc + ((uVar3 & 0xff) - 1) * 4) & 0xf0) == 0xf0) {
@@ -67868,7 +67868,7 @@ void FUN_01022854(void)
   uVar5 = current_player();
   uVar5 = *(uint *)(((uVar5 & 0xff) - 1) * 4 + 0x2111f0c);
   cVar1 = FUN_0101fdac();
-  cVar2 = player_side();
+  cVar2 = game_fn_01033e30();
   do {
     if ((*(char *)((int)puVar6 + 9) != '\0') && ((char)puVar6[2] != '\0')) {
       if ((cVar1 == '\0') || ((uVar4 & *puVar6) == 0)) {
@@ -67953,7 +67953,7 @@ void FUN_01022aa0(void)
   
   cVar1 = FUN_00017ea0();
   if (cVar1 == '\0') {
-    cVar1 = player_side();
+    cVar1 = game_fn_01033e30();
     if (cVar1 == '\x01') {
       uVar3 = 0x10;
     }
@@ -68053,9 +68053,9 @@ undefined4 FUN_01022c20(void)
 }
 
 
-// ==== 01022ca8 clu_start_allowed
+// ==== 01022ca8 game_fn_01022ca8
 
-undefined4 clu_start_allowed(void)
+undefined4 game_fn_01022ca8(void)
 
 {
   char cVar1;
@@ -68064,7 +68064,7 @@ undefined4 clu_start_allowed(void)
   uVar2 = 0;
   cVar1 = any_multiball_running();
   if ((((cVar1 == '\0') && (cVar1 = FUN_01022f64(), cVar1 == '\0')) &&
-      (cVar1 = FUN_0100ff6c(), cVar1 == '\0')) && (cVar1 = zuse_qualify_enabled(), cVar1 == '\0')) {
+      (cVar1 = FUN_0100ff6c(), cVar1 == '\0')) && (cVar1 = game_fn_0100ff80(), cVar1 == '\0')) {
     cVar1 = FUN_010363b4();
     uVar2 = 0;
     if (cVar1 == '\0') {
@@ -68085,7 +68085,7 @@ void FUN_01022cf8(void)
   uint uVar3;
   undefined4 uVar4;
   
-  cVar1 = clu_start_allowed();
+  cVar1 = game_fn_01022ca8();
   if (cVar1 == '\0') {
     return;
   }
@@ -68116,7 +68116,7 @@ void FUN_01022d7c(void)
   uint uVar2;
   undefined4 uVar3;
   
-  cVar1 = player_side();
+  cVar1 = game_fn_01033e30();
   if (cVar1 == '\x01') {
     uVar2 = current_player();
     uVar3 = 0x10;
@@ -68138,7 +68138,7 @@ void FUN_01022dbc(void)
   char cVar1;
   uint uVar2;
   
-  cVar1 = player_side();
+  cVar1 = game_fn_01033e30();
   if (cVar1 == '\x01') {
     uVar2 = current_player();
     *(undefined4 *)(((uVar2 & 0xff) - 1) * 4 + 0x2111ecc) = 1;
@@ -69725,7 +69725,7 @@ void FUN_01025030(int param_1)
     game_flag_set(0x48);
     return;
   }
-  cVar1 = player_side();
+  cVar1 = game_fn_01033e30();
   if (cVar1 == '\x01') {
     sVar2 = random_below(3);
     sVar2 = sVar2 + 0x148;
@@ -69879,7 +69879,7 @@ char FUN_010253d8(void)
   }
   cVar1 = FUN_0100e798();
   if (cVar1 == '\0') {
-    cVar1 = dbattle_can_progress();
+    cVar1 = game_fn_010260d8();
     if (cVar1 == '\0') {
       cVar1 = ',';
     }
@@ -70262,9 +70262,9 @@ void FUN_01025ccc(void)
 }
 
 
-// ==== 01025cf0 recog_reset_player_at_game_start
+// ==== 01025cf0 game_fn_01025cf0
 
-undefined4 recog_reset_player_at_game_start(void)
+undefined4 game_fn_01025cf0(void)
 
 {
   undefined1 uVar1;
@@ -70467,9 +70467,9 @@ undefined1 FUN_010260c4(void)
 }
 
 
-// ==== 010260d8 dbattle_can_progress
+// ==== 010260d8 game_fn_010260d8
 
-undefined4 dbattle_can_progress(void)
+undefined4 game_fn_010260d8(void)
 
 {
   char cVar1;
@@ -70513,9 +70513,9 @@ undefined4 FUN_01026140(void)
 }
 
 
-// ==== 01026180 dbattle_ready_and_can_progress
+// ==== 01026180 game_fn_01026180
 
-undefined4 dbattle_ready_and_can_progress(void)
+undefined4 game_fn_01026180(void)
 
 {
   char cVar1;
@@ -70526,7 +70526,7 @@ undefined4 dbattle_ready_and_can_progress(void)
   cVar1 = FUN_010260c4();
   if ((cVar1 != '\0') && (uVar2 = current_player(), *(char *)((uVar2 & 0xff) + 0x2111f9b) == '\0'))
   {
-    cVar1 = dbattle_can_progress();
+    cVar1 = game_fn_010260d8();
     uVar3 = 0;
     if (cVar1 != '\0') {
       uVar3 = 1;
@@ -70536,11 +70536,11 @@ undefined4 dbattle_ready_and_can_progress(void)
 }
 
 
-// ==== 010261cc dbattle_set_hits_needed
+// ==== 010261cc game_fn_010261cc
 
 /* WARNING: Globals starting with '_' overlap smaller symbols at the same address */
 
-void dbattle_set_hits_needed(void)
+void game_fn_010261cc(void)
 
 {
   uint uVar1;
@@ -70560,9 +70560,9 @@ void dbattle_set_hits_needed(void)
 }
 
 
-// ==== 01026240 dbattle_start_award_value
+// ==== 01026240 game_fn_01026240
 
-uint dbattle_start_award_value(void)
+uint game_fn_01026240(void)
 
 {
   uint uVar1;
@@ -70586,7 +70586,7 @@ bool FUN_0102628c(void)
   cVar1 = FUN_010260c4();
   if (cVar1 == '\0') {
     game_flag_set(0x46);
-    dbattle_set_hits_needed();
+    game_fn_010261cc();
     audit_add(0x6b,1);
     score_add(200000);
     deff_start(0x8e,0,0);
@@ -70613,21 +70613,21 @@ undefined4 FUN_010262f0(void)
   undefined4 uVar5;
   
   uVar5 = 0;
-  cVar1 = dbattle_can_progress();
+  cVar1 = game_fn_010260d8();
   if (cVar1 != '\0') {
     uVar3 = current_player();
     cVar1 = *(char *)((uVar3 & 0xff) + 0x2111f9b);
     if (cVar1 == '\0') {
-      dbattle_start_award_value();
+      game_fn_01026240();
       score_add();
-      dbattle_clear();
+      game_fn_01026484();
       iVar4 = current_player();
       uVar3 = iVar4 - 1U & 0xff;
       cVar1 = *(char *)(uVar3 + 0x2111f94);
       if (cVar1 != -1) {
         *(char *)(uVar3 + 0x2111f94) = cVar1 + '\x01';
       }
-      cVar1 = player_side();
+      cVar1 = game_fn_01033e30();
       if (cVar1 == '\x01') {
         uVar2 = FUN_01023538(4);
         FUN_01027994(uVar2);
@@ -70689,7 +70689,7 @@ undefined4 FUN_01026458(void)
   undefined4 uVar2;
   
   uVar2 = 0;
-  cVar1 = dbattle_can_progress();
+  cVar1 = game_fn_010260d8();
   if (cVar1 != '\0') {
     cVar1 = FUN_01026140();
     uVar2 = 0;
@@ -70701,9 +70701,9 @@ undefined4 FUN_01026458(void)
 }
 
 
-// ==== 01026484 dbattle_clear
+// ==== 01026484 game_fn_01026484
 
-bool dbattle_clear(void)
+bool game_fn_01026484(void)
 
 {
   char cVar1;
@@ -70983,7 +70983,7 @@ void deff_142_destroy(void)
   leff_start(0xae);
   FUN_010307a0(2,2);
   snd_play(0x2ab);
-  cVar1 = player_side();
+  cVar1 = game_fn_01033e30();
   if (cVar1 == '\x01') {
     local_44 = (*_DAT_040c70e0)();
   }
@@ -71001,7 +71001,7 @@ void deff_142_destroy(void)
     FUN_00023e70(auStack_30,uVar2,uVar2 + 1,0xf);
     uVar2 = (uint)*(byte *)(uVar4 * 4 + 0x40c709d);
     FUN_00023e70(auStack_40,uVar2,uVar2 + 1,0xf);
-    cVar1 = player_side();
+    cVar1 = game_fn_01033e30();
     if (cVar1 == '\x01') {
       bitmap_draw2(0x2433,_DAT_00037660,0x5f,0,auStack_30);
       text_draw_msg_page(0x6c3,_DAT_00037660,0xb,1,0x29,9,auStack_40);
@@ -71022,7 +71022,7 @@ void deff_142_destroy(void)
   do {
     dmd_page_alloc(&DAT_00037660);
     FUN_0001fd04(0xff);
-    cVar1 = player_side();
+    cVar1 = game_fn_01033e30();
     if (cVar1 == '\x01') {
       bitmap_draw2(0x2433,_DAT_00037660,0x5f,0,auStack_30);
       uVar2 = uVar4 & 1;
@@ -71243,7 +71243,7 @@ void deff_144_more_to_start(void)
   palette_identity(auStack_40);
   FUN_00023e70(auStack_40,0,1,0xf);
   iVar6 = (int)*(short *)(_DAT_000314b0 + 0x34);
-  cVar1 = player_side();
+  cVar1 = game_fn_01033e30();
   if (cVar1 == '\x01') {
     puVar4 = &DAT_040c70e0;
     if ((uint)(iVar6 * 0x10000) < 0xb0001) {
@@ -71266,7 +71266,7 @@ void deff_144_more_to_start(void)
   uVar5 = 0;
   do {
     if (uVar5 == 5) {
-      cVar1 = player_side();
+      cVar1 = game_fn_01033e30();
       if (cVar1 == '\x01') {
         if (*(ushort *)(_DAT_000314b0 + 0x34) < 3) {
           snd_play(0x2b3);
@@ -71341,10 +71341,10 @@ void FUN_010273e8(int param_1,int param_2)
       FUN_00006eb8(0x35254,2);
     }
     else {
-      event_hook_add(0x35254,0x26,recog_reset_player_at_game_start,0);
-      FUN_00017748(0x35258,3,dbattle_can_progress,0xaf,0x20,0,0);
-      FUN_00017748(0x3526c,3,dbattle_can_progress,0xb0,0x20,0,0);
-      FUN_00017748(0x35280,3,dbattle_ready_and_can_progress,0xb1,0x20,0,0);
+      event_hook_add(0x35254,0x26,game_fn_01025cf0,0);
+      FUN_00017748(0x35258,3,game_fn_010260d8,0xaf,0x20,0,0);
+      FUN_00017748(0x3526c,3,game_fn_010260d8,0xb0,0x20,0,0);
+      FUN_00017748(0x35280,3,game_fn_01026180,0xb1,0x20,0,0);
     }
   }
   return;
@@ -71869,7 +71869,7 @@ void FUN_01027f18(void)
 
 {
   task_sleep(0x9c);
-  FUN_0000b4b0(0xb8);
+  task_set_id(0xb8);
   FUN_00017650();
   task_sleep(0x3e);
   FUN_00017650();
@@ -73638,7 +73638,7 @@ void FUN_01029ffc(void)
 
 {
   task_sleep(0x9c);
-  FUN_0000b4b0(0xba);
+  task_set_id(0xba);
   FUN_00017650();
   task_sleep(0x3e);
   FUN_00017650();
@@ -74838,9 +74838,9 @@ undefined4 FUN_0102b698(undefined4 param_1)
 }
 
 
-// ==== 0102b6e4 orbit_post_raise
+// ==== 0102b6e4 game_fn_0102b6e4
 
-void orbit_post_raise(int param_1)
+void game_fn_0102b6e4(int param_1)
 
 {
   (**(code **)(*(int *)(param_1 + 0x18) + 0x34))
@@ -75270,9 +75270,9 @@ void FUN_0102bc28(int param_1)
 }
 
 
-// ==== 0102bc48 drop_bank_ball_start_reset
+// ==== 0102bc48 game_fn_0102bc48
 
-void drop_bank_ball_start_reset(int param_1)
+void game_fn_0102bc48(int param_1)
 
 {
   FUN_0102bc28();
@@ -75726,7 +75726,7 @@ void FUN_0102c804(void)
   
   cVar1 = FUN_010038b0();
   if ((cVar1 == '\0') && (cVar1 = FUN_01004618(), cVar1 == '\0')) {
-    cVar1 = player_side();
+    cVar1 = game_fn_01033e30();
     if (cVar1 == '\x01') {
       snd_play(0x15b);
     }
@@ -76415,9 +76415,9 @@ void leff_032(void)
 }
 
 
-// ==== 0102d594 portal_mb_can_start
+// ==== 0102d594 game_fn_0102d594
 
-undefined4 portal_mb_can_start(void)
+undefined4 game_fn_0102d594(void)
 
 {
   char cVar1;
@@ -76636,7 +76636,7 @@ void FUN_0102d9f4(int param_1,int param_2)
     else {
       event_hook_add(0x353a0,0x11,FUN_0102d1ec,0);
       event_hook_add(0x353a4,0x26,FUN_0102d244,0);
-      FUN_00017748(0x353a8,3,portal_mb_can_start,0x20,0,0,0);
+      FUN_00017748(0x353a8,3,game_fn_0102d594,0x20,0,0,0);
     }
   }
   return;
@@ -76709,7 +76709,7 @@ LAB_0102dc0c:
     if (sVar1 != -1) {
       *(short *)(iVar5 + 0x2112080) = sVar1 + 1;
     }
-    cVar3 = player_side();
+    cVar3 = game_fn_01033e30();
     if (cVar3 == '\x02') {
       uVar4 = FUN_010236e8(&uStack_18);
       iVar5 = deff_start(0x2c,0,0);
@@ -76823,7 +76823,7 @@ void deff_044_multipliers(void)
   int iVar5;
   
   snd_play(0x59);
-  cVar1 = player_side();
+  cVar1 = game_fn_01033e30();
   if (cVar1 == '\x02') {
     uVar3 = 0;
     cVar1 = *(char *)(_DAT_000314b0 + 0x30);
@@ -76998,7 +76998,7 @@ LAB_0102e300:
     if (sVar1 != -1) {
       *(short *)(iVar5 + 0x2112088) = sVar1 + 1;
     }
-    cVar3 = player_side();
+    cVar3 = game_fn_01033e30();
     if (cVar3 == '\x01') {
       uVar4 = FUN_010236e8(&uStack_1c);
       iVar5 = deff_start(0x2c,0,0);
@@ -77199,7 +77199,7 @@ void deff_045(void)
   undefined1 auStack_30 [15];
   undefined1 local_21;
   
-  cVar1 = player_side();
+  cVar1 = game_fn_01033e30();
   if (cVar1 == '\x02') {
     palette_identity(auStack_30);
     uVar4 = 0;
@@ -79318,7 +79318,7 @@ void FUN_010314d8(void)
   while (cVar1 = FUN_00010008(0x31400), cVar1 == '\0') {
     task_sleep(6);
   }
-  FUN_0000b4b0(0xb3);
+  task_set_id(0xb3);
   FUN_00017650();
   task_sleep(0x5d);
   return;
@@ -79337,7 +79337,7 @@ undefined4 FUN_01031518(void)
   uVar3 = 0;
   cVar1 = FUN_010314c0();
   if (cVar1 == '\0') {
-    cVar1 = player_side();
+    cVar1 = game_fn_01033e30();
     DAT_0003570c = 1;
     if (cVar1 == '\x01') {
       DAT_0003570c = 2;
@@ -79469,7 +79469,7 @@ void FUN_0103173c(void)
   while (cVar1 = FUN_00010008(0x3140c), cVar1 == '\0') {
     task_sleep(6);
   }
-  FUN_0000b4b0(0xb5);
+  task_set_id(0xb5);
   FUN_00017650();
   task_sleep(0x5d);
   return;
@@ -79618,7 +79618,7 @@ void FUN_0103196c(void)
   if ((DAT_0003570c & 3) == 0) {
     DAT_0003570c = 2;
   }
-  cVar1 = side_choice_running();
+  cVar1 = game_fn_01033e84();
   if (cVar1 != '\0') {
     return;
   }
@@ -79644,7 +79644,7 @@ void FUN_010319b0(void)
   if ((uVar2 << 1 & 2) == 0) {
     DAT_0003570c = 1;
   }
-  cVar1 = side_choice_running();
+  cVar1 = game_fn_01033e84();
   if (cVar1 != '\0') {
     return;
   }
@@ -79725,7 +79725,7 @@ void deff_042_hands_free(void)
   palette_identity(auStack_30);
   local_21 = 0;
   palette_identity(auStack_40);
-  cVar1 = player_side();
+  cVar1 = game_fn_01033e30();
   if (cVar1 == '\x01') {
     uStack_31 = 5;
   }
@@ -79745,7 +79745,7 @@ void deff_042_hands_free(void)
     if ((int)uVar5 < 0x20) {
       bitmap_draw(uVar4,_DAT_0003765c,0x29,0,0,0xff);
       if (uVar5 == 0xf) {
-        cVar2 = player_side();
+        cVar2 = game_fn_01033e30();
         bVar6 = cVar2 == '\x01';
       }
       if (bVar6) {
@@ -80936,7 +80936,7 @@ void FUN_01033104(void)
     event_post(0x6b,&local_c);
     FUN_010047b8(2);
     FUN_01003a64();
-    cVar2 = player_side();
+    cVar2 = game_fn_01033e30();
     if (cVar2 == '\x01') {
       uVar3 = 0x159;
     }
@@ -80970,7 +80970,7 @@ void FUN_010331a4(void)
     event_post(0x6b,&local_c);
     FUN_010047b8(2);
     FUN_01003a64();
-    cVar2 = player_side();
+    cVar2 = game_fn_01033e30();
     if (cVar2 == '\x01') {
       uVar3 = 0x159;
     }
@@ -81033,7 +81033,7 @@ void FUN_010332e4(void)
   if (cVar1 != '\0') {
     return;
   }
-  drop_bank_ball_start_reset(0x35384,0x4d);
+  game_fn_0102bc48(0x35384,0x4d);
   return;
 }
 
@@ -81067,7 +81067,7 @@ void FUN_01033354(void)
             (cVar1 = FUN_0100ff6c(), cVar1 != '\0')) || (cVar1 = FUN_0102c8a4(), cVar1 == '\0')) {
           cVar1 = FUN_0102bd08(0x35384);
           if (cVar1 == '\0') {
-            drop_bank_ball_start_reset(0x35384,0x4d);
+            game_fn_0102bc48(0x35384,0x4d);
           }
         }
         goto LAB_01033468;
@@ -81083,7 +81083,7 @@ void FUN_01033354(void)
         FUN_01033244();
         cVar1 = FUN_0102bd08(0x35384);
         if (cVar1 == '\0') {
-          drop_bank_ball_start_reset(0x35384,0x4d);
+          game_fn_0102bc48(0x35384,0x4d);
         }
         goto LAB_01033468;
       }
@@ -81712,9 +81712,9 @@ undefined4 FUN_01033e08(char *param_1)
 }
 
 
-// ==== 01033e30 player_side
+// ==== 01033e30 game_fn_01033e30
 
-undefined1 player_side(void)
+undefined1 game_fn_01033e30(void)
 
 {
   uint uVar1;
@@ -81746,9 +81746,9 @@ void FUN_01033e74(void)
 }
 
 
-// ==== 01033e84 side_choice_running
+// ==== 01033e84 game_fn_01033e84
 
-undefined1 side_choice_running(void)
+undefined1 game_fn_01033e84(void)
 
 {
   undefined1 uVar1;
@@ -81783,7 +81783,7 @@ undefined4 FUN_01033ec8(void)
   undefined4 uVar3;
   
   uVar3 = 0;
-  cVar1 = side_choice_running();
+  cVar1 = game_fn_01033e84();
   if ((cVar1 == '\0') && (iVar2 = task_create(200,FUN_01033e98,0,0x300), iVar2 != 0)) {
     uVar3 = 1;
     switch_timeout_obj_clear(0x3141c);
@@ -81831,7 +81831,7 @@ bool FUN_01033f54(void)
 {
   char cVar1;
   
-  cVar1 = side_choice_running();
+  cVar1 = game_fn_01033e84();
   if (cVar1 != '\0') {
     deff_start(0x29,0,0);
     FUN_01033e74();
@@ -82156,7 +82156,7 @@ void FUN_01034618(int param_1,int param_2)
       event_hook_add(0x359e4,0x6c,FUN_01033e08,0);
       event_hook_add(0x359e8,0x26,FUN_01033f94,0);
       event_hook_add(0x359ec,0xf,FUN_01034010,0);
-      FUN_00017748(0x359f0,3,side_choice_running,0x5f,0x20,0,0);
+      FUN_00017748(0x359f0,3,game_fn_01033e84,0x5f,0x20,0,0);
     }
   }
   return;
@@ -83042,9 +83042,9 @@ char FUN_01035d00(void)
 }
 
 
-// ==== 01035d50 items_all_collected
+// ==== 01035d50 game_fn_01035d50
 
-undefined1 items_all_collected(void)
+undefined1 game_fn_01035d50(void)
 
 {
   uint uVar1;
@@ -83078,14 +83078,14 @@ bool FUN_01035db4(void)
   char cStack_17;
   
   iVar5 = 0;
-  cVar1 = player_side();
+  cVar1 = game_fn_01033e30();
   if (cVar1 == '\x01') {
     uVar3 = 5;
   }
   else {
     uVar3 = 0;
   }
-  cVar1 = player_side();
+  cVar1 = game_fn_01033e30();
   if (cVar1 == '\x01') {
     uVar4 = 9;
   }
@@ -83384,7 +83384,7 @@ undefined4 FUN_010363b4(void)
   undefined4 uVar2;
   
   uVar2 = 0;
-  cVar1 = items_all_collected();
+  cVar1 = game_fn_01035d50();
   if ((cVar1 != '\0') && (cVar1 = any_multiball_running(), cVar1 == '\0')) {
     cVar1 = FUN_0100ff6c();
     uVar2 = 0;
@@ -83913,7 +83913,7 @@ void deff_087_next_shot_500_000(void)
     FUN_0001fb94();
     FUN_0102f200(_DAT_00037660);
     uVar3 = FUN_010362c0();
-    cVar2 = player_side();
+    cVar2 = game_fn_01033e30();
     if (cVar2 == '\x01') {
       iVar5 = (short)uVar3 * 0x10000 + 0x10000;
       uVar9 = balls_in_play();
@@ -84139,7 +84139,7 @@ void deff_088(void)
   FUN_010307a0(2,2);
   palette_identity(auStack_30);
   FUN_00023e70(auStack_30,0,1);
-  cVar1 = player_side();
+  cVar1 = game_fn_01033e30();
   if (cVar1 == '\x01') {
     uVar2 = 0x2708;
     uVar6 = 10000;
@@ -84155,7 +84155,7 @@ void deff_088(void)
     FUN_01030374(4);
   }
   if (*(char *)(_DAT_000314b0 + 0x3c) != '\0') {
-    cVar1 = player_side();
+    cVar1 = game_fn_01033e30();
     if (cVar1 == '\x01') {
       uVar2 = snd_call_sample_count(0x132);
       if (uVar2 <= uVar5) {
@@ -84288,7 +84288,7 @@ void deff_089_super_wizard(void)
   FUN_010307a0(3,1);
   palette_identity(auStack_30);
   FUN_00023e70(auStack_30,0,1,0xf);
-  cVar1 = player_side();
+  cVar1 = game_fn_01033e30();
   if (cVar1 == '\x02') {
     iVar7 = 0x2739;
     iVar4 = 0x2755;
@@ -84297,7 +84297,7 @@ void deff_089_super_wizard(void)
     iVar7 = 0x2722;
     iVar4 = 0x2738;
   }
-  cVar1 = player_side();
+  cVar1 = game_fn_01033e30();
   if (cVar1 == '\x01') {
     snd_play(0x138);
   }
@@ -84315,7 +84315,7 @@ void deff_089_super_wizard(void)
       FUN_01030374(5);
     } while (iVar5 < iVar4 - iVar7);
   }
-  cVar1 = player_side();
+  cVar1 = game_fn_01033e30();
   if (cVar1 == '\x01') {
     FUN_0103058c(0x29,0x20);
     snd_play(0x136);
@@ -86500,7 +86500,7 @@ void FUN_0103aba4(void)
     iVar10 = iVar11;
     if (uVar8 != 0) {
       uVar5 = FUN_0000b478();
-      FUN_0000b4b0(0x28);
+      task_set_id(0x28);
       do {
         task_sleep(6);
         bVar1 = false;
@@ -86509,7 +86509,7 @@ void FUN_0103aba4(void)
           bVar1 = true;
         }
       } while (bVar1);
-      FUN_0000b4b0(uVar5);
+      task_set_id(uVar5);
       iVar10 = _DAT_00031550;
     }
     FUN_0103bba0(0);
@@ -86884,9 +86884,9 @@ undefined4 FUN_0103b4fc(void)
 }
 
 
-// ==== 0103b5b4 arcade_weight_more_time
+// ==== 0103b5b4 game_fn_0103b5b4
 
-undefined4 arcade_weight_more_time(void)
+undefined4 game_fn_0103b5b4(void)
 
 {
   char cVar1;

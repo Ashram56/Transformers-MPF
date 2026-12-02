@@ -1,6 +1,6 @@
 # Mode diagram: battles
 
-From the decompile by `rom/tools/gen_flow_modes.py` (tag code): 150 nodes (103 roots = functions containing the addresses cited by `rom/rules/modes/battles.md`), 346 edges, each node one ROM address, each edge a call in the caller body (roots and their direct callees; at most 3 unnamed callees per function, 150 nodes). Orange = root, blue = named, grey = unnamed. The rules text and values are in the spec; this diagram is the code structure behind it.
+From the decompile by `rom/tools/gen_flow_modes.py` (tag code): 150 nodes (103 roots = functions containing the addresses cited by `rom/rules/modes/battles.md`), 349 edges, each node one ROM address, each edge a call in the caller body (roots and their direct callees; at most 3 unnamed callees per function, 150 nodes). Orange = root, blue = named, grey = unnamed. The rules text and values are in the spec; this diagram is the code structure behind it.
 
 ```mermaid
 flowchart LR
@@ -109,9 +109,10 @@ flowchart LR
   n0105233c["parse_dollar_hex_string\n0x0105233c"]:::root
   n0000b248["task_running\n0x0000b248"]:::named
   n00006e50["event_post\n0x00006e50"]:::named
-  n0000b4b0["task_set_id\n0x0000b4b0"]:::gen
+  n0000b4b0["task_set_id\n0x0000b4b0"]:::named
   n0000b534["task_get_flags\n0x0000b534"]:::gen
   n0000b56c["task_set_flags\n0x0000b56c"]:::gen
+  n00006668["call_000065c4_for_each_0_to_3145c\n0x00006668"]:::gen
   n00000c3c["audit_add\n0x00000c3c"]:::named
   n0000acfc["task_sleep\n0x0000acfc"]:::named
   n0000ae1c["task_kill\n0x0000ae1c"]:::named
@@ -145,20 +146,20 @@ flowchart LR
   n0000ab4c["task_create_replace\n0x0000ab4c"]:::gen
   n01006878["wait_display_idle\n0x01006878"]:::named
   n00020a90["deff_is_active\n0x00020a90"]:::gen
+  n00017650["request_music_refresh\n0x00017650"]:::gen
   n010122e0["value_100000_50000n_cap_500000\n0x010122e0"]:::gen
   n00000340["adj_get\n0x00000340"]:::named
   n00005a38["game_flag_clear\n0x00005a38"]:::named
   n010121f4["tasks_0xaa_to_0xab_running\n0x010121f4"]:::gen
-  n00017650["request_music_refresh\n0x00017650"]:::gen
   n01012144["record_accessor_0c67d0_x6\n0x01012144"]:::gen
   n00025924["snd_call_sample_count\n0x00025924"]:::named
   n01012770["start_task_0x87_arg_00034f18_unless_attract\n0x01012770"]:::gen
-  n01014148["step_down_value_34f70_by_34f78_min_100000\n0x01014148"]:::gen
   n00019e44 --> n0000b248
   n00019e44 --> n00006e50
   n00019e44 --> n0000b4b0
   n00019e44 --> n0000b534
   n00019e44 --> n0000b56c
+  n00019e44 --> n00006668
   n00019e44 --> n00000c3c
   n00019e44 --> n0000acfc
   n00019e44 --> n0000ae1c
@@ -214,6 +215,7 @@ flowchart LR
   n0101224c --> n0100683c
   n0101224c --> n00020a90
   n0101224c --> n0000b4b0
+  n0101224c --> n00017650
   n01012318 --> n0000b2ac
   n01012318 --> n0000af20
   n01012318 --> n0001aa40
@@ -242,8 +244,8 @@ flowchart LR
   n010141a4 --> n0000acfc
   n010141a4 --> n01006878
   n010141a4 --> n0100683c
-  n010141a4 --> n01014148
   n010141a4 --> n0000b4b0
+  n010141a4 --> n00017650
   n010142dc --> n0000b2ac
   n010142dc --> n0000af20
   n010142dc --> n0001aa40
@@ -292,6 +294,7 @@ flowchart LR
   n01017824 --> n0100683c
   n01017824 --> n00020a90
   n01017824 --> n0001aa40
+  n01017824 --> n0000b4b0
   n0101795c --> n0000b2ac
   n0101795c --> n0000af20
   n0101795c --> n0001aa40
