@@ -1,3 +1,5 @@
 seq,tick,kind,arg,page,x,y,p5,p6,p7,caller,flips_before
-0,0,text,000000,0,64,12,8,2,0,0x216c8,0
-1,0,text,0 HZ,0,64,25,8,2,0,0x216c8,0
+0,0,helper,text_printf_msg|609,0,,,,,,0x103f438,0
+1,0,text,000000,0,64,12,8,2,0,0x216c8,0
+2,0,helper,text_printf_msg|610,0,,,,,,0x103f460,0
+3,0,text,0 HZ,0,64,25,8,2,0,0x216c8,0

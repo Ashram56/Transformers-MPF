@@ -1,6 +1,11 @@
 seq,tick,kind,arg,page,x,y,p5,p6,p7,caller,flips_before
-0,0,text,"SORRY,",0,64,9,12,2,0,0x215f8,0
-1,0,text,YOU DID NOT QUALIFY,0,64,19,12,2,0,0x215f8,0
-2,0,text,PLEASE TRY AGAIN!,0,64,29,12,2,0,0x215f8,0
-3,15,text,"SORRY,",1,64,9,12,2,0,0x215f8,1
-4,15,text,YOU DID NOT QUALIFY,1,64,19,12,2,0,0x215f8,1
+0,0,helper,text_draw_msg_page|1216,0,,,,,,0x103eab4,0
+1,0,text,"SORRY,",0,64,9,12,2,0,0x215f8,0
+2,0,helper,text_draw_msg_page|1217,0,,,,,,0x103eae4,0
+3,0,text,YOU DID NOT QUALIFY,0,64,19,12,2,0,0x215f8,0
+4,0,helper,text_draw_msg_page|1218,0,,,,,,0x103eb14,0
+5,0,text,PLEASE TRY AGAIN!,0,64,29,12,2,0,0x215f8,0
+6,15,helper,text_draw_msg_page|1216,1,,,,,,0x103eb68,1
+7,15,text,"SORRY,",1,64,9,12,2,0,0x215f8,1
+8,15,helper,text_draw_msg_page|1217,1,,,,,,0x103eb90,1
+9,15,text,YOU DID NOT QUALIFY,1,64,19,12,2,0,0x215f8,1

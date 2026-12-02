@@ -1,6 +1,9 @@
 seq,tick,kind,arg,page,x,y,p5,p6,p7,caller,flips_before
 0,0,image,210,0,0,0,0,,,0x103e22c,0
-1,0,text,YOU QUALIFIED!,0,64,24,12,2,0,0x21c78,0
-2,0,text,PLAYER 0,0,64,14,12,2,0,0x216c8,0
-3,8,image,211,1,0,0,0,,,0x103e2bc,1
-4,8,text,YOU QUALIFIED!,1,64,24,12,2,0,0x215f8,1
+1,0,helper,text_draw_msg_fit|1220,0,,,,,,0x103e264,0
+2,0,text,YOU QUALIFIED!,0,64,24,12,2,0,0x21c78,0
+3,0,helper,text_printf_msg|1219,0,,,,,,0x103e29c,0
+4,0,text,PLAYER 0,0,64,14,12,2,0,0x216c8,0
+5,8,image,211,1,0,0,0,,,0x103e2bc,1
+6,8,helper,text_draw_msg_page|1220,1,,,,,,0x103e2e0,1
+7,8,text,YOU QUALIFIED!,1,64,24,12,2,0,0x215f8,1

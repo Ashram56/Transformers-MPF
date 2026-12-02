@@ -135,6 +135,21 @@ def run(deff_id, fn, words=None, seed=None):
             st['draws'].append((st['tick'], 'text', bytes(s).decode('latin1'), (a[1] - PAGE_BASE) // 0x1000, a[4], a[5], a[2], a[3], a[6], lr, len(st['flips'])))
         else:
             st['draws'].append((st['tick'], 'image', a[0], a[1], a[2], a[3], a[4], '', '', lr, len(st['flips'])))
+    HELPERS = {0x21660: 'text_printf_msg', 0x215ac: 'text_draw_msg_page', 0x217b4: 'text_printf_msg_fit_page', 0x2174c: 'text_draw_msg_fit',
+               0x21838: 'text_draw_str_page', 0x21a78: 'text_printf_page', 0x21b4c: 'text_draw_str_fit_page'}
+    def hook_helper(uc, addr, size, ud):     # the text helpers (entry only, still executed): message id (r0, *_msg*) or format / string pointer (r0), page index (r1)
+        if 'msg' in HELPERS[addr]: arg = '%s|%d' % (HELPERS[addr], R(0) & 0xffff)
+        else:
+            s = bytearray(); p = R(0)
+            try:
+                while len(s) < 200:
+                    b = bytes(uc.mem_read(p, 1))[0]
+                    if b == 0: break
+                    s.append(b); p += 1
+            except UcError: pass
+            arg = '%s|%s' % (HELPERS[addr], bytes(s).decode('latin1'))
+        st['draws'].append((st['tick'], 'helper', arg, R(1), '', '', '', '', '', uc.reg_read(UC_ARM_REG_LR) - 4, len(st['flips'])))
+    for a in HELPERS: mu.hook_add(UC_HOOK_CODE, hook_helper, begin=a, end=a)
     mu.hook_add(UC_HOOK_CODE, lambda uc, a, sz, ud: st.__setitem__('fs_lr', uc.reg_read(UC_ARM_REG_LR)), begin=0x20220, end=0x20220)
     mu.hook_add(UC_HOOK_CODE, lambda uc, a, sz, ud: st.__setitem__('random_calls', st.get('random_calls', 0) + 1), begin=0xba94, end=0xba94)      # random_below (entry only counted, still executed)
     mu.hook_add(UC_HOOK_CODE, hook_sleep, begin=TASK_SLEEP, end=TASK_SLEEP)

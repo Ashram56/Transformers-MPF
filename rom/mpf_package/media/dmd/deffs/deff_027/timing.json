@@ -4,42 +4,86 @@
  "flags": 6,
  "priority": 16,
  "background": false,
- "capture": "rfg0",
- "forced_at_s": 29.8011,
- "ended_ms": 1.2,
- "window_ms": 307.1,
- "note": "frames are emulator DMD output (only changed frames recorded); the left 41 columns may show the status panel drawn by deff 40 (background) rather than this effect",
+ "source": "replay: the ROM code run in Unicorn (tools/replay/deff_replay.py), end returned",
+ "ended_ms": 38896,
+ "window_ms": 38896,
+ "note": "frames are the two display pages mixed as the hardware does (rule inferred); ticks are the code's sleeps, 16 ms each (inferred)",
  "frames": [
   {
    "i": 0,
-   "t_ms": 15.6,
-   "dur_ms": 50
+   "t_ms": 0,
+   "dur_ms": 2992
+  },
+  {
+   "i": 1,
+   "t_ms": 2992,
+   "dur_ms": 2992
+  },
+  {
+   "i": 2,
+   "t_ms": 5984,
+   "dur_ms": 2992
+  },
+  {
+   "i": 3,
+   "t_ms": 8976,
+   "dur_ms": 2992
+  },
+  {
+   "i": 4,
+   "t_ms": 11968,
+   "dur_ms": 2992
+  },
+  {
+   "i": 5,
+   "t_ms": 14960,
+   "dur_ms": 2992
+  },
+  {
+   "i": 6,
+   "t_ms": 17952,
+   "dur_ms": 2992
+  },
+  {
+   "i": 7,
+   "t_ms": 20944,
+   "dur_ms": 2992
+  },
+  {
+   "i": 8,
+   "t_ms": 23936,
+   "dur_ms": 2992
+  },
+  {
+   "i": 9,
+   "t_ms": 26928,
+   "dur_ms": 2992
+  },
+  {
+   "i": 10,
+   "t_ms": 29920,
+   "dur_ms": 2992
+  },
+  {
+   "i": 11,
+   "t_ms": 32912,
+   "dur_ms": 2992
+  },
+  {
+   "i": 12,
+   "t_ms": 35904,
+   "dur_ms": 16
   }
  ],
  "pages": [
   {
-   "t_ms": 1.2,
-   "fg": 13,
-   "bg": 14,
+   "t_ms": 0,
+   "fg": 0,
+   "bg": 0,
    "images": [],
    "texts": [
     {
-     "t_ms": 0.7,
-     "str": "INSTANT INFO",
-     "font": 67933284,
-     "flags": 2,
-     "x": 64,
-     "y": 20,
-     "color": 0,
-     "width": 118,
-     "page": 13,
-     "call_site": 28148,
-     "helper": "text_draw_msg_fit",
-     "msg_id": 806,
-     "source": "INSTANT INFO"
-    },
-    {
-     "t_ms": 0.7,
+     "t_ms": 0,
      "str": "INSTANT INFO",
      "font": 15,
      "flags": 2,
@@ -47,289 +91,750 @@
      "y": 20,
      "color": 0,
      "width": -1,
-     "page": 13
+     "page": 0,
+     "call_site": "28144",
+     "helper": "text_draw_msg_fit",
+     "msg_id": 806,
+     "source": "INSTANT INFO"
+    }
+   ]
+  },
+  {
+   "t_ms": 2992,
+   "fg": 1,
+   "bg": 2,
+   "images": [],
+   "texts": [
+    {
+     "t_ms": 2992,
+     "str": "BALL 1",
+     "font": 12,
+     "flags": 2,
+     "x": 64,
+     "y": 13,
+     "color": 0,
+     "width": -1,
+     "page": 1,
+     "call_site": "27f70",
+     "helper": "text_draw_str_page",
+     "source": "BALL 1"
+    },
+    {
+     "t_ms": 2992,
+     "str": "CREDITS 0",
+     "font": 12,
+     "flags": 2,
+     "x": 64,
+     "y": 25,
+     "color": 0,
+     "width": -1,
+     "page": 1,
+     "call_site": "27fa8",
+     "helper": "text_draw_str_page",
+     "source": "CREDITS 0"
+    }
+   ]
+  },
+  {
+   "t_ms": 5984,
+   "fg": 3,
+   "bg": 4,
+   "images": [],
+   "texts": [
+    {
+     "t_ms": 5984,
+     "str": "TOTAL BONUS",
+     "font": 12,
+     "flags": 2,
+     "x": 64,
+     "y": 13,
+     "color": 0,
+     "width": -1,
+     "page": 3,
+     "call_site": "10017b0",
+     "helper": "text_draw_msg_page",
+     "msg_id": 804,
+     "source": "TOTAL BONUS"
+    },
+    {
+     "t_ms": 5984,
+     "str": "00",
+     "font": 12,
+     "flags": 2,
+     "x": 64,
+     "y": 25,
+     "color": 0,
+     "width": -1,
+     "page": 3,
+     "call_site": "10017dc",
+     "helper": "text_printf_msg_page",
+     "msg_id": 1282,
+     "source": "%,02lu"
+    }
+   ]
+  },
+  {
+   "t_ms": 8976,
+   "fg": 5,
+   "bg": 6,
+   "images": [],
+   "texts": [
+    {
+     "t_ms": 8976,
+     "str": "AUTOBOT",
+     "font": 4,
+     "flags": 2,
+     "x": 64,
+     "y": 6,
+     "color": 0,
+     "width": -1,
+     "page": 5,
+     "call_site": "1009c20",
+     "helper": "text_draw_msg_page",
+     "msg_id": 1792,
+     "source": "AUTOBOT"
+    },
+    {
+     "t_ms": 8976,
+     "str": "GRAND CHAMPION",
+     "font": 4,
+     "flags": 2,
+     "x": 64,
+     "y": 12,
+     "color": 0,
+     "width": -1,
+     "page": 5,
+     "call_site": "1009c4c",
+     "helper": "text_draw_str_page",
+     "source": "GRAND CHAMPION"
+    },
+    {
+     "t_ms": 8976,
+     "str": "OPT",
+     "font": 12,
+     "flags": 2,
+     "x": 64,
+     "y": 21,
+     "color": 0,
+     "width": -1,
+     "page": 5,
+     "call_site": "1009c78",
+     "helper": "text_draw_str_page",
+     "source": "OPT"
+    },
+    {
+     "t_ms": 8976,
+     "str": "75,000,000",
+     "font": 4,
+     "flags": 2,
+     "x": 64,
+     "y": 28,
+     "color": 0,
+     "width": -1,
+     "page": 5,
+     "call_site": "1009d04",
+     "helper": "text_printf_msg_page",
+     "msg_id": 1282,
+     "source": "%,02lu"
+    }
+   ]
+  },
+  {
+   "t_ms": 11968,
+   "fg": 7,
+   "bg": 8,
+   "images": [],
+   "texts": [
+    {
+     "t_ms": 11968,
+     "str": "AUTOBOT",
+     "font": 4,
+     "flags": 2,
+     "x": 64,
+     "y": 6,
+     "color": 0,
+     "width": -1,
+     "page": 7,
+     "call_site": "1009c20",
+     "helper": "text_draw_msg_page",
+     "msg_id": 1792,
+     "source": "AUTOBOT"
+    },
+    {
+     "t_ms": 11968,
+     "str": "HIGH SCORE #1",
+     "font": 4,
+     "flags": 2,
+     "x": 64,
+     "y": 12,
+     "color": 0,
+     "width": -1,
+     "page": 7,
+     "call_site": "1009c4c",
+     "helper": "text_draw_str_page",
+     "source": "HIGH SCORE #1"
+    },
+    {
+     "t_ms": 11968,
+     "str": "JAZ",
+     "font": 12,
+     "flags": 2,
+     "x": 64,
+     "y": 21,
+     "color": 0,
+     "width": -1,
+     "page": 7,
+     "call_site": "1009c78",
+     "helper": "text_draw_str_page",
+     "source": "JAZ"
+    },
+    {
+     "t_ms": 11968,
+     "str": "55,000,000",
+     "font": 4,
+     "flags": 2,
+     "x": 64,
+     "y": 28,
+     "color": 0,
+     "width": -1,
+     "page": 7,
+     "call_site": "1009d04",
+     "helper": "text_printf_msg_page",
+     "msg_id": 1282,
+     "source": "%,02lu"
+    }
+   ]
+  },
+  {
+   "t_ms": 14960,
+   "fg": 9,
+   "bg": 10,
+   "images": [],
+   "texts": [
+    {
+     "t_ms": 14960,
+     "str": "AUTOBOT",
+     "font": 4,
+     "flags": 2,
+     "x": 64,
+     "y": 6,
+     "color": 0,
+     "width": -1,
+     "page": 9,
+     "call_site": "1009c20",
+     "helper": "text_draw_msg_page",
+     "msg_id": 1792,
+     "source": "AUTOBOT"
+    },
+    {
+     "t_ms": 14960,
+     "str": "HIGH SCORE #2",
+     "font": 4,
+     "flags": 2,
+     "x": 64,
+     "y": 12,
+     "color": 0,
+     "width": -1,
+     "page": 9,
+     "call_site": "1009c4c",
+     "helper": "text_draw_str_page",
+     "source": "HIGH SCORE #2"
+    },
+    {
+     "t_ms": 14960,
+     "str": "PWL",
+     "font": 12,
+     "flags": 2,
+     "x": 64,
+     "y": 21,
+     "color": 0,
+     "width": -1,
+     "page": 9,
+     "call_site": "1009c78",
+     "helper": "text_draw_str_page",
+     "source": "PWL"
+    },
+    {
+     "t_ms": 14960,
+     "str": "40,000,000",
+     "font": 4,
+     "flags": 2,
+     "x": 64,
+     "y": 28,
+     "color": 0,
+     "width": -1,
+     "page": 9,
+     "call_site": "1009d04",
+     "helper": "text_printf_msg_page",
+     "msg_id": 1282,
+     "source": "%,02lu"
+    }
+   ]
+  },
+  {
+   "t_ms": 17952,
+   "fg": 11,
+   "bg": 12,
+   "images": [],
+   "texts": [
+    {
+     "t_ms": 17952,
+     "str": "AUTOBOT",
+     "font": 4,
+     "flags": 2,
+     "x": 64,
+     "y": 6,
+     "color": 0,
+     "width": -1,
+     "page": 11,
+     "call_site": "1009c20",
+     "helper": "text_draw_msg_page",
+     "msg_id": 1792,
+     "source": "AUTOBOT"
+    },
+    {
+     "t_ms": 17952,
+     "str": "HIGH SCORE #3",
+     "font": 4,
+     "flags": 2,
+     "x": 64,
+     "y": 12,
+     "color": 0,
+     "width": -1,
+     "page": 11,
+     "call_site": "1009c4c",
+     "helper": "text_draw_str_page",
+     "source": "HIGH SCORE #3"
+    },
+    {
+     "t_ms": 17952,
+     "str": "IRN",
+     "font": 12,
+     "flags": 2,
+     "x": 64,
+     "y": 21,
+     "color": 0,
+     "width": -1,
+     "page": 11,
+     "call_site": "1009c78",
+     "helper": "text_draw_str_page",
+     "source": "IRN"
+    },
+    {
+     "t_ms": 17952,
+     "str": "30,000,000",
+     "font": 4,
+     "flags": 2,
+     "x": 64,
+     "y": 28,
+     "color": 0,
+     "width": -1,
+     "page": 11,
+     "call_site": "1009d04",
+     "helper": "text_printf_msg_page",
+     "msg_id": 1282,
+     "source": "%,02lu"
+    }
+   ]
+  },
+  {
+   "t_ms": 20944,
+   "fg": 13,
+   "bg": 14,
+   "images": [],
+   "texts": [
+    {
+     "t_ms": 20944,
+     "str": "AUTOBOT",
+     "font": 4,
+     "flags": 2,
+     "x": 64,
+     "y": 6,
+     "color": 0,
+     "width": -1,
+     "page": 13,
+     "call_site": "1009c20",
+     "helper": "text_draw_msg_page",
+     "msg_id": 1792,
+     "source": "AUTOBOT"
+    },
+    {
+     "t_ms": 20944,
+     "str": "HIGH SCORE #4",
+     "font": 4,
+     "flags": 2,
+     "x": 64,
+     "y": 12,
+     "color": 0,
+     "width": -1,
+     "page": 13,
+     "call_site": "1009c4c",
+     "helper": "text_draw_str_page",
+     "source": "HIGH SCORE #4"
+    },
+    {
+     "t_ms": 20944,
+     "str": "BEE",
+     "font": 12,
+     "flags": 2,
+     "x": 64,
+     "y": 21,
+     "color": 0,
+     "width": -1,
+     "page": 13,
+     "call_site": "1009c78",
+     "helper": "text_draw_str_page",
+     "source": "BEE"
+    },
+    {
+     "t_ms": 20944,
+     "str": "25,000,000",
+     "font": 4,
+     "flags": 2,
+     "x": 64,
+     "y": 28,
+     "color": 0,
+     "width": -1,
+     "page": 13,
+     "call_site": "1009d04",
+     "helper": "text_printf_msg_page",
+     "msg_id": 1282,
+     "source": "%,02lu"
+    }
+   ]
+  },
+  {
+   "t_ms": 23936,
+   "fg": 15,
+   "bg": 16,
+   "images": [],
+   "texts": [
+    {
+     "t_ms": 23936,
+     "str": "DECEPTICON",
+     "font": 4,
+     "flags": 2,
+     "x": 64,
+     "y": 6,
+     "color": 0,
+     "width": -1,
+     "page": 15,
+     "call_site": "1009c20",
+     "helper": "text_draw_msg_page",
+     "msg_id": 1793,
+     "source": "DECEPTICON"
+    },
+    {
+     "t_ms": 23936,
+     "str": "GRAND CHAMPION",
+     "font": 4,
+     "flags": 2,
+     "x": 64,
+     "y": 12,
+     "color": 0,
+     "width": -1,
+     "page": 15,
+     "call_site": "1009c4c",
+     "helper": "text_draw_str_page",
+     "source": "GRAND CHAMPION"
+    },
+    {
+     "t_ms": 23936,
+     "str": "MEG",
+     "font": 12,
+     "flags": 2,
+     "x": 64,
+     "y": 21,
+     "color": 0,
+     "width": -1,
+     "page": 15,
+     "call_site": "1009c78",
+     "helper": "text_draw_str_page",
+     "source": "MEG"
+    },
+    {
+     "t_ms": 23936,
+     "str": "75,000,000",
+     "font": 4,
+     "flags": 2,
+     "x": 64,
+     "y": 28,
+     "color": 0,
+     "width": -1,
+     "page": 15,
+     "call_site": "1009d04",
+     "helper": "text_printf_msg_page",
+     "msg_id": 1282,
+     "source": "%,02lu"
+    }
+   ]
+  },
+  {
+   "t_ms": 26928,
+   "fg": 17,
+   "bg": 0,
+   "images": [],
+   "texts": [
+    {
+     "t_ms": 26928,
+     "str": "DECEPTICON",
+     "font": 4,
+     "flags": 2,
+     "x": 64,
+     "y": 6,
+     "color": 0,
+     "width": -1,
+     "page": 17,
+     "call_site": "1009c20",
+     "helper": "text_draw_msg_page",
+     "msg_id": 1793,
+     "source": "DECEPTICON"
+    },
+    {
+     "t_ms": 26928,
+     "str": "HIGH SCORE #1",
+     "font": 4,
+     "flags": 2,
+     "x": 64,
+     "y": 12,
+     "color": 0,
+     "width": -1,
+     "page": 17,
+     "call_site": "1009c4c",
+     "helper": "text_draw_str_page",
+     "source": "HIGH SCORE #1"
+    },
+    {
+     "t_ms": 26928,
+     "str": "STR",
+     "font": 12,
+     "flags": 2,
+     "x": 64,
+     "y": 21,
+     "color": 0,
+     "width": -1,
+     "page": 17,
+     "call_site": "1009c78",
+     "helper": "text_draw_str_page",
+     "source": "STR"
+    },
+    {
+     "t_ms": 26928,
+     "str": "55,000,000",
+     "font": 4,
+     "flags": 2,
+     "x": 64,
+     "y": 28,
+     "color": 0,
+     "width": -1,
+     "page": 17,
+     "call_site": "1009d04",
+     "helper": "text_printf_msg_page",
+     "msg_id": 1282,
+     "source": "%,02lu"
+    }
+   ]
+  },
+  {
+   "t_ms": 29920,
+   "fg": 1,
+   "bg": 2,
+   "images": [],
+   "texts": [
+    {
+     "t_ms": 29920,
+     "str": "DECEPTICON",
+     "font": 4,
+     "flags": 2,
+     "x": 64,
+     "y": 6,
+     "color": 0,
+     "width": -1,
+     "page": 1,
+     "call_site": "1009c20",
+     "helper": "text_draw_msg_page",
+     "msg_id": 1793,
+     "source": "DECEPTICON"
+    },
+    {
+     "t_ms": 29920,
+     "str": "HIGH SCORE #2",
+     "font": 4,
+     "flags": 2,
+     "x": 64,
+     "y": 12,
+     "color": 0,
+     "width": -1,
+     "page": 1,
+     "call_site": "1009c4c",
+     "helper": "text_draw_str_page",
+     "source": "HIGH SCORE #2"
+    },
+    {
+     "t_ms": 29920,
+     "str": "SND",
+     "font": 12,
+     "flags": 2,
+     "x": 64,
+     "y": 21,
+     "color": 0,
+     "width": -1,
+     "page": 1,
+     "call_site": "1009c78",
+     "helper": "text_draw_str_page",
+     "source": "SND"
+    },
+    {
+     "t_ms": 29920,
+     "str": "40,000,000",
+     "font": 4,
+     "flags": 2,
+     "x": 64,
+     "y": 28,
+     "color": 0,
+     "width": -1,
+     "page": 1,
+     "call_site": "1009d04",
+     "helper": "text_printf_msg_page",
+     "msg_id": 1282,
+     "source": "%,02lu"
+    }
+   ]
+  },
+  {
+   "t_ms": 32912,
+   "fg": 3,
+   "bg": 4,
+   "images": [],
+   "texts": [
+    {
+     "t_ms": 32912,
+     "str": "DECEPTICON",
+     "font": 4,
+     "flags": 2,
+     "x": 64,
+     "y": 6,
+     "color": 0,
+     "width": -1,
+     "page": 3,
+     "call_site": "1009c20",
+     "helper": "text_draw_msg_page",
+     "msg_id": 1793,
+     "source": "DECEPTICON"
+    },
+    {
+     "t_ms": 32912,
+     "str": "HIGH SCORE #3",
+     "font": 4,
+     "flags": 2,
+     "x": 64,
+     "y": 12,
+     "color": 0,
+     "width": -1,
+     "page": 3,
+     "call_site": "1009c4c",
+     "helper": "text_draw_str_page",
+     "source": "HIGH SCORE #3"
+    },
+    {
+     "t_ms": 32912,
+     "str": "SHK",
+     "font": 12,
+     "flags": 2,
+     "x": 64,
+     "y": 21,
+     "color": 0,
+     "width": -1,
+     "page": 3,
+     "call_site": "1009c78",
+     "helper": "text_draw_str_page",
+     "source": "SHK"
+    },
+    {
+     "t_ms": 32912,
+     "str": "30,000,000",
+     "font": 4,
+     "flags": 2,
+     "x": 64,
+     "y": 28,
+     "color": 0,
+     "width": -1,
+     "page": 3,
+     "call_site": "1009d04",
+     "helper": "text_printf_msg_page",
+     "msg_id": 1282,
+     "source": "%,02lu"
+    }
+   ]
+  },
+  {
+   "t_ms": 35904,
+   "fg": 5,
+   "bg": 6,
+   "images": [],
+   "texts": [
+    {
+     "t_ms": 35904,
+     "str": "DECEPTICON",
+     "font": 4,
+     "flags": 2,
+     "x": 64,
+     "y": 6,
+     "color": 0,
+     "width": -1,
+     "page": 5,
+     "call_site": "1009c20",
+     "helper": "text_draw_msg_page",
+     "msg_id": 1793,
+     "source": "DECEPTICON"
+    },
+    {
+     "t_ms": 35904,
+     "str": "HIGH SCORE #4",
+     "font": 4,
+     "flags": 2,
+     "x": 64,
+     "y": 12,
+     "color": 0,
+     "width": -1,
+     "page": 5,
+     "call_site": "1009c4c",
+     "helper": "text_draw_str_page",
+     "source": "HIGH SCORE #4"
+    },
+    {
+     "t_ms": 35904,
+     "str": "BLK",
+     "font": 12,
+     "flags": 2,
+     "x": 64,
+     "y": 21,
+     "color": 0,
+     "width": -1,
+     "page": 5,
+     "call_site": "1009c78",
+     "helper": "text_draw_str_page",
+     "source": "BLK"
+    },
+    {
+     "t_ms": 35904,
+     "str": "25,000,000",
+     "font": 4,
+     "flags": 2,
+     "x": 64,
+     "y": 28,
+     "color": 0,
+     "width": -1,
+     "page": 5,
+     "call_site": "1009d04",
+     "helper": "text_printf_msg_page",
+     "msg_id": 1282,
+     "source": "%,02lu"
     }
    ]
   }
  ],
  "sounds": [],
  "leffs": [],
- "events": [
-  {
-   "t_ms": 0.0,
-   "event": 33
-  },
-  {
-   "t_ms": 0.0,
-   "event": 73
-  },
-  {
-   "t_ms": 0.0,
-   "event": 27
-  },
-  {
-   "t_ms": 1.2,
-   "event": 74
-  },
-  {
-   "t_ms": 15.7,
-   "event": 32
-  },
-  {
-   "t_ms": 16.2,
-   "event": 73
-  },
-  {
-   "t_ms": 16.2,
-   "event": 33
-  },
-  {
-   "t_ms": 16.3,
-   "event": 74
-  },
-  {
-   "t_ms": 31.7,
-   "event": 32
-  },
-  {
-   "t_ms": 31.8,
-   "event": 27
-  },
-  {
-   "t_ms": 32.3,
-   "event": 33
-  },
-  {
-   "t_ms": 37.9,
-   "event": 74
-  },
-  {
-   "t_ms": 48.0,
-   "event": 32
-  },
-  {
-   "t_ms": 48.5,
-   "event": 33
-  },
-  {
-   "t_ms": 54.3,
-   "event": 74
-  },
-  {
-   "t_ms": 64.5,
-   "event": 32
-  },
-  {
-   "t_ms": 65.0,
-   "event": 33
-  },
-  {
-   "t_ms": 70.6,
-   "event": 74
-  },
-  {
-   "t_ms": 80.5,
-   "event": 32
-  },
-  {
-   "t_ms": 81.0,
-   "event": 33
-  },
-  {
-   "t_ms": 81.0,
-   "event": 10
-  },
-  {
-   "t_ms": 81.0,
-   "event": 11
-  },
-  {
-   "t_ms": 86.6,
-   "event": 74
-  },
-  {
-   "t_ms": 96.7,
-   "event": 32
-  },
-  {
-   "t_ms": 97.2,
-   "event": 33
-  },
-  {
-   "t_ms": 97.3,
-   "event": 73
-  },
-  {
-   "t_ms": 103.0,
-   "event": 74
-  },
-  {
-   "t_ms": 113.0,
-   "event": 32
-  },
-  {
-   "t_ms": 113.5,
-   "event": 33
-  },
-  {
-   "t_ms": 119.2,
-   "event": 74
-  },
-  {
-   "t_ms": 129.0,
-   "event": 32
-  },
-  {
-   "t_ms": 129.5,
-   "event": 33
-  },
-  {
-   "t_ms": 135.2,
-   "event": 74
-  },
-  {
-   "t_ms": 145.2,
-   "event": 32
-  },
-  {
-   "t_ms": 145.7,
-   "event": 33
-  },
-  {
-   "t_ms": 151.5,
-   "event": 74
-  },
-  {
-   "t_ms": 161.3,
-   "event": 32
-  },
-  {
-   "t_ms": 161.8,
-   "event": 33
-  },
-  {
-   "t_ms": 167.4,
-   "event": 74
-  },
-  {
-   "t_ms": 177.5,
-   "event": 32
-  },
-  {
-   "t_ms": 178.0,
-   "event": 33
-  },
-  {
-   "t_ms": 178.0,
-   "event": 10
-  },
-  {
-   "t_ms": 178.0,
-   "event": 11
-  },
-  {
-   "t_ms": 184.0,
-   "event": 74
-  },
-  {
-   "t_ms": 193.7,
-   "event": 32
-  },
-  {
-   "t_ms": 194.2,
-   "event": 33
-  },
-  {
-   "t_ms": 199.9,
-   "event": 74
-  },
-  {
-   "t_ms": 210.0,
-   "event": 32
-  },
-  {
-   "t_ms": 210.5,
-   "event": 33
-  },
-  {
-   "t_ms": 216.1,
-   "event": 74
-  },
-  {
-   "t_ms": 226.0,
-   "event": 32
-  },
-  {
-   "t_ms": 226.5,
-   "event": 33
-  },
-  {
-   "t_ms": 232.1,
-   "event": 74
-  },
-  {
-   "t_ms": 242.2,
-   "event": 32
-  },
-  {
-   "t_ms": 242.7,
-   "event": 33
-  },
-  {
-   "t_ms": 248.4,
-   "event": 74
-  },
-  {
-   "t_ms": 258.2,
-   "event": 32
-  },
-  {
-   "t_ms": 258.7,
-   "event": 33
-  },
-  {
-   "t_ms": 264.4,
-   "event": 74
-  },
-  {
-   "t_ms": 274.2,
-   "event": 32
-  },
-  {
-   "t_ms": 274.7,
-   "event": 33
-  },
-  {
-   "t_ms": 274.7,
-   "event": 10
-  },
-  {
-   "t_ms": 274.7,
-   "event": 11
-  },
-  {
-   "t_ms": 280.4,
-   "event": 74
-  },
-  {
-   "t_ms": 290.3,
-   "event": 32
-  },
-  {
-   "t_ms": 290.8,
-   "event": 33
-  },
-  {
-   "t_ms": 296.4,
-   "event": 74
-  },
-  {
-   "t_ms": 306.5,
-   "event": 32
-  },
-  {
-   "t_ms": 307.0,
-   "event": 33
-  }
- ]
+ "events": []
 }

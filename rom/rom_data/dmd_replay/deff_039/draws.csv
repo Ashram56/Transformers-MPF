@@ -1,31 +1,61 @@
 seq,tick,kind,arg,page,x,y,p5,p6,p7,caller,flips_before
-0,0,text,COMPETITION MODE,0,64,11,12,2,0,0x215f8,0
-1,0,text,READY,0,64,20,12,2,0,0x215f8,0
-2,0,text,PRESS START NOW,0,64,27,2,2,0,0x215f8,0
-3,0,text,5,0,2,29,12,1,0,0x216c8,0
-4,0,text,5,0,125,29,12,4,0,0x216c8,0
-5,62,text,COMPETITION MODE,1,64,11,12,2,0,0x215f8,1
-6,62,text,READY,1,64,20,12,2,0,0x215f8,1
-7,62,text,PRESS START NOW,1,64,27,2,2,0,0x215f8,1
-8,62,text,4,1,2,29,12,1,0,0x216c8,1
-9,62,text,4,1,125,29,12,4,0,0x216c8,1
-10,124,text,COMPETITION MODE,3,64,11,12,2,0,0x215f8,2
-11,124,text,READY,3,64,20,12,2,0,0x215f8,2
-12,124,text,PRESS START NOW,3,64,27,2,2,0,0x215f8,2
-13,124,text,3,3,2,29,12,1,0,0x216c8,2
-14,124,text,3,3,125,29,12,4,0,0x216c8,2
-15,186,text,COMPETITION MODE,5,64,11,12,2,0,0x215f8,3
-16,186,text,READY,5,64,20,12,2,0,0x215f8,3
-17,186,text,PRESS START NOW,5,64,27,2,2,0,0x215f8,3
-18,186,text,2,5,2,29,12,1,0,0x216c8,3
-19,186,text,2,5,125,29,12,4,0,0x216c8,3
-20,248,text,COMPETITION MODE,7,64,11,12,2,0,0x215f8,4
-21,248,text,READY,7,64,20,12,2,0,0x215f8,4
-22,248,text,PRESS START NOW,7,64,27,2,2,0,0x215f8,4
-23,248,text,1,7,2,29,12,1,0,0x216c8,4
-24,248,text,1,7,125,29,12,4,0,0x216c8,4
-25,310,text,COMPETITION MODE,9,64,11,12,2,0,0x215f8,5
-26,310,text,READY,9,64,20,12,2,0,0x215f8,5
-27,310,text,PRESS START NOW,9,64,27,2,2,0,0x215f8,5
-28,310,text,0,9,2,29,12,1,0,0x216c8,5
-29,310,text,0,9,125,29,12,4,0,0x216c8,5
+0,0,helper,text_draw_msg_page|1275,0,,,,,,0x103d2ac,0
+1,0,text,COMPETITION MODE,0,64,11,12,2,0,0x215f8,0
+2,0,helper,text_draw_msg_page|1276,0,,,,,,0x103d2d0,0
+3,0,text,READY,0,64,20,12,2,0,0x215f8,0
+4,0,helper,text_draw_msg_page|1277,0,,,,,,0x103d2f4,0
+5,0,text,PRESS START NOW,0,64,27,2,2,0,0x215f8,0
+6,0,helper,text_printf_msg|1278,0,,,,,,0x103d318,0
+7,0,text,5,0,2,29,12,1,0,0x216c8,0
+8,0,helper,text_printf_msg|1278,0,,,,,,0x103d33c,0
+9,0,text,5,0,125,29,12,4,0,0x216c8,0
+10,62,helper,text_draw_msg_page|1275,1,,,,,,0x103d2ac,1
+11,62,text,COMPETITION MODE,1,64,11,12,2,0,0x215f8,1
+12,62,helper,text_draw_msg_page|1276,1,,,,,,0x103d2d0,1
+13,62,text,READY,1,64,20,12,2,0,0x215f8,1
+14,62,helper,text_draw_msg_page|1277,1,,,,,,0x103d2f4,1
+15,62,text,PRESS START NOW,1,64,27,2,2,0,0x215f8,1
+16,62,helper,text_printf_msg|1278,1,,,,,,0x103d318,1
+17,62,text,4,1,2,29,12,1,0,0x216c8,1
+18,62,helper,text_printf_msg|1278,1,,,,,,0x103d33c,1
+19,62,text,4,1,125,29,12,4,0,0x216c8,1
+20,124,helper,text_draw_msg_page|1275,3,,,,,,0x103d2ac,2
+21,124,text,COMPETITION MODE,3,64,11,12,2,0,0x215f8,2
+22,124,helper,text_draw_msg_page|1276,3,,,,,,0x103d2d0,2
+23,124,text,READY,3,64,20,12,2,0,0x215f8,2
+24,124,helper,text_draw_msg_page|1277,3,,,,,,0x103d2f4,2
+25,124,text,PRESS START NOW,3,64,27,2,2,0,0x215f8,2
+26,124,helper,text_printf_msg|1278,3,,,,,,0x103d318,2
+27,124,text,3,3,2,29,12,1,0,0x216c8,2
+28,124,helper,text_printf_msg|1278,3,,,,,,0x103d33c,2
+29,124,text,3,3,125,29,12,4,0,0x216c8,2
+30,186,helper,text_draw_msg_page|1275,5,,,,,,0x103d2ac,3
+31,186,text,COMPETITION MODE,5,64,11,12,2,0,0x215f8,3
+32,186,helper,text_draw_msg_page|1276,5,,,,,,0x103d2d0,3
+33,186,text,READY,5,64,20,12,2,0,0x215f8,3
+34,186,helper,text_draw_msg_page|1277,5,,,,,,0x103d2f4,3
+35,186,text,PRESS START NOW,5,64,27,2,2,0,0x215f8,3
+36,186,helper,text_printf_msg|1278,5,,,,,,0x103d318,3
+37,186,text,2,5,2,29,12,1,0,0x216c8,3
+38,186,helper,text_printf_msg|1278,5,,,,,,0x103d33c,3
+39,186,text,2,5,125,29,12,4,0,0x216c8,3
+40,248,helper,text_draw_msg_page|1275,7,,,,,,0x103d2ac,4
+41,248,text,COMPETITION MODE,7,64,11,12,2,0,0x215f8,4
+42,248,helper,text_draw_msg_page|1276,7,,,,,,0x103d2d0,4
+43,248,text,READY,7,64,20,12,2,0,0x215f8,4
+44,248,helper,text_draw_msg_page|1277,7,,,,,,0x103d2f4,4
+45,248,text,PRESS START NOW,7,64,27,2,2,0,0x215f8,4
+46,248,helper,text_printf_msg|1278,7,,,,,,0x103d318,4
+47,248,text,1,7,2,29,12,1,0,0x216c8,4
+48,248,helper,text_printf_msg|1278,7,,,,,,0x103d33c,4
+49,248,text,1,7,125,29,12,4,0,0x216c8,4
+50,310,helper,text_draw_msg_page|1275,9,,,,,,0x103d2ac,5
+51,310,text,COMPETITION MODE,9,64,11,12,2,0,0x215f8,5
+52,310,helper,text_draw_msg_page|1276,9,,,,,,0x103d2d0,5
+53,310,text,READY,9,64,20,12,2,0,0x215f8,5
+54,310,helper,text_draw_msg_page|1277,9,,,,,,0x103d2f4,5
+55,310,text,PRESS START NOW,9,64,27,2,2,0,0x215f8,5
+56,310,helper,text_printf_msg|1278,9,,,,,,0x103d318,5
+57,310,text,0,9,2,29,12,1,0,0x216c8,5
+58,310,helper,text_printf_msg|1278,9,,,,,,0x103d33c,5
+59,310,text,0,9,125,29,12,4,0,0x216c8,5

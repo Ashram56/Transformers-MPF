@@ -1,0 +1,16 @@
+{
+ "deff": 8,
+ "fn": "0x103ed5c",
+ "flags": 0,
+ "priority": 255,
+ "background": false,
+ "source": "replay: the ROM code run in Unicorn (tools/replay/deff_replay.py), end returned",
+ "ended_ms": 0,
+ "window_ms": 0,
+ "note": "frames are the two display pages mixed as the hardware does (rule inferred); ticks are the code's sleeps, 16 ms each (inferred)",
+ "frames": [],
+ "pages": [],
+ "sounds": [],
+ "leffs": [],
+ "events": []
+}
