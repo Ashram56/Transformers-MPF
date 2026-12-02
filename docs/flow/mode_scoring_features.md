@@ -47,7 +47,7 @@ flowchart LR
   n0102e9c0["twobank_hit\n0x0102e9c0"]:::root
   n010320a4["award_player_dword_21120ec_deff_0x94_0x93_snd_0x270\n0x010320a4"]:::root
   n01032294["start_task_0x49_counter_0x35730_deff_chain\n0x01032294"]:::root
-  n01032344["deff_145_body\n0x01032344"]:::root
+  n01032344["deff_145_right_spinner_02lu_02lu\n0x01032344"]:::root
   n01032484["player_word_21120dc_set_0x9c4_or_clear_flag_1c\n0x01032484"]:::root
   n010324dc["player_byte_02112103_clear_flag_4c\n0x010324dc"]:::root
   n01032510["mode_value_from_byte_02112103\n0x01032510"]:::root
