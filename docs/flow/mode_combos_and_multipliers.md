@@ -1,5 +1,8 @@
 # Mode diagram: combos_and_multipliers
 
+**Visual diagram: [mode_combos_and_multipliers.svg](mode_combos_and_multipliers.svg)** (open the file in a browser; orange boxes are the functions the rules spec cites, every box has its ROM address, drawn by `rom/tools/render_flow_svg.py`).
+
+
 From the decompile by `rom/tools/gen_flow_modes.py` (tag code): 142 nodes (51 roots = functions containing the addresses cited by `rom/rules/modes/combos_and_multipliers.md`), 205 edges, each node one ROM address, each edge a call in the caller body (roots and their direct callees; at most 3 unnamed callees per function, 150 nodes). Orange = root, blue = named, grey = unnamed. The rules text and values are in the spec; this diagram is the code structure behind it.
 
 ```mermaid

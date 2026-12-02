@@ -1,5 +1,8 @@
 # Game lifecycle
 
+**Visual diagram: [core.svg](core.svg)** (open the file in a browser; orange boxes are the functions the rules spec cites, every box has its ROM address, drawn by `rom/tools/render_flow_svg.py`).
+
+
 Taken from the decompile by `rom/tools/gen_flow.py` (tag code): 86 nodes, 113 edges, each node one ROM address, each edge a call in the caller body. Blue = named function, grey = unnamed (address only), orange = name inherited from Tron's decompile (inferred, rom/README.md).
 
 ```mermaid

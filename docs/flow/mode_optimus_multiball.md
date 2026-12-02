@@ -1,5 +1,8 @@
 # Mode diagram: optimus_multiball
 
+**Visual diagram: [mode_optimus_multiball.svg](mode_optimus_multiball.svg)** (open the file in a browser; orange boxes are the functions the rules spec cites, every box has its ROM address, drawn by `rom/tools/render_flow_svg.py`).
+
+
 From the decompile by `rom/tools/gen_flow_modes.py` (tag code): 78 nodes (29 roots = functions containing the addresses cited by `rom/rules/modes/optimus_multiball.md`), 123 edges, each node one ROM address, each edge a call in the caller body (roots and their direct callees; at most 3 unnamed callees per function, 150 nodes). Orange = root, blue = named, grey = unnamed. The rules text and values are in the spec; this diagram is the code structure behind it.
 
 ```mermaid

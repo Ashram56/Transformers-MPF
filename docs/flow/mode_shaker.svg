@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="890" height="794" viewBox="0 0 890 794" font-family="monospace" font-size="12">
+<rect width="100%" height="100%" fill="#fff"/><text x="40" y="26" font-size="16" font-weight="bold">mode_shaker</text>
+<text x="370" y="26" font-size="12" fill="#555">orange = root (cited by the rules spec), blue = named, grey = other; every box carries its ROM address</text>
+<defs><marker id="a" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0,0 L8,4 L0,8 z" fill="#777"/></marker></defs>
+<path d="M370,85 C445,85 445,85 520,85" fill="none" stroke="#777" stroke-opacity="0.35" marker-end="url(#a)"/>
+<path d="M370,123 C445,123 445,123 520,123" fill="none" stroke="#777" stroke-opacity="0.35" marker-end="url(#a)"/>
+<path d="M370,123 C445,123 445,161 520,161" fill="none" stroke="#777" stroke-opacity="0.35" marker-end="url(#a)"/>
+<path d="M370,123 C445,123 445,199 520,199" fill="none" stroke="#777" stroke-opacity="0.35" marker-end="url(#a)"/>
+<path d="M370,161 C445,161 445,237 520,237" fill="none" stroke="#777" stroke-opacity="0.35" marker-end="url(#a)"/>
+<path d="M370,161 C445,161 445,85 520,85" fill="none" stroke="#777" stroke-opacity="0.35" marker-end="url(#a)"/>
+<path d="M370,199 C445,199 445,275 520,275" fill="none" stroke="#777" stroke-opacity="0.35" marker-end="url(#a)"/>
+<path d="M370,199 C445,199 445,313 520,313" fill="none" stroke="#777" stroke-opacity="0.35" marker-end="url(#a)"/>
+<path d="M370,199 C445,199 445,351 520,351" fill="none" stroke="#777" stroke-opacity="0.35" marker-end="url(#a)"/>
+<path d="M370,199 C445,199 445,389 520,389" fill="none" stroke="#777" stroke-opacity="0.35" marker-end="url(#a)"/>
+<path d="M370,199 C445,199 445,427 520,427" fill="none" stroke="#777" stroke-opacity="0.35" marker-end="url(#a)"/>
+<path d="M370,199 C445,199 445,465 520,465" fill="none" stroke="#777" stroke-opacity="0.35" marker-end="url(#a)"/>
+<path d="M370,199 C445,199 445,503 520,503" fill="none" stroke="#777" stroke-opacity="0.35" marker-end="url(#a)"/>
+<path d="M370,199 C445,199 445,541 520,541" fill="none" stroke="#777" stroke-opacity="0.35" marker-end="url(#a)"/>
+<path d="M40,199 C205,199 205,275 370,275" fill="none" stroke="#777" stroke-opacity="0.35" marker-end="url(#a)"/>
+<path d="M40,237 C205,237 205,85 370,85" fill="none" stroke="#777" stroke-opacity="0.35" marker-end="url(#a)"/>
+<path d="M40,237 C205,237 205,123 370,123" fill="none" stroke="#777" stroke-opacity="0.35" marker-end="url(#a)"/>
+<path d="M370,237 C445,237 445,85 520,85" fill="none" stroke="#777" stroke-opacity="0.35" marker-end="url(#a)"/>
+<path d="M370,275 C445,275 445,579 520,579" fill="none" stroke="#777" stroke-opacity="0.35" marker-end="url(#a)"/>
+<path d="M40,275 C205,275 205,237 370,237" fill="none" stroke="#777" stroke-opacity="0.35" marker-end="url(#a)"/>
+<path d="M370,313 C445,313 445,617 520,617" fill="none" stroke="#777" stroke-opacity="0.35" marker-end="url(#a)"/>
+<path d="M370,313 C445,313 445,655 520,655" fill="none" stroke="#777" stroke-opacity="0.35" marker-end="url(#a)"/>
+<path d="M370,313 C445,313 445,693 520,693" fill="none" stroke="#777" stroke-opacity="0.35" marker-end="url(#a)"/>
+<path d="M370,313 C445,313 445,731 520,731" fill="none" stroke="#777" stroke-opacity="0.35" marker-end="url(#a)"/>
+<g><title>coil_state_u16_get 0x00001ecc</title><rect x="40" y="70" width="330" height="30" rx="4" fill="#ffd9a0" stroke="#a60" stroke-width="2"/><text x="45" y="82">coil_state_u16_get</text><text x="45" y="95" fill="#555">0x00001ecc</text></g>
+<g><title>object_create_in_table_0x35b10_stride_0x28 0x00002078</title><rect x="40" y="108" width="330" height="30" rx="4" fill="#ffd9a0" stroke="#a60" stroke-width="2"/><text x="45" y="120">object_create_in_table_0x35b10_stride_0x28</text><text x="45" y="133" fill="#555">0x00002078</text></g>
+<g><title>coilgroup_pulse 0x00005fd4</title><rect x="40" y="146" width="330" height="30" rx="4" fill="#ffd9a0" stroke="#a60" stroke-width="2"/><text x="45" y="158">coilgroup_pulse</text><text x="45" y="171" fill="#555">0x00005fd4</text></g>
+<g><title>queue_push_0x34c40_score_snd_0x28d_deff_0x86 0x01004644</title><rect x="40" y="184" width="330" height="30" rx="4" fill="#ffd9a0" stroke="#a60" stroke-width="2"/><text x="45" y="196">queue_push_0x34c40_score_snd_0x28d_deff_0x86</text><text x="45" y="209" fill="#555">0x01004644</text></g>
+<g><title>coil_8_pulse_by_level 0x0103070c</title><rect x="40" y="222" width="330" height="30" rx="4" fill="#ffd9a0" stroke="#a60" stroke-width="2"/><text x="45" y="234">coil_8_pulse_by_level</text><text x="45" y="247" fill="#555">0x0103070c</text></g>
+<g><title>adj_0x60_threshold_then_0103070c 0x010307a0</title><rect x="40" y="260" width="330" height="30" rx="4" fill="#ffd9a0" stroke="#a60" stroke-width="2"/><text x="45" y="272">adj_0x60_threshold_then_0103070c</text><text x="45" y="285" fill="#555">0x010307a0</text></g>
+<g><title>parse_dollar_hex_string 0x0105233c</title><rect x="40" y="298" width="330" height="30" rx="4" fill="#ffd9a0" stroke="#a60" stroke-width="2"/><text x="45" y="310">parse_dollar_hex_string</text><text x="45" y="323" fill="#555">0x0105233c</text></g>
+<g><title>error_log 0x00004f78</title><rect x="520" y="70" width="330" height="30" rx="4" fill="#d6e9ff" stroke="#336" stroke-width="1"/><text x="525" y="82">error_log</text><text x="525" y="95" fill="#555">0x00004f78</text></g>
+<g><title>coil_descriptor_get 0x00001e50</title><rect x="520" y="108" width="330" height="30" rx="4" fill="#eeeeee" stroke="#999" stroke-width="1"/><text x="525" y="120">coil_descriptor_get</text><text x="525" y="133" fill="#555">0x00001e50</text></g>
+<g><title>coil_serial_counter_inc_nonzero 0x00001d88</title><rect x="520" y="146" width="330" height="30" rx="4" fill="#eeeeee" stroke="#999" stroke-width="1"/><text x="525" y="158">coil_serial_counter_inc_nonzero</text><text x="525" y="171" fill="#555">0x00001d88</text></g>
+<g><title>hw_object_init_fields_call_cb 0x00001f10</title><rect x="520" y="184" width="330" height="30" rx="4" fill="#eeeeee" stroke="#999" stroke-width="1"/><text x="525" y="196">hw_object_init_fields_call_cb</text><text x="525" y="209" fill="#555">0x00001f10</text></g>
+<g><title>coil_pulse 0x00005e20</title><rect x="520" y="222" width="330" height="30" rx="4" fill="#d6e9ff" stroke="#336" stroke-width="1"/><text x="525" y="234">coil_pulse</text><text x="525" y="247" fill="#555">0x00005e20</text></g>
+<g><title>score_add 0x0001caf0</title><rect x="520" y="260" width="330" height="30" rx="4" fill="#d6e9ff" stroke="#336" stroke-width="1"/><text x="525" y="272">score_add</text><text x="525" y="285" fill="#555">0x0001caf0</text></g>
+<g><title>current_player 0x0001aa40</title><rect x="520" y="298" width="330" height="30" rx="4" fill="#d6e9ff" stroke="#336" stroke-width="1"/><text x="525" y="310">current_player</text><text x="525" y="323" fill="#555">0x0001aa40</text></g>
+<g><title>deff_is_active 0x00020a90</title><rect x="520" y="336" width="330" height="30" rx="4" fill="#eeeeee" stroke="#999" stroke-width="1"/><text x="525" y="348">deff_is_active</text><text x="525" y="361" fill="#555">0x00020a90</text></g>
+<g><title>task_running 0x0000b248</title><rect x="520" y="374" width="330" height="30" rx="4" fill="#d6e9ff" stroke="#336" stroke-width="1"/><text x="525" y="386">task_running</text><text x="525" y="399" fill="#555">0x0000b248</text></g>
+<g><title>any_multiball_running 0x01006704</title><rect x="520" y="412" width="330" height="30" rx="4" fill="#d6e9ff" stroke="#336" stroke-width="1"/><text x="525" y="424">any_multiball_running</text><text x="525" y="437" fill="#555">0x01006704</text></g>
+<g><title>deff_start 0x000209b4</title><rect x="520" y="450" width="330" height="30" rx="4" fill="#d6e9ff" stroke="#336" stroke-width="1"/><text x="525" y="462">deff_start</text><text x="525" y="475" fill="#555">0x000209b4</text></g>
+<g><title>snd_play 0x000251f4</title><rect x="520" y="488" width="330" height="30" rx="4" fill="#d6e9ff" stroke="#336" stroke-width="1"/><text x="525" y="500">snd_play</text><text x="525" y="513" fill="#555">0x000251f4</text></g>
+<g><title>leff_start 0x00007c10</title><rect x="520" y="526" width="330" height="30" rx="4" fill="#d6e9ff" stroke="#336" stroke-width="1"/><text x="525" y="538">leff_start</text><text x="525" y="551" fill="#555">0x00007c10</text></g>
+<g><title>adj_get 0x00000340</title><rect x="520" y="564" width="330" height="30" rx="4" fill="#d6e9ff" stroke="#336" stroke-width="1"/><text x="525" y="576">adj_get</text><text x="525" y="589" fill="#555">0x00000340</text></g>
+<g><title>strcpy 0x0002fe30</title><rect x="520" y="602" width="330" height="30" rx="4" fill="#d6e9ff" stroke="#336" stroke-width="1"/><text x="525" y="614">strcpy</text><text x="525" y="627" fill="#555">0x0002fe30</text></g>
+<g><title>strlen 0x0002fe4c</title><rect x="520" y="640" width="330" height="30" rx="4" fill="#d6e9ff" stroke="#336" stroke-width="1"/><text x="525" y="652">strlen</text><text x="525" y="665" fill="#555">0x0002fe4c</text></g>
+<g><title>hex_digit_value 0x0104fb94</title><rect x="520" y="678" width="330" height="30" rx="4" fill="#eeeeee" stroke="#999" stroke-width="1"/><text x="525" y="690">hex_digit_value</text><text x="525" y="703" fill="#555">0x0104fb94</text></g>
+<g><title>udiv32 0x0002d1b4</title><rect x="520" y="716" width="330" height="30" rx="4" fill="#eeeeee" stroke="#999" stroke-width="1"/><text x="525" y="728">udiv32</text><text x="525" y="741" fill="#555">0x0002d1b4</text></g>
+</svg>
