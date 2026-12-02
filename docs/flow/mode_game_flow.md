@@ -50,8 +50,8 @@ flowchart LR
   n01023418["award_records_reset_for_player\n0x01023418"]:::root
   n010248b0["sub_010248b0\n0x010248b0"]:::root
   n01024924["start_task_0x5f_return_1\n0x01024924"]:::root
-  n01027fc4["sub_01027fc4\n0x01027fc4"]:::root
-  n0102a0a8["sub_0102a0a8\n0x0102a0a8"]:::root
+  n01027fc4["flag_0x1f_clear_kill_0xb7_0xb8_if_010276e0\n0x01027fc4"]:::root
+  n0102a0a8["flag_0x22_clear_kill_0xb9_0xba_if_01029754\n0x0102a0a8"]:::root
   n0102b898["sub_0102b898\n0x0102b898"]:::root
   n0102d1ec["player_dword_02112054_3000_or_clear_flag_0x40\n0x0102d1ec"]:::root
   n0102d244["super_pops_level_reset\n0x0102d244"]:::root
@@ -75,7 +75,7 @@ flowchart LR
   n01032484["player_word_21120dc_set_0x9c4_or_clear_flag_1c\n0x01032484"]:::root
   n010324dc["player_byte_02112103_clear_flag_4c\n0x010324dc"]:::root
   n01033488["sub_01033488\n0x01033488"]:::root
-  n010359d4["sub_010359d4\n0x010359d4"]:::root
+  n010359d4["if_adj_0x56_is_1_call_010359f4\n0x010359d4"]:::root
   n01035af0["wizard_requirement_set\n0x01035af0"]:::root
   n0103621c["wizard_clear_word_021121bc_all_players\n0x0103621c"]:::root
   n0103686c["flag_3e_end_when_01036590\n0x0103686c"]:::root

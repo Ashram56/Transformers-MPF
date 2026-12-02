@@ -137,7 +137,7 @@ flowchart LR
   n00006eb8["nop_stub\n0x00006eb8"]:::gen
   n00006da8["event_hook_add\n0x00006da8"]:::named
   n00017748["sub_00017748\n0x00017748"]:::gen
-  n01024fe0["sub_01024fe0\n0x01024fe0"]:::gen
+  n01024fe0["game_flag_set_0x48\n0x01024fe0"]:::gen
   n010276e0["flag_0x1f_or_tasks_0xb7_to_0xb8_running\n0x010276e0"]:::gen
   n01027628["record_accessor_0c729c_x7\n0x01027628"]:::gen
   n01029754["flag_0x22_or_tasks_0xb9_0xba_running\n0x01029754"]:::gen

@@ -32,7 +32,7 @@ flowchart LR
   n0102c56c["pop_value_grow\n0x0102c56c"]:::root
   n0102c624["pops_grow\n0x0102c624"]:::root
   n0102c804["sub_0102c804\n0x0102c804"]:::root
-  n0102c878["sub_0102c878\n0x0102c878"]:::root
+  n0102c878["no_multiball_and_not_0100ff6c\n0x0102c878"]:::root
   n0102c8c8["pop_award\n0x0102c8c8"]:::root
   n0102ca30["pop_task\n0x0102ca30"]:::root
   n0102ca98["sub_0102ca98\n0x0102ca98"]:::root
