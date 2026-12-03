@@ -28840,11 +28840,11 @@ char deff_frame_sleep(undefined4 param_1)
 }
 
 
-// ==== 00020244 FUN_00020244
+// ==== 00020244 dmd_show_pages_then_alloc_next_back_page
 
 /* WARNING: Globals starting with '_' overlap smaller symbols at the same address */
 
-undefined1 FUN_00020244(void)
+undefined1 dmd_show_pages_then_alloc_next_back_page(void)
 
 {
   undefined1 uVar1;
@@ -28862,7 +28862,7 @@ char task_body_00020274(undefined4 param_1)
 {
   char cVar1;
   
-  cVar1 = FUN_00020244();
+  cVar1 = dmd_show_pages_then_alloc_next_back_page();
   if (cVar1 != '\0') {
     task_sleep(param_1);
   }
@@ -29733,11 +29733,11 @@ undefined2 font_height(uint param_1)
 }
 
 
-// ==== 00021294 FUN_00021294
+// ==== 00021294 font_get_spacing_by_index
 
 /* WARNING: Globals starting with '_' overlap smaller symbols at the same address */
 
-int FUN_00021294(uint param_1)
+int font_get_spacing_by_index(uint param_1)
 
 {
   int iVar1;
@@ -32035,10 +32035,11 @@ void bitmap_blit(int param_1)
 }
 
 
-// ==== 00023c30 FUN_00023c30
+// ==== 00023c30 bitmap_draw_masked_ptr_page_index
 
-void FUN_00023c30(undefined4 param_1,int param_2,undefined4 param_3,undefined4 param_4,
-                 undefined4 param_5)
+void bitmap_draw_masked_ptr_page_index
+               (undefined4 param_1,int param_2,undefined4 param_3,undefined4 param_4,
+               undefined4 param_5)
 
 {
   if (param_2 < 0x1e) {
@@ -37891,11 +37892,12 @@ void fn_000291f4(undefined4 param_1,undefined4 param_2)
 }
 
 
-// ==== 00029224 FUN_00029224
+// ==== 00029224 adj_value_screen_msg_pair_value_div100_mod100_0x40c978c
 
 /* WARNING: Globals starting with '_' overlap smaller symbols at the same address */
 
-void FUN_00029224(int param_1,char param_2,int param_3,int param_4)
+void adj_value_screen_msg_pair_value_div100_mod100_0x40c978c
+               (int param_1,char param_2,int param_3,int param_4)
 
 {
   if ((param_2 != '\0' || -1 < param_3) || (-1 < param_4)) {
@@ -37908,11 +37910,12 @@ void FUN_00029224(int param_1,char param_2,int param_3,int param_4)
 }
 
 
-// ==== 00029338 FUN_00029338
+// ==== 00029338 adj_value_screen_msg_pair_value_0x40c97b0
 
 /* WARNING: Globals starting with '_' overlap smaller symbols at the same address */
 
-void FUN_00029338(undefined4 param_1,char param_2,int param_3,int param_4)
+void adj_value_screen_msg_pair_value_0x40c97b0
+               (undefined4 param_1,char param_2,int param_3,int param_4)
 
 {
   if ((param_2 != '\0' || -1 < param_3) || (-1 < param_4)) {
@@ -37925,11 +37928,12 @@ void FUN_00029338(undefined4 param_1,char param_2,int param_3,int param_4)
 }
 
 
-// ==== 0002942c FUN_0002942c
+// ==== 0002942c adj_value_screen_msg_pair_value_div100_mod100_0x40c97d4
 
 /* WARNING: Globals starting with '_' overlap smaller symbols at the same address */
 
-void FUN_0002942c(int param_1,char param_2,int param_3,int param_4)
+void adj_value_screen_msg_pair_value_div100_mod100_0x40c97d4
+               (int param_1,char param_2,int param_3,int param_4)
 
 {
   if ((param_2 != '\0' || -1 < param_3) || (-1 < param_4)) {
@@ -38031,11 +38035,12 @@ void FUN_000296a4(uint *param_1,uint param_2)
 }
 
 
-// ==== 000296f0 FUN_000296f0
+// ==== 000296f0 adj_value_screen_msg_pair_msg_plus_value_0x40c9844
 
 /* WARNING: Globals starting with '_' overlap smaller symbols at the same address */
 
-void FUN_000296f0(int param_1,char param_2,int param_3,int param_4)
+void adj_value_screen_msg_pair_msg_plus_value_0x40c9844
+               (int param_1,char param_2,int param_3,int param_4)
 
 {
   if ((param_2 != '\0' || -1 < param_3) || (-1 < param_4)) {
@@ -38072,11 +38077,12 @@ void FUN_0002986c(undefined4 param_1,undefined1 param_2,undefined4 param_3,undef
 }
 
 
-// ==== 000298dc FUN_000298dc
+// ==== 000298dc adj_value_screen_msg_pair_value_0x40c98b0
 
 /* WARNING: Globals starting with '_' overlap smaller symbols at the same address */
 
-void FUN_000298dc(undefined4 param_1,char param_2,int param_3,int param_4)
+void adj_value_screen_msg_pair_value_0x40c98b0
+               (undefined4 param_1,char param_2,int param_3,int param_4)
 
 {
   if ((param_2 != '\0' || -1 < param_3) || (-1 < param_4)) {
@@ -38197,11 +38203,12 @@ void FUN_00029c78(uint *param_1,uint param_2)
 }
 
 
-// ==== 00029cc4 FUN_00029cc4
+// ==== 00029cc4 adj_value_screen_msg_pair_msg_plus_value_0x40c9988
 
 /* WARNING: Globals starting with '_' overlap smaller symbols at the same address */
 
-void FUN_00029cc4(int param_1,char param_2,int param_3,int param_4)
+void adj_value_screen_msg_pair_msg_plus_value_0x40c9988
+               (int param_1,char param_2,int param_3,int param_4)
 
 {
   if ((param_2 != '\0' || -1 < param_3) || (-1 < param_4)) {
@@ -46250,11 +46257,11 @@ void leff_034(void)
 }
 
 
-// ==== 010031e4 FUN_010031e4
+// ==== 010031e4 deff_body_three_frames_bitmaps_0x596_0x598_3_ticks_each
 
 /* WARNING: Globals starting with '_' overlap smaller symbols at the same address */
 
-uint FUN_010031e4(void)
+uint deff_body_three_frames_bitmaps_0x596_0x598_3_ticks_each(void)
 
 {
   uint uVar1;
@@ -46271,11 +46278,11 @@ uint FUN_010031e4(void)
 }
 
 
-// ==== 01003240 FUN_01003240
+// ==== 01003240 deff_body_three_frames_bitmaps_0x596_0x598_3_ticks_each_twin_1
 
 /* WARNING: Globals starting with '_' overlap smaller symbols at the same address */
 
-uint FUN_01003240(void)
+uint deff_body_three_frames_bitmaps_0x596_0x598_3_ticks_each_twin_1(void)
 
 {
   uint uVar1;
@@ -46292,11 +46299,11 @@ uint FUN_01003240(void)
 }
 
 
-// ==== 0100329c FUN_0100329c
+// ==== 0100329c deff_body_three_frames_bitmaps_0x596_0x598_3_ticks_each_twin_2
 
 /* WARNING: Globals starting with '_' overlap smaller symbols at the same address */
 
-uint FUN_0100329c(void)
+uint deff_body_three_frames_bitmaps_0x596_0x598_3_ticks_each_twin_2(void)
 
 {
   uint uVar1;
@@ -46313,11 +46320,11 @@ uint FUN_0100329c(void)
 }
 
 
-// ==== 010032f8 FUN_010032f8
+// ==== 010032f8 deff_body_three_frames_bitmaps_0x596_0x598_3_ticks_each_twin_3
 
 /* WARNING: Globals starting with '_' overlap smaller symbols at the same address */
 
-uint FUN_010032f8(void)
+uint deff_body_three_frames_bitmaps_0x596_0x598_3_ticks_each_twin_3(void)
 
 {
   uint uVar1;
@@ -93102,11 +93109,11 @@ int FUN_010408fc(int param_1,char *param_2)
 }
 
 
-// ==== 01040984 FUN_01040984
+// ==== 01040984 service_screen_msg_0x3eb_then_value_msg_0x3ec_field_0x28
 
 /* WARNING: Globals starting with '_' overlap smaller symbols at the same address */
 
-void FUN_01040984(int param_1)
+void service_screen_msg_0x3eb_then_value_msg_0x3ec_field_0x28(int param_1)
 
 {
   text_draw_msg_page(0x3eb,_DAT_00037660,0,2,0x40,0xe,0);
@@ -93202,11 +93209,11 @@ int FUN_01040b60(int param_1,char *param_2)
 }
 
 
-// ==== 01040c54 FUN_01040c54
+// ==== 01040c54 service_screen_msg_0x3ed_then_value_msg_0x3ee_field_0x2c
 
 /* WARNING: Globals starting with '_' overlap smaller symbols at the same address */
 
-void FUN_01040c54(int param_1)
+void service_screen_msg_0x3ed_then_value_msg_0x3ee_field_0x2c(int param_1)
 
 {
   text_draw_msg_page(0x3ed,_DAT_00037660,0,2,0x40,0xe,0);
