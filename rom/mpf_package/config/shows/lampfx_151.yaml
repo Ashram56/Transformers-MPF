@@ -1,15 +1,15 @@
 #show_version=6
-# ROM lamp effect (leff) 151, captured in the emulator (tools/emu/lfx.cpp). loops in the ROM (period 975 ms).
-# Colors: ffffff = on, 7f7f7f = second plane only (dim / blink phase), 000000 = off.
-- duration: 163ms
-  lights:
-    l_bumblebee_captive_ball: "000000"
-- duration: 325ms
+# ROM lamp effect (leff) 151, from the ROM code run in Unicorn (replay, tools/replay/leff_replay.py). loops in the ROM (period 960 ms).
+# Colors: ffffff = on (both planes), 7f7f7f = one plane only (dim), 000000 = off. 16 ms per tick (inferred). Coils: coil_pulse 0x5e20 / coil_pulse_fn 0x5e70 calls of the effect (ms = 2nd argument).
+- duration: 320ms
   lights:
     l_bumblebee_captive_ball: "7f7f7f"
-- duration: 162ms
+- duration: 160ms
   lights:
     l_bumblebee_captive_ball: "ffffff"
-- duration: 325ms
+- duration: 320ms
   lights:
     l_bumblebee_captive_ball: "7f7f7f"
+- duration: 160ms
+  lights:
+    l_bumblebee_captive_ball: "000000"

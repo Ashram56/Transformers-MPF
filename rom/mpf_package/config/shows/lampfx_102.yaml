@@ -1,0 +1,147 @@
+#show_version=6
+# ROM lamp effect (leff) 102, from the ROM code run in Unicorn (replay, tools/replay/leff_replay.py). ends by itself after 784 ms.
+# Colors: ffffff = on (both planes), 7f7f7f = one plane only (dim), 000000 = off. 16 ms per tick (inferred). Coils: coil_pulse 0x5e20 / coil_pulse_fn 0x5e70 calls of the effect (ms = 2nd argument).
+- duration: 32ms
+  lights:
+    l_right_outlane: "ffffff"
+    l_right_return_lane: "ffffff"
+    l_top_lane_red_bot: "ffffff"
+    l_top_lane_red_top: "ffffff"
+- duration: 32ms
+  lights:
+    l_right_outlane: "000000"
+    l_right_return_lane: "000000"
+    l_top_lane_red_bot: "000000"
+    l_top_lane_red_top: "000000"
+- duration: 32ms
+  lights:
+    l_right_outlane: "ffffff"
+    l_right_return_lane: "ffffff"
+    l_top_lane_red_bot: "ffffff"
+    l_top_lane_red_top: "ffffff"
+- duration: 32ms
+  lights:
+    l_right_outlane: "000000"
+    l_right_return_lane: "000000"
+    l_top_lane_red_bot: "000000"
+    l_top_lane_red_top: "000000"
+- duration: 32ms
+  lights:
+    l_right_outlane: "ffffff"
+    l_right_return_lane: "ffffff"
+    l_top_lane_red_bot: "ffffff"
+    l_top_lane_red_top: "ffffff"
+- duration: 32ms
+  lights:
+    l_right_outlane: "000000"
+    l_right_return_lane: "000000"
+    l_top_lane_red_bot: "000000"
+    l_top_lane_red_top: "000000"
+- duration: 32ms
+  lights:
+    l_right_outlane: "ffffff"
+    l_right_return_lane: "ffffff"
+    l_top_lane_red_bot: "ffffff"
+    l_top_lane_red_top: "ffffff"
+- duration: 32ms
+  lights:
+    l_right_outlane: "000000"
+    l_right_return_lane: "000000"
+    l_top_lane_red_bot: "000000"
+    l_top_lane_red_top: "000000"
+- duration: 32ms
+  lights:
+    l_right_outlane: "ffffff"
+    l_right_return_lane: "ffffff"
+    l_top_lane_red_bot: "ffffff"
+    l_top_lane_red_top: "ffffff"
+- duration: 32ms
+  lights:
+    l_right_outlane: "000000"
+    l_right_return_lane: "000000"
+    l_top_lane_red_bot: "000000"
+    l_top_lane_red_top: "000000"
+- duration: 32ms
+  lights:
+    l_right_outlane: "ffffff"
+    l_right_return_lane: "ffffff"
+    l_top_lane_red_bot: "ffffff"
+    l_top_lane_red_top: "ffffff"
+- duration: 32ms
+  lights:
+    l_right_outlane: "000000"
+    l_right_return_lane: "000000"
+    l_top_lane_red_bot: "000000"
+    l_top_lane_red_top: "000000"
+- duration: 32ms
+  lights:
+    l_right_outlane: "ffffff"
+    l_right_return_lane: "ffffff"
+    l_top_lane_red_bot: "ffffff"
+    l_top_lane_red_top: "ffffff"
+- duration: 32ms
+  lights:
+    l_right_outlane: "000000"
+    l_right_return_lane: "000000"
+    l_top_lane_red_bot: "000000"
+    l_top_lane_red_top: "000000"
+- duration: 32ms
+  lights:
+    l_right_outlane: "ffffff"
+    l_right_return_lane: "ffffff"
+    l_top_lane_red_bot: "ffffff"
+    l_top_lane_red_top: "ffffff"
+- duration: 32ms
+  lights:
+    l_right_outlane: "000000"
+    l_right_return_lane: "000000"
+    l_top_lane_red_bot: "000000"
+    l_top_lane_red_top: "000000"
+- duration: 32ms
+  lights:
+    l_right_outlane: "ffffff"
+    l_right_return_lane: "ffffff"
+    l_top_lane_red_bot: "ffffff"
+    l_top_lane_red_top: "ffffff"
+- duration: 32ms
+  lights:
+    l_right_outlane: "000000"
+    l_right_return_lane: "000000"
+    l_top_lane_red_bot: "000000"
+    l_top_lane_red_top: "000000"
+- duration: 32ms
+  lights:
+    l_right_outlane: "ffffff"
+    l_right_return_lane: "ffffff"
+    l_top_lane_red_bot: "ffffff"
+    l_top_lane_red_top: "ffffff"
+- duration: 32ms
+  lights:
+    l_right_outlane: "000000"
+    l_right_return_lane: "000000"
+    l_top_lane_red_bot: "000000"
+    l_top_lane_red_top: "000000"
+- duration: 32ms
+  lights:
+    l_right_outlane: "ffffff"
+    l_right_return_lane: "ffffff"
+    l_top_lane_red_bot: "ffffff"
+    l_top_lane_red_top: "ffffff"
+- duration: 32ms
+  lights:
+    l_right_outlane: "000000"
+    l_right_return_lane: "000000"
+    l_top_lane_red_bot: "000000"
+    l_top_lane_red_top: "000000"
+- duration: 32ms
+  lights:
+    l_right_outlane: "ffffff"
+    l_right_return_lane: "ffffff"
+    l_top_lane_red_bot: "ffffff"
+    l_top_lane_red_top: "ffffff"
+- duration: 16ms
+  lights:
+    l_right_outlane: "000000"
+    l_right_return_lane: "000000"
+    l_top_lane_red_bot: "000000"
+    l_top_lane_red_top: "000000"

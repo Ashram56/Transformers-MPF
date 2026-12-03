@@ -1,0 +1,50 @@
+kind,a,a_addr,b,b_addr,source
+node,FUN_00001ecc,0x00001ecc,,,"code: rom/code/tf_decompiled.c header ""// ==== 00001ecc FUN_00001ecc""; root: contains an address cited by rules/modes/shaker.md"
+node,FUN_00002078,0x00002078,,,"code: rom/code/tf_decompiled.c header ""// ==== 00002078 FUN_00002078""; root: contains an address cited by rules/modes/shaker.md"
+node,coilgroup_pulse,0x00005fd4,,,"code: rom/code/tf_decompiled.c header ""// ==== 00005fd4 coilgroup_pulse""; root: contains an address cited by rules/modes/shaker.md"
+node,FUN_01004644,0x01004644,,,"code: rom/code/tf_decompiled.c header ""// ==== 01004644 FUN_01004644""; root: contains an address cited by rules/modes/shaker.md"
+node,FUN_0103070c,0x0103070c,,,"code: rom/code/tf_decompiled.c header ""// ==== 0103070c FUN_0103070c""; root: contains an address cited by rules/modes/shaker.md"
+node,FUN_010307a0,0x010307a0,,,"code: rom/code/tf_decompiled.c header ""// ==== 010307a0 FUN_010307a0""; root: contains an address cited by rules/modes/shaker.md"
+node,FUN_0105233c,0x0105233c,,,"code: rom/code/tf_decompiled.c header ""// ==== 0105233c FUN_0105233c""; root: contains an address cited by rules/modes/shaker.md"
+node,error_log,0x00004f78,,,"code: rom/code/tf_decompiled.c header ""// ==== 00004f78 error_log"""
+node,FUN_00001e50,0x00001e50,,,"code: rom/code/tf_decompiled.c header ""// ==== 00001e50 FUN_00001e50"""
+node,FUN_00001d88,0x00001d88,,,"code: rom/code/tf_decompiled.c header ""// ==== 00001d88 FUN_00001d88"""
+node,FUN_00001f10,0x00001f10,,,"code: rom/code/tf_decompiled.c header ""// ==== 00001f10 FUN_00001f10"""
+node,coil_pulse,0x00005e20,,,"code: rom/code/tf_decompiled.c header ""// ==== 00005e20 coil_pulse"""
+node,score_add,0x0001caf0,,,"code: rom/code/tf_decompiled.c header ""// ==== 0001caf0 score_add"""
+node,current_player,0x0001aa40,,,"code: rom/code/tf_decompiled.c header ""// ==== 0001aa40 current_player"""
+node,FUN_00020a90,0x00020a90,,,"code: rom/code/tf_decompiled.c header ""// ==== 00020a90 FUN_00020a90"""
+node,task_running,0x0000b248,,,"code: rom/code/tf_decompiled.c header ""// ==== 0000b248 task_running"""
+node,any_multiball_running,0x01006704,,,"code: rom/code/tf_decompiled.c header ""// ==== 01006704 any_multiball_running"""
+node,deff_start,0x000209b4,,,"code: rom/code/tf_decompiled.c header ""// ==== 000209b4 deff_start"""
+node,snd_play,0x000251f4,,,"code: rom/code/tf_decompiled.c header ""// ==== 000251f4 snd_play"""
+node,leff_start,0x00007c10,,,"code: rom/code/tf_decompiled.c header ""// ==== 00007c10 leff_start"""
+node,adj_get,0x00000340,,,"code: rom/code/tf_decompiled.c header ""// ==== 00000340 adj_get"""
+node,strcpy,0x0002fe30,,,"code: rom/code/tf_decompiled.c header ""// ==== 0002fe30 strcpy"""
+node,strlen,0x0002fe4c,,,"code: rom/code/tf_decompiled.c header ""// ==== 0002fe4c strlen"""
+node,FUN_0104fb94,0x0104fb94,,,"code: rom/code/tf_decompiled.c header ""// ==== 0104fb94 FUN_0104fb94"""
+node,FUN_0002d1b4,0x0002d1b4,,,"code: rom/code/tf_decompiled.c header ""// ==== 0002d1b4 FUN_0002d1b4"""
+edge,FUN_00001ecc,0x00001ecc,error_log,0x00004f78,code: call to error_log in the body of FUN_00001ecc (0x00001ecc)
+edge,FUN_00002078,0x00002078,FUN_00001e50,0x00001e50,code: call to FUN_00001e50 in the body of FUN_00002078 (0x00002078)
+edge,FUN_00002078,0x00002078,FUN_00001d88,0x00001d88,code: call to FUN_00001d88 in the body of FUN_00002078 (0x00002078)
+edge,FUN_00002078,0x00002078,FUN_00001f10,0x00001f10,code: call to FUN_00001f10 in the body of FUN_00002078 (0x00002078)
+edge,coilgroup_pulse,0x00005fd4,coil_pulse,0x00005e20,code: call to coil_pulse in the body of coilgroup_pulse (0x00005fd4)
+edge,coilgroup_pulse,0x00005fd4,error_log,0x00004f78,code: call to error_log in the body of coilgroup_pulse (0x00005fd4)
+edge,FUN_01004644,0x01004644,score_add,0x0001caf0,code: call to score_add in the body of FUN_01004644 (0x01004644)
+edge,FUN_01004644,0x01004644,current_player,0x0001aa40,code: call to current_player in the body of FUN_01004644 (0x01004644)
+edge,FUN_01004644,0x01004644,FUN_00020a90,0x00020a90,code: call to FUN_00020a90 in the body of FUN_01004644 (0x01004644)
+edge,FUN_01004644,0x01004644,task_running,0x0000b248,code: call to task_running in the body of FUN_01004644 (0x01004644)
+edge,FUN_01004644,0x01004644,any_multiball_running,0x01006704,code: call to any_multiball_running in the body of FUN_01004644 (0x01004644)
+edge,FUN_01004644,0x01004644,deff_start,0x000209b4,code: call to deff_start in the body of FUN_01004644 (0x01004644)
+edge,FUN_01004644,0x01004644,snd_play,0x000251f4,code: call to snd_play in the body of FUN_01004644 (0x01004644)
+edge,FUN_01004644,0x01004644,leff_start,0x00007c10,code: call to leff_start in the body of FUN_01004644 (0x01004644)
+edge,FUN_01004644,0x01004644,FUN_010307a0,0x010307a0,code: call to FUN_010307a0 in the body of FUN_01004644 (0x01004644)
+edge,FUN_0103070c,0x0103070c,FUN_00001ecc,0x00001ecc,code: call to FUN_00001ecc in the body of FUN_0103070c (0x0103070c)
+edge,FUN_0103070c,0x0103070c,FUN_00002078,0x00002078,code: call to FUN_00002078 in the body of FUN_0103070c (0x0103070c)
+edge,FUN_0103070c,0x0103070c,error_log,0x00004f78,code: call to error_log in the body of FUN_0103070c (0x0103070c)
+edge,FUN_010307a0,0x010307a0,adj_get,0x00000340,code: call to adj_get in the body of FUN_010307a0 (0x010307a0)
+edge,FUN_010307a0,0x010307a0,FUN_0103070c,0x0103070c,code: call to FUN_0103070c in the body of FUN_010307a0 (0x010307a0)
+edge,FUN_0105233c,0x0105233c,strcpy,0x0002fe30,code: call to strcpy in the body of FUN_0105233c (0x0105233c)
+edge,FUN_0105233c,0x0105233c,strlen,0x0002fe4c,code: call to strlen in the body of FUN_0105233c (0x0105233c)
+edge,FUN_0105233c,0x0105233c,FUN_0104fb94,0x0104fb94,code: call to FUN_0104fb94 in the body of FUN_0105233c (0x0105233c)
+edge,FUN_0105233c,0x0105233c,FUN_0002d1b4,0x0002d1b4,code: call to FUN_0002d1b4 in the body of FUN_0105233c (0x0105233c)

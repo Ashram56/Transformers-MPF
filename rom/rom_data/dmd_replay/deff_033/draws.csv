@@ -1,0 +1,15 @@
+seq,tick,kind,arg,page,x,y,p5,p6,p7,caller,flips_before
+0,0,helper,text_printf_msg|879,0,,,,,,0x103d198,0
+1,0,text,PLAYER 0,0,64,6,2,2,0,0x216c8,0
+2,0,helper,text_draw_str_fit_page|ðåðåðåðåðå,0,,,,,,0x103d018,0
+3,0,text,ðåðåðåðåðå,0,64,12,4,2,0,0x21c78,0
+4,0,helper,text_draw_str_page|,0,,,,,,0x103d038,0
+5,0,text,,0,64,23,15,2,0,0x21864,0
+6,0,helper,text_printf_msg|1282,0,,,,,,0x103d0d0,0
+7,0,text,00,0,64,29,4,2,0,0x216c8,0
+8,8,helper,text_draw_str_fit_page|ðåðåðåðåðå,1,,,,,,0x103d018,1
+9,8,text,ðåðåðåðåðå,1,64,12,4,2,0,0x21c78,1
+10,8,helper,text_draw_str_page|,1,,,,,,0x103d038,1
+11,8,text,,1,64,23,15,2,0,0x21864,1
+12,8,helper,text_printf_msg|1282,1,,,,,,0x103d0d0,1
+13,8,text,00,1,64,29,4,2,0,0x216c8,1

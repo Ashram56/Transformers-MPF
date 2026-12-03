@@ -1,0 +1,90 @@
+kind,a,a_addr,b,b_addr,source
+node,dmd_flip,0x000201bc,,,"code: rom/code/tf_decompiled.c, header ""// ==== 000201bc dmd_flip"""
+node,dmd_show_pages,0x00020134,,,"code: rom/code/tf_decompiled.c, header ""// ==== 00020134 dmd_show_pages"""
+node,dmd_page_alloc_pair,0x000200a0,,,"code: rom/code/tf_decompiled.c, header ""// ==== 000200a0 dmd_page_alloc_pair"""
+node,text_draw_msg_page,0x000215ac,,,"code: rom/code/tf_decompiled.c, header ""// ==== 000215ac text_draw_msg_page"""
+node,text_draw_str,0x00021878,,,"code: rom/code/tf_decompiled.c, header ""// ==== 00021878 text_draw_str"""
+node,bitmap_draw,0x00023d28,,,"code: rom/code/tf_decompiled.c, header ""// ==== 00023d28 bitmap_draw"""
+node,deff_start,0x000209b4,,,"code: rom/code/tf_decompiled.c, header ""// ==== 000209b4 deff_start"""
+node,deff_start_core,0x00020498,,,"code: rom/code/tf_decompiled.c, header ""// ==== 00020498 deff_start_core"""
+node,snd_play,0x000251f4,,,"code: rom/code/tf_decompiled.c, header ""// ==== 000251f4 snd_play"""
+node,snd_start_sample,0x00024ae4,,,"code: rom/code/tf_decompiled.c, header ""// ==== 00024ae4 snd_start_sample"""
+node,leff_start,0x00007c10,,,"code: rom/code/tf_decompiled.c, header ""// ==== 00007c10 leff_start"""
+node,lamp_compositor_tick,0x000073cc,,,"code: rom/code/tf_decompiled.c, header ""// ==== 000073cc lamp_compositor_tick"""
+node,coil_pulse,0x00005e20,,,"code: rom/code/tf_decompiled.c, header ""// ==== 00005e20 coil_pulse"""
+node,error_log,0x00004f78,,,"code: rom/code/tf_decompiled.c, header ""// ==== 00004f78 error_log"""
+node,dmd_page_alloc,0x0001ffd4,,,"code: rom/code/tf_decompiled.c, header ""// ==== 0001ffd4 dmd_page_alloc"""
+node,msg_get,0x000099f0,,,"code: rom/code/tf_decompiled.c, header ""// ==== 000099f0 msg_get"""
+node,text_width,0x00021378,,,"code: rom/code/tf_decompiled.c, header ""// ==== 00021378 text_width"""
+node,FUN_00011274,0x00011274,,,"code: rom/code/tf_decompiled.c, header ""// ==== 00011274 FUN_00011274"""
+node,FUN_000112a0,0x000112a0,,,"code: rom/code/tf_decompiled.c, header ""// ==== 000112a0 FUN_000112a0"""
+node,bitmap_blit_masked,0x00023a98,,,"code: rom/code/tf_decompiled.c, header ""// ==== 00023a98 bitmap_blit_masked"""
+node,bitmap_blit,0x00023ba4,,,"code: rom/code/tf_decompiled.c, header ""// ==== 00023ba4 bitmap_blit"""
+node,task_kill,0x0000ae1c,,,"code: rom/code/tf_decompiled.c, header ""// ==== 0000ae1c task_kill"""
+node,fatal_halt,0x00004f58,,,"code: rom/code/tf_decompiled.c, header ""// ==== 00004f58 fatal_halt"""
+node,FUN_00020478,0x00020478,,,"code: rom/code/tf_decompiled.c, header ""// ==== 00020478 FUN_00020478"""
+node,memset,0x0002fd80,,,"code: rom/code/tf_decompiled.c, header ""// ==== 0002fd80 memset"""
+node,task_create,0x0000aa04,,,"code: rom/code/tf_decompiled.c, header ""// ==== 0000aa04 task_create"""
+node,event_post,0x00006e50,,,"code: rom/code/tf_decompiled.c, header ""// ==== 00006e50 event_post"""
+node,FUN_00024ac8,0x00024ac8,,,"code: rom/code/tf_decompiled.c, header ""// ==== 00024ac8 FUN_00024ac8"""
+node,snd_resolve_call,0x00025044,,,"code: rom/code/tf_decompiled.c, header ""// ==== 00025044 snd_resolve_call"""
+node,FUN_00009818,0x00009818,,,"code: rom/code/tf_decompiled.c, header ""// ==== 00009818 FUN_00009818"""
+node,FUN_00025c3c,0x00025c3c,,,"code: rom/code/tf_decompiled.c, header ""// ==== 00025c3c FUN_00025c3c"""
+node,FUN_00024080,0x00024080,,,"code: rom/code/tf_decompiled.c, header ""// ==== 00024080 FUN_00024080"""
+node,FUN_00009570,0x00009570,,,"code: rom/code/tf_decompiled.c, header ""// ==== 00009570 FUN_00009570"""
+node,FUN_0000611c,0x0000611c,,,"code: rom/code/tf_decompiled.c, header ""// ==== 0000611c FUN_0000611c"""
+node,FUN_0000b7e4,0x0000b7e4,,,"code: rom/code/tf_decompiled.c, header ""// ==== 0000b7e4 FUN_0000b7e4"""
+node,FUN_000084cc,0x000084cc,,,"code: rom/code/tf_decompiled.c, header ""// ==== 000084cc FUN_000084cc"""
+node,FUN_000086d4,0x000086d4,,,"code: rom/code/tf_decompiled.c, header ""// ==== 000086d4 FUN_000086d4"""
+node,FUN_00005d20,0x00005d20,,,"code: rom/code/tf_decompiled.c, header ""// ==== 00005d20 FUN_00005d20"""
+node,FUN_00002078,0x00002078,,,"code: rom/code/tf_decompiled.c, header ""// ==== 00002078 FUN_00002078"""
+edge,dmd_flip,0x000201bc,dmd_show_pages,0x00020134,code: call to dmd_show_pages in the body of dmd_flip (0x000201bc)
+edge,dmd_flip,0x000201bc,dmd_page_alloc_pair,0x000200a0,code: call to dmd_page_alloc_pair in the body of dmd_flip (0x000201bc)
+edge,text_draw_msg_page,0x000215ac,text_draw_str,0x00021878,code: call to text_draw_str in the body of text_draw_msg_page (0x000215ac)
+edge,deff_start,0x000209b4,dmd_page_alloc_pair,0x000200a0,code: call to dmd_page_alloc_pair in the body of deff_start (0x000209b4)
+edge,deff_start_core,0x00020498,dmd_page_alloc_pair,0x000200a0,code: call to dmd_page_alloc_pair in the body of deff_start_core (0x00020498)
+edge,dmd_show_pages,0x00020134,error_log,0x00004f78,code: call to error_log in the body of dmd_show_pages (0x00020134)
+edge,dmd_page_alloc_pair,0x000200a0,dmd_page_alloc,0x0001ffd4,code: call to dmd_page_alloc in the body of dmd_page_alloc_pair (0x000200a0)
+edge,text_draw_msg_page,0x000215ac,msg_get,0x000099f0,code: call to msg_get in the body of text_draw_msg_page (0x000215ac)
+edge,text_draw_str,0x00021878,text_width,0x00021378,code: call to text_width in the body of text_draw_str (0x00021878)
+edge,text_draw_str,0x00021878,FUN_00011274,0x00011274,code: call to FUN_00011274 in the body of text_draw_str (0x00021878)
+edge,text_draw_str,0x00021878,FUN_000112a0,0x000112a0,code: call to FUN_000112a0 in the body of text_draw_str (0x00021878)
+edge,text_draw_str,0x00021878,bitmap_blit_masked,0x00023a98,code: call to bitmap_blit_masked in the body of text_draw_str (0x00021878)
+edge,text_draw_str,0x00021878,bitmap_blit,0x00023ba4,code: call to bitmap_blit in the body of text_draw_str (0x00021878)
+edge,text_draw_str,0x00021878,error_log,0x00004f78,code: call to error_log in the body of text_draw_str (0x00021878)
+edge,bitmap_draw,0x00023d28,FUN_000112a0,0x000112a0,code: call to FUN_000112a0 in the body of bitmap_draw (0x00023d28)
+edge,bitmap_draw,0x00023d28,bitmap_blit,0x00023ba4,code: call to bitmap_blit in the body of bitmap_draw (0x00023d28)
+edge,bitmap_draw,0x00023d28,FUN_00011274,0x00011274,code: call to FUN_00011274 in the body of bitmap_draw (0x00023d28)
+edge,bitmap_draw,0x00023d28,error_log,0x00004f78,code: call to error_log in the body of bitmap_draw (0x00023d28)
+edge,deff_start,0x000209b4,error_log,0x00004f78,code: call to error_log in the body of deff_start (0x000209b4)
+edge,deff_start,0x000209b4,task_kill,0x0000ae1c,code: call to task_kill in the body of deff_start (0x000209b4)
+edge,deff_start,0x000209b4,fatal_halt,0x00004f58,code: call to fatal_halt in the body of deff_start (0x000209b4)
+edge,deff_start,0x000209b4,FUN_00020478,0x00020478,code: call to FUN_00020478 in the body of deff_start (0x000209b4)
+edge,deff_start,0x000209b4,memset,0x0002fd80,code: call to memset in the body of deff_start (0x000209b4)
+edge,deff_start,0x000209b4,task_create,0x0000aa04,code: call to task_create in the body of deff_start (0x000209b4)
+edge,deff_start,0x000209b4,event_post,0x00006e50,code: call to event_post in the body of deff_start (0x000209b4)
+edge,deff_start_core,0x00020498,error_log,0x00004f78,code: call to error_log in the body of deff_start_core (0x00020498)
+edge,deff_start_core,0x00020498,task_kill,0x0000ae1c,code: call to task_kill in the body of deff_start_core (0x00020498)
+edge,deff_start_core,0x00020498,fatal_halt,0x00004f58,code: call to fatal_halt in the body of deff_start_core (0x00020498)
+edge,deff_start_core,0x00020498,FUN_00020478,0x00020478,code: call to FUN_00020478 in the body of deff_start_core (0x00020498)
+edge,deff_start_core,0x00020498,memset,0x0002fd80,code: call to memset in the body of deff_start_core (0x00020498)
+edge,deff_start_core,0x00020498,task_create,0x0000aa04,code: call to task_create in the body of deff_start_core (0x00020498)
+edge,deff_start_core,0x00020498,event_post,0x00006e50,code: call to event_post in the body of deff_start_core (0x00020498)
+edge,snd_play,0x000251f4,FUN_00024ac8,0x00024ac8,code: call to FUN_00024ac8 in the body of snd_play (0x000251f4)
+edge,snd_play,0x000251f4,snd_resolve_call,0x00025044,code: call to snd_resolve_call in the body of snd_play (0x000251f4)
+edge,snd_start_sample,0x00024ae4,FUN_00009818,0x00009818,code: call to FUN_00009818 in the body of snd_start_sample (0x00024ae4)
+edge,snd_start_sample,0x00024ae4,FUN_00025c3c,0x00025c3c,code: call to FUN_00025c3c in the body of snd_start_sample (0x00024ae4)
+edge,snd_start_sample,0x00024ae4,FUN_00011274,0x00011274,code: call to FUN_00011274 in the body of snd_start_sample (0x00024ae4)
+edge,snd_start_sample,0x00024ae4,event_post,0x00006e50,code: call to event_post in the body of snd_start_sample (0x00024ae4)
+edge,snd_start_sample,0x00024ae4,error_log,0x00004f78,code: call to error_log in the body of snd_start_sample (0x00024ae4)
+edge,snd_start_sample,0x00024ae4,FUN_00024080,0x00024080,code: call to FUN_00024080 in the body of snd_start_sample (0x00024ae4)
+edge,snd_start_sample,0x00024ae4,memset,0x0002fd80,code: call to memset in the body of snd_start_sample (0x00024ae4)
+edge,leff_start,0x00007c10,error_log,0x00004f78,code: call to error_log in the body of leff_start (0x00007c10)
+edge,leff_start,0x00007c10,FUN_00009570,0x00009570,code: call to FUN_00009570 in the body of leff_start (0x00007c10)
+edge,leff_start,0x00007c10,FUN_0000611c,0x0000611c,code: call to FUN_0000611c in the body of leff_start (0x00007c10)
+edge,leff_start,0x00007c10,FUN_0000b7e4,0x0000b7e4,code: call to FUN_0000b7e4 in the body of leff_start (0x00007c10)
+edge,leff_start,0x00007c10,task_create,0x0000aa04,code: call to task_create in the body of leff_start (0x00007c10)
+edge,leff_start,0x00007c10,FUN_000084cc,0x000084cc,code: call to FUN_000084cc in the body of leff_start (0x00007c10)
+edge,leff_start,0x00007c10,FUN_000086d4,0x000086d4,code: call to FUN_000086d4 in the body of leff_start (0x00007c10)
+edge,coil_pulse,0x00005e20,FUN_00005d20,0x00005d20,code: call to FUN_00005d20 in the body of coil_pulse (0x00005e20)
+edge,coil_pulse,0x00005e20,FUN_00002078,0x00002078,code: call to FUN_00002078 in the body of coil_pulse (0x00005e20)

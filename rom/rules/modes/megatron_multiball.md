@@ -165,7 +165,7 @@ phase 2; 58.32 / 60.49 / 62.66 DJ 500,000 -> phase 3; 66.90 super 1,000,000 -> p
   (verified in emulator: A flag 37 cleared 86.25 s, deff 74 at 89.78 s; D flag 41 cleared 73.84 s, deff 80 at 77.40 s)
 - Add-a-ball (Allspark mystery award, 0x01024a60) during the grace window revives the multiball [0x0100c858].
 - Carries over: mtl_level (+1 per multiball), A progress if adj 88 = YES, mt_sum / mt_mb_since_super (A),
-  wizard requirement 0. D progress always starts fresh.
+  wizard requirement 0. D progress is kept like A's (phase, mask, jackpot and double counts) when adj 88 = YES, the default, and reset only with adj 88 = NO [0x0100e0bc]; see docs/mode_verification.md.
 
 ## 7. Media
 | When | Display effect | Sound | Lamp effect |
@@ -205,5 +205,5 @@ Key expected events: see the observed lines in 4.1, 4.2, 5.1, 5.2 and 6.
 - Deff 138 "N MORE TARGET COMPLETIONS TO LIGHT LOCK" (function 0x0100b2f0) has no starter in the code; a
   non-final completion only scores 5,000 silently. Searched for deff_start(0x8a) and task starters.
 - Purpose of task 0x57 (434 ticks) at the A start and of `multiball_start`'s second argument.
-- The re-arm bug (4.1) was read in the disassembly, not triggered with two players.
+- The re-arm bug (4.1) was read in the Ghidra decompile, not triggered with two players.
 - Exact insert-lamp states per phase were not captured.

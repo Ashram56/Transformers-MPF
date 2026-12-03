@@ -1,7 +1,7 @@
 #show_version=6
-# ROM lamp effect (leff) 4, captured in the emulator (tools/emu/lfx.cpp). sets this lamp state and holds it until stopped.
-# Colors: ffffff = on, 7f7f7f = second plane only (dim / blink phase), 000000 = off.
-- duration: 12010ms
+# ROM lamp effect (leff) 4, from the ROM code run in Unicorn (replay, tools/replay/leff_replay.py). sets this lamp state and holds it until stopped.
+# Colors: ffffff = on (both planes), 7f7f7f = one plane only (dim), 000000 = off. 16 ms per tick (inferred). Coils: coil_pulse 0x5e20 / coil_pulse_fn 0x5e70 calls of the effect (ms = 2nd argument).
+- duration: 96000ms
   lights:
     l_allspark_orange: "ffffff"
     l_allspark_purple: "ffffff"

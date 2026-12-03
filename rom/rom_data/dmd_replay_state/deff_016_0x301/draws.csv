@@ -1,0 +1,129 @@
+seq,tick,kind,arg,page,x,y,p5,p6,p7,caller,flips_before
+0,0,helper,text_draw_msg_page|1232,0,,,,,,0x103df3c,0
+1,0,text,TOURNAMENT GAME,0,64,26,15,2,0,0x215f8,0
+2,0,helper,text_printf_msg|1230,0,,,,,,0x103dfc8,0
+3,0,text,0 CREDITS FOR A,0,7,14,15,1,0,0x216c8,0
+4,4,helper,text_draw_msg_page|1232,1,,,,,,0x103df3c,1
+5,4,text,TOURNAMENT GAME,1,64,26,15,2,0,0x215f8,1
+6,4,helper,text_printf_msg|1231,1,,,,,,0x103df7c,1
+7,4,text,CREDITS FOR A,1,21,14,15,1,0,0x216c8,1
+8,8,helper,text_draw_msg_page|1232,3,,,,,,0x103df3c,2
+9,8,text,TOURNAMENT GAME,3,64,26,15,2,0,0x215f8,2
+10,8,helper,text_printf_msg|1230,3,,,,,,0x103dfc8,2
+11,8,text,0 CREDITS FOR A,3,7,14,15,1,0,0x216c8,2
+12,12,helper,text_draw_msg_page|1232,5,,,,,,0x103df3c,3
+13,12,text,TOURNAMENT GAME,5,64,26,15,2,0,0x215f8,3
+14,12,helper,text_printf_msg|1231,5,,,,,,0x103df7c,3
+15,12,text,CREDITS FOR A,5,21,14,15,1,0,0x216c8,3
+16,16,helper,text_draw_msg_page|1232,7,,,,,,0x103df3c,4
+17,16,text,TOURNAMENT GAME,7,64,26,15,2,0,0x215f8,4
+18,16,helper,text_printf_msg|1230,7,,,,,,0x103dfc8,4
+19,16,text,0 CREDITS FOR A,7,7,14,15,1,0,0x216c8,4
+20,20,helper,text_draw_msg_page|1232,9,,,,,,0x103df3c,5
+21,20,text,TOURNAMENT GAME,9,64,26,15,2,0,0x215f8,5
+22,20,helper,text_printf_msg|1231,9,,,,,,0x103df7c,5
+23,20,text,CREDITS FOR A,9,21,14,15,1,0,0x216c8,5
+24,24,helper,text_draw_msg_page|1232,11,,,,,,0x103df3c,6
+25,24,text,TOURNAMENT GAME,11,64,26,15,2,0,0x215f8,6
+26,24,helper,text_printf_msg|1230,11,,,,,,0x103dfc8,6
+27,24,text,0 CREDITS FOR A,11,7,14,15,1,0,0x216c8,6
+28,28,helper,text_draw_msg_page|1232,13,,,,,,0x103df3c,7
+29,28,text,TOURNAMENT GAME,13,64,26,15,2,0,0x215f8,7
+30,28,helper,text_printf_msg|1231,13,,,,,,0x103df7c,7
+31,28,text,CREDITS FOR A,13,21,14,15,1,0,0x216c8,7
+32,32,helper,text_draw_msg_page|1232,15,,,,,,0x103df3c,8
+33,32,text,TOURNAMENT GAME,15,64,26,15,2,0,0x215f8,8
+34,32,helper,text_printf_msg|1230,15,,,,,,0x103dfc8,8
+35,32,text,0 CREDITS FOR A,15,7,14,15,1,0,0x216c8,8
+36,36,helper,text_draw_msg_page|1232,17,,,,,,0x103df3c,9
+37,36,text,TOURNAMENT GAME,17,64,26,15,2,0,0x215f8,9
+38,36,helper,text_printf_msg|1231,17,,,,,,0x103df7c,9
+39,36,text,CREDITS FOR A,17,21,14,15,1,0,0x216c8,9
+40,40,helper,text_draw_msg_page|1232,1,,,,,,0x103df3c,10
+41,40,text,TOURNAMENT GAME,1,64,26,15,2,0,0x215f8,10
+42,40,helper,text_printf_msg|1230,1,,,,,,0x103dfc8,10
+43,40,text,0 CREDITS FOR A,1,7,14,15,1,0,0x216c8,10
+44,44,helper,text_draw_msg_page|1232,3,,,,,,0x103df3c,11
+45,44,text,TOURNAMENT GAME,3,64,26,15,2,0,0x215f8,11
+46,44,helper,text_printf_msg|1231,3,,,,,,0x103df7c,11
+47,44,text,CREDITS FOR A,3,21,14,15,1,0,0x216c8,11
+48,48,helper,text_draw_msg_page|1232,5,,,,,,0x103df3c,12
+49,48,text,TOURNAMENT GAME,5,64,26,15,2,0,0x215f8,12
+50,48,helper,text_printf_msg|1230,5,,,,,,0x103dfc8,12
+51,48,text,0 CREDITS FOR A,5,7,14,15,1,0,0x216c8,12
+52,52,helper,text_draw_msg_page|1232,7,,,,,,0x103df3c,13
+53,52,text,TOURNAMENT GAME,7,64,26,15,2,0,0x215f8,13
+54,52,helper,text_printf_msg|1231,7,,,,,,0x103df7c,13
+55,52,text,CREDITS FOR A,7,21,14,15,1,0,0x216c8,13
+56,56,helper,text_draw_msg_page|1232,9,,,,,,0x103df3c,14
+57,56,text,TOURNAMENT GAME,9,64,26,15,2,0,0x215f8,14
+58,56,helper,text_printf_msg|1230,9,,,,,,0x103dfc8,14
+59,56,text,0 CREDITS FOR A,9,7,14,15,1,0,0x216c8,14
+60,60,helper,text_draw_msg_page|1232,11,,,,,,0x103df3c,15
+61,60,text,TOURNAMENT GAME,11,64,26,15,2,0,0x215f8,15
+62,60,helper,text_printf_msg|1231,11,,,,,,0x103df7c,15
+63,60,text,CREDITS FOR A,11,21,14,15,1,0,0x216c8,15
+64,64,helper,text_draw_msg_page|1232,13,,,,,,0x103df3c,16
+65,64,text,TOURNAMENT GAME,13,64,26,15,2,0,0x215f8,16
+66,64,helper,text_printf_msg|1230,13,,,,,,0x103dfc8,16
+67,64,text,0 CREDITS FOR A,13,7,14,15,1,0,0x216c8,16
+68,68,helper,text_draw_msg_page|1232,15,,,,,,0x103df3c,17
+69,68,text,TOURNAMENT GAME,15,64,26,15,2,0,0x215f8,17
+70,68,helper,text_printf_msg|1231,15,,,,,,0x103df7c,17
+71,68,text,CREDITS FOR A,15,21,14,15,1,0,0x216c8,17
+72,72,helper,text_draw_msg_page|1232,17,,,,,,0x103df3c,18
+73,72,text,TOURNAMENT GAME,17,64,26,15,2,0,0x215f8,18
+74,72,helper,text_printf_msg|1230,17,,,,,,0x103dfc8,18
+75,72,text,0 CREDITS FOR A,17,7,14,15,1,0,0x216c8,18
+76,76,helper,text_draw_msg_page|1232,1,,,,,,0x103df3c,19
+77,76,text,TOURNAMENT GAME,1,64,26,15,2,0,0x215f8,19
+78,76,helper,text_printf_msg|1231,1,,,,,,0x103df7c,19
+79,76,text,CREDITS FOR A,1,21,14,15,1,0,0x216c8,19
+80,80,helper,text_draw_msg_page|1232,3,,,,,,0x103df3c,20
+81,80,text,TOURNAMENT GAME,3,64,26,15,2,0,0x215f8,20
+82,80,helper,text_printf_msg|1230,3,,,,,,0x103dfc8,20
+83,80,text,0 CREDITS FOR A,3,7,14,15,1,0,0x216c8,20
+84,84,helper,text_draw_msg_page|1232,5,,,,,,0x103df3c,21
+85,84,text,TOURNAMENT GAME,5,64,26,15,2,0,0x215f8,21
+86,84,helper,text_printf_msg|1231,5,,,,,,0x103df7c,21
+87,84,text,CREDITS FOR A,5,21,14,15,1,0,0x216c8,21
+88,88,helper,text_draw_msg_page|1232,7,,,,,,0x103df3c,22
+89,88,text,TOURNAMENT GAME,7,64,26,15,2,0,0x215f8,22
+90,88,helper,text_printf_msg|1230,7,,,,,,0x103dfc8,22
+91,88,text,0 CREDITS FOR A,7,7,14,15,1,0,0x216c8,22
+92,92,helper,text_draw_msg_page|1232,9,,,,,,0x103df3c,23
+93,92,text,TOURNAMENT GAME,9,64,26,15,2,0,0x215f8,23
+94,92,helper,text_printf_msg|1231,9,,,,,,0x103df7c,23
+95,92,text,CREDITS FOR A,9,21,14,15,1,0,0x216c8,23
+96,96,helper,text_draw_msg_page|1232,11,,,,,,0x103df3c,24
+97,96,text,TOURNAMENT GAME,11,64,26,15,2,0,0x215f8,24
+98,96,helper,text_printf_msg|1230,11,,,,,,0x103dfc8,24
+99,96,text,0 CREDITS FOR A,11,7,14,15,1,0,0x216c8,24
+100,100,helper,text_draw_msg_page|1232,13,,,,,,0x103df3c,25
+101,100,text,TOURNAMENT GAME,13,64,26,15,2,0,0x215f8,25
+102,100,helper,text_printf_msg|1231,13,,,,,,0x103df7c,25
+103,100,text,CREDITS FOR A,13,21,14,15,1,0,0x216c8,25
+104,104,helper,text_draw_msg_page|1232,15,,,,,,0x103df3c,26
+105,104,text,TOURNAMENT GAME,15,64,26,15,2,0,0x215f8,26
+106,104,helper,text_printf_msg|1230,15,,,,,,0x103dfc8,26
+107,104,text,0 CREDITS FOR A,15,7,14,15,1,0,0x216c8,26
+108,108,helper,text_draw_msg_page|1232,17,,,,,,0x103df3c,27
+109,108,text,TOURNAMENT GAME,17,64,26,15,2,0,0x215f8,27
+110,108,helper,text_printf_msg|1231,17,,,,,,0x103df7c,27
+111,108,text,CREDITS FOR A,17,21,14,15,1,0,0x216c8,27
+112,112,helper,text_draw_msg_page|1232,1,,,,,,0x103df3c,28
+113,112,text,TOURNAMENT GAME,1,64,26,15,2,0,0x215f8,28
+114,112,helper,text_printf_msg|1230,1,,,,,,0x103dfc8,28
+115,112,text,0 CREDITS FOR A,1,7,14,15,1,0,0x216c8,28
+116,116,helper,text_draw_msg_page|1232,3,,,,,,0x103df3c,29
+117,116,text,TOURNAMENT GAME,3,64,26,15,2,0,0x215f8,29
+118,116,helper,text_printf_msg|1231,3,,,,,,0x103df7c,29
+119,116,text,CREDITS FOR A,3,21,14,15,1,0,0x216c8,29
+120,120,helper,text_draw_msg_page|1232,5,,,,,,0x103df3c,30
+121,120,text,TOURNAMENT GAME,5,64,26,15,2,0,0x215f8,30
+122,120,helper,text_printf_msg|1230,5,,,,,,0x103dfc8,30
+123,120,text,0 CREDITS FOR A,5,7,14,15,1,0,0x216c8,30
+124,124,helper,text_draw_msg_page|1232,7,,,,,,0x103df3c,31
+125,124,text,TOURNAMENT GAME,7,64,26,15,2,0,0x215f8,31
+126,124,helper,text_printf_msg|1231,7,,,,,,0x103df7c,31
+127,124,text,CREDITS FOR A,7,21,14,15,1,0,0x216c8,31

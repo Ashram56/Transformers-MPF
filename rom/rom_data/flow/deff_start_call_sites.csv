@@ -1,0 +1,99 @@
+function_addr,function,decompile_line,deff_id,queue/force,task_words_stored,check
+00000a84,attract_start,947,1,0/0,,
+00003f00,FUN_00003f00,3608,10,0/0,0x30=bVar1,base variable = deff_start result (iVar12)
+00005630,FUN_00005630,4942,7,0/0,,
+000068ec,FUN_000068ec,6239,0xe,0/0,,
+000068ec,FUN_000068ec,6270,0xe,0/0,,
+00006ecc,FUN_00006ecc,6559,5,0/0,,
+0000ed90,FUN_0000ed90,13945,3,0/1,,
+0000ee1c,FUN_0000ee1c,13998,2,0/0,,
+0000f008,FUN_0000f008,14151,0x11,0/0,0x30=DAT_00030e9e,base variable = deff_start result (iVar9)
+0000f290,FUN_0000f290,14463,0x11,0/0,0x30=DAT_00030e9e,base variable = deff_start result (iVar10)
+0000f2a8,FUN_0000f2a8,14743,2,0/0,,
+000178b0,bg_entry_eval,21461,local_e,0/0,,
+00017b3c,ball_save_try,21589,0x14,0/0,,
+00018c04,FUN_00018c04,22785,0x21,0/0,0x30=param_4 0x38=iVar3 0x3c=n 0x34=param_3 0x40=*(undefined2 *)(param_3 + 0x1c),base variable = deff_start result (iVar2)
+00018d54,high_score_entry,22859,0x1f,0/0,0x30=bVar2 0x34=local_98[2],base variable = deff_start result (iVar5)
+00018d54,high_score_entry,22868,0x20,0/0,0x30=bVar2 0x34=local_98[2] 0x38=local_98 + uVar10 * 6 0x3c=uVar7,base variable = deff_start result (iVar5)
+0001914c,FUN_0001914c,23048,0x1b,(byte)pvVar7/(byte,,
+00019668,FUN_00019668,23331,0x26,0/0,0x30=(char)uVar11 0x34=uVar3,base variable = deff_start result (iVar2)
+00019d30,ball_start,23727,0x1a,0/0,0x30=uVar4,base variable = deff_start result (iVar6)
+00019d30,ball_start,23732,0x13,0/0,,
+00019e44,FUN_00019e44,23800,0x19,0/0,,
+0001a6e4,FUN_0001a6e4,24013,0xf,0/0,0x30=DAT_00030e9e,base variable = deff_start result (uVar7)
+0001a6fc,FUN_0001a6fc,24214,0x10,0/0,0x30=DAT_00030e9e,base variable = deff_start result (uVar8)
+0001a6fc,FUN_0001a6fc,24300,0x12,0/0,0x30=*(undefined4 *)((int)pvVar7 + 0x28),base variable = deff_start result (iVar6)
+0001d534,FUN_0001d534,26784,0x18,(byte)uVar2/(byte,,
+0001da8c,FUN_0001da8c,27122,(ushort)local_18,0/0,,
+0001db40,tilt,27159,(ushort)local_10,0/0,,
+0001e328,FUN_0001e328,27533,0x23,0/0,0x30=uVar2,base variable = deff_start result (iVar8)
+0001e328,FUN_0001e328,27543,0x24,0/0,0x30=auStack_48,base variable = deff_start result (iVar8)
+0001e328,FUN_0001e328,27559,0x24,0/0,0x30=auStack_6c,base variable = deff_start result (iVar8)
+0001e328,FUN_0001e328,27613,0x25,0/0,0x30=uVar2 0x34=0 0x38=uVar9,base variable = deff_start result (iVar10)
+0001e810,FUN_0001e810,27662,0x22,0/0,,
+000209b4,deff_start,29913,ushort id,byte queue/byte force,,
+000210d8,FUN_000210d8,30469,(ushort)iVar2,0/0,,
+00026608,FUN_00026608,35770,0xe,0/0,,
+00026608,FUN_00026608,35801,0xe,0/0,,
+01001a70,FUN_01001a70,45853,0x80,0/0,0x30=(char)uVar2,base variable = deff_start result (iVar4)
+010039a0,FUN_010039a0,47164,0x81,0/0,0x30=DAT_00034be0,base variable = deff_start result (iVar2)
+01004334,zfs_ready_unused,47617,0x83,0/0,,
+01004520,FUN_01004520,47708,0x87,0/0,,
+0100457c,FUN_0100457c,47743,0x88,0/0,,
+01004644,FUN_01004644,47797,0x86,0/0,,
+01006350,FUN_01006350,49187,param_1,0/0,0x30=*(undefined4 *)(task_current + 0x30) 0x34=uVar4 0x38=uVar5 0x3c=uVar6 0x40=*puVar9 0x44=uVar4,base variable = deff_start result (iVar3)
+01006480,FUN_01006480,49255,param_1,0/0,0x30=*(undefined4 *)(task_current + 0x30) 0x34=uVar5 0x38=uVar6 0x3c=uVar7 0x40=*puVar10 0x44=uVar5,base variable = deff_start result (iVar4)
+0100664c,FUN_0100664c,49330,param_1,0/0,0x30=*(undefined4 *)(task_current + 0x30) 0x34=uVar4 0x38=uVar5 0x3c=uVar6 0x40=*puVar9 0x44=uVar4,base variable = deff_start result (iVar3)
+01007b74,FUN_01007b74,50273,0x36,0/0,,
+0100af0c,FUN_0100af0c,53160,0x8b,0/0,0x30=(&DAT_02111d53)[uVar2 & 0xff],base variable = deff_start result (iVar3)
+0100c430,FUN_0100c430,54196,0x47,0/0,0x30=iVar8 0x34=DAT_00034db8,base variable = deff_start result (iVar3)
+0100c430,FUN_0100c430,54234,0x48,0/0,0x30=iVar8 0x34=DAT_00034db8,base variable = deff_start result (iVar3)
+0100c430,FUN_0100c430,54258,0x49,0/0,0x30=iVar8,base variable = deff_start result (iVar3)
+0100e29c,FUN_0100e29c,55746,0x4d,0/0,0x30=iVar11 0x34=DAT_00034e2c,base variable = deff_start result (iVar4)
+0100e29c,FUN_0100e29c,55783,0x4f,0/0,0x30=iVar11,base variable = deff_start result (iVar4)
+0100e29c,FUN_0100e29c,55801,0x4e,0/0,0x30=iVar11 0x34=DAT_00034e2c,base variable = deff_start result (iVar4)
+01010174,FUN_01010174,57329,0x53,0/0,0x30=iVar4 0x34=(byte)param_1 & bVar1 | bVar7,base variable = deff_start result (iVar6)
+01012508,FUN_01012508,58616,0x7a,0/0,0x30=iVar6 0x34=0xc - sVar5 0x3c=sVar1 == 1 0x38=uVar8 0x40=DAT_00034f1c,base variable = deff_start result (iVar4)
+01014638,FUN_01014638,59926,0x6e,0/0,0x30=iVar7 0x34=7 - (uVar2 & 0xff) 0x3c=0 0x40=DAT_00034f84,base variable = deff_start result (iVar4)
+01014638,FUN_01014638,59958,0x6e,0/0,0x30=iVar4 0x34=1 0x3c=1 0x40=DAT_00034f84,base variable = deff_start result (iVar5)
+01015f8c,FUN_01015f8c,60990,0x6a,0/0,0x30=iVar7 0x34=0xb - sVar5 0x3c=sVar1 == 1 0x40=DAT_00034fd4 0x44=9 - sVar5,base variable = deff_start result (iVar4)
+01017b24,FUN_01017b24,62212,0x5e,0/0,0x30=iVar7 0x34=0xb - sVar5 0x3c=sVar1 == 1 0x40=DAT_00035020 0x44=9 - sVar5,base variable = deff_start result (iVar4)
+01019294,FUN_01019294,63199,0x76,0/0,0x34=0xc - sVar2 0x30=iVar6 0x3c=bVar3 0x38=uVar8 0x40=DAT_00035068,base variable = deff_start result (iVar7)
+0101afbc,FUN_0101afbc,64404,0x72,0/0,0x34=0xb - sVar6 0x30=iVar8 0x3c=sVar1 == 1 0x38=uVar9 0x40=DAT_000350b8,base variable = deff_start result (iVar5)
+0101cc6c,FUN_0101cc6c,65584,0x66,0/0,0x30=iVar7 0x34=0xc - sVar5 0x3c=sVar1 == 1 0x38=uVar8 0x40=DAT_0003510c,base variable = deff_start result (iVar4)
+0101e5d4,FUN_0101e5d4,66629,0x62,0/0,0x30=iVar7 0x34=0xc - sVar5 0x3c=sVar1 == 1 0x38=uVar8 0x40=DAT_00035158,base variable = deff_start result (iVar4)
+01020074,FUN_01020074,67778,0x5b,0/0,0x34=uVar5 0x30=bVar1 - bVar7 0x38=(char)*(undefined4 *)(&DAT_02111ecc + ((uVar6 & 0xff) - 1) * 4),base variable = deff_start result (iVar8)
+010237ac,FUN_010237ac,69927,0x32,0/0,0x30=&DAT_040c6f58 + param_1 * 0x14 0x34=*(undefined1 *)(iVar3 + ((uVar2 & 0xff) - 1)),base variable = deff_start result (iVar4)
+01025de4,FUN_01025de4,71533,0x8d,0/0,0x30='\x04' - bVar5 0x34=bVar5,base variable = deff_start result (iVar3)
+0102628c,FUN_0102628c,71766,0x8e,0/0,,
+010262f0,FUN_010262f0,71822,0x90,0/0,0x30=cVar1 + '\x01' 0x34=DAT_00035294,base variable = deff_start result (iVar4)
+01027b74,FUN_01027b74,72915,0x3b,0/0,0x30=iVar4 0x34=DAT_00035308 0x38=param_1,base variable = deff_start result (iVar6)
+01027b74,FUN_01027b74,72946,0x3c,0/0,0x30=iVar6 0x38=param_1,base variable = deff_start result (iVar4)
+01027b74,FUN_01027b74,72967,0x3d,0/0,0x30=iVar6 0x34=DAT_000352f4,base variable = deff_start result (iVar4)
+01029bf4,FUN_01029bf4,74616,0x41,0/0,0x30=iVar8 0x34=DAT_00035380,base variable = deff_start result (iVar5)
+01029bf4,FUN_01029bf4,74639,0x41,0/0,0x30=iVar8,base variable = deff_start result (iVar5)
+01029bf4,FUN_01029bf4,74652,0x42,0/0,0x30=iVar8 0x38=uVar2,base variable = deff_start result (iVar5)
+01029bf4,FUN_01029bf4,74674,0x43,0/0,0x30=iVar8 0x34=DAT_0003536c,base variable = deff_start result (iVar5)
+0102c624,FUN_0102c624,76615,0x2f,0/0,0x30=uVar2,base variable = deff_start result (iVar3)
+0102c8c8,FUN_0102c8c8,76835,0x97,0/0,0x30=iVar7,base variable = deff_start result (iVar8)
+0102c8c8,FUN_0102c8c8,76844,0x96,0/0,,
+0102c8c8,FUN_0102c8c8,76862,0x2e,0/0,,
+0102db28,FUN_0102db28,77823,0x2c,0/0,0x30=*(undefined2 *)(&DAT_02112080 + ((uVar6 & 0xff) - 1) * 2) 0x34=uVar3,base variable = deff_start result (iVar5)
+0102db28,FUN_0102db28,77831,0x2d,0/0,0x30=*(undefined2 *)(&DAT_02112080 + ((uVar6 & 0xff) - 1) * 2) 0x34=uVar3,base variable = deff_start result (iVar5)
+0102e208,FUN_0102e208,78193,0x2c,0/0,0x30=*(undefined2 *)(&DAT_02112088 + ((uVar6 & 0xff) - 1) * 2) 0x34=uVar3,base variable = deff_start result (iVar5)
+0102e208,FUN_0102e208,78201,0x2d,0/0,0x30=*(undefined2 *)(&DAT_02112088 + ((uVar6 & 0xff) - 1) * 2) 0x34=uVar3,base variable = deff_start result (iVar5)
+0102e9c0,FUN_0102e9c0,78568,id,0/0,0x30=cVar1 + -1,base variable = deff_start result (iVar3)
+010309a4,FUN_010309a4,79955,0x7d,0/0,0x30=uVar8,base variable = deff_start result (iVar6)
+010309a4,FUN_010309a4,79972,0x7c,0/0,0x30=(uVar3 | uVar8) & ~uVar8 0x34=uVar8,base variable = deff_start result (iVar6)
+01031630,FUN_01031630,80547,0x2a,0/0,0x30=uVar5 0x34=param_1 0x38=cVar1,base variable = deff_start result (iVar3)
+010320a4,FUN_010320a4,81193,0x94,0/0,0x30=iVar3,base variable = deff_start result (iVar4)
+010320a4,FUN_010320a4,81202,0x93,0/0,,
+01033f54,FUN_01033f54,84421,0x29,0/0,,
+010365c4,FUN_010365c4,86088,0x59,0/0,0x30=iVar6,base variable = deff_start result (iVar2)
+010365c4,FUN_010365c4,86108,0x58,0/0,0x30=iVar3 0x34=**(undefined1 **)(iVar2 + 8) 0x38=DAT_00035ac2 0x3c=*(byte *)(iVar2 + 0xc) <= **(byte **)(iVar2 + 8),base variable = deff_start result (iVar6)
+010383a8,FUN_010383a8,87509,0xc,0/0,0x30=param_1,base variable = deff_start result (iVar4)
+010387ac,FUN_010387ac,87593,0xc,0/0,0x30=param_1,base variable = deff_start result (iVar3)
+01038b80,FUN_01038b80,87677,0xc,0/0,0x30=param_1,base variable = deff_start result (iVar4)
+010391a0,FUN_010391a0,87884,0xc,0/0,0x30=param_1,base variable = deff_start result (iVar5)
+0103b5e4,task_ball_search,89517,0xb,0/0,,
+0103b8e0,ball_search_start,89683,0xd,0/0,,

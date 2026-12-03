@@ -1,0 +1,134 @@
+leff_id,effect_fn,lamp_group,caller_addr,caller,decompile_line,argument_stored_at_task_0x30
+0x01,0x1009e78,0,00000a84,attract_start,949,none (task+0x30 stays 0)
+,0x0,0,00008294,FUN_00008294,7639,none (task+0x30 stays 0)
+,0x0,0,000177b4,FUN_000177b4,21402,none (task+0x30 stays 0)
+,0x0,0,0001da8c,FUN_0001da8c,27123,none (task+0x30 stays 0)
+,0x0,0,0001db40,tilt,27160,none (task+0x30 stays 0)
+,0x0,0,0102ca98,FUN_0102ca98,77004,(&DAT_040c74d4)[iVar4]
+0x02,0x2b238,0,0000ed90,FUN_0000ed90,13949,none (task+0x30 stays 0)
+0x03,0x104a464,0,0104a6c8,FUN_0104a6c8,98231,1
+0x03,0x104a464,0,0104a6c8,FUN_0104a6c8,98295,(char)uVar12
+0x03,0x104a464,0,0104a6c8,FUN_0104a6c8,98308,(char)uVar12
+0x04,0x1049cac,0,01049cf4,FUN_01049cf4,97867,none (task+0x30 stays 0)
+0x05,0x104ae28,0,0104aeac,FUN_0104aeac,98569,1
+0x05,0x104ae28,0,0104aeac,FUN_0104aeac,98612,(char)uVar14
+0x05,0x104ae28,0,0104aeac,FUN_0104aeac,98625,(char)uVar14
+0x06,0x104a04c,0,0104a0d0,FUN_0104a0d0,98038,1
+0x06,0x104a04c,0,0104a0d0,FUN_0104a0d0,98081,(char)uVar14
+0x06,0x104a04c,0,0104a0d0,FUN_0104a0d0,98094,(char)uVar14
+0x07,0x104a9a4,0,0104a9fc,FUN_0104a9fc,98396,DAT_00031316
+0x07,0x104a9a4,0,0104a9fc,FUN_0104a9fc,98440,(&DAT_00031316)[iVar17]
+0x07,0x104a9a4,0,0104a9fc,FUN_0104a9fc,98453,(&DAT_00031316)[iVar17]
+0x08,0x104759c,0,010476b8,FUN_010476b8,96550,none (task+0x30 stays 0)
+0x0c,0x28304,0,0001d534,FUN_0001d534,26785,none (task+0x30 stays 0)
+0x0d,0x28168,0,0103aba4,FUN_0103aba4,89085,&DAT_000375e8
+0x0e,0x28224,0,00017a28,ball_save_task,21504,local_8
+0x0f,0x28200,0,00017b3c,ball_save_try,21591,none (task+0x30 stays 0)
+0x10,0x28300,0,00019d30,ball_start,23730,none (task+0x30 stays 0)
+0x15,0x100a9d0,0,0100a788,FUN_0100a788,52861,none (task+0x30 stays 0)
+0x16,0x100aa04,0,0100a788,FUN_0100a788,52841,none (task+0x30 stays 0)
+0x17,0x100a6a0,0,0100a3b8,FUN_0100a3b8,52628,none (task+0x30 stays 0)
+0x18,0x100a6d4,0,0100a3b8,FUN_0100a3b8,52640,none (task+0x30 stays 0)
+0x19,0x100a714,0,0100a3b8,FUN_0100a3b8,52654,none (task+0x30 stays 0)
+0x1a,0x102d108,0,0102ca98,FUN_0102ca98,76998,none (task+0x30 stays 0)
+0x1e,0x102c79c,0,0102c678,deff_047_pops_grow,76635,none (task+0x30 stays 0)
+0x1f,0x102d518,0,0102d3e0,deff_149_super,77400,none (task+0x30 stays 0)
+0x21,0x102d92c,0,0102c8c8,FUN_0102c8c8,76847,none (task+0x30 stays 0)
+0x23,0x10037ac,0,01002f0c,FUN_01002f0c,46770,none (task+0x30 stays 0)
+0x23,0x10037ac,0,01033244,FUN_01033244,82449,none (task+0x30 stays 0)
+0x23,0x10037ac,0,01033488,FUN_01033488,82686,none (task+0x30 stays 0)
+0x24,0x1023bf4,0,01023b10,deff_049_multipliers_lit,70099,*(byte *)(task_current + 0x30)
+0x26,0x1023df8,0,01023c5c,deff_050,70167,iVar2
+0x29,0x1024800,0,01024524,deff_052_special,70532,none (task+0x30 stays 0)
+0x2a,0x1007d40,0,01007bb4,deff_053_extra,50292,none (task+0x30 stays 0)
+0x2b,0x1007e50,0,01007d4c,deff_054,50344,none (task+0x30 stays 0)
+0x2d,0x1028228,0,010280bc,deff_057,73168,none (task+0x30 stays 0)
+0x30,0x1028ac0,0,01028950,deff_059,73608,none (task+0x30 stays 0)
+0x31,0x1028f60,0,01028da0,deff_060,73853,none (task+0x30 stays 0)
+0x32,0x102919c,0,01029014,deff_061_super_jackpot,73975,none (task+0x30 stays 0)
+0x33,0x1029380,0,01029218,deff_062,74078,none (task+0x30 stays 0)
+0x35,0x102a348,0,0102a1b8,deff_063,74877,none (task+0x30 stays 0)
+0x38,0x102ac08,0,0102aa70,deff_065_jackpot,75317,none (task+0x30 stays 0)
+0x39,0x102aec0,0,0102ad30,deff_066_double_jackpot,75459,none (task+0x30 stays 0)
+0x3a,0x102b110,0,0102af98,deff_067_super_jackpot,75588,none (task+0x30 stays 0)
+0x3b,0x102b2f4,0,0102b18c,deff_068_optimus_prime,75688,none (task+0x30 stays 0)
+0x3d,0x100cb64,0,0100c9e4,deff_069,54464,none (task+0x30 stays 0)
+0x40,0x100d390,0,0100d214,deff_071_jackpot,54883,none (task+0x30 stays 0)
+0x41,0x100d6dc,0,0100d550,deff_072_double_jackpot,55073,none (task+0x30 stays 0)
+0x42,0x100d900,0,0100d7bc,deff_073_super_jackpot,55213,none (task+0x30 stays 0)
+0x43,0x100daf4,0,0100d97c,deff_074_megatron,55311,none (task+0x30 stays 0)
+0x45,0x100ea30,0,0100e890,deff_075,56023,none (task+0x30 stays 0)
+0x48,0x100f660,0,0100f3b4,deff_077_jackpot,56600,none (task+0x30 stays 0)
+0x49,0x100f860,0,0100f6dc,deff_078_double_jackpot,56755,none (task+0x30 stays 0)
+0x4a,0x100fa9c,0,0100f958,deff_079,56890,none (task+0x30 stays 0)
+0x4b,0x100fc90,0,0100fb18,deff_080_megatron,56988,none (task+0x30 stays 0)
+0x4e,0x1010744,0,01010544,deff_081_complete_all_shots,57511,none (task+0x30 stays 0)
+0x51,0x10119d8,0,01011750,deff_083_soundwave,57999,none (task+0x30 stays 0)
+0x52,0x1011d0c,0,01011a54,deff_084_all_hail_megatron,58150,none (task+0x30 stays 0)
+0x53,0x1011ecc,0,01011d88,deff_085_all_hail_megatron,58293,none (task+0x30 stays 0)
+0x56,0x1036cac,0,010369b0,deff_086_battle,86268,none (task+0x30 stays 0)
+0x59,0x1037460,0,01037258,deff_088,86666,none (task+0x30 stays 0)
+0x5a,0x1037728,0,010374dc,deff_089_super_wizard,86802,none (task+0x30 stays 0)
+0x5b,0x10378bc,0,010377a4,deff_090_wizard_multiball,86932,none (task+0x30 stays 0)
+0x5d,0x1031d7c,0,01031aa4,deff_042_hands_free,80939,none (task+0x30 stays 0)
+0x5e,0x1031eac,0,01031d8c,deff_043_super_skill_shot,81063,none (task+0x30 stays 0)
+0x60,0x1034610,0,01034424,deff_041_decepticon,84632,none (task+0x30 stays 0)
+0x61,0x102dda4,0,0102db28,FUN_0102db28,77790,param_1
+0x62,0x102de08,0,0102db28,FUN_0102db28,77802,param_1
+0x63,0x102e0e8,76,0102db28,FUN_0102db28,77839,none (task+0x30 stays 0)
+0x64,0x102e4a0,0,0102e208,FUN_0102e208,78156,param_1
+0x65,0x102e504,0,0102e208,FUN_0102e208,78170,param_1
+0x66,0x102e7bc,77,0102e208,FUN_0102e208,78209,none (task+0x30 stays 0)
+0x67,0x10227e0,0,01020074,FUN_01020074,67785,none (task+0x30 stays 0)
+0x67,0x10227e0,0,01022608,deff_091_0_more,68967,none (task+0x30 stays 0)
+0x69,0x101871c,0,010185e0,deff_092_starscream,62610,none (task+0x30 stays 0)
+0x6b,0x1018d28,0,010189a8,deff_094,62809,none (task+0x30 stays 0)
+0x6c,0x1018ea4,0,01018d38,deff_095_starscream,62951,none (task+0x30 stays 0)
+0x6d,0x101f3b0,0,0101f274,deff_096,67117,none (task+0x30 stays 0)
+0x6f,0x101fa38,0,0101f6c8,deff_098,67340,none (task+0x30 stays 0)
+0x70,0x101fbac,0,0101fa48,deff_099_shockwave,67482,none (task+0x30 stays 0)
+0x71,0x101d8a8,0,0101d768,deff_100_blackout,65998,none (task+0x30 stays 0)
+0x73,0x101dfa4,0,0101dc18,deff_102,66232,none (task+0x30 stays 0)
+0x74,0x101e120,0,0101dfb4,deff_103_blackout,66378,none (task+0x30 stays 0)
+0x75,0x1016d78,0,01016c24,deff_104_devastator,61513,none (task+0x30 stays 0)
+0x77,0x1017450,0,010170b8,deff_106,61747,none (task+0x30 stays 0)
+0x78,0x1016250,109,010161e4,FUN_010161e4,61061,none (task+0x30 stays 0)
+0x79,0x10175d8,0,01017460,deff_107_devastator,61896,none (task+0x30 stays 0)
+0x7a,0x1015180,0,0101504c,deff_108_bumblebee,60313,none (task+0x30 stays 0)
+0x7d,0x1015894,0,0101555c,deff_110,60568,none (task+0x30 stays 0)
+0x7e,0x1015a10,0,010158a4,deff_111,60701,none (task+0x30 stays 0)
+0x7f,0x101bf5c,0,0101be20,deff_112_ironhide,64928,none (task+0x30 stays 0)
+0x81,0x101c580,0,0101c208,deff_114,65138,none (task+0x30 stays 0)
+0x82,0x101c6fc,0,0101c590,deff_115_ironhide,65282,none (task+0x30 stays 0)
+0x83,0x101a244,0,0101a104,deff_116_mudflap,63746,none (task+0x30 stays 0)
+0x85,0x101a8cc,0,0101a538,deff_118,63963,none (task+0x30 stays 0)
+0x86,0x101aa54,0,0101a8dc,deff_119,64106,none (task+0x30 stays 0)
+0x87,0x1013768,0,01013628,deff_120_ratchet,59215,none (task+0x30 stays 0)
+0x89,0x1013d8c,0,01013a1c,deff_122,59420,none (task+0x30 stays 0)
+0x8a,0x1013f08,0,01013d9c,deff_123_ratchet,59562,none (task+0x30 stays 0)
+0x8b,0x100999c,0,010309a4,FUN_010309a4,79931,param_2
+0x8c,0x1030ef4,0,010309a4,FUN_010309a4,79977,param_2
+0x8d,0x1009a58,0,010309a4,FUN_010309a4,79987,param_2
+0x8e,0x1009ab0,135,010309a4,FUN_010309a4,79959,0x87
+0x8f,0x100999c,0,0102e9c0,FUN_0102e9c0,78537,param_1
+0x90,0x102ed54,0,010047b8,FUN_010047b8,47880,none (task+0x30 stays 0)
+0x90,0x102ed54,0,0102e9c0,FUN_0102e9c0,78572,param_1
+0x91,0x1009a58,0,010047b8,FUN_010047b8,47883,none (task+0x30 stays 0)
+0x95,0x1001a08,0,010019c8,FUN_010019c8,45791,none (task+0x30 stays 0)
+0x96,0x1002474,0,010023e8,deff_128,46107,none (task+0x30 stays 0)
+0x98,0x1032460,0,010320a4,FUN_010320a4,81216,none (task+0x30 stays 0)
+0x99,0x10327b4,0,0103267c,deff_146_super,81524,none (task+0x30 stays 0)
+0x9b,0x1032b7c,0,010320a4,FUN_010320a4,81205,none (task+0x30 stays 0)
+0x9c,0x1003dac,0,010039a0,FUN_010039a0,47168,none (task+0x30 stays 0)
+0x9e,0x1004f8c,139,01004de8,deff_132_fast,48202,none (task+0x30 stays 0)
+0xa3,0x10058d4,140,01005648,deff_136_all_targets_00,48634,none (task+0x30 stays 0)
+0xa4,0x1005470,0,01004644,FUN_01004644,47812,none (task+0x30 stays 0)
+0xa5,0x1005a44,0,01005910,deff_137,48760,none (task+0x30 stays 0)
+0xa6,0x100b414,0,0100b2f0,deff_138_0_more,53336,none (task+0x30 stays 0)
+0xa7,0x100b540,0,0100af0c,FUN_0100af0c,53164,none (task+0x30 stays 0)
+0xa7,0x100b540,0,0100b468,deff_139,53393,none (task+0x30 stays 0)
+0xa8,0x100bbac,0,0100b7f0,deff_140_locked,53572,(uint)*(byte *)(task_current + 0x30)
+0xa9,0x100999c,0,01025de4,FUN_01025de4,71506,0x28
+0xaa,0x10264b8,0,01025de4,FUN_01025de4,71538,0x28
+0xae,0x1026e34,0,010269d8,deff_142_destroy,72141,none (task+0x30 stays 0)
+0xb2,0x1027384,0,010262f0,FUN_010262f0,71829,none (task+0x30 stays 0)

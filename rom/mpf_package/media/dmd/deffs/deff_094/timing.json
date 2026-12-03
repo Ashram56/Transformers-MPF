@@ -4,267 +4,8588 @@
  "flags": 2,
  "priority": 176,
  "background": false,
- "capture": "fg0",
- "forced_at_s": 80.2902,
- "ended_ms": 0.0,
- "window_ms": 303.2,
- "note": "frames are emulator DMD output (only changed frames recorded); the left 41 columns may show the status panel drawn by deff 40 (background) rather than this effect",
- "frames": [],
- "pages": [],
- "sounds": [],
- "leffs": [],
- "events": [
+ "source": "replay: the ROM code run in Unicorn (tools/replay/deff_replay.py), end returned",
+ "ended_ms": 6688,
+ "window_ms": 6688,
+ "note": "frames are the two display pages mixed as the hardware does (rule inferred); ticks are the code's sleeps, 16 ms each (inferred)",
+ "frames": [
   {
-   "t_ms": 0.0,
-   "event": 74
+   "i": 0,
+   "t_ms": 0,
+   "dur_ms": 80
   },
   {
-   "t_ms": 10.1,
-   "event": 32
+   "i": 1,
+   "t_ms": 80,
+   "dur_ms": 80
   },
   {
-   "t_ms": 10.6,
-   "event": 33
+   "i": 0,
+   "t_ms": 160,
+   "dur_ms": 80
   },
   {
-   "t_ms": 16.1,
-   "event": 74
+   "i": 1,
+   "t_ms": 240,
+   "dur_ms": 80
   },
   {
-   "t_ms": 26.4,
-   "event": 32
+   "i": 0,
+   "t_ms": 320,
+   "dur_ms": 80
   },
   {
-   "t_ms": 26.9,
-   "event": 33
+   "i": 1,
+   "t_ms": 400,
+   "dur_ms": 80
   },
   {
-   "t_ms": 32.3,
-   "event": 74
+   "i": 0,
+   "t_ms": 480,
+   "dur_ms": 80
   },
   {
-   "t_ms": 42.6,
-   "event": 32
+   "i": 1,
+   "t_ms": 560,
+   "dur_ms": 80
   },
   {
-   "t_ms": 43.1,
-   "event": 33
+   "i": 0,
+   "t_ms": 640,
+   "dur_ms": 80
   },
   {
-   "t_ms": 43.1,
-   "event": 10
+   "i": 1,
+   "t_ms": 720,
+   "dur_ms": 80
   },
   {
-   "t_ms": 43.1,
-   "event": 11
+   "i": 0,
+   "t_ms": 800,
+   "dur_ms": 80
   },
   {
-   "t_ms": 48.6,
-   "event": 74
+   "i": 1,
+   "t_ms": 880,
+   "dur_ms": 80
   },
   {
-   "t_ms": 58.9,
-   "event": 32
+   "i": 0,
+   "t_ms": 960,
+   "dur_ms": 80
   },
   {
-   "t_ms": 59.4,
-   "event": 33
+   "i": 1,
+   "t_ms": 1040,
+   "dur_ms": 80
   },
   {
-   "t_ms": 64.8,
-   "event": 74
-  },
-  {
-   "t_ms": 75.1,
-   "event": 32
-  },
-  {
-   "t_ms": 75.6,
-   "event": 33
-  },
-  {
-   "t_ms": 81.2,
-   "event": 74
-  },
-  {
-   "t_ms": 91.4,
-   "event": 32
-  },
-  {
-   "t_ms": 91.9,
-   "event": 33
-  },
-  {
-   "t_ms": 97.2,
-   "event": 74
-  },
-  {
-   "t_ms": 107.6,
-   "event": 32
-  },
-  {
-   "t_ms": 108.1,
-   "event": 33
-  },
-  {
-   "t_ms": 113.6,
-   "event": 74
-  },
-  {
-   "t_ms": 123.9,
-   "event": 32
-  },
-  {
-   "t_ms": 124.4,
-   "event": 33
-  },
-  {
-   "t_ms": 129.9,
-   "event": 74
-  },
-  {
-   "t_ms": 140.1,
-   "event": 32
-  },
-  {
-   "t_ms": 140.6,
-   "event": 33
-  },
-  {
-   "t_ms": 140.6,
-   "event": 10
-  },
-  {
-   "t_ms": 140.6,
-   "event": 11
-  },
-  {
-   "t_ms": 146.1,
-   "event": 74
-  },
-  {
-   "t_ms": 156.4,
-   "event": 32
-  },
-  {
-   "t_ms": 156.9,
-   "event": 33
-  },
-  {
-   "t_ms": 162.4,
-   "event": 74
-  },
-  {
-   "t_ms": 172.7,
-   "event": 32
-  },
-  {
-   "t_ms": 173.1,
-   "event": 33
-  },
-  {
-   "t_ms": 178.7,
-   "event": 74
-  },
-  {
-   "t_ms": 188.9,
-   "event": 32
-  },
-  {
-   "t_ms": 189.4,
-   "event": 33
-  },
-  {
-   "t_ms": 194.9,
-   "event": 74
-  },
-  {
-   "t_ms": 205.1,
-   "event": 32
-  },
-  {
-   "t_ms": 205.6,
-   "event": 33
-  },
-  {
-   "t_ms": 211.2,
-   "event": 74
-  },
-  {
-   "t_ms": 221.4,
-   "event": 32
-  },
-  {
-   "t_ms": 221.9,
-   "event": 33
-  },
-  {
-   "t_ms": 227.4,
-   "event": 74
-  },
-  {
-   "t_ms": 237.6,
-   "event": 32
-  },
-  {
-   "t_ms": 238.1,
-   "event": 33
-  },
-  {
-   "t_ms": 238.1,
-   "event": 10
-  },
-  {
-   "t_ms": 238.1,
-   "event": 11
-  },
-  {
-   "t_ms": 243.6,
-   "event": 74
-  },
-  {
-   "t_ms": 253.9,
-   "event": 32
-  },
-  {
-   "t_ms": 254.4,
-   "event": 33
-  },
-  {
-   "t_ms": 259.8,
-   "event": 74
-  },
-  {
-   "t_ms": 270.1,
-   "event": 32
-  },
-  {
-   "t_ms": 270.6,
-   "event": 33
-  },
-  {
-   "t_ms": 276.1,
-   "event": 74
-  },
-  {
-   "t_ms": 286.4,
-   "event": 32
-  },
-  {
-   "t_ms": 286.9,
-   "event": 33
-  },
-  {
-   "t_ms": 292.3,
-   "event": 74
-  },
-  {
-   "t_ms": 302.7,
-   "event": 32
-  },
-  {
-   "t_ms": 303.2,
-   "event": 33
+   "i": 2,
+   "t_ms": 1120,
+   "dur_ms": 3568
   }
- ]
+ ],
+ "pages": [
+  {
+   "t_ms": 0,
+   "fg": 1,
+   "bg": 2,
+   "images": [
+    {
+     "t_ms": 0,
+     "img": 2133,
+     "page": 2,
+     "x": 41,
+     "y": 0,
+     "fn": null,
+     "lr": "1018b24"
+    }
+   ],
+   "texts": [
+    {
+     "t_ms": 0,
+     "str": "00",
+     "font": 18,
+     "flags": 2,
+     "x": 84,
+     "y": 22,
+     "color": 0,
+     "width": -1,
+     "page": 1,
+     "call_site": "1018bc4",
+     "helper": "text_printf_msg_page",
+     "msg_id": 1282,
+     "source": "%,02lu"
+    },
+    {
+     "t_ms": 0,
+     "str": "00",
+     "font": 0,
+     "flags": 4,
+     "x": 38,
+     "y": 36,
+     "color": 8449892,
+     "width": -1,
+     "page": 2,
+     "call_site": "102f2e8",
+     "helper": "text_printf_msg_page",
+     "msg_id": 1282,
+     "source": "%,02lu"
+    },
+    {
+     "t_ms": 0,
+     "str": "00",
+     "font": 0,
+     "flags": 4,
+     "x": 38,
+     "y": 5,
+     "color": 0,
+     "width": -1,
+     "page": 2,
+     "call_site": "102f368",
+     "helper": "text_printf_msg_page",
+     "msg_id": 1282,
+     "source": "%,02lu"
+    },
+    {
+     "t_ms": 0,
+     "str": "0-WAY",
+     "font": 1,
+     "flags": 4,
+     "x": 39,
+     "y": 38,
+     "color": 0,
+     "width": -1,
+     "page": 2,
+     "call_site": "102f5a4",
+     "helper": "text_printf_msg_page",
+     "msg_id": 1745,
+     "source": "%d-WAY"
+    },
+    {
+     "t_ms": 0,
+     "str": "COMBO",
+     "font": 1,
+     "flags": 4,
+     "x": 39,
+     "y": 44,
+     "color": 0,
+     "width": -1,
+     "page": 2,
+     "call_site": "102f61c",
+     "helper": "text_printf_msg_page",
+     "msg_id": 1746,
+     "source": "COMBO"
+    },
+    {
+     "t_ms": 0,
+     "str": "0 COMBOS",
+     "font": 1,
+     "flags": 4,
+     "x": 39,
+     "y": 44,
+     "color": 0,
+     "width": -1,
+     "page": 2,
+     "call_site": "102f6c8",
+     "helper": "text_printf_msg_page",
+     "msg_id": 1747,
+     "source": "%d COMBO%P1//S/%"
+    }
+   ]
+  },
+  {
+   "t_ms": 80,
+   "fg": 3,
+   "bg": 4,
+   "images": [
+    {
+     "t_ms": 80,
+     "img": 2133,
+     "page": 4,
+     "x": 41,
+     "y": 0,
+     "fn": null,
+     "lr": "1018b24"
+    }
+   ],
+   "texts": [
+    {
+     "t_ms": 80,
+     "str": "00",
+     "font": 18,
+     "flags": 2,
+     "x": 84,
+     "y": 22,
+     "color": 8450000,
+     "width": -1,
+     "page": 3,
+     "call_site": "1018bc4",
+     "helper": "text_printf_msg_page",
+     "msg_id": 1282,
+     "source": "%,02lu"
+    },
+    {
+     "t_ms": 80,
+     "str": "00",
+     "font": 0,
+     "flags": 4,
+     "x": 38,
+     "y": 36,
+     "color": 8449892,
+     "width": -1,
+     "page": 4,
+     "call_site": "102f2e8",
+     "helper": "text_printf_msg_page",
+     "msg_id": 1282,
+     "source": "%,02lu"
+    },
+    {
+     "t_ms": 80,
+     "str": "00",
+     "font": 0,
+     "flags": 4,
+     "x": 38,
+     "y": 5,
+     "color": 0,
+     "width": -1,
+     "page": 4,
+     "call_site": "102f368",
+     "helper": "text_printf_msg_page",
+     "msg_id": 1282,
+     "source": "%,02lu"
+    },
+    {
+     "t_ms": 80,
+     "str": "0-WAY",
+     "font": 1,
+     "flags": 4,
+     "x": 39,
+     "y": 38,
+     "color": 0,
+     "width": -1,
+     "page": 4,
+     "call_site": "102f5a4",
+     "helper": "text_printf_msg_page",
+     "msg_id": 1745,
+     "source": "%d-WAY"
+    },
+    {
+     "t_ms": 80,
+     "str": "COMBO",
+     "font": 1,
+     "flags": 4,
+     "x": 39,
+     "y": 44,
+     "color": 0,
+     "width": -1,
+     "page": 4,
+     "call_site": "102f61c",
+     "helper": "text_printf_msg_page",
+     "msg_id": 1746,
+     "source": "COMBO"
+    },
+    {
+     "t_ms": 80,
+     "str": "0 COMBOS",
+     "font": 1,
+     "flags": 4,
+     "x": 39,
+     "y": 44,
+     "color": 0,
+     "width": -1,
+     "page": 4,
+     "call_site": "102f6c8",
+     "helper": "text_printf_msg_page",
+     "msg_id": 1747,
+     "source": "%d COMBO%P1//S/%"
+    }
+   ]
+  },
+  {
+   "t_ms": 160,
+   "fg": 5,
+   "bg": 6,
+   "images": [
+    {
+     "t_ms": 160,
+     "img": 2133,
+     "page": 6,
+     "x": 41,
+     "y": 0,
+     "fn": null,
+     "lr": "1018b24"
+    }
+   ],
+   "texts": [
+    {
+     "t_ms": 160,
+     "str": "00",
+     "font": 18,
+     "flags": 2,
+     "x": 84,
+     "y": 22,
+     "color": 0,
+     "width": -1,
+     "page": 5,
+     "call_site": "1018bc4",
+     "helper": "text_printf_msg_page",
+     "msg_id": 1282,
+     "source": "%,02lu"
+    },
+    {
+     "t_ms": 160,
+     "str": "00",
+     "font": 0,
+     "flags": 4,
+     "x": 38,
+     "y": 36,
+     "color": 8449892,
+     "width": -1,
+     "page": 6,
+     "call_site": "102f2e8",
+     "helper": "text_printf_msg_page",
+     "msg_id": 1282,
+     "source": "%,02lu"
+    },
+    {
+     "t_ms": 160,
+     "str": "00",
+     "font": 0,
+     "flags": 4,
+     "x": 38,
+     "y": 5,
+     "color": 0,
+     "width": -1,
+     "page": 6,
+     "call_site": "102f368",
+     "helper": "text_printf_msg_page",
+     "msg_id": 1282,
+     "source": "%,02lu"
+    },
+    {
+     "t_ms": 160,
+     "str": "0-WAY",
+     "font": 1,
+     "flags": 4,
+     "x": 39,
+     "y": 38,
+     "color": 0,
+     "width": -1,
+     "page": 6,
+     "call_site": "102f5a4",
+     "helper": "text_printf_msg_page",
+     "msg_id": 1745,
+     "source": "%d-WAY"
+    },
+    {
+     "t_ms": 160,
+     "str": "COMBO",
+     "font": 1,
+     "flags": 4,
+     "x": 39,
+     "y": 44,
+     "color": 0,
+     "width": -1,
+     "page": 6,
+     "call_site": "102f61c",
+     "helper": "text_printf_msg_page",
+     "msg_id": 1746,
+     "source": "COMBO"
+    },
+    {
+     "t_ms": 160,
+     "str": "0 COMBOS",
+     "font": 1,
+     "flags": 4,
+     "x": 39,
+     "y": 44,
+     "color": 0,
+     "width": -1,
+     "page": 6,
+     "call_site": "102f6c8",
+     "helper": "text_printf_msg_page",
+     "msg_id": 1747,
+     "source": "%d COMBO%P1//S/%"
+    }
+   ]
+  },
+  {
+   "t_ms": 240,
+   "fg": 7,
+   "bg": 8,
+   "images": [
+    {
+     "t_ms": 240,
+     "img": 2133,
+     "page": 8,
+     "x": 41,
+     "y": 0,
+     "fn": null,
+     "lr": "1018b24"
+    }
+   ],
+   "texts": [
+    {
+     "t_ms": 240,
+     "str": "00",
+     "font": 18,
+     "flags": 2,
+     "x": 84,
+     "y": 22,
+     "color": 8450000,
+     "width": -1,
+     "page": 7,
+     "call_site": "1018bc4",
+     "helper": "text_printf_msg_page",
+     "msg_id": 1282,
+     "source": "%,02lu"
+    },
+    {
+     "t_ms": 240,
+     "str": "00",
+     "font": 0,
+     "flags": 4,
+     "x": 38,
+     "y": 36,
+     "color": 8449892,
+     "width": -1,
+     "page": 8,
+     "call_site": "102f2e8",
+     "helper": "text_printf_msg_page",
+     "msg_id": 1282,
+     "source": "%,02lu"
+    },
+    {
+     "t_ms": 240,
+     "str": "00",
+     "font": 0,
+     "flags": 4,
+     "x": 38,
+     "y": 5,
+     "color": 0,
+     "width": -1,
+     "page": 8,
+     "call_site": "102f368",
+     "helper": "text_printf_msg_page",
+     "msg_id": 1282,
+     "source": "%,02lu"
+    },
+    {
+     "t_ms": 240,
+     "str": "0-WAY",
+     "font": 1,
+     "flags": 4,
+     "x": 39,
+     "y": 38,
+     "color": 0,
+     "width": -1,
+     "page": 8,
+     "call_site": "102f5a4",
+     "helper": "text_printf_msg_page",
+     "msg_id": 1745,
+     "source": "%d-WAY"
+    },
+    {
+     "t_ms": 240,
+     "str": "COMBO",
+     "font": 1,
+     "flags": 4,
+     "x": 39,
+     "y": 44,
+     "color": 0,
+     "width": -1,
+     "page": 8,
+     "call_site": "102f61c",
+     "helper": "text_printf_msg_page",
+     "msg_id": 1746,
+     "source": "COMBO"
+    },
+    {
+     "t_ms": 240,
+     "str": "0 COMBOS",
+     "font": 1,
+     "flags": 4,
+     "x": 39,
+     "y": 44,
+     "color": 0,
+     "width": -1,
+     "page": 8,
+     "call_site": "102f6c8",
+     "helper": "text_printf_msg_page",
+     "msg_id": 1747,
+     "source": "%d COMBO%P1//S/%"
+    }
+   ]
+  },
+  {
+   "t_ms": 320,
+   "fg": 9,
+   "bg": 10,
+   "images": [
+    {
+     "t_ms": 320,
+     "img": 2133,
+     "page": 10,
+     "x": 41,
+     "y": 0,
+     "fn": null,
+     "lr": "1018b24"
+    }
+   ],
+   "texts": [
+    {
+     "t_ms": 320,
+     "str": "00",
+     "font": 18,
+     "flags": 2,
+     "x": 84,
+     "y": 22,
+     "color": 0,
+     "width": -1,
+     "page": 9,
+     "call_site": "1018bc4",
+     "helper": "text_printf_msg_page",
+     "msg_id": 1282,
+     "source": "%,02lu"
+    },
+    {
+     "t_ms": 320,
+     "str": "00",
+     "font": 0,
+     "flags": 4,
+     "x": 38,
+     "y": 36,
+     "color": 8449892,
+     "width": -1,
+     "page": 10,
+     "call_site": "102f2e8",
+     "helper": "text_printf_msg_page",
+     "msg_id": 1282,
+     "source": "%,02lu"
+    },
+    {
+     "t_ms": 320,
+     "str": "00",
+     "font": 0,
+     "flags": 4,
+     "x": 38,
+     "y": 5,
+     "color": 0,
+     "width": -1,
+     "page": 10,
+     "call_site": "102f368",
+     "helper": "text_printf_msg_page",
+     "msg_id": 1282,
+     "source": "%,02lu"
+    },
+    {
+     "t_ms": 320,
+     "str": "0-WAY",
+     "font": 1,
+     "flags": 4,
+     "x": 39,
+     "y": 38,
+     "color": 0,
+     "width": -1,
+     "page": 10,
+     "call_site": "102f5a4",
+     "helper": "text_printf_msg_page",
+     "msg_id": 1745,
+     "source": "%d-WAY"
+    },
+    {
+     "t_ms": 320,
+     "str": "COMBO",
+     "font": 1,
+     "flags": 4,
+     "x": 39,
+     "y": 44,
+     "color": 0,
+     "width": -1,
+     "page": 10,
+     "call_site": "102f61c",
+     "helper": "text_printf_msg_page",
+     "msg_id": 1746,
+     "source": "COMBO"
+    },
+    {
+     "t_ms": 320,
+     "str": "0 COMBOS",
+     "font": 1,
+     "flags": 4,
+     "x": 39,
+     "y": 44,
+     "color": 0,
+     "width": -1,
+     "page": 10,
+     "call_site": "102f6c8",
+     "helper": "text_printf_msg_page",
+     "msg_id": 1747,
+     "source": "%d COMBO%P1//S/%"
+    }
+   ]
+  },
+  {
+   "t_ms": 400,
+   "fg": 11,
+   "bg": 12,
+   "images": [
+    {
+     "t_ms": 400,
+     "img": 2133,
+     "page": 12,
+     "x": 41,
+     "y": 0,
+     "fn": null,
+     "lr": "1018b24"
+    }
+   ],
+   "texts": [
+    {
+     "t_ms": 400,
+     "str": "00",
+     "font": 18,
+     "flags": 2,
+     "x": 84,
+     "y": 22,
+     "color": 8450000,
+     "width": -1,
+     "page": 11,
+     "call_site": "1018bc4",
+     "helper": "text_printf_msg_page",
+     "msg_id": 1282,
+     "source": "%,02lu"
+    },
+    {
+     "t_ms": 400,
+     "str": "00",
+     "font": 0,
+     "flags": 4,
+     "x": 38,
+     "y": 36,
+     "color": 8449892,
+     "width": -1,
+     "page": 12,
+     "call_site": "102f2e8",
+     "helper": "text_printf_msg_page",
+     "msg_id": 1282,
+     "source": "%,02lu"
+    },
+    {
+     "t_ms": 400,
+     "str": "00",
+     "font": 0,
+     "flags": 4,
+     "x": 38,
+     "y": 5,
+     "color": 0,
+     "width": -1,
+     "page": 12,
+     "call_site": "102f368",
+     "helper": "text_printf_msg_page",
+     "msg_id": 1282,
+     "source": "%,02lu"
+    },
+    {
+     "t_ms": 400,
+     "str": "0-WAY",
+     "font": 1,
+     "flags": 4,
+     "x": 39,
+     "y": 38,
+     "color": 0,
+     "width": -1,
+     "page": 12,
+     "call_site": "102f5a4",
+     "helper": "text_printf_msg_page",
+     "msg_id": 1745,
+     "source": "%d-WAY"
+    },
+    {
+     "t_ms": 400,
+     "str": "COMBO",
+     "font": 1,
+     "flags": 4,
+     "x": 39,
+     "y": 44,
+     "color": 0,
+     "width": -1,
+     "page": 12,
+     "call_site": "102f61c",
+     "helper": "text_printf_msg_page",
+     "msg_id": 1746,
+     "source": "COMBO"
+    },
+    {
+     "t_ms": 400,
+     "str": "0 COMBOS",
+     "font": 1,
+     "flags": 4,
+     "x": 39,
+     "y": 44,
+     "color": 0,
+     "width": -1,
+     "page": 12,
+     "call_site": "102f6c8",
+     "helper": "text_printf_msg_page",
+     "msg_id": 1747,
+     "source": "%d COMBO%P1//S/%"
+    }
+   ]
+  },
+  {
+   "t_ms": 480,
+   "fg": 13,
+   "bg": 14,
+   "images": [
+    {
+     "t_ms": 480,
+     "img": 2133,
+     "page": 14,
+     "x": 41,
+     "y": 0,
+     "fn": null,
+     "lr": "1018b24"
+    }
+   ],
+   "texts": [
+    {
+     "t_ms": 480,
+     "str": "00",
+     "font": 18,
+     "flags": 2,
+     "x": 84,
+     "y": 22,
+     "color": 0,
+     "width": -1,
+     "page": 13,
+     "call_site": "1018bc4",
+     "helper": "text_printf_msg_page",
+     "msg_id": 1282,
+     "source": "%,02lu"
+    },
+    {
+     "t_ms": 480,
+     "str": "00",
+     "font": 0,
+     "flags": 4,
+     "x": 38,
+     "y": 36,
+     "color": 8449892,
+     "width": -1,
+     "page": 14,
+     "call_site": "102f2e8",
+     "helper": "text_printf_msg_page",
+     "msg_id": 1282,
+     "source": "%,02lu"
+    },
+    {
+     "t_ms": 480,
+     "str": "00",
+     "font": 0,
+     "flags": 4,
+     "x": 38,
+     "y": 5,
+     "color": 0,
+     "width": -1,
+     "page": 14,
+     "call_site": "102f368",
+     "helper": "text_printf_msg_page",
+     "msg_id": 1282,
+     "source": "%,02lu"
+    },
+    {
+     "t_ms": 480,
+     "str": "0-WAY",
+     "font": 1,
+     "flags": 4,
+     "x": 39,
+     "y": 38,
+     "color": 0,
+     "width": -1,
+     "page": 14,
+     "call_site": "102f5a4",
+     "helper": "text_printf_msg_page",
+     "msg_id": 1745,
+     "source": "%d-WAY"
+    },
+    {
+     "t_ms": 480,
+     "str": "COMBO",
+     "font": 1,
+     "flags": 4,
+     "x": 39,
+     "y": 44,
+     "color": 0,
+     "width": -1,
+     "page": 14,
+     "call_site": "102f61c",
+     "helper": "text_printf_msg_page",
+     "msg_id": 1746,
+     "source": "COMBO"
+    },
+    {
+     "t_ms": 480,
+     "str": "0 COMBOS",
+     "font": 1,
+     "flags": 4,
+     "x": 39,
+     "y": 44,
+     "color": 0,
+     "width": -1,
+     "page": 14,
+     "call_site": "102f6c8",
+     "helper": "text_printf_msg_page",
+     "msg_id": 1747,
+     "source": "%d COMBO%P1//S/%"
+    }
+   ]
+  },
+  {
+   "t_ms": 560,
+   "fg": 15,
+   "bg": 16,
+   "images": [
+    {
+     "t_ms": 560,
+     "img": 2133,
+     "page": 16,
+     "x": 41,
+     "y": 0,
+     "fn": null,
+     "lr": "1018b24"
+    }
+   ],
+   "texts": [
+    {
+     "t_ms": 560,
+     "str": "00",
+     "font": 18,
+     "flags": 2,
+     "x": 84,
+     "y": 22,
+     "color": 8450000,
+     "width": -1,
+     "page": 15,
+     "call_site": "1018bc4",
+     "helper": "text_printf_msg_page",
+     "msg_id": 1282,
+     "source": "%,02lu"
+    },
+    {
+     "t_ms": 560,
+     "str": "00",
+     "font": 0,
+     "flags": 4,
+     "x": 38,
+     "y": 36,
+     "color": 8449892,
+     "width": -1,
+     "page": 16,
+     "call_site": "102f2e8",
+     "helper": "text_printf_msg_page",
+     "msg_id": 1282,
+     "source": "%,02lu"
+    },
+    {
+     "t_ms": 560,
+     "str": "00",
+     "font": 0,
+     "flags": 4,
+     "x": 38,
+     "y": 5,
+     "color": 0,
+     "width": -1,
+     "page": 16,
+     "call_site": "102f368",
+     "helper": "text_printf_msg_page",
+     "msg_id": 1282,
+     "source": "%,02lu"
+    },
+    {
+     "t_ms": 560,
+     "str": "0-WAY",
+     "font": 1,
+     "flags": 4,
+     "x": 39,
+     "y": 38,
+     "color": 0,
+     "width": -1,
+     "page": 16,
+     "call_site": "102f5a4",
+     "helper": "text_printf_msg_page",
+     "msg_id": 1745,
+     "source": "%d-WAY"
+    },
+    {
+     "t_ms": 560,
+     "str": "COMBO",
+     "font": 1,
+     "flags": 4,
+     "x": 39,
+     "y": 44,
+     "color": 0,
+     "width": -1,
+     "page": 16,
+     "call_site": "102f61c",
+     "helper": "text_printf_msg_page",
+     "msg_id": 1746,
+     "source": "COMBO"
+    },
+    {
+     "t_ms": 560,
+     "str": "0 COMBOS",
+     "font": 1,
+     "flags": 4,
+     "x": 39,
+     "y": 44,
+     "color": 0,
+     "width": -1,
+     "page": 16,
+     "call_site": "102f6c8",
+     "helper": "text_printf_msg_page",
+     "msg_id": 1747,
+     "source": "%d COMBO%P1//S/%"
+    }
+   ]
+  },
+  {
+   "t_ms": 640,
+   "fg": 17,
+   "bg": 0,
+   "images": [
+    {
+     "t_ms": 640,
+     "img": 2133,
+     "page": 0,
+     "x": 41,
+     "y": 0,
+     "fn": null,
+     "lr": "1018b24"
+    }
+   ],
+   "texts": [
+    {
+     "t_ms": 640,
+     "str": "00",
+     "font": 18,
+     "flags": 2,
+     "x": 84,
+     "y": 22,
+     "color": 0,
+     "width": -1,
+     "page": 17,
+     "call_site": "1018bc4",
+     "helper": "text_printf_msg_page",
+     "msg_id": 1282,
+     "source": "%,02lu"
+    },
+    {
+     "t_ms": 640,
+     "str": "00",
+     "font": 0,
+     "flags": 4,
+     "x": 38,
+     "y": 36,
+     "color": 8449892,
+     "width": -1,
+     "page": 0,
+     "call_site": "102f2e8",
+     "helper": "text_printf_msg_page",
+     "msg_id": 1282,
+     "source": "%,02lu"
+    },
+    {
+     "t_ms": 640,
+     "str": "00",
+     "font": 0,
+     "flags": 4,
+     "x": 38,
+     "y": 5,
+     "color": 0,
+     "width": -1,
+     "page": 0,
+     "call_site": "102f368",
+     "helper": "text_printf_msg_page",
+     "msg_id": 1282,
+     "source": "%,02lu"
+    },
+    {
+     "t_ms": 640,
+     "str": "0-WAY",
+     "font": 1,
+     "flags": 4,
+     "x": 39,
+     "y": 38,
+     "color": 0,
+     "width": -1,
+     "page": 0,
+     "call_site": "102f5a4",
+     "helper": "text_printf_msg_page",
+     "msg_id": 1745,
+     "source": "%d-WAY"
+    },
+    {
+     "t_ms": 640,
+     "str": "COMBO",
+     "font": 1,
+     "flags": 4,
+     "x": 39,
+     "y": 44,
+     "color": 0,
+     "width": -1,
+     "page": 0,
+     "call_site": "102f61c",
+     "helper": "text_printf_msg_page",
+     "msg_id": 1746,
+     "source": "COMBO"
+    },
+    {
+     "t_ms": 640,
+     "str": "0 COMBOS",
+     "font": 1,
+     "flags": 4,
+     "x": 39,
+     "y": 44,
+     "color": 0,
+     "width": -1,
+     "page": 0,
+     "call_site": "102f6c8",
+     "helper": "text_printf_msg_page",
+     "msg_id": 1747,
+     "source": "%d COMBO%P1//S/%"
+    }
+   ]
+  },
+  {
+   "t_ms": 720,
+   "fg": 1,
+   "bg": 2,
+   "images": [
+    {
+     "t_ms": 720,
+     "img": 2133,
+     "page": 2,
+     "x": 41,
+     "y": 0,
+     "fn": null,
+     "lr": "1018b24"
+    }
+   ],
+   "texts": [
+    {
+     "t_ms": 720,
+     "str": "00",
+     "font": 18,
+     "flags": 2,
+     "x": 84,
+     "y": 22,
+     "color": 8450000,
+     "width": -1,
+     "page": 1,
+     "call_site": "1018bc4",
+     "helper": "text_printf_msg_page",
+     "msg_id": 1282,
+     "source": "%,02lu"
+    },
+    {
+     "t_ms": 720,
+     "str": "00",
+     "font": 0,
+     "flags": 4,
+     "x": 38,
+     "y": 36,
+     "color": 8449892,
+     "width": -1,
+     "page": 2,
+     "call_site": "102f2e8",
+     "helper": "text_printf_msg_page",
+     "msg_id": 1282,
+     "source": "%,02lu"
+    },
+    {
+     "t_ms": 720,
+     "str": "00",
+     "font": 0,
+     "flags": 4,
+     "x": 38,
+     "y": 5,
+     "color": 0,
+     "width": -1,
+     "page": 2,
+     "call_site": "102f368",
+     "helper": "text_printf_msg_page",
+     "msg_id": 1282,
+     "source": "%,02lu"
+    },
+    {
+     "t_ms": 720,
+     "str": "0-WAY",
+     "font": 1,
+     "flags": 4,
+     "x": 39,
+     "y": 38,
+     "color": 0,
+     "width": -1,
+     "page": 2,
+     "call_site": "102f5a4",
+     "helper": "text_printf_msg_page",
+     "msg_id": 1745,
+     "source": "%d-WAY"
+    },
+    {
+     "t_ms": 720,
+     "str": "COMBO",
+     "font": 1,
+     "flags": 4,
+     "x": 39,
+     "y": 44,
+     "color": 0,
+     "width": -1,
+     "page": 2,
+     "call_site": "102f61c",
+     "helper": "text_printf_msg_page",
+     "msg_id": 1746,
+     "source": "COMBO"
+    },
+    {
+     "t_ms": 720,
+     "str": "0 COMBOS",
+     "font": 1,
+     "flags": 4,
+     "x": 39,
+     "y": 44,
+     "color": 0,
+     "width": -1,
+     "page": 2,
+     "call_site": "102f6c8",
+     "helper": "text_printf_msg_page",
+     "msg_id": 1747,
+     "source": "%d COMBO%P1//S/%"
+    }
+   ]
+  },
+  {
+   "t_ms": 800,
+   "fg": 3,
+   "bg": 4,
+   "images": [
+    {
+     "t_ms": 800,
+     "img": 2133,
+     "page": 4,
+     "x": 41,
+     "y": 0,
+     "fn": null,
+     "lr": "1018b24"
+    }
+   ],
+   "texts": [
+    {
+     "t_ms": 800,
+     "str": "00",
+     "font": 18,
+     "flags": 2,
+     "x": 84,
+     "y": 22,
+     "color": 0,
+     "width": -1,
+     "page": 3,
+     "call_site": "1018bc4",
+     "helper": "text_printf_msg_page",
+     "msg_id": 1282,
+     "source": "%,02lu"
+    },
+    {
+     "t_ms": 800,
+     "str": "00",
+     "font": 0,
+     "flags": 4,
+     "x": 38,
+     "y": 36,
+     "color": 8449892,
+     "width": -1,
+     "page": 4,
+     "call_site": "102f2e8",
+     "helper": "text_printf_msg_page",
+     "msg_id": 1282,
+     "source": "%,02lu"
+    },
+    {
+     "t_ms": 800,
+     "str": "00",
+     "font": 0,
+     "flags": 4,
+     "x": 38,
+     "y": 5,
+     "color": 0,
+     "width": -1,
+     "page": 4,
+     "call_site": "102f368",
+     "helper": "text_printf_msg_page",
+     "msg_id": 1282,
+     "source": "%,02lu"
+    },
+    {
+     "t_ms": 800,
+     "str": "0-WAY",
+     "font": 1,
+     "flags": 4,
+     "x": 39,
+     "y": 38,
+     "color": 0,
+     "width": -1,
+     "page": 4,
+     "call_site": "102f5a4",
+     "helper": "text_printf_msg_page",
+     "msg_id": 1745,
+     "source": "%d-WAY"
+    },
+    {
+     "t_ms": 800,
+     "str": "COMBO",
+     "font": 1,
+     "flags": 4,
+     "x": 39,
+     "y": 44,
+     "color": 0,
+     "width": -1,
+     "page": 4,
+     "call_site": "102f61c",
+     "helper": "text_printf_msg_page",
+     "msg_id": 1746,
+     "source": "COMBO"
+    },
+    {
+     "t_ms": 800,
+     "str": "0 COMBOS",
+     "font": 1,
+     "flags": 4,
+     "x": 39,
+     "y": 44,
+     "color": 0,
+     "width": -1,
+     "page": 4,
+     "call_site": "102f6c8",
+     "helper": "text_printf_msg_page",
+     "msg_id": 1747,
+     "source": "%d COMBO%P1//S/%"
+    }
+   ]
+  },
+  {
+   "t_ms": 880,
+   "fg": 5,
+   "bg": 6,
+   "images": [
+    {
+     "t_ms": 880,
+     "img": 2133,
+     "page": 6,
+     "x": 41,
+     "y": 0,
+     "fn": null,
+     "lr": "1018b24"
+    }
+   ],
+   "texts": [
+    {
+     "t_ms": 880,
+     "str": "00",
+     "font": 18,
+     "flags": 2,
+     "x": 84,
+     "y": 22,
+     "color": 8450000,
+     "width": -1,
+     "page": 5,
+     "call_site": "1018bc4",
+     "helper": "text_printf_msg_page",
+     "msg_id": 1282,
+     "source": "%,02lu"
+    },
+    {
+     "t_ms": 880,
+     "str": "00",
+     "font": 0,
+     "flags": 4,
+     "x": 38,
+     "y": 36,
+     "color": 8449892,
+     "width": -1,
+     "page": 6,
+     "call_site": "102f2e8",
+     "helper": "text_printf_msg_page",
+     "msg_id": 1282,
+     "source": "%,02lu"
+    },
+    {
+     "t_ms": 880,
+     "str": "00",
+     "font": 0,
+     "flags": 4,
+     "x": 38,
+     "y": 5,
+     "color": 0,
+     "width": -1,
+     "page": 6,
+     "call_site": "102f368",
+     "helper": "text_printf_msg_page",
+     "msg_id": 1282,
+     "source": "%,02lu"
+    },
+    {
+     "t_ms": 880,
+     "str": "0-WAY",
+     "font": 1,
+     "flags": 4,
+     "x": 39,
+     "y": 38,
+     "color": 0,
+     "width": -1,
+     "page": 6,
+     "call_site": "102f5a4",
+     "helper": "text_printf_msg_page",
+     "msg_id": 1745,
+     "source": "%d-WAY"
+    },
+    {
+     "t_ms": 880,
+     "str": "COMBO",
+     "font": 1,
+     "flags": 4,
+     "x": 39,
+     "y": 44,
+     "color": 0,
+     "width": -1,
+     "page": 6,
+     "call_site": "102f61c",
+     "helper": "text_printf_msg_page",
+     "msg_id": 1746,
+     "source": "COMBO"
+    },
+    {
+     "t_ms": 880,
+     "str": "0 COMBOS",
+     "font": 1,
+     "flags": 4,
+     "x": 39,
+     "y": 44,
+     "color": 0,
+     "width": -1,
+     "page": 6,
+     "call_site": "102f6c8",
+     "helper": "text_printf_msg_page",
+     "msg_id": 1747,
+     "source": "%d COMBO%P1//S/%"
+    }
+   ]
+  },
+  {
+   "t_ms": 960,
+   "fg": 7,
+   "bg": 8,
+   "images": [
+    {
+     "t_ms": 960,
+     "img": 2133,
+     "page": 8,
+     "x": 41,
+     "y": 0,
+     "fn": null,
+     "lr": "1018b24"
+    }
+   ],
+   "texts": [
+    {
+     "t_ms": 960,
+     "str": "00",
+     "font": 18,
+     "flags": 2,
+     "x": 84,
+     "y": 22,
+     "color": 0,
+     "width": -1,
+     "page": 7,
+     "call_site": "1018bc4",
+     "helper": "text_printf_msg_page",
+     "msg_id": 1282,
+     "source": "%,02lu"
+    },
+    {
+     "t_ms": 960,
+     "str": "00",
+     "font": 0,
+     "flags": 4,
+     "x": 38,
+     "y": 36,
+     "color": 8449892,
+     "width": -1,
+     "page": 8,
+     "call_site": "102f2e8",
+     "helper": "text_printf_msg_page",
+     "msg_id": 1282,
+     "source": "%,02lu"
+    },
+    {
+     "t_ms": 960,
+     "str": "00",
+     "font": 0,
+     "flags": 4,
+     "x": 38,
+     "y": 5,
+     "color": 0,
+     "width": -1,
+     "page": 8,
+     "call_site": "102f368",
+     "helper": "text_printf_msg_page",
+     "msg_id": 1282,
+     "source": "%,02lu"
+    },
+    {
+     "t_ms": 960,
+     "str": "0-WAY",
+     "font": 1,
+     "flags": 4,
+     "x": 39,
+     "y": 38,
+     "color": 0,
+     "width": -1,
+     "page": 8,
+     "call_site": "102f5a4",
+     "helper": "text_printf_msg_page",
+     "msg_id": 1745,
+     "source": "%d-WAY"
+    },
+    {
+     "t_ms": 960,
+     "str": "COMBO",
+     "font": 1,
+     "flags": 4,
+     "x": 39,
+     "y": 44,
+     "color": 0,
+     "width": -1,
+     "page": 8,
+     "call_site": "102f61c",
+     "helper": "text_printf_msg_page",
+     "msg_id": 1746,
+     "source": "COMBO"
+    },
+    {
+     "t_ms": 960,
+     "str": "0 COMBOS",
+     "font": 1,
+     "flags": 4,
+     "x": 39,
+     "y": 44,
+     "color": 0,
+     "width": -1,
+     "page": 8,
+     "call_site": "102f6c8",
+     "helper": "text_printf_msg_page",
+     "msg_id": 1747,
+     "source": "%d COMBO%P1//S/%"
+    }
+   ]
+  },
+  {
+   "t_ms": 1040,
+   "fg": 9,
+   "bg": 10,
+   "images": [
+    {
+     "t_ms": 1040,
+     "img": 2133,
+     "page": 10,
+     "x": 41,
+     "y": 0,
+     "fn": null,
+     "lr": "1018b24"
+    }
+   ],
+   "texts": [
+    {
+     "t_ms": 1040,
+     "str": "00",
+     "font": 18,
+     "flags": 2,
+     "x": 84,
+     "y": 22,
+     "color": 8450000,
+     "width": -1,
+     "page": 9,
+     "call_site": "1018bc4",
+     "helper": "text_printf_msg_page",
+     "msg_id": 1282,
+     "source": "%,02lu"
+    },
+    {
+     "t_ms": 1040,
+     "str": "00",
+     "font": 0,
+     "flags": 4,
+     "x": 38,
+     "y": 36,
+     "color": 8449892,
+     "width": -1,
+     "page": 10,
+     "call_site": "102f2e8",
+     "helper": "text_printf_msg_page",
+     "msg_id": 1282,
+     "source": "%,02lu"
+    },
+    {
+     "t_ms": 1040,
+     "str": "00",
+     "font": 0,
+     "flags": 4,
+     "x": 38,
+     "y": 5,
+     "color": 0,
+     "width": -1,
+     "page": 10,
+     "call_site": "102f368",
+     "helper": "text_printf_msg_page",
+     "msg_id": 1282,
+     "source": "%,02lu"
+    },
+    {
+     "t_ms": 1040,
+     "str": "0-WAY",
+     "font": 1,
+     "flags": 4,
+     "x": 39,
+     "y": 38,
+     "color": 0,
+     "width": -1,
+     "page": 10,
+     "call_site": "102f5a4",
+     "helper": "text_printf_msg_page",
+     "msg_id": 1745,
+     "source": "%d-WAY"
+    },
+    {
+     "t_ms": 1040,
+     "str": "COMBO",
+     "font": 1,
+     "flags": 4,
+     "x": 39,
+     "y": 44,
+     "color": 0,
+     "width": -1,
+     "page": 10,
+     "call_site": "102f61c",
+     "helper": "text_printf_msg_page",
+     "msg_id": 1746,
+     "source": "COMBO"
+    },
+    {
+     "t_ms": 1040,
+     "str": "0 COMBOS",
+     "font": 1,
+     "flags": 4,
+     "x": 39,
+     "y": 44,
+     "color": 0,
+     "width": -1,
+     "page": 10,
+     "call_site": "102f6c8",
+     "helper": "text_printf_msg_page",
+     "msg_id": 1747,
+     "source": "%d COMBO%P1//S/%"
+    }
+   ]
+  },
+  {
+   "t_ms": 1120,
+   "fg": 11,
+   "bg": 12,
+   "images": [
+    {
+     "t_ms": 1120,
+     "img": 2059,
+     "page": 11,
+     "x": 41,
+     "y": 0,
+     "fn": null,
+     "lr": "1017e28"
+    }
+   ],
+   "texts": [
+    {
+     "t_ms": 1120,
+     "str": "00",
+     "font": 0,
+     "flags": 4,
+     "x": 38,
+     "y": 36,
+     "color": 8449868,
+     "width": -1,
+     "page": 12,
+     "call_site": "102f2e8",
+     "helper": "text_printf_msg_page",
+     "msg_id": 1282,
+     "source": "%,02lu"
+    },
+    {
+     "t_ms": 1120,
+     "str": "00",
+     "font": 0,
+     "flags": 4,
+     "x": 38,
+     "y": 5,
+     "color": 0,
+     "width": -1,
+     "page": 12,
+     "call_site": "102f368",
+     "helper": "text_printf_msg_page",
+     "msg_id": 1282,
+     "source": "%,02lu"
+    },
+    {
+     "t_ms": 1120,
+     "str": "0-WAY",
+     "font": 1,
+     "flags": 4,
+     "x": 39,
+     "y": 38,
+     "color": 0,
+     "width": -1,
+     "page": 12,
+     "call_site": "102f5a4",
+     "helper": "text_printf_msg_page",
+     "msg_id": 1745,
+     "source": "%d-WAY"
+    },
+    {
+     "t_ms": 1120,
+     "str": "COMBO",
+     "font": 1,
+     "flags": 4,
+     "x": 39,
+     "y": 44,
+     "color": 0,
+     "width": -1,
+     "page": 12,
+     "call_site": "102f61c",
+     "helper": "text_printf_msg_page",
+     "msg_id": 1746,
+     "source": "COMBO"
+    },
+    {
+     "t_ms": 1120,
+     "str": "0 COMBOS",
+     "font": 1,
+     "flags": 4,
+     "x": 39,
+     "y": 44,
+     "color": 0,
+     "width": -1,
+     "page": 12,
+     "call_site": "102f6c8",
+     "helper": "text_printf_msg_page",
+     "msg_id": 1747,
+     "source": "%d COMBO%P1//S/%"
+    }
+   ]
+  },
+  {
+   "t_ms": 1168,
+   "fg": 13,
+   "bg": 14,
+   "images": [
+    {
+     "t_ms": 1168,
+     "img": 2060,
+     "page": 13,
+     "x": 41,
+     "y": 0,
+     "fn": null,
+     "lr": "1017e28"
+    }
+   ],
+   "texts": [
+    {
+     "t_ms": 1168,
+     "str": "00",
+     "font": 0,
+     "flags": 4,
+     "x": 38,
+     "y": 36,
+     "color": 8449868,
+     "width": -1,
+     "page": 14,
+     "call_site": "102f2e8",
+     "helper": "text_printf_msg_page",
+     "msg_id": 1282,
+     "source": "%,02lu"
+    },
+    {
+     "t_ms": 1168,
+     "str": "00",
+     "font": 0,
+     "flags": 4,
+     "x": 38,
+     "y": 5,
+     "color": 0,
+     "width": -1,
+     "page": 14,
+     "call_site": "102f368",
+     "helper": "text_printf_msg_page",
+     "msg_id": 1282,
+     "source": "%,02lu"
+    },
+    {
+     "t_ms": 1168,
+     "str": "0-WAY",
+     "font": 1,
+     "flags": 4,
+     "x": 39,
+     "y": 38,
+     "color": 0,
+     "width": -1,
+     "page": 14,
+     "call_site": "102f5a4",
+     "helper": "text_printf_msg_page",
+     "msg_id": 1745,
+     "source": "%d-WAY"
+    },
+    {
+     "t_ms": 1168,
+     "str": "COMBO",
+     "font": 1,
+     "flags": 4,
+     "x": 39,
+     "y": 44,
+     "color": 0,
+     "width": -1,
+     "page": 14,
+     "call_site": "102f61c",
+     "helper": "text_printf_msg_page",
+     "msg_id": 1746,
+     "source": "COMBO"
+    },
+    {
+     "t_ms": 1168,
+     "str": "0 COMBOS",
+     "font": 1,
+     "flags": 4,
+     "x": 39,
+     "y": 44,
+     "color": 0,
+     "width": -1,
+     "page": 14,
+     "call_site": "102f6c8",
+     "helper": "text_printf_msg_page",
+     "msg_id": 1747,
+     "source": "%d COMBO%P1//S/%"
+    }
+   ]
+  },
+  {
+   "t_ms": 1216,
+   "fg": 15,
+   "bg": 16,
+   "images": [
+    {
+     "t_ms": 1216,
+     "img": 2061,
+     "page": 15,
+     "x": 41,
+     "y": 0,
+     "fn": null,
+     "lr": "1017e28"
+    }
+   ],
+   "texts": [
+    {
+     "t_ms": 1216,
+     "str": "00",
+     "font": 0,
+     "flags": 4,
+     "x": 38,
+     "y": 36,
+     "color": 8449868,
+     "width": -1,
+     "page": 16,
+     "call_site": "102f2e8",
+     "helper": "text_printf_msg_page",
+     "msg_id": 1282,
+     "source": "%,02lu"
+    },
+    {
+     "t_ms": 1216,
+     "str": "00",
+     "font": 0,
+     "flags": 4,
+     "x": 38,
+     "y": 5,
+     "color": 0,
+     "width": -1,
+     "page": 16,
+     "call_site": "102f368",
+     "helper": "text_printf_msg_page",
+     "msg_id": 1282,
+     "source": "%,02lu"
+    },
+    {
+     "t_ms": 1216,
+     "str": "0-WAY",
+     "font": 1,
+     "flags": 4,
+     "x": 39,
+     "y": 38,
+     "color": 0,
+     "width": -1,
+     "page": 16,
+     "call_site": "102f5a4",
+     "helper": "text_printf_msg_page",
+     "msg_id": 1745,
+     "source": "%d-WAY"
+    },
+    {
+     "t_ms": 1216,
+     "str": "COMBO",
+     "font": 1,
+     "flags": 4,
+     "x": 39,
+     "y": 44,
+     "color": 0,
+     "width": -1,
+     "page": 16,
+     "call_site": "102f61c",
+     "helper": "text_printf_msg_page",
+     "msg_id": 1746,
+     "source": "COMBO"
+    },
+    {
+     "t_ms": 1216,
+     "str": "0 COMBOS",
+     "font": 1,
+     "flags": 4,
+     "x": 39,
+     "y": 44,
+     "color": 0,
+     "width": -1,
+     "page": 16,
+     "call_site": "102f6c8",
+     "helper": "text_printf_msg_page",
+     "msg_id": 1747,
+     "source": "%d COMBO%P1//S/%"
+    }
+   ]
+  },
+  {
+   "t_ms": 1264,
+   "fg": 17,
+   "bg": 0,
+   "images": [
+    {
+     "t_ms": 1264,
+     "img": 2062,
+     "page": 17,
+     "x": 41,
+     "y": 0,
+     "fn": null,
+     "lr": "1017e28"
+    }
+   ],
+   "texts": [
+    {
+     "t_ms": 1264,
+     "str": "00",
+     "font": 0,
+     "flags": 4,
+     "x": 38,
+     "y": 36,
+     "color": 8449868,
+     "width": -1,
+     "page": 0,
+     "call_site": "102f2e8",
+     "helper": "text_printf_msg_page",
+     "msg_id": 1282,
+     "source": "%,02lu"
+    },
+    {
+     "t_ms": 1264,
+     "str": "00",
+     "font": 0,
+     "flags": 4,
+     "x": 38,
+     "y": 5,
+     "color": 0,
+     "width": -1,
+     "page": 0,
+     "call_site": "102f368",
+     "helper": "text_printf_msg_page",
+     "msg_id": 1282,
+     "source": "%,02lu"
+    },
+    {
+     "t_ms": 1264,
+     "str": "0-WAY",
+     "font": 1,
+     "flags": 4,
+     "x": 39,
+     "y": 38,
+     "color": 0,
+     "width": -1,
+     "page": 0,
+     "call_site": "102f5a4",
+     "helper": "text_printf_msg_page",
+     "msg_id": 1745,
+     "source": "%d-WAY"
+    },
+    {
+     "t_ms": 1264,
+     "str": "COMBO",
+     "font": 1,
+     "flags": 4,
+     "x": 39,
+     "y": 44,
+     "color": 0,
+     "width": -1,
+     "page": 0,
+     "call_site": "102f61c",
+     "helper": "text_printf_msg_page",
+     "msg_id": 1746,
+     "source": "COMBO"
+    },
+    {
+     "t_ms": 1264,
+     "str": "0 COMBOS",
+     "font": 1,
+     "flags": 4,
+     "x": 39,
+     "y": 44,
+     "color": 0,
+     "width": -1,
+     "page": 0,
+     "call_site": "102f6c8",
+     "helper": "text_printf_msg_page",
+     "msg_id": 1747,
+     "source": "%d COMBO%P1//S/%"
+    }
+   ]
+  },
+  {
+   "t_ms": 1312,
+   "fg": 1,
+   "bg": 2,
+   "images": [
+    {
+     "t_ms": 1312,
+     "img": 2063,
+     "page": 1,
+     "x": 41,
+     "y": 0,
+     "fn": null,
+     "lr": "1017e28"
+    }
+   ],
+   "texts": [
+    {
+     "t_ms": 1312,
+     "str": "00",
+     "font": 0,
+     "flags": 4,
+     "x": 38,
+     "y": 36,
+     "color": 8449868,
+     "width": -1,
+     "page": 2,
+     "call_site": "102f2e8",
+     "helper": "text_printf_msg_page",
+     "msg_id": 1282,
+     "source": "%,02lu"
+    },
+    {
+     "t_ms": 1312,
+     "str": "00",
+     "font": 0,
+     "flags": 4,
+     "x": 38,
+     "y": 5,
+     "color": 0,
+     "width": -1,
+     "page": 2,
+     "call_site": "102f368",
+     "helper": "text_printf_msg_page",
+     "msg_id": 1282,
+     "source": "%,02lu"
+    },
+    {
+     "t_ms": 1312,
+     "str": "0-WAY",
+     "font": 1,
+     "flags": 4,
+     "x": 39,
+     "y": 38,
+     "color": 0,
+     "width": -1,
+     "page": 2,
+     "call_site": "102f5a4",
+     "helper": "text_printf_msg_page",
+     "msg_id": 1745,
+     "source": "%d-WAY"
+    },
+    {
+     "t_ms": 1312,
+     "str": "COMBO",
+     "font": 1,
+     "flags": 4,
+     "x": 39,
+     "y": 44,
+     "color": 0,
+     "width": -1,
+     "page": 2,
+     "call_site": "102f61c",
+     "helper": "text_printf_msg_page",
+     "msg_id": 1746,
+     "source": "COMBO"
+    },
+    {
+     "t_ms": 1312,
+     "str": "0 COMBOS",
+     "font": 1,
+     "flags": 4,
+     "x": 39,
+     "y": 44,
+     "color": 0,
+     "width": -1,
+     "page": 2,
+     "call_site": "102f6c8",
+     "helper": "text_printf_msg_page",
+     "msg_id": 1747,
+     "source": "%d COMBO%P1//S/%"
+    }
+   ]
+  },
+  {
+   "t_ms": 1360,
+   "fg": 3,
+   "bg": 4,
+   "images": [
+    {
+     "t_ms": 1360,
+     "img": 2064,
+     "page": 3,
+     "x": 41,
+     "y": 0,
+     "fn": null,
+     "lr": "1017e28"
+    }
+   ],
+   "texts": [
+    {
+     "t_ms": 1360,
+     "str": "00",
+     "font": 0,
+     "flags": 4,
+     "x": 38,
+     "y": 36,
+     "color": 8449868,
+     "width": -1,
+     "page": 4,
+     "call_site": "102f2e8",
+     "helper": "text_printf_msg_page",
+     "msg_id": 1282,
+     "source": "%,02lu"
+    },
+    {
+     "t_ms": 1360,
+     "str": "00",
+     "font": 0,
+     "flags": 4,
+     "x": 38,
+     "y": 5,
+     "color": 0,
+     "width": -1,
+     "page": 4,
+     "call_site": "102f368",
+     "helper": "text_printf_msg_page",
+     "msg_id": 1282,
+     "source": "%,02lu"
+    },
+    {
+     "t_ms": 1360,
+     "str": "0-WAY",
+     "font": 1,
+     "flags": 4,
+     "x": 39,
+     "y": 38,
+     "color": 0,
+     "width": -1,
+     "page": 4,
+     "call_site": "102f5a4",
+     "helper": "text_printf_msg_page",
+     "msg_id": 1745,
+     "source": "%d-WAY"
+    },
+    {
+     "t_ms": 1360,
+     "str": "COMBO",
+     "font": 1,
+     "flags": 4,
+     "x": 39,
+     "y": 44,
+     "color": 0,
+     "width": -1,
+     "page": 4,
+     "call_site": "102f61c",
+     "helper": "text_printf_msg_page",
+     "msg_id": 1746,
+     "source": "COMBO"
+    },
+    {
+     "t_ms": 1360,
+     "str": "0 COMBOS",
+     "font": 1,
+     "flags": 4,
+     "x": 39,
+     "y": 44,
+     "color": 0,
+     "width": -1,
+     "page": 4,
+     "call_site": "102f6c8",
+     "helper": "text_printf_msg_page",
+     "msg_id": 1747,
+     "source": "%d COMBO%P1//S/%"
+    }
+   ]
+  },
+  {
+   "t_ms": 1408,
+   "fg": 5,
+   "bg": 6,
+   "images": [
+    {
+     "t_ms": 1408,
+     "img": 2065,
+     "page": 5,
+     "x": 41,
+     "y": 0,
+     "fn": null,
+     "lr": "1017e28"
+    }
+   ],
+   "texts": [
+    {
+     "t_ms": 1408,
+     "str": "00",
+     "font": 0,
+     "flags": 4,
+     "x": 38,
+     "y": 36,
+     "color": 8449868,
+     "width": -1,
+     "page": 6,
+     "call_site": "102f2e8",
+     "helper": "text_printf_msg_page",
+     "msg_id": 1282,
+     "source": "%,02lu"
+    },
+    {
+     "t_ms": 1408,
+     "str": "00",
+     "font": 0,
+     "flags": 4,
+     "x": 38,
+     "y": 5,
+     "color": 0,
+     "width": -1,
+     "page": 6,
+     "call_site": "102f368",
+     "helper": "text_printf_msg_page",
+     "msg_id": 1282,
+     "source": "%,02lu"
+    },
+    {
+     "t_ms": 1408,
+     "str": "0-WAY",
+     "font": 1,
+     "flags": 4,
+     "x": 39,
+     "y": 38,
+     "color": 0,
+     "width": -1,
+     "page": 6,
+     "call_site": "102f5a4",
+     "helper": "text_printf_msg_page",
+     "msg_id": 1745,
+     "source": "%d-WAY"
+    },
+    {
+     "t_ms": 1408,
+     "str": "COMBO",
+     "font": 1,
+     "flags": 4,
+     "x": 39,
+     "y": 44,
+     "color": 0,
+     "width": -1,
+     "page": 6,
+     "call_site": "102f61c",
+     "helper": "text_printf_msg_page",
+     "msg_id": 1746,
+     "source": "COMBO"
+    },
+    {
+     "t_ms": 1408,
+     "str": "0 COMBOS",
+     "font": 1,
+     "flags": 4,
+     "x": 39,
+     "y": 44,
+     "color": 0,
+     "width": -1,
+     "page": 6,
+     "call_site": "102f6c8",
+     "helper": "text_printf_msg_page",
+     "msg_id": 1747,
+     "source": "%d COMBO%P1//S/%"
+    }
+   ]
+  },
+  {
+   "t_ms": 1456,
+   "fg": 7,
+   "bg": 8,
+   "images": [
+    {
+     "t_ms": 1456,
+     "img": 2066,
+     "page": 7,
+     "x": 41,
+     "y": 0,
+     "fn": null,
+     "lr": "1017e28"
+    }
+   ],
+   "texts": [
+    {
+     "t_ms": 1456,
+     "str": "00",
+     "font": 0,
+     "flags": 4,
+     "x": 38,
+     "y": 36,
+     "color": 8449868,
+     "width": -1,
+     "page": 8,
+     "call_site": "102f2e8",
+     "helper": "text_printf_msg_page",
+     "msg_id": 1282,
+     "source": "%,02lu"
+    },
+    {
+     "t_ms": 1456,
+     "str": "00",
+     "font": 0,
+     "flags": 4,
+     "x": 38,
+     "y": 5,
+     "color": 0,
+     "width": -1,
+     "page": 8,
+     "call_site": "102f368",
+     "helper": "text_printf_msg_page",
+     "msg_id": 1282,
+     "source": "%,02lu"
+    },
+    {
+     "t_ms": 1456,
+     "str": "0-WAY",
+     "font": 1,
+     "flags": 4,
+     "x": 39,
+     "y": 38,
+     "color": 0,
+     "width": -1,
+     "page": 8,
+     "call_site": "102f5a4",
+     "helper": "text_printf_msg_page",
+     "msg_id": 1745,
+     "source": "%d-WAY"
+    },
+    {
+     "t_ms": 1456,
+     "str": "COMBO",
+     "font": 1,
+     "flags": 4,
+     "x": 39,
+     "y": 44,
+     "color": 0,
+     "width": -1,
+     "page": 8,
+     "call_site": "102f61c",
+     "helper": "text_printf_msg_page",
+     "msg_id": 1746,
+     "source": "COMBO"
+    },
+    {
+     "t_ms": 1456,
+     "str": "0 COMBOS",
+     "font": 1,
+     "flags": 4,
+     "x": 39,
+     "y": 44,
+     "color": 0,
+     "width": -1,
+     "page": 8,
+     "call_site": "102f6c8",
+     "helper": "text_printf_msg_page",
+     "msg_id": 1747,
+     "source": "%d COMBO%P1//S/%"
+    }
+   ]
+  },
+  {
+   "t_ms": 1504,
+   "fg": 9,
+   "bg": 10,
+   "images": [
+    {
+     "t_ms": 1504,
+     "img": 2067,
+     "page": 9,
+     "x": 41,
+     "y": 0,
+     "fn": null,
+     "lr": "1017e28"
+    }
+   ],
+   "texts": [
+    {
+     "t_ms": 1504,
+     "str": "00",
+     "font": 0,
+     "flags": 4,
+     "x": 38,
+     "y": 36,
+     "color": 8449868,
+     "width": -1,
+     "page": 10,
+     "call_site": "102f2e8",
+     "helper": "text_printf_msg_page",
+     "msg_id": 1282,
+     "source": "%,02lu"
+    },
+    {
+     "t_ms": 1504,
+     "str": "00",
+     "font": 0,
+     "flags": 4,
+     "x": 38,
+     "y": 5,
+     "color": 0,
+     "width": -1,
+     "page": 10,
+     "call_site": "102f368",
+     "helper": "text_printf_msg_page",
+     "msg_id": 1282,
+     "source": "%,02lu"
+    },
+    {
+     "t_ms": 1504,
+     "str": "0-WAY",
+     "font": 1,
+     "flags": 4,
+     "x": 39,
+     "y": 38,
+     "color": 0,
+     "width": -1,
+     "page": 10,
+     "call_site": "102f5a4",
+     "helper": "text_printf_msg_page",
+     "msg_id": 1745,
+     "source": "%d-WAY"
+    },
+    {
+     "t_ms": 1504,
+     "str": "COMBO",
+     "font": 1,
+     "flags": 4,
+     "x": 39,
+     "y": 44,
+     "color": 0,
+     "width": -1,
+     "page": 10,
+     "call_site": "102f61c",
+     "helper": "text_printf_msg_page",
+     "msg_id": 1746,
+     "source": "COMBO"
+    },
+    {
+     "t_ms": 1504,
+     "str": "0 COMBOS",
+     "font": 1,
+     "flags": 4,
+     "x": 39,
+     "y": 44,
+     "color": 0,
+     "width": -1,
+     "page": 10,
+     "call_site": "102f6c8",
+     "helper": "text_printf_msg_page",
+     "msg_id": 1747,
+     "source": "%d COMBO%P1//S/%"
+    }
+   ]
+  },
+  {
+   "t_ms": 1552,
+   "fg": 11,
+   "bg": 12,
+   "images": [
+    {
+     "t_ms": 1552,
+     "img": 2068,
+     "page": 11,
+     "x": 41,
+     "y": 0,
+     "fn": null,
+     "lr": "1017e28"
+    }
+   ],
+   "texts": [
+    {
+     "t_ms": 1552,
+     "str": "00",
+     "font": 0,
+     "flags": 4,
+     "x": 38,
+     "y": 36,
+     "color": 8449868,
+     "width": -1,
+     "page": 12,
+     "call_site": "102f2e8",
+     "helper": "text_printf_msg_page",
+     "msg_id": 1282,
+     "source": "%,02lu"
+    },
+    {
+     "t_ms": 1552,
+     "str": "00",
+     "font": 0,
+     "flags": 4,
+     "x": 38,
+     "y": 5,
+     "color": 0,
+     "width": -1,
+     "page": 12,
+     "call_site": "102f368",
+     "helper": "text_printf_msg_page",
+     "msg_id": 1282,
+     "source": "%,02lu"
+    },
+    {
+     "t_ms": 1552,
+     "str": "0-WAY",
+     "font": 1,
+     "flags": 4,
+     "x": 39,
+     "y": 38,
+     "color": 0,
+     "width": -1,
+     "page": 12,
+     "call_site": "102f5a4",
+     "helper": "text_printf_msg_page",
+     "msg_id": 1745,
+     "source": "%d-WAY"
+    },
+    {
+     "t_ms": 1552,
+     "str": "COMBO",
+     "font": 1,
+     "flags": 4,
+     "x": 39,
+     "y": 44,
+     "color": 0,
+     "width": -1,
+     "page": 12,
+     "call_site": "102f61c",
+     "helper": "text_printf_msg_page",
+     "msg_id": 1746,
+     "source": "COMBO"
+    },
+    {
+     "t_ms": 1552,
+     "str": "0 COMBOS",
+     "font": 1,
+     "flags": 4,
+     "x": 39,
+     "y": 44,
+     "color": 0,
+     "width": -1,
+     "page": 12,
+     "call_site": "102f6c8",
+     "helper": "text_printf_msg_page",
+     "msg_id": 1747,
+     "source": "%d COMBO%P1//S/%"
+    }
+   ]
+  },
+  {
+   "t_ms": 1600,
+   "fg": 13,
+   "bg": 14,
+   "images": [
+    {
+     "t_ms": 1600,
+     "img": 2069,
+     "page": 13,
+     "x": 41,
+     "y": 0,
+     "fn": null,
+     "lr": "1017e28"
+    }
+   ],
+   "texts": [
+    {
+     "t_ms": 1600,
+     "str": "00",
+     "font": 0,
+     "flags": 4,
+     "x": 38,
+     "y": 36,
+     "color": 8449868,
+     "width": -1,
+     "page": 14,
+     "call_site": "102f2e8",
+     "helper": "text_printf_msg_page",
+     "msg_id": 1282,
+     "source": "%,02lu"
+    },
+    {
+     "t_ms": 1600,
+     "str": "00",
+     "font": 0,
+     "flags": 4,
+     "x": 38,
+     "y": 5,
+     "color": 0,
+     "width": -1,
+     "page": 14,
+     "call_site": "102f368",
+     "helper": "text_printf_msg_page",
+     "msg_id": 1282,
+     "source": "%,02lu"
+    },
+    {
+     "t_ms": 1600,
+     "str": "0-WAY",
+     "font": 1,
+     "flags": 4,
+     "x": 39,
+     "y": 38,
+     "color": 0,
+     "width": -1,
+     "page": 14,
+     "call_site": "102f5a4",
+     "helper": "text_printf_msg_page",
+     "msg_id": 1745,
+     "source": "%d-WAY"
+    },
+    {
+     "t_ms": 1600,
+     "str": "COMBO",
+     "font": 1,
+     "flags": 4,
+     "x": 39,
+     "y": 44,
+     "color": 0,
+     "width": -1,
+     "page": 14,
+     "call_site": "102f61c",
+     "helper": "text_printf_msg_page",
+     "msg_id": 1746,
+     "source": "COMBO"
+    },
+    {
+     "t_ms": 1600,
+     "str": "0 COMBOS",
+     "font": 1,
+     "flags": 4,
+     "x": 39,
+     "y": 44,
+     "color": 0,
+     "width": -1,
+     "page": 14,
+     "call_site": "102f6c8",
+     "helper": "text_printf_msg_page",
+     "msg_id": 1747,
+     "source": "%d COMBO%P1//S/%"
+    }
+   ]
+  },
+  {
+   "t_ms": 1648,
+   "fg": 15,
+   "bg": 16,
+   "images": [
+    {
+     "t_ms": 1648,
+     "img": 2070,
+     "page": 15,
+     "x": 41,
+     "y": 0,
+     "fn": null,
+     "lr": "1017e28"
+    }
+   ],
+   "texts": [
+    {
+     "t_ms": 1648,
+     "str": "00",
+     "font": 0,
+     "flags": 4,
+     "x": 38,
+     "y": 36,
+     "color": 8449868,
+     "width": -1,
+     "page": 16,
+     "call_site": "102f2e8",
+     "helper": "text_printf_msg_page",
+     "msg_id": 1282,
+     "source": "%,02lu"
+    },
+    {
+     "t_ms": 1648,
+     "str": "00",
+     "font": 0,
+     "flags": 4,
+     "x": 38,
+     "y": 5,
+     "color": 0,
+     "width": -1,
+     "page": 16,
+     "call_site": "102f368",
+     "helper": "text_printf_msg_page",
+     "msg_id": 1282,
+     "source": "%,02lu"
+    },
+    {
+     "t_ms": 1648,
+     "str": "0-WAY",
+     "font": 1,
+     "flags": 4,
+     "x": 39,
+     "y": 38,
+     "color": 0,
+     "width": -1,
+     "page": 16,
+     "call_site": "102f5a4",
+     "helper": "text_printf_msg_page",
+     "msg_id": 1745,
+     "source": "%d-WAY"
+    },
+    {
+     "t_ms": 1648,
+     "str": "COMBO",
+     "font": 1,
+     "flags": 4,
+     "x": 39,
+     "y": 44,
+     "color": 0,
+     "width": -1,
+     "page": 16,
+     "call_site": "102f61c",
+     "helper": "text_printf_msg_page",
+     "msg_id": 1746,
+     "source": "COMBO"
+    },
+    {
+     "t_ms": 1648,
+     "str": "0 COMBOS",
+     "font": 1,
+     "flags": 4,
+     "x": 39,
+     "y": 44,
+     "color": 0,
+     "width": -1,
+     "page": 16,
+     "call_site": "102f6c8",
+     "helper": "text_printf_msg_page",
+     "msg_id": 1747,
+     "source": "%d COMBO%P1//S/%"
+    }
+   ]
+  },
+  {
+   "t_ms": 1696,
+   "fg": 17,
+   "bg": 0,
+   "images": [
+    {
+     "t_ms": 1696,
+     "img": 2071,
+     "page": 17,
+     "x": 41,
+     "y": 0,
+     "fn": null,
+     "lr": "1017e28"
+    }
+   ],
+   "texts": [
+    {
+     "t_ms": 1696,
+     "str": "00",
+     "font": 0,
+     "flags": 4,
+     "x": 38,
+     "y": 36,
+     "color": 8449868,
+     "width": -1,
+     "page": 0,
+     "call_site": "102f2e8",
+     "helper": "text_printf_msg_page",
+     "msg_id": 1282,
+     "source": "%,02lu"
+    },
+    {
+     "t_ms": 1696,
+     "str": "00",
+     "font": 0,
+     "flags": 4,
+     "x": 38,
+     "y": 5,
+     "color": 0,
+     "width": -1,
+     "page": 0,
+     "call_site": "102f368",
+     "helper": "text_printf_msg_page",
+     "msg_id": 1282,
+     "source": "%,02lu"
+    },
+    {
+     "t_ms": 1696,
+     "str": "0-WAY",
+     "font": 1,
+     "flags": 4,
+     "x": 39,
+     "y": 38,
+     "color": 0,
+     "width": -1,
+     "page": 0,
+     "call_site": "102f5a4",
+     "helper": "text_printf_msg_page",
+     "msg_id": 1745,
+     "source": "%d-WAY"
+    },
+    {
+     "t_ms": 1696,
+     "str": "COMBO",
+     "font": 1,
+     "flags": 4,
+     "x": 39,
+     "y": 44,
+     "color": 0,
+     "width": -1,
+     "page": 0,
+     "call_site": "102f61c",
+     "helper": "text_printf_msg_page",
+     "msg_id": 1746,
+     "source": "COMBO"
+    },
+    {
+     "t_ms": 1696,
+     "str": "0 COMBOS",
+     "font": 1,
+     "flags": 4,
+     "x": 39,
+     "y": 44,
+     "color": 0,
+     "width": -1,
+     "page": 0,
+     "call_site": "102f6c8",
+     "helper": "text_printf_msg_page",
+     "msg_id": 1747,
+     "source": "%d COMBO%P1//S/%"
+    }
+   ]
+  },
+  {
+   "t_ms": 1744,
+   "fg": 1,
+   "bg": 2,
+   "images": [
+    {
+     "t_ms": 1744,
+     "img": 2072,
+     "page": 1,
+     "x": 41,
+     "y": 0,
+     "fn": null,
+     "lr": "1017e28"
+    }
+   ],
+   "texts": [
+    {
+     "t_ms": 1744,
+     "str": "00",
+     "font": 0,
+     "flags": 4,
+     "x": 38,
+     "y": 36,
+     "color": 8449868,
+     "width": -1,
+     "page": 2,
+     "call_site": "102f2e8",
+     "helper": "text_printf_msg_page",
+     "msg_id": 1282,
+     "source": "%,02lu"
+    },
+    {
+     "t_ms": 1744,
+     "str": "00",
+     "font": 0,
+     "flags": 4,
+     "x": 38,
+     "y": 5,
+     "color": 0,
+     "width": -1,
+     "page": 2,
+     "call_site": "102f368",
+     "helper": "text_printf_msg_page",
+     "msg_id": 1282,
+     "source": "%,02lu"
+    },
+    {
+     "t_ms": 1744,
+     "str": "0-WAY",
+     "font": 1,
+     "flags": 4,
+     "x": 39,
+     "y": 38,
+     "color": 0,
+     "width": -1,
+     "page": 2,
+     "call_site": "102f5a4",
+     "helper": "text_printf_msg_page",
+     "msg_id": 1745,
+     "source": "%d-WAY"
+    },
+    {
+     "t_ms": 1744,
+     "str": "COMBO",
+     "font": 1,
+     "flags": 4,
+     "x": 39,
+     "y": 44,
+     "color": 0,
+     "width": -1,
+     "page": 2,
+     "call_site": "102f61c",
+     "helper": "text_printf_msg_page",
+     "msg_id": 1746,
+     "source": "COMBO"
+    },
+    {
+     "t_ms": 1744,
+     "str": "0 COMBOS",
+     "font": 1,
+     "flags": 4,
+     "x": 39,
+     "y": 44,
+     "color": 0,
+     "width": -1,
+     "page": 2,
+     "call_site": "102f6c8",
+     "helper": "text_printf_msg_page",
+     "msg_id": 1747,
+     "source": "%d COMBO%P1//S/%"
+    }
+   ]
+  },
+  {
+   "t_ms": 1792,
+   "fg": 3,
+   "bg": 4,
+   "images": [
+    {
+     "t_ms": 1792,
+     "img": 2073,
+     "page": 3,
+     "x": 41,
+     "y": 0,
+     "fn": null,
+     "lr": "1017e28"
+    }
+   ],
+   "texts": [
+    {
+     "t_ms": 1792,
+     "str": "00",
+     "font": 0,
+     "flags": 4,
+     "x": 38,
+     "y": 36,
+     "color": 8449868,
+     "width": -1,
+     "page": 4,
+     "call_site": "102f2e8",
+     "helper": "text_printf_msg_page",
+     "msg_id": 1282,
+     "source": "%,02lu"
+    },
+    {
+     "t_ms": 1792,
+     "str": "00",
+     "font": 0,
+     "flags": 4,
+     "x": 38,
+     "y": 5,
+     "color": 0,
+     "width": -1,
+     "page": 4,
+     "call_site": "102f368",
+     "helper": "text_printf_msg_page",
+     "msg_id": 1282,
+     "source": "%,02lu"
+    },
+    {
+     "t_ms": 1792,
+     "str": "0-WAY",
+     "font": 1,
+     "flags": 4,
+     "x": 39,
+     "y": 38,
+     "color": 0,
+     "width": -1,
+     "page": 4,
+     "call_site": "102f5a4",
+     "helper": "text_printf_msg_page",
+     "msg_id": 1745,
+     "source": "%d-WAY"
+    },
+    {
+     "t_ms": 1792,
+     "str": "COMBO",
+     "font": 1,
+     "flags": 4,
+     "x": 39,
+     "y": 44,
+     "color": 0,
+     "width": -1,
+     "page": 4,
+     "call_site": "102f61c",
+     "helper": "text_printf_msg_page",
+     "msg_id": 1746,
+     "source": "COMBO"
+    },
+    {
+     "t_ms": 1792,
+     "str": "0 COMBOS",
+     "font": 1,
+     "flags": 4,
+     "x": 39,
+     "y": 44,
+     "color": 0,
+     "width": -1,
+     "page": 4,
+     "call_site": "102f6c8",
+     "helper": "text_printf_msg_page",
+     "msg_id": 1747,
+     "source": "%d COMBO%P1//S/%"
+    }
+   ]
+  },
+  {
+   "t_ms": 1840,
+   "fg": 5,
+   "bg": 6,
+   "images": [
+    {
+     "t_ms": 1840,
+     "img": 2074,
+     "page": 5,
+     "x": 41,
+     "y": 0,
+     "fn": null,
+     "lr": "1017e28"
+    }
+   ],
+   "texts": [
+    {
+     "t_ms": 1840,
+     "str": "00",
+     "font": 0,
+     "flags": 4,
+     "x": 38,
+     "y": 36,
+     "color": 8449868,
+     "width": -1,
+     "page": 6,
+     "call_site": "102f2e8",
+     "helper": "text_printf_msg_page",
+     "msg_id": 1282,
+     "source": "%,02lu"
+    },
+    {
+     "t_ms": 1840,
+     "str": "00",
+     "font": 0,
+     "flags": 4,
+     "x": 38,
+     "y": 5,
+     "color": 0,
+     "width": -1,
+     "page": 6,
+     "call_site": "102f368",
+     "helper": "text_printf_msg_page",
+     "msg_id": 1282,
+     "source": "%,02lu"
+    },
+    {
+     "t_ms": 1840,
+     "str": "0-WAY",
+     "font": 1,
+     "flags": 4,
+     "x": 39,
+     "y": 38,
+     "color": 0,
+     "width": -1,
+     "page": 6,
+     "call_site": "102f5a4",
+     "helper": "text_printf_msg_page",
+     "msg_id": 1745,
+     "source": "%d-WAY"
+    },
+    {
+     "t_ms": 1840,
+     "str": "COMBO",
+     "font": 1,
+     "flags": 4,
+     "x": 39,
+     "y": 44,
+     "color": 0,
+     "width": -1,
+     "page": 6,
+     "call_site": "102f61c",
+     "helper": "text_printf_msg_page",
+     "msg_id": 1746,
+     "source": "COMBO"
+    },
+    {
+     "t_ms": 1840,
+     "str": "0 COMBOS",
+     "font": 1,
+     "flags": 4,
+     "x": 39,
+     "y": 44,
+     "color": 0,
+     "width": -1,
+     "page": 6,
+     "call_site": "102f6c8",
+     "helper": "text_printf_msg_page",
+     "msg_id": 1747,
+     "source": "%d COMBO%P1//S/%"
+    }
+   ]
+  },
+  {
+   "t_ms": 1888,
+   "fg": 7,
+   "bg": 8,
+   "images": [
+    {
+     "t_ms": 1888,
+     "img": 2075,
+     "page": 7,
+     "x": 41,
+     "y": 0,
+     "fn": null,
+     "lr": "1017e28"
+    }
+   ],
+   "texts": [
+    {
+     "t_ms": 1888,
+     "str": "00",
+     "font": 0,
+     "flags": 4,
+     "x": 38,
+     "y": 36,
+     "color": 8449868,
+     "width": -1,
+     "page": 8,
+     "call_site": "102f2e8",
+     "helper": "text_printf_msg_page",
+     "msg_id": 1282,
+     "source": "%,02lu"
+    },
+    {
+     "t_ms": 1888,
+     "str": "00",
+     "font": 0,
+     "flags": 4,
+     "x": 38,
+     "y": 5,
+     "color": 0,
+     "width": -1,
+     "page": 8,
+     "call_site": "102f368",
+     "helper": "text_printf_msg_page",
+     "msg_id": 1282,
+     "source": "%,02lu"
+    },
+    {
+     "t_ms": 1888,
+     "str": "0-WAY",
+     "font": 1,
+     "flags": 4,
+     "x": 39,
+     "y": 38,
+     "color": 0,
+     "width": -1,
+     "page": 8,
+     "call_site": "102f5a4",
+     "helper": "text_printf_msg_page",
+     "msg_id": 1745,
+     "source": "%d-WAY"
+    },
+    {
+     "t_ms": 1888,
+     "str": "COMBO",
+     "font": 1,
+     "flags": 4,
+     "x": 39,
+     "y": 44,
+     "color": 0,
+     "width": -1,
+     "page": 8,
+     "call_site": "102f61c",
+     "helper": "text_printf_msg_page",
+     "msg_id": 1746,
+     "source": "COMBO"
+    },
+    {
+     "t_ms": 1888,
+     "str": "0 COMBOS",
+     "font": 1,
+     "flags": 4,
+     "x": 39,
+     "y": 44,
+     "color": 0,
+     "width": -1,
+     "page": 8,
+     "call_site": "102f6c8",
+     "helper": "text_printf_msg_page",
+     "msg_id": 1747,
+     "source": "%d COMBO%P1//S/%"
+    }
+   ]
+  },
+  {
+   "t_ms": 1936,
+   "fg": 9,
+   "bg": 10,
+   "images": [
+    {
+     "t_ms": 1936,
+     "img": 2076,
+     "page": 9,
+     "x": 41,
+     "y": 0,
+     "fn": null,
+     "lr": "1017e28"
+    }
+   ],
+   "texts": [
+    {
+     "t_ms": 1936,
+     "str": "00",
+     "font": 0,
+     "flags": 4,
+     "x": 38,
+     "y": 36,
+     "color": 8449868,
+     "width": -1,
+     "page": 10,
+     "call_site": "102f2e8",
+     "helper": "text_printf_msg_page",
+     "msg_id": 1282,
+     "source": "%,02lu"
+    },
+    {
+     "t_ms": 1936,
+     "str": "00",
+     "font": 0,
+     "flags": 4,
+     "x": 38,
+     "y": 5,
+     "color": 0,
+     "width": -1,
+     "page": 10,
+     "call_site": "102f368",
+     "helper": "text_printf_msg_page",
+     "msg_id": 1282,
+     "source": "%,02lu"
+    },
+    {
+     "t_ms": 1936,
+     "str": "0-WAY",
+     "font": 1,
+     "flags": 4,
+     "x": 39,
+     "y": 38,
+     "color": 0,
+     "width": -1,
+     "page": 10,
+     "call_site": "102f5a4",
+     "helper": "text_printf_msg_page",
+     "msg_id": 1745,
+     "source": "%d-WAY"
+    },
+    {
+     "t_ms": 1936,
+     "str": "COMBO",
+     "font": 1,
+     "flags": 4,
+     "x": 39,
+     "y": 44,
+     "color": 0,
+     "width": -1,
+     "page": 10,
+     "call_site": "102f61c",
+     "helper": "text_printf_msg_page",
+     "msg_id": 1746,
+     "source": "COMBO"
+    },
+    {
+     "t_ms": 1936,
+     "str": "0 COMBOS",
+     "font": 1,
+     "flags": 4,
+     "x": 39,
+     "y": 44,
+     "color": 0,
+     "width": -1,
+     "page": 10,
+     "call_site": "102f6c8",
+     "helper": "text_printf_msg_page",
+     "msg_id": 1747,
+     "source": "%d COMBO%P1//S/%"
+    }
+   ]
+  },
+  {
+   "t_ms": 1984,
+   "fg": 11,
+   "bg": 12,
+   "images": [
+    {
+     "t_ms": 1984,
+     "img": 2077,
+     "page": 11,
+     "x": 41,
+     "y": 0,
+     "fn": null,
+     "lr": "1017e28"
+    }
+   ],
+   "texts": [
+    {
+     "t_ms": 1984,
+     "str": "00",
+     "font": 0,
+     "flags": 4,
+     "x": 38,
+     "y": 36,
+     "color": 8449868,
+     "width": -1,
+     "page": 12,
+     "call_site": "102f2e8",
+     "helper": "text_printf_msg_page",
+     "msg_id": 1282,
+     "source": "%,02lu"
+    },
+    {
+     "t_ms": 1984,
+     "str": "00",
+     "font": 0,
+     "flags": 4,
+     "x": 38,
+     "y": 5,
+     "color": 0,
+     "width": -1,
+     "page": 12,
+     "call_site": "102f368",
+     "helper": "text_printf_msg_page",
+     "msg_id": 1282,
+     "source": "%,02lu"
+    },
+    {
+     "t_ms": 1984,
+     "str": "0-WAY",
+     "font": 1,
+     "flags": 4,
+     "x": 39,
+     "y": 38,
+     "color": 0,
+     "width": -1,
+     "page": 12,
+     "call_site": "102f5a4",
+     "helper": "text_printf_msg_page",
+     "msg_id": 1745,
+     "source": "%d-WAY"
+    },
+    {
+     "t_ms": 1984,
+     "str": "COMBO",
+     "font": 1,
+     "flags": 4,
+     "x": 39,
+     "y": 44,
+     "color": 0,
+     "width": -1,
+     "page": 12,
+     "call_site": "102f61c",
+     "helper": "text_printf_msg_page",
+     "msg_id": 1746,
+     "source": "COMBO"
+    },
+    {
+     "t_ms": 1984,
+     "str": "0 COMBOS",
+     "font": 1,
+     "flags": 4,
+     "x": 39,
+     "y": 44,
+     "color": 0,
+     "width": -1,
+     "page": 12,
+     "call_site": "102f6c8",
+     "helper": "text_printf_msg_page",
+     "msg_id": 1747,
+     "source": "%d COMBO%P1//S/%"
+    }
+   ]
+  },
+  {
+   "t_ms": 2032,
+   "fg": 13,
+   "bg": 14,
+   "images": [
+    {
+     "t_ms": 2032,
+     "img": 2078,
+     "page": 13,
+     "x": 41,
+     "y": 0,
+     "fn": null,
+     "lr": "1017e28"
+    }
+   ],
+   "texts": [
+    {
+     "t_ms": 2032,
+     "str": "00",
+     "font": 0,
+     "flags": 4,
+     "x": 38,
+     "y": 36,
+     "color": 8449868,
+     "width": -1,
+     "page": 14,
+     "call_site": "102f2e8",
+     "helper": "text_printf_msg_page",
+     "msg_id": 1282,
+     "source": "%,02lu"
+    },
+    {
+     "t_ms": 2032,
+     "str": "00",
+     "font": 0,
+     "flags": 4,
+     "x": 38,
+     "y": 5,
+     "color": 0,
+     "width": -1,
+     "page": 14,
+     "call_site": "102f368",
+     "helper": "text_printf_msg_page",
+     "msg_id": 1282,
+     "source": "%,02lu"
+    },
+    {
+     "t_ms": 2032,
+     "str": "0-WAY",
+     "font": 1,
+     "flags": 4,
+     "x": 39,
+     "y": 38,
+     "color": 0,
+     "width": -1,
+     "page": 14,
+     "call_site": "102f5a4",
+     "helper": "text_printf_msg_page",
+     "msg_id": 1745,
+     "source": "%d-WAY"
+    },
+    {
+     "t_ms": 2032,
+     "str": "COMBO",
+     "font": 1,
+     "flags": 4,
+     "x": 39,
+     "y": 44,
+     "color": 0,
+     "width": -1,
+     "page": 14,
+     "call_site": "102f61c",
+     "helper": "text_printf_msg_page",
+     "msg_id": 1746,
+     "source": "COMBO"
+    },
+    {
+     "t_ms": 2032,
+     "str": "0 COMBOS",
+     "font": 1,
+     "flags": 4,
+     "x": 39,
+     "y": 44,
+     "color": 0,
+     "width": -1,
+     "page": 14,
+     "call_site": "102f6c8",
+     "helper": "text_printf_msg_page",
+     "msg_id": 1747,
+     "source": "%d COMBO%P1//S/%"
+    }
+   ]
+  },
+  {
+   "t_ms": 2080,
+   "fg": 15,
+   "bg": 16,
+   "images": [
+    {
+     "t_ms": 2080,
+     "img": 2079,
+     "page": 15,
+     "x": 41,
+     "y": 0,
+     "fn": null,
+     "lr": "1017e28"
+    }
+   ],
+   "texts": [
+    {
+     "t_ms": 2080,
+     "str": "00",
+     "font": 0,
+     "flags": 4,
+     "x": 38,
+     "y": 36,
+     "color": 8449868,
+     "width": -1,
+     "page": 16,
+     "call_site": "102f2e8",
+     "helper": "text_printf_msg_page",
+     "msg_id": 1282,
+     "source": "%,02lu"
+    },
+    {
+     "t_ms": 2080,
+     "str": "00",
+     "font": 0,
+     "flags": 4,
+     "x": 38,
+     "y": 5,
+     "color": 0,
+     "width": -1,
+     "page": 16,
+     "call_site": "102f368",
+     "helper": "text_printf_msg_page",
+     "msg_id": 1282,
+     "source": "%,02lu"
+    },
+    {
+     "t_ms": 2080,
+     "str": "0-WAY",
+     "font": 1,
+     "flags": 4,
+     "x": 39,
+     "y": 38,
+     "color": 0,
+     "width": -1,
+     "page": 16,
+     "call_site": "102f5a4",
+     "helper": "text_printf_msg_page",
+     "msg_id": 1745,
+     "source": "%d-WAY"
+    },
+    {
+     "t_ms": 2080,
+     "str": "COMBO",
+     "font": 1,
+     "flags": 4,
+     "x": 39,
+     "y": 44,
+     "color": 0,
+     "width": -1,
+     "page": 16,
+     "call_site": "102f61c",
+     "helper": "text_printf_msg_page",
+     "msg_id": 1746,
+     "source": "COMBO"
+    },
+    {
+     "t_ms": 2080,
+     "str": "0 COMBOS",
+     "font": 1,
+     "flags": 4,
+     "x": 39,
+     "y": 44,
+     "color": 0,
+     "width": -1,
+     "page": 16,
+     "call_site": "102f6c8",
+     "helper": "text_printf_msg_page",
+     "msg_id": 1747,
+     "source": "%d COMBO%P1//S/%"
+    }
+   ]
+  },
+  {
+   "t_ms": 2128,
+   "fg": 17,
+   "bg": 0,
+   "images": [
+    {
+     "t_ms": 2128,
+     "img": 2080,
+     "page": 17,
+     "x": 41,
+     "y": 0,
+     "fn": null,
+     "lr": "1017e28"
+    }
+   ],
+   "texts": [
+    {
+     "t_ms": 2128,
+     "str": "00",
+     "font": 0,
+     "flags": 4,
+     "x": 38,
+     "y": 36,
+     "color": 8449868,
+     "width": -1,
+     "page": 0,
+     "call_site": "102f2e8",
+     "helper": "text_printf_msg_page",
+     "msg_id": 1282,
+     "source": "%,02lu"
+    },
+    {
+     "t_ms": 2128,
+     "str": "00",
+     "font": 0,
+     "flags": 4,
+     "x": 38,
+     "y": 5,
+     "color": 0,
+     "width": -1,
+     "page": 0,
+     "call_site": "102f368",
+     "helper": "text_printf_msg_page",
+     "msg_id": 1282,
+     "source": "%,02lu"
+    },
+    {
+     "t_ms": 2128,
+     "str": "0-WAY",
+     "font": 1,
+     "flags": 4,
+     "x": 39,
+     "y": 38,
+     "color": 0,
+     "width": -1,
+     "page": 0,
+     "call_site": "102f5a4",
+     "helper": "text_printf_msg_page",
+     "msg_id": 1745,
+     "source": "%d-WAY"
+    },
+    {
+     "t_ms": 2128,
+     "str": "COMBO",
+     "font": 1,
+     "flags": 4,
+     "x": 39,
+     "y": 44,
+     "color": 0,
+     "width": -1,
+     "page": 0,
+     "call_site": "102f61c",
+     "helper": "text_printf_msg_page",
+     "msg_id": 1746,
+     "source": "COMBO"
+    },
+    {
+     "t_ms": 2128,
+     "str": "0 COMBOS",
+     "font": 1,
+     "flags": 4,
+     "x": 39,
+     "y": 44,
+     "color": 0,
+     "width": -1,
+     "page": 0,
+     "call_site": "102f6c8",
+     "helper": "text_printf_msg_page",
+     "msg_id": 1747,
+     "source": "%d COMBO%P1//S/%"
+    }
+   ]
+  },
+  {
+   "t_ms": 2176,
+   "fg": 1,
+   "bg": 2,
+   "images": [
+    {
+     "t_ms": 2176,
+     "img": 2081,
+     "page": 1,
+     "x": 41,
+     "y": 0,
+     "fn": null,
+     "lr": "1017e28"
+    }
+   ],
+   "texts": [
+    {
+     "t_ms": 2176,
+     "str": "00",
+     "font": 0,
+     "flags": 4,
+     "x": 38,
+     "y": 36,
+     "color": 8449868,
+     "width": -1,
+     "page": 2,
+     "call_site": "102f2e8",
+     "helper": "text_printf_msg_page",
+     "msg_id": 1282,
+     "source": "%,02lu"
+    },
+    {
+     "t_ms": 2176,
+     "str": "00",
+     "font": 0,
+     "flags": 4,
+     "x": 38,
+     "y": 5,
+     "color": 0,
+     "width": -1,
+     "page": 2,
+     "call_site": "102f368",
+     "helper": "text_printf_msg_page",
+     "msg_id": 1282,
+     "source": "%,02lu"
+    },
+    {
+     "t_ms": 2176,
+     "str": "0-WAY",
+     "font": 1,
+     "flags": 4,
+     "x": 39,
+     "y": 38,
+     "color": 0,
+     "width": -1,
+     "page": 2,
+     "call_site": "102f5a4",
+     "helper": "text_printf_msg_page",
+     "msg_id": 1745,
+     "source": "%d-WAY"
+    },
+    {
+     "t_ms": 2176,
+     "str": "COMBO",
+     "font": 1,
+     "flags": 4,
+     "x": 39,
+     "y": 44,
+     "color": 0,
+     "width": -1,
+     "page": 2,
+     "call_site": "102f61c",
+     "helper": "text_printf_msg_page",
+     "msg_id": 1746,
+     "source": "COMBO"
+    },
+    {
+     "t_ms": 2176,
+     "str": "0 COMBOS",
+     "font": 1,
+     "flags": 4,
+     "x": 39,
+     "y": 44,
+     "color": 0,
+     "width": -1,
+     "page": 2,
+     "call_site": "102f6c8",
+     "helper": "text_printf_msg_page",
+     "msg_id": 1747,
+     "source": "%d COMBO%P1//S/%"
+    }
+   ]
+  },
+  {
+   "t_ms": 2224,
+   "fg": 3,
+   "bg": 4,
+   "images": [
+    {
+     "t_ms": 2224,
+     "img": 2082,
+     "page": 3,
+     "x": 41,
+     "y": 0,
+     "fn": null,
+     "lr": "1017e28"
+    }
+   ],
+   "texts": [
+    {
+     "t_ms": 2224,
+     "str": "00",
+     "font": 0,
+     "flags": 4,
+     "x": 38,
+     "y": 36,
+     "color": 8449868,
+     "width": -1,
+     "page": 4,
+     "call_site": "102f2e8",
+     "helper": "text_printf_msg_page",
+     "msg_id": 1282,
+     "source": "%,02lu"
+    },
+    {
+     "t_ms": 2224,
+     "str": "00",
+     "font": 0,
+     "flags": 4,
+     "x": 38,
+     "y": 5,
+     "color": 0,
+     "width": -1,
+     "page": 4,
+     "call_site": "102f368",
+     "helper": "text_printf_msg_page",
+     "msg_id": 1282,
+     "source": "%,02lu"
+    },
+    {
+     "t_ms": 2224,
+     "str": "0-WAY",
+     "font": 1,
+     "flags": 4,
+     "x": 39,
+     "y": 38,
+     "color": 0,
+     "width": -1,
+     "page": 4,
+     "call_site": "102f5a4",
+     "helper": "text_printf_msg_page",
+     "msg_id": 1745,
+     "source": "%d-WAY"
+    },
+    {
+     "t_ms": 2224,
+     "str": "COMBO",
+     "font": 1,
+     "flags": 4,
+     "x": 39,
+     "y": 44,
+     "color": 0,
+     "width": -1,
+     "page": 4,
+     "call_site": "102f61c",
+     "helper": "text_printf_msg_page",
+     "msg_id": 1746,
+     "source": "COMBO"
+    },
+    {
+     "t_ms": 2224,
+     "str": "0 COMBOS",
+     "font": 1,
+     "flags": 4,
+     "x": 39,
+     "y": 44,
+     "color": 0,
+     "width": -1,
+     "page": 4,
+     "call_site": "102f6c8",
+     "helper": "text_printf_msg_page",
+     "msg_id": 1747,
+     "source": "%d COMBO%P1//S/%"
+    }
+   ]
+  },
+  {
+   "t_ms": 2272,
+   "fg": 5,
+   "bg": 6,
+   "images": [
+    {
+     "t_ms": 2272,
+     "img": 2083,
+     "page": 5,
+     "x": 41,
+     "y": 0,
+     "fn": null,
+     "lr": "1017e28"
+    }
+   ],
+   "texts": [
+    {
+     "t_ms": 2272,
+     "str": "00",
+     "font": 0,
+     "flags": 4,
+     "x": 38,
+     "y": 36,
+     "color": 8449868,
+     "width": -1,
+     "page": 6,
+     "call_site": "102f2e8",
+     "helper": "text_printf_msg_page",
+     "msg_id": 1282,
+     "source": "%,02lu"
+    },
+    {
+     "t_ms": 2272,
+     "str": "00",
+     "font": 0,
+     "flags": 4,
+     "x": 38,
+     "y": 5,
+     "color": 0,
+     "width": -1,
+     "page": 6,
+     "call_site": "102f368",
+     "helper": "text_printf_msg_page",
+     "msg_id": 1282,
+     "source": "%,02lu"
+    },
+    {
+     "t_ms": 2272,
+     "str": "0-WAY",
+     "font": 1,
+     "flags": 4,
+     "x": 39,
+     "y": 38,
+     "color": 0,
+     "width": -1,
+     "page": 6,
+     "call_site": "102f5a4",
+     "helper": "text_printf_msg_page",
+     "msg_id": 1745,
+     "source": "%d-WAY"
+    },
+    {
+     "t_ms": 2272,
+     "str": "COMBO",
+     "font": 1,
+     "flags": 4,
+     "x": 39,
+     "y": 44,
+     "color": 0,
+     "width": -1,
+     "page": 6,
+     "call_site": "102f61c",
+     "helper": "text_printf_msg_page",
+     "msg_id": 1746,
+     "source": "COMBO"
+    },
+    {
+     "t_ms": 2272,
+     "str": "0 COMBOS",
+     "font": 1,
+     "flags": 4,
+     "x": 39,
+     "y": 44,
+     "color": 0,
+     "width": -1,
+     "page": 6,
+     "call_site": "102f6c8",
+     "helper": "text_printf_msg_page",
+     "msg_id": 1747,
+     "source": "%d COMBO%P1//S/%"
+    }
+   ]
+  },
+  {
+   "t_ms": 2320,
+   "fg": 7,
+   "bg": 8,
+   "images": [
+    {
+     "t_ms": 2320,
+     "img": 2084,
+     "page": 7,
+     "x": 41,
+     "y": 0,
+     "fn": null,
+     "lr": "1017e28"
+    }
+   ],
+   "texts": [
+    {
+     "t_ms": 2320,
+     "str": "00",
+     "font": 0,
+     "flags": 4,
+     "x": 38,
+     "y": 36,
+     "color": 8449868,
+     "width": -1,
+     "page": 8,
+     "call_site": "102f2e8",
+     "helper": "text_printf_msg_page",
+     "msg_id": 1282,
+     "source": "%,02lu"
+    },
+    {
+     "t_ms": 2320,
+     "str": "00",
+     "font": 0,
+     "flags": 4,
+     "x": 38,
+     "y": 5,
+     "color": 0,
+     "width": -1,
+     "page": 8,
+     "call_site": "102f368",
+     "helper": "text_printf_msg_page",
+     "msg_id": 1282,
+     "source": "%,02lu"
+    },
+    {
+     "t_ms": 2320,
+     "str": "0-WAY",
+     "font": 1,
+     "flags": 4,
+     "x": 39,
+     "y": 38,
+     "color": 0,
+     "width": -1,
+     "page": 8,
+     "call_site": "102f5a4",
+     "helper": "text_printf_msg_page",
+     "msg_id": 1745,
+     "source": "%d-WAY"
+    },
+    {
+     "t_ms": 2320,
+     "str": "COMBO",
+     "font": 1,
+     "flags": 4,
+     "x": 39,
+     "y": 44,
+     "color": 0,
+     "width": -1,
+     "page": 8,
+     "call_site": "102f61c",
+     "helper": "text_printf_msg_page",
+     "msg_id": 1746,
+     "source": "COMBO"
+    },
+    {
+     "t_ms": 2320,
+     "str": "0 COMBOS",
+     "font": 1,
+     "flags": 4,
+     "x": 39,
+     "y": 44,
+     "color": 0,
+     "width": -1,
+     "page": 8,
+     "call_site": "102f6c8",
+     "helper": "text_printf_msg_page",
+     "msg_id": 1747,
+     "source": "%d COMBO%P1//S/%"
+    }
+   ]
+  },
+  {
+   "t_ms": 2368,
+   "fg": 9,
+   "bg": 10,
+   "images": [
+    {
+     "t_ms": 2368,
+     "img": 2085,
+     "page": 9,
+     "x": 41,
+     "y": 0,
+     "fn": null,
+     "lr": "1017e28"
+    }
+   ],
+   "texts": [
+    {
+     "t_ms": 2368,
+     "str": "00",
+     "font": 0,
+     "flags": 4,
+     "x": 38,
+     "y": 36,
+     "color": 8449868,
+     "width": -1,
+     "page": 10,
+     "call_site": "102f2e8",
+     "helper": "text_printf_msg_page",
+     "msg_id": 1282,
+     "source": "%,02lu"
+    },
+    {
+     "t_ms": 2368,
+     "str": "00",
+     "font": 0,
+     "flags": 4,
+     "x": 38,
+     "y": 5,
+     "color": 0,
+     "width": -1,
+     "page": 10,
+     "call_site": "102f368",
+     "helper": "text_printf_msg_page",
+     "msg_id": 1282,
+     "source": "%,02lu"
+    },
+    {
+     "t_ms": 2368,
+     "str": "0-WAY",
+     "font": 1,
+     "flags": 4,
+     "x": 39,
+     "y": 38,
+     "color": 0,
+     "width": -1,
+     "page": 10,
+     "call_site": "102f5a4",
+     "helper": "text_printf_msg_page",
+     "msg_id": 1745,
+     "source": "%d-WAY"
+    },
+    {
+     "t_ms": 2368,
+     "str": "COMBO",
+     "font": 1,
+     "flags": 4,
+     "x": 39,
+     "y": 44,
+     "color": 0,
+     "width": -1,
+     "page": 10,
+     "call_site": "102f61c",
+     "helper": "text_printf_msg_page",
+     "msg_id": 1746,
+     "source": "COMBO"
+    },
+    {
+     "t_ms": 2368,
+     "str": "0 COMBOS",
+     "font": 1,
+     "flags": 4,
+     "x": 39,
+     "y": 44,
+     "color": 0,
+     "width": -1,
+     "page": 10,
+     "call_site": "102f6c8",
+     "helper": "text_printf_msg_page",
+     "msg_id": 1747,
+     "source": "%d COMBO%P1//S/%"
+    }
+   ]
+  },
+  {
+   "t_ms": 2416,
+   "fg": 11,
+   "bg": 12,
+   "images": [
+    {
+     "t_ms": 2416,
+     "img": 2086,
+     "page": 11,
+     "x": 41,
+     "y": 0,
+     "fn": null,
+     "lr": "1017e28"
+    }
+   ],
+   "texts": [
+    {
+     "t_ms": 2416,
+     "str": "00",
+     "font": 0,
+     "flags": 4,
+     "x": 38,
+     "y": 36,
+     "color": 8449868,
+     "width": -1,
+     "page": 12,
+     "call_site": "102f2e8",
+     "helper": "text_printf_msg_page",
+     "msg_id": 1282,
+     "source": "%,02lu"
+    },
+    {
+     "t_ms": 2416,
+     "str": "00",
+     "font": 0,
+     "flags": 4,
+     "x": 38,
+     "y": 5,
+     "color": 0,
+     "width": -1,
+     "page": 12,
+     "call_site": "102f368",
+     "helper": "text_printf_msg_page",
+     "msg_id": 1282,
+     "source": "%,02lu"
+    },
+    {
+     "t_ms": 2416,
+     "str": "0-WAY",
+     "font": 1,
+     "flags": 4,
+     "x": 39,
+     "y": 38,
+     "color": 0,
+     "width": -1,
+     "page": 12,
+     "call_site": "102f5a4",
+     "helper": "text_printf_msg_page",
+     "msg_id": 1745,
+     "source": "%d-WAY"
+    },
+    {
+     "t_ms": 2416,
+     "str": "COMBO",
+     "font": 1,
+     "flags": 4,
+     "x": 39,
+     "y": 44,
+     "color": 0,
+     "width": -1,
+     "page": 12,
+     "call_site": "102f61c",
+     "helper": "text_printf_msg_page",
+     "msg_id": 1746,
+     "source": "COMBO"
+    },
+    {
+     "t_ms": 2416,
+     "str": "0 COMBOS",
+     "font": 1,
+     "flags": 4,
+     "x": 39,
+     "y": 44,
+     "color": 0,
+     "width": -1,
+     "page": 12,
+     "call_site": "102f6c8",
+     "helper": "text_printf_msg_page",
+     "msg_id": 1747,
+     "source": "%d COMBO%P1//S/%"
+    }
+   ]
+  },
+  {
+   "t_ms": 2464,
+   "fg": 13,
+   "bg": 14,
+   "images": [
+    {
+     "t_ms": 2464,
+     "img": 2087,
+     "page": 13,
+     "x": 41,
+     "y": 0,
+     "fn": null,
+     "lr": "1017e28"
+    }
+   ],
+   "texts": [
+    {
+     "t_ms": 2464,
+     "str": "00",
+     "font": 0,
+     "flags": 4,
+     "x": 38,
+     "y": 36,
+     "color": 8449868,
+     "width": -1,
+     "page": 14,
+     "call_site": "102f2e8",
+     "helper": "text_printf_msg_page",
+     "msg_id": 1282,
+     "source": "%,02lu"
+    },
+    {
+     "t_ms": 2464,
+     "str": "00",
+     "font": 0,
+     "flags": 4,
+     "x": 38,
+     "y": 5,
+     "color": 0,
+     "width": -1,
+     "page": 14,
+     "call_site": "102f368",
+     "helper": "text_printf_msg_page",
+     "msg_id": 1282,
+     "source": "%,02lu"
+    },
+    {
+     "t_ms": 2464,
+     "str": "0-WAY",
+     "font": 1,
+     "flags": 4,
+     "x": 39,
+     "y": 38,
+     "color": 0,
+     "width": -1,
+     "page": 14,
+     "call_site": "102f5a4",
+     "helper": "text_printf_msg_page",
+     "msg_id": 1745,
+     "source": "%d-WAY"
+    },
+    {
+     "t_ms": 2464,
+     "str": "COMBO",
+     "font": 1,
+     "flags": 4,
+     "x": 39,
+     "y": 44,
+     "color": 0,
+     "width": -1,
+     "page": 14,
+     "call_site": "102f61c",
+     "helper": "text_printf_msg_page",
+     "msg_id": 1746,
+     "source": "COMBO"
+    },
+    {
+     "t_ms": 2464,
+     "str": "0 COMBOS",
+     "font": 1,
+     "flags": 4,
+     "x": 39,
+     "y": 44,
+     "color": 0,
+     "width": -1,
+     "page": 14,
+     "call_site": "102f6c8",
+     "helper": "text_printf_msg_page",
+     "msg_id": 1747,
+     "source": "%d COMBO%P1//S/%"
+    }
+   ]
+  },
+  {
+   "t_ms": 2512,
+   "fg": 15,
+   "bg": 16,
+   "images": [
+    {
+     "t_ms": 2512,
+     "img": 2088,
+     "page": 15,
+     "x": 41,
+     "y": 0,
+     "fn": null,
+     "lr": "1017e28"
+    }
+   ],
+   "texts": [
+    {
+     "t_ms": 2512,
+     "str": "00",
+     "font": 0,
+     "flags": 4,
+     "x": 38,
+     "y": 36,
+     "color": 8449868,
+     "width": -1,
+     "page": 16,
+     "call_site": "102f2e8",
+     "helper": "text_printf_msg_page",
+     "msg_id": 1282,
+     "source": "%,02lu"
+    },
+    {
+     "t_ms": 2512,
+     "str": "00",
+     "font": 0,
+     "flags": 4,
+     "x": 38,
+     "y": 5,
+     "color": 0,
+     "width": -1,
+     "page": 16,
+     "call_site": "102f368",
+     "helper": "text_printf_msg_page",
+     "msg_id": 1282,
+     "source": "%,02lu"
+    },
+    {
+     "t_ms": 2512,
+     "str": "0-WAY",
+     "font": 1,
+     "flags": 4,
+     "x": 39,
+     "y": 38,
+     "color": 0,
+     "width": -1,
+     "page": 16,
+     "call_site": "102f5a4",
+     "helper": "text_printf_msg_page",
+     "msg_id": 1745,
+     "source": "%d-WAY"
+    },
+    {
+     "t_ms": 2512,
+     "str": "COMBO",
+     "font": 1,
+     "flags": 4,
+     "x": 39,
+     "y": 44,
+     "color": 0,
+     "width": -1,
+     "page": 16,
+     "call_site": "102f61c",
+     "helper": "text_printf_msg_page",
+     "msg_id": 1746,
+     "source": "COMBO"
+    },
+    {
+     "t_ms": 2512,
+     "str": "0 COMBOS",
+     "font": 1,
+     "flags": 4,
+     "x": 39,
+     "y": 44,
+     "color": 0,
+     "width": -1,
+     "page": 16,
+     "call_site": "102f6c8",
+     "helper": "text_printf_msg_page",
+     "msg_id": 1747,
+     "source": "%d COMBO%P1//S/%"
+    }
+   ]
+  },
+  {
+   "t_ms": 2560,
+   "fg": 17,
+   "bg": 0,
+   "images": [
+    {
+     "t_ms": 2560,
+     "img": 2089,
+     "page": 17,
+     "x": 41,
+     "y": 0,
+     "fn": null,
+     "lr": "1017e28"
+    }
+   ],
+   "texts": [
+    {
+     "t_ms": 2560,
+     "str": "00",
+     "font": 0,
+     "flags": 4,
+     "x": 38,
+     "y": 36,
+     "color": 8449868,
+     "width": -1,
+     "page": 0,
+     "call_site": "102f2e8",
+     "helper": "text_printf_msg_page",
+     "msg_id": 1282,
+     "source": "%,02lu"
+    },
+    {
+     "t_ms": 2560,
+     "str": "00",
+     "font": 0,
+     "flags": 4,
+     "x": 38,
+     "y": 5,
+     "color": 0,
+     "width": -1,
+     "page": 0,
+     "call_site": "102f368",
+     "helper": "text_printf_msg_page",
+     "msg_id": 1282,
+     "source": "%,02lu"
+    },
+    {
+     "t_ms": 2560,
+     "str": "0-WAY",
+     "font": 1,
+     "flags": 4,
+     "x": 39,
+     "y": 38,
+     "color": 0,
+     "width": -1,
+     "page": 0,
+     "call_site": "102f5a4",
+     "helper": "text_printf_msg_page",
+     "msg_id": 1745,
+     "source": "%d-WAY"
+    },
+    {
+     "t_ms": 2560,
+     "str": "COMBO",
+     "font": 1,
+     "flags": 4,
+     "x": 39,
+     "y": 44,
+     "color": 0,
+     "width": -1,
+     "page": 0,
+     "call_site": "102f61c",
+     "helper": "text_printf_msg_page",
+     "msg_id": 1746,
+     "source": "COMBO"
+    },
+    {
+     "t_ms": 2560,
+     "str": "0 COMBOS",
+     "font": 1,
+     "flags": 4,
+     "x": 39,
+     "y": 44,
+     "color": 0,
+     "width": -1,
+     "page": 0,
+     "call_site": "102f6c8",
+     "helper": "text_printf_msg_page",
+     "msg_id": 1747,
+     "source": "%d COMBO%P1//S/%"
+    }
+   ]
+  },
+  {
+   "t_ms": 2608,
+   "fg": 1,
+   "bg": 2,
+   "images": [
+    {
+     "t_ms": 2608,
+     "img": 2090,
+     "page": 1,
+     "x": 41,
+     "y": 0,
+     "fn": null,
+     "lr": "1017e28"
+    }
+   ],
+   "texts": [
+    {
+     "t_ms": 2608,
+     "str": "00",
+     "font": 0,
+     "flags": 4,
+     "x": 38,
+     "y": 36,
+     "color": 8449868,
+     "width": -1,
+     "page": 2,
+     "call_site": "102f2e8",
+     "helper": "text_printf_msg_page",
+     "msg_id": 1282,
+     "source": "%,02lu"
+    },
+    {
+     "t_ms": 2608,
+     "str": "00",
+     "font": 0,
+     "flags": 4,
+     "x": 38,
+     "y": 5,
+     "color": 0,
+     "width": -1,
+     "page": 2,
+     "call_site": "102f368",
+     "helper": "text_printf_msg_page",
+     "msg_id": 1282,
+     "source": "%,02lu"
+    },
+    {
+     "t_ms": 2608,
+     "str": "0-WAY",
+     "font": 1,
+     "flags": 4,
+     "x": 39,
+     "y": 38,
+     "color": 0,
+     "width": -1,
+     "page": 2,
+     "call_site": "102f5a4",
+     "helper": "text_printf_msg_page",
+     "msg_id": 1745,
+     "source": "%d-WAY"
+    },
+    {
+     "t_ms": 2608,
+     "str": "COMBO",
+     "font": 1,
+     "flags": 4,
+     "x": 39,
+     "y": 44,
+     "color": 0,
+     "width": -1,
+     "page": 2,
+     "call_site": "102f61c",
+     "helper": "text_printf_msg_page",
+     "msg_id": 1746,
+     "source": "COMBO"
+    },
+    {
+     "t_ms": 2608,
+     "str": "0 COMBOS",
+     "font": 1,
+     "flags": 4,
+     "x": 39,
+     "y": 44,
+     "color": 0,
+     "width": -1,
+     "page": 2,
+     "call_site": "102f6c8",
+     "helper": "text_printf_msg_page",
+     "msg_id": 1747,
+     "source": "%d COMBO%P1//S/%"
+    }
+   ]
+  },
+  {
+   "t_ms": 2656,
+   "fg": 3,
+   "bg": 4,
+   "images": [
+    {
+     "t_ms": 2656,
+     "img": 2091,
+     "page": 3,
+     "x": 41,
+     "y": 0,
+     "fn": null,
+     "lr": "1017e28"
+    }
+   ],
+   "texts": [
+    {
+     "t_ms": 2656,
+     "str": "00",
+     "font": 0,
+     "flags": 4,
+     "x": 38,
+     "y": 36,
+     "color": 8449868,
+     "width": -1,
+     "page": 4,
+     "call_site": "102f2e8",
+     "helper": "text_printf_msg_page",
+     "msg_id": 1282,
+     "source": "%,02lu"
+    },
+    {
+     "t_ms": 2656,
+     "str": "00",
+     "font": 0,
+     "flags": 4,
+     "x": 38,
+     "y": 5,
+     "color": 0,
+     "width": -1,
+     "page": 4,
+     "call_site": "102f368",
+     "helper": "text_printf_msg_page",
+     "msg_id": 1282,
+     "source": "%,02lu"
+    },
+    {
+     "t_ms": 2656,
+     "str": "0-WAY",
+     "font": 1,
+     "flags": 4,
+     "x": 39,
+     "y": 38,
+     "color": 0,
+     "width": -1,
+     "page": 4,
+     "call_site": "102f5a4",
+     "helper": "text_printf_msg_page",
+     "msg_id": 1745,
+     "source": "%d-WAY"
+    },
+    {
+     "t_ms": 2656,
+     "str": "COMBO",
+     "font": 1,
+     "flags": 4,
+     "x": 39,
+     "y": 44,
+     "color": 0,
+     "width": -1,
+     "page": 4,
+     "call_site": "102f61c",
+     "helper": "text_printf_msg_page",
+     "msg_id": 1746,
+     "source": "COMBO"
+    },
+    {
+     "t_ms": 2656,
+     "str": "0 COMBOS",
+     "font": 1,
+     "flags": 4,
+     "x": 39,
+     "y": 44,
+     "color": 0,
+     "width": -1,
+     "page": 4,
+     "call_site": "102f6c8",
+     "helper": "text_printf_msg_page",
+     "msg_id": 1747,
+     "source": "%d COMBO%P1//S/%"
+    }
+   ]
+  },
+  {
+   "t_ms": 2704,
+   "fg": 5,
+   "bg": 6,
+   "images": [
+    {
+     "t_ms": 2704,
+     "img": 2092,
+     "page": 5,
+     "x": 41,
+     "y": 0,
+     "fn": null,
+     "lr": "1017e28"
+    }
+   ],
+   "texts": [
+    {
+     "t_ms": 2704,
+     "str": "00",
+     "font": 0,
+     "flags": 4,
+     "x": 38,
+     "y": 36,
+     "color": 8449868,
+     "width": -1,
+     "page": 6,
+     "call_site": "102f2e8",
+     "helper": "text_printf_msg_page",
+     "msg_id": 1282,
+     "source": "%,02lu"
+    },
+    {
+     "t_ms": 2704,
+     "str": "00",
+     "font": 0,
+     "flags": 4,
+     "x": 38,
+     "y": 5,
+     "color": 0,
+     "width": -1,
+     "page": 6,
+     "call_site": "102f368",
+     "helper": "text_printf_msg_page",
+     "msg_id": 1282,
+     "source": "%,02lu"
+    },
+    {
+     "t_ms": 2704,
+     "str": "0-WAY",
+     "font": 1,
+     "flags": 4,
+     "x": 39,
+     "y": 38,
+     "color": 0,
+     "width": -1,
+     "page": 6,
+     "call_site": "102f5a4",
+     "helper": "text_printf_msg_page",
+     "msg_id": 1745,
+     "source": "%d-WAY"
+    },
+    {
+     "t_ms": 2704,
+     "str": "COMBO",
+     "font": 1,
+     "flags": 4,
+     "x": 39,
+     "y": 44,
+     "color": 0,
+     "width": -1,
+     "page": 6,
+     "call_site": "102f61c",
+     "helper": "text_printf_msg_page",
+     "msg_id": 1746,
+     "source": "COMBO"
+    },
+    {
+     "t_ms": 2704,
+     "str": "0 COMBOS",
+     "font": 1,
+     "flags": 4,
+     "x": 39,
+     "y": 44,
+     "color": 0,
+     "width": -1,
+     "page": 6,
+     "call_site": "102f6c8",
+     "helper": "text_printf_msg_page",
+     "msg_id": 1747,
+     "source": "%d COMBO%P1//S/%"
+    }
+   ]
+  },
+  {
+   "t_ms": 2752,
+   "fg": 7,
+   "bg": 8,
+   "images": [
+    {
+     "t_ms": 2752,
+     "img": 2093,
+     "page": 7,
+     "x": 41,
+     "y": 0,
+     "fn": null,
+     "lr": "1017e28"
+    }
+   ],
+   "texts": [
+    {
+     "t_ms": 2752,
+     "str": "00",
+     "font": 0,
+     "flags": 4,
+     "x": 38,
+     "y": 36,
+     "color": 8449868,
+     "width": -1,
+     "page": 8,
+     "call_site": "102f2e8",
+     "helper": "text_printf_msg_page",
+     "msg_id": 1282,
+     "source": "%,02lu"
+    },
+    {
+     "t_ms": 2752,
+     "str": "00",
+     "font": 0,
+     "flags": 4,
+     "x": 38,
+     "y": 5,
+     "color": 0,
+     "width": -1,
+     "page": 8,
+     "call_site": "102f368",
+     "helper": "text_printf_msg_page",
+     "msg_id": 1282,
+     "source": "%,02lu"
+    },
+    {
+     "t_ms": 2752,
+     "str": "0-WAY",
+     "font": 1,
+     "flags": 4,
+     "x": 39,
+     "y": 38,
+     "color": 0,
+     "width": -1,
+     "page": 8,
+     "call_site": "102f5a4",
+     "helper": "text_printf_msg_page",
+     "msg_id": 1745,
+     "source": "%d-WAY"
+    },
+    {
+     "t_ms": 2752,
+     "str": "COMBO",
+     "font": 1,
+     "flags": 4,
+     "x": 39,
+     "y": 44,
+     "color": 0,
+     "width": -1,
+     "page": 8,
+     "call_site": "102f61c",
+     "helper": "text_printf_msg_page",
+     "msg_id": 1746,
+     "source": "COMBO"
+    },
+    {
+     "t_ms": 2752,
+     "str": "0 COMBOS",
+     "font": 1,
+     "flags": 4,
+     "x": 39,
+     "y": 44,
+     "color": 0,
+     "width": -1,
+     "page": 8,
+     "call_site": "102f6c8",
+     "helper": "text_printf_msg_page",
+     "msg_id": 1747,
+     "source": "%d COMBO%P1//S/%"
+    }
+   ]
+  },
+  {
+   "t_ms": 2800,
+   "fg": 9,
+   "bg": 10,
+   "images": [
+    {
+     "t_ms": 2800,
+     "img": 2094,
+     "page": 9,
+     "x": 41,
+     "y": 0,
+     "fn": null,
+     "lr": "1017e28"
+    }
+   ],
+   "texts": [
+    {
+     "t_ms": 2800,
+     "str": "00",
+     "font": 0,
+     "flags": 4,
+     "x": 38,
+     "y": 36,
+     "color": 8449868,
+     "width": -1,
+     "page": 10,
+     "call_site": "102f2e8",
+     "helper": "text_printf_msg_page",
+     "msg_id": 1282,
+     "source": "%,02lu"
+    },
+    {
+     "t_ms": 2800,
+     "str": "00",
+     "font": 0,
+     "flags": 4,
+     "x": 38,
+     "y": 5,
+     "color": 0,
+     "width": -1,
+     "page": 10,
+     "call_site": "102f368",
+     "helper": "text_printf_msg_page",
+     "msg_id": 1282,
+     "source": "%,02lu"
+    },
+    {
+     "t_ms": 2800,
+     "str": "0-WAY",
+     "font": 1,
+     "flags": 4,
+     "x": 39,
+     "y": 38,
+     "color": 0,
+     "width": -1,
+     "page": 10,
+     "call_site": "102f5a4",
+     "helper": "text_printf_msg_page",
+     "msg_id": 1745,
+     "source": "%d-WAY"
+    },
+    {
+     "t_ms": 2800,
+     "str": "COMBO",
+     "font": 1,
+     "flags": 4,
+     "x": 39,
+     "y": 44,
+     "color": 0,
+     "width": -1,
+     "page": 10,
+     "call_site": "102f61c",
+     "helper": "text_printf_msg_page",
+     "msg_id": 1746,
+     "source": "COMBO"
+    },
+    {
+     "t_ms": 2800,
+     "str": "0 COMBOS",
+     "font": 1,
+     "flags": 4,
+     "x": 39,
+     "y": 44,
+     "color": 0,
+     "width": -1,
+     "page": 10,
+     "call_site": "102f6c8",
+     "helper": "text_printf_msg_page",
+     "msg_id": 1747,
+     "source": "%d COMBO%P1//S/%"
+    }
+   ]
+  },
+  {
+   "t_ms": 2848,
+   "fg": 11,
+   "bg": 12,
+   "images": [
+    {
+     "t_ms": 2848,
+     "img": 2095,
+     "page": 11,
+     "x": 41,
+     "y": 0,
+     "fn": null,
+     "lr": "1017e28"
+    }
+   ],
+   "texts": [
+    {
+     "t_ms": 2848,
+     "str": "00",
+     "font": 0,
+     "flags": 4,
+     "x": 38,
+     "y": 36,
+     "color": 8449868,
+     "width": -1,
+     "page": 12,
+     "call_site": "102f2e8",
+     "helper": "text_printf_msg_page",
+     "msg_id": 1282,
+     "source": "%,02lu"
+    },
+    {
+     "t_ms": 2848,
+     "str": "00",
+     "font": 0,
+     "flags": 4,
+     "x": 38,
+     "y": 5,
+     "color": 0,
+     "width": -1,
+     "page": 12,
+     "call_site": "102f368",
+     "helper": "text_printf_msg_page",
+     "msg_id": 1282,
+     "source": "%,02lu"
+    },
+    {
+     "t_ms": 2848,
+     "str": "0-WAY",
+     "font": 1,
+     "flags": 4,
+     "x": 39,
+     "y": 38,
+     "color": 0,
+     "width": -1,
+     "page": 12,
+     "call_site": "102f5a4",
+     "helper": "text_printf_msg_page",
+     "msg_id": 1745,
+     "source": "%d-WAY"
+    },
+    {
+     "t_ms": 2848,
+     "str": "COMBO",
+     "font": 1,
+     "flags": 4,
+     "x": 39,
+     "y": 44,
+     "color": 0,
+     "width": -1,
+     "page": 12,
+     "call_site": "102f61c",
+     "helper": "text_printf_msg_page",
+     "msg_id": 1746,
+     "source": "COMBO"
+    },
+    {
+     "t_ms": 2848,
+     "str": "0 COMBOS",
+     "font": 1,
+     "flags": 4,
+     "x": 39,
+     "y": 44,
+     "color": 0,
+     "width": -1,
+     "page": 12,
+     "call_site": "102f6c8",
+     "helper": "text_printf_msg_page",
+     "msg_id": 1747,
+     "source": "%d COMBO%P1//S/%"
+    }
+   ]
+  },
+  {
+   "t_ms": 2896,
+   "fg": 13,
+   "bg": 14,
+   "images": [
+    {
+     "t_ms": 2896,
+     "img": 2096,
+     "page": 13,
+     "x": 41,
+     "y": 0,
+     "fn": null,
+     "lr": "1017e28"
+    }
+   ],
+   "texts": [
+    {
+     "t_ms": 2896,
+     "str": "00",
+     "font": 0,
+     "flags": 4,
+     "x": 38,
+     "y": 36,
+     "color": 8449868,
+     "width": -1,
+     "page": 14,
+     "call_site": "102f2e8",
+     "helper": "text_printf_msg_page",
+     "msg_id": 1282,
+     "source": "%,02lu"
+    },
+    {
+     "t_ms": 2896,
+     "str": "00",
+     "font": 0,
+     "flags": 4,
+     "x": 38,
+     "y": 5,
+     "color": 0,
+     "width": -1,
+     "page": 14,
+     "call_site": "102f368",
+     "helper": "text_printf_msg_page",
+     "msg_id": 1282,
+     "source": "%,02lu"
+    },
+    {
+     "t_ms": 2896,
+     "str": "0-WAY",
+     "font": 1,
+     "flags": 4,
+     "x": 39,
+     "y": 38,
+     "color": 0,
+     "width": -1,
+     "page": 14,
+     "call_site": "102f5a4",
+     "helper": "text_printf_msg_page",
+     "msg_id": 1745,
+     "source": "%d-WAY"
+    },
+    {
+     "t_ms": 2896,
+     "str": "COMBO",
+     "font": 1,
+     "flags": 4,
+     "x": 39,
+     "y": 44,
+     "color": 0,
+     "width": -1,
+     "page": 14,
+     "call_site": "102f61c",
+     "helper": "text_printf_msg_page",
+     "msg_id": 1746,
+     "source": "COMBO"
+    },
+    {
+     "t_ms": 2896,
+     "str": "0 COMBOS",
+     "font": 1,
+     "flags": 4,
+     "x": 39,
+     "y": 44,
+     "color": 0,
+     "width": -1,
+     "page": 14,
+     "call_site": "102f6c8",
+     "helper": "text_printf_msg_page",
+     "msg_id": 1747,
+     "source": "%d COMBO%P1//S/%"
+    }
+   ]
+  },
+  {
+   "t_ms": 2944,
+   "fg": 15,
+   "bg": 16,
+   "images": [
+    {
+     "t_ms": 2944,
+     "img": 2097,
+     "page": 15,
+     "x": 41,
+     "y": 0,
+     "fn": null,
+     "lr": "1017e28"
+    }
+   ],
+   "texts": [
+    {
+     "t_ms": 2944,
+     "str": "00",
+     "font": 0,
+     "flags": 4,
+     "x": 38,
+     "y": 36,
+     "color": 8449868,
+     "width": -1,
+     "page": 16,
+     "call_site": "102f2e8",
+     "helper": "text_printf_msg_page",
+     "msg_id": 1282,
+     "source": "%,02lu"
+    },
+    {
+     "t_ms": 2944,
+     "str": "00",
+     "font": 0,
+     "flags": 4,
+     "x": 38,
+     "y": 5,
+     "color": 0,
+     "width": -1,
+     "page": 16,
+     "call_site": "102f368",
+     "helper": "text_printf_msg_page",
+     "msg_id": 1282,
+     "source": "%,02lu"
+    },
+    {
+     "t_ms": 2944,
+     "str": "0-WAY",
+     "font": 1,
+     "flags": 4,
+     "x": 39,
+     "y": 38,
+     "color": 0,
+     "width": -1,
+     "page": 16,
+     "call_site": "102f5a4",
+     "helper": "text_printf_msg_page",
+     "msg_id": 1745,
+     "source": "%d-WAY"
+    },
+    {
+     "t_ms": 2944,
+     "str": "COMBO",
+     "font": 1,
+     "flags": 4,
+     "x": 39,
+     "y": 44,
+     "color": 0,
+     "width": -1,
+     "page": 16,
+     "call_site": "102f61c",
+     "helper": "text_printf_msg_page",
+     "msg_id": 1746,
+     "source": "COMBO"
+    },
+    {
+     "t_ms": 2944,
+     "str": "0 COMBOS",
+     "font": 1,
+     "flags": 4,
+     "x": 39,
+     "y": 44,
+     "color": 0,
+     "width": -1,
+     "page": 16,
+     "call_site": "102f6c8",
+     "helper": "text_printf_msg_page",
+     "msg_id": 1747,
+     "source": "%d COMBO%P1//S/%"
+    }
+   ]
+  },
+  {
+   "t_ms": 2992,
+   "fg": 17,
+   "bg": 0,
+   "images": [
+    {
+     "t_ms": 2992,
+     "img": 2098,
+     "page": 17,
+     "x": 41,
+     "y": 0,
+     "fn": null,
+     "lr": "1017e28"
+    }
+   ],
+   "texts": [
+    {
+     "t_ms": 2992,
+     "str": "00",
+     "font": 0,
+     "flags": 4,
+     "x": 38,
+     "y": 36,
+     "color": 8449868,
+     "width": -1,
+     "page": 0,
+     "call_site": "102f2e8",
+     "helper": "text_printf_msg_page",
+     "msg_id": 1282,
+     "source": "%,02lu"
+    },
+    {
+     "t_ms": 2992,
+     "str": "00",
+     "font": 0,
+     "flags": 4,
+     "x": 38,
+     "y": 5,
+     "color": 0,
+     "width": -1,
+     "page": 0,
+     "call_site": "102f368",
+     "helper": "text_printf_msg_page",
+     "msg_id": 1282,
+     "source": "%,02lu"
+    },
+    {
+     "t_ms": 2992,
+     "str": "0-WAY",
+     "font": 1,
+     "flags": 4,
+     "x": 39,
+     "y": 38,
+     "color": 0,
+     "width": -1,
+     "page": 0,
+     "call_site": "102f5a4",
+     "helper": "text_printf_msg_page",
+     "msg_id": 1745,
+     "source": "%d-WAY"
+    },
+    {
+     "t_ms": 2992,
+     "str": "COMBO",
+     "font": 1,
+     "flags": 4,
+     "x": 39,
+     "y": 44,
+     "color": 0,
+     "width": -1,
+     "page": 0,
+     "call_site": "102f61c",
+     "helper": "text_printf_msg_page",
+     "msg_id": 1746,
+     "source": "COMBO"
+    },
+    {
+     "t_ms": 2992,
+     "str": "0 COMBOS",
+     "font": 1,
+     "flags": 4,
+     "x": 39,
+     "y": 44,
+     "color": 0,
+     "width": -1,
+     "page": 0,
+     "call_site": "102f6c8",
+     "helper": "text_printf_msg_page",
+     "msg_id": 1747,
+     "source": "%d COMBO%P1//S/%"
+    }
+   ]
+  },
+  {
+   "t_ms": 3040,
+   "fg": 1,
+   "bg": 2,
+   "images": [
+    {
+     "t_ms": 3040,
+     "img": 2099,
+     "page": 1,
+     "x": 41,
+     "y": 0,
+     "fn": null,
+     "lr": "1017e28"
+    }
+   ],
+   "texts": [
+    {
+     "t_ms": 3040,
+     "str": "00",
+     "font": 0,
+     "flags": 4,
+     "x": 38,
+     "y": 36,
+     "color": 8449868,
+     "width": -1,
+     "page": 2,
+     "call_site": "102f2e8",
+     "helper": "text_printf_msg_page",
+     "msg_id": 1282,
+     "source": "%,02lu"
+    },
+    {
+     "t_ms": 3040,
+     "str": "00",
+     "font": 0,
+     "flags": 4,
+     "x": 38,
+     "y": 5,
+     "color": 0,
+     "width": -1,
+     "page": 2,
+     "call_site": "102f368",
+     "helper": "text_printf_msg_page",
+     "msg_id": 1282,
+     "source": "%,02lu"
+    },
+    {
+     "t_ms": 3040,
+     "str": "0-WAY",
+     "font": 1,
+     "flags": 4,
+     "x": 39,
+     "y": 38,
+     "color": 0,
+     "width": -1,
+     "page": 2,
+     "call_site": "102f5a4",
+     "helper": "text_printf_msg_page",
+     "msg_id": 1745,
+     "source": "%d-WAY"
+    },
+    {
+     "t_ms": 3040,
+     "str": "COMBO",
+     "font": 1,
+     "flags": 4,
+     "x": 39,
+     "y": 44,
+     "color": 0,
+     "width": -1,
+     "page": 2,
+     "call_site": "102f61c",
+     "helper": "text_printf_msg_page",
+     "msg_id": 1746,
+     "source": "COMBO"
+    },
+    {
+     "t_ms": 3040,
+     "str": "0 COMBOS",
+     "font": 1,
+     "flags": 4,
+     "x": 39,
+     "y": 44,
+     "color": 0,
+     "width": -1,
+     "page": 2,
+     "call_site": "102f6c8",
+     "helper": "text_printf_msg_page",
+     "msg_id": 1747,
+     "source": "%d COMBO%P1//S/%"
+    }
+   ]
+  },
+  {
+   "t_ms": 3088,
+   "fg": 3,
+   "bg": 4,
+   "images": [
+    {
+     "t_ms": 3088,
+     "img": 2100,
+     "page": 3,
+     "x": 41,
+     "y": 0,
+     "fn": null,
+     "lr": "1017e28"
+    }
+   ],
+   "texts": [
+    {
+     "t_ms": 3088,
+     "str": "00",
+     "font": 0,
+     "flags": 4,
+     "x": 38,
+     "y": 36,
+     "color": 8449868,
+     "width": -1,
+     "page": 4,
+     "call_site": "102f2e8",
+     "helper": "text_printf_msg_page",
+     "msg_id": 1282,
+     "source": "%,02lu"
+    },
+    {
+     "t_ms": 3088,
+     "str": "00",
+     "font": 0,
+     "flags": 4,
+     "x": 38,
+     "y": 5,
+     "color": 0,
+     "width": -1,
+     "page": 4,
+     "call_site": "102f368",
+     "helper": "text_printf_msg_page",
+     "msg_id": 1282,
+     "source": "%,02lu"
+    },
+    {
+     "t_ms": 3088,
+     "str": "0-WAY",
+     "font": 1,
+     "flags": 4,
+     "x": 39,
+     "y": 38,
+     "color": 0,
+     "width": -1,
+     "page": 4,
+     "call_site": "102f5a4",
+     "helper": "text_printf_msg_page",
+     "msg_id": 1745,
+     "source": "%d-WAY"
+    },
+    {
+     "t_ms": 3088,
+     "str": "COMBO",
+     "font": 1,
+     "flags": 4,
+     "x": 39,
+     "y": 44,
+     "color": 0,
+     "width": -1,
+     "page": 4,
+     "call_site": "102f61c",
+     "helper": "text_printf_msg_page",
+     "msg_id": 1746,
+     "source": "COMBO"
+    },
+    {
+     "t_ms": 3088,
+     "str": "0 COMBOS",
+     "font": 1,
+     "flags": 4,
+     "x": 39,
+     "y": 44,
+     "color": 0,
+     "width": -1,
+     "page": 4,
+     "call_site": "102f6c8",
+     "helper": "text_printf_msg_page",
+     "msg_id": 1747,
+     "source": "%d COMBO%P1//S/%"
+    }
+   ]
+  },
+  {
+   "t_ms": 3136,
+   "fg": 5,
+   "bg": 6,
+   "images": [
+    {
+     "t_ms": 3136,
+     "img": 2101,
+     "page": 5,
+     "x": 41,
+     "y": 0,
+     "fn": null,
+     "lr": "1017e28"
+    }
+   ],
+   "texts": [
+    {
+     "t_ms": 3136,
+     "str": "00",
+     "font": 0,
+     "flags": 4,
+     "x": 38,
+     "y": 36,
+     "color": 8449868,
+     "width": -1,
+     "page": 6,
+     "call_site": "102f2e8",
+     "helper": "text_printf_msg_page",
+     "msg_id": 1282,
+     "source": "%,02lu"
+    },
+    {
+     "t_ms": 3136,
+     "str": "00",
+     "font": 0,
+     "flags": 4,
+     "x": 38,
+     "y": 5,
+     "color": 0,
+     "width": -1,
+     "page": 6,
+     "call_site": "102f368",
+     "helper": "text_printf_msg_page",
+     "msg_id": 1282,
+     "source": "%,02lu"
+    },
+    {
+     "t_ms": 3136,
+     "str": "0-WAY",
+     "font": 1,
+     "flags": 4,
+     "x": 39,
+     "y": 38,
+     "color": 0,
+     "width": -1,
+     "page": 6,
+     "call_site": "102f5a4",
+     "helper": "text_printf_msg_page",
+     "msg_id": 1745,
+     "source": "%d-WAY"
+    },
+    {
+     "t_ms": 3136,
+     "str": "COMBO",
+     "font": 1,
+     "flags": 4,
+     "x": 39,
+     "y": 44,
+     "color": 0,
+     "width": -1,
+     "page": 6,
+     "call_site": "102f61c",
+     "helper": "text_printf_msg_page",
+     "msg_id": 1746,
+     "source": "COMBO"
+    },
+    {
+     "t_ms": 3136,
+     "str": "0 COMBOS",
+     "font": 1,
+     "flags": 4,
+     "x": 39,
+     "y": 44,
+     "color": 0,
+     "width": -1,
+     "page": 6,
+     "call_site": "102f6c8",
+     "helper": "text_printf_msg_page",
+     "msg_id": 1747,
+     "source": "%d COMBO%P1//S/%"
+    }
+   ]
+  },
+  {
+   "t_ms": 3184,
+   "fg": 7,
+   "bg": 8,
+   "images": [
+    {
+     "t_ms": 3184,
+     "img": 2102,
+     "page": 7,
+     "x": 41,
+     "y": 0,
+     "fn": null,
+     "lr": "1017e28"
+    }
+   ],
+   "texts": [
+    {
+     "t_ms": 3184,
+     "str": "00",
+     "font": 0,
+     "flags": 4,
+     "x": 38,
+     "y": 36,
+     "color": 8449868,
+     "width": -1,
+     "page": 8,
+     "call_site": "102f2e8",
+     "helper": "text_printf_msg_page",
+     "msg_id": 1282,
+     "source": "%,02lu"
+    },
+    {
+     "t_ms": 3184,
+     "str": "00",
+     "font": 0,
+     "flags": 4,
+     "x": 38,
+     "y": 5,
+     "color": 0,
+     "width": -1,
+     "page": 8,
+     "call_site": "102f368",
+     "helper": "text_printf_msg_page",
+     "msg_id": 1282,
+     "source": "%,02lu"
+    },
+    {
+     "t_ms": 3184,
+     "str": "0-WAY",
+     "font": 1,
+     "flags": 4,
+     "x": 39,
+     "y": 38,
+     "color": 0,
+     "width": -1,
+     "page": 8,
+     "call_site": "102f5a4",
+     "helper": "text_printf_msg_page",
+     "msg_id": 1745,
+     "source": "%d-WAY"
+    },
+    {
+     "t_ms": 3184,
+     "str": "COMBO",
+     "font": 1,
+     "flags": 4,
+     "x": 39,
+     "y": 44,
+     "color": 0,
+     "width": -1,
+     "page": 8,
+     "call_site": "102f61c",
+     "helper": "text_printf_msg_page",
+     "msg_id": 1746,
+     "source": "COMBO"
+    },
+    {
+     "t_ms": 3184,
+     "str": "0 COMBOS",
+     "font": 1,
+     "flags": 4,
+     "x": 39,
+     "y": 44,
+     "color": 0,
+     "width": -1,
+     "page": 8,
+     "call_site": "102f6c8",
+     "helper": "text_printf_msg_page",
+     "msg_id": 1747,
+     "source": "%d COMBO%P1//S/%"
+    }
+   ]
+  },
+  {
+   "t_ms": 3232,
+   "fg": 9,
+   "bg": 10,
+   "images": [
+    {
+     "t_ms": 3232,
+     "img": 2103,
+     "page": 9,
+     "x": 41,
+     "y": 0,
+     "fn": null,
+     "lr": "1017e28"
+    }
+   ],
+   "texts": [
+    {
+     "t_ms": 3232,
+     "str": "00",
+     "font": 0,
+     "flags": 4,
+     "x": 38,
+     "y": 36,
+     "color": 8449868,
+     "width": -1,
+     "page": 10,
+     "call_site": "102f2e8",
+     "helper": "text_printf_msg_page",
+     "msg_id": 1282,
+     "source": "%,02lu"
+    },
+    {
+     "t_ms": 3232,
+     "str": "00",
+     "font": 0,
+     "flags": 4,
+     "x": 38,
+     "y": 5,
+     "color": 0,
+     "width": -1,
+     "page": 10,
+     "call_site": "102f368",
+     "helper": "text_printf_msg_page",
+     "msg_id": 1282,
+     "source": "%,02lu"
+    },
+    {
+     "t_ms": 3232,
+     "str": "0-WAY",
+     "font": 1,
+     "flags": 4,
+     "x": 39,
+     "y": 38,
+     "color": 0,
+     "width": -1,
+     "page": 10,
+     "call_site": "102f5a4",
+     "helper": "text_printf_msg_page",
+     "msg_id": 1745,
+     "source": "%d-WAY"
+    },
+    {
+     "t_ms": 3232,
+     "str": "COMBO",
+     "font": 1,
+     "flags": 4,
+     "x": 39,
+     "y": 44,
+     "color": 0,
+     "width": -1,
+     "page": 10,
+     "call_site": "102f61c",
+     "helper": "text_printf_msg_page",
+     "msg_id": 1746,
+     "source": "COMBO"
+    },
+    {
+     "t_ms": 3232,
+     "str": "0 COMBOS",
+     "font": 1,
+     "flags": 4,
+     "x": 39,
+     "y": 44,
+     "color": 0,
+     "width": -1,
+     "page": 10,
+     "call_site": "102f6c8",
+     "helper": "text_printf_msg_page",
+     "msg_id": 1747,
+     "source": "%d COMBO%P1//S/%"
+    }
+   ]
+  },
+  {
+   "t_ms": 3280,
+   "fg": 11,
+   "bg": 12,
+   "images": [
+    {
+     "t_ms": 3280,
+     "img": 2104,
+     "page": 11,
+     "x": 41,
+     "y": 0,
+     "fn": null,
+     "lr": "1017e28"
+    }
+   ],
+   "texts": [
+    {
+     "t_ms": 3280,
+     "str": "00",
+     "font": 0,
+     "flags": 4,
+     "x": 38,
+     "y": 36,
+     "color": 8449868,
+     "width": -1,
+     "page": 12,
+     "call_site": "102f2e8",
+     "helper": "text_printf_msg_page",
+     "msg_id": 1282,
+     "source": "%,02lu"
+    },
+    {
+     "t_ms": 3280,
+     "str": "00",
+     "font": 0,
+     "flags": 4,
+     "x": 38,
+     "y": 5,
+     "color": 0,
+     "width": -1,
+     "page": 12,
+     "call_site": "102f368",
+     "helper": "text_printf_msg_page",
+     "msg_id": 1282,
+     "source": "%,02lu"
+    },
+    {
+     "t_ms": 3280,
+     "str": "0-WAY",
+     "font": 1,
+     "flags": 4,
+     "x": 39,
+     "y": 38,
+     "color": 0,
+     "width": -1,
+     "page": 12,
+     "call_site": "102f5a4",
+     "helper": "text_printf_msg_page",
+     "msg_id": 1745,
+     "source": "%d-WAY"
+    },
+    {
+     "t_ms": 3280,
+     "str": "COMBO",
+     "font": 1,
+     "flags": 4,
+     "x": 39,
+     "y": 44,
+     "color": 0,
+     "width": -1,
+     "page": 12,
+     "call_site": "102f61c",
+     "helper": "text_printf_msg_page",
+     "msg_id": 1746,
+     "source": "COMBO"
+    },
+    {
+     "t_ms": 3280,
+     "str": "0 COMBOS",
+     "font": 1,
+     "flags": 4,
+     "x": 39,
+     "y": 44,
+     "color": 0,
+     "width": -1,
+     "page": 12,
+     "call_site": "102f6c8",
+     "helper": "text_printf_msg_page",
+     "msg_id": 1747,
+     "source": "%d COMBO%P1//S/%"
+    }
+   ]
+  },
+  {
+   "t_ms": 3328,
+   "fg": 13,
+   "bg": 14,
+   "images": [
+    {
+     "t_ms": 3328,
+     "img": 2105,
+     "page": 13,
+     "x": 41,
+     "y": 0,
+     "fn": null,
+     "lr": "1017e28"
+    }
+   ],
+   "texts": [
+    {
+     "t_ms": 3328,
+     "str": "00",
+     "font": 0,
+     "flags": 4,
+     "x": 38,
+     "y": 36,
+     "color": 8449868,
+     "width": -1,
+     "page": 14,
+     "call_site": "102f2e8",
+     "helper": "text_printf_msg_page",
+     "msg_id": 1282,
+     "source": "%,02lu"
+    },
+    {
+     "t_ms": 3328,
+     "str": "00",
+     "font": 0,
+     "flags": 4,
+     "x": 38,
+     "y": 5,
+     "color": 0,
+     "width": -1,
+     "page": 14,
+     "call_site": "102f368",
+     "helper": "text_printf_msg_page",
+     "msg_id": 1282,
+     "source": "%,02lu"
+    },
+    {
+     "t_ms": 3328,
+     "str": "0-WAY",
+     "font": 1,
+     "flags": 4,
+     "x": 39,
+     "y": 38,
+     "color": 0,
+     "width": -1,
+     "page": 14,
+     "call_site": "102f5a4",
+     "helper": "text_printf_msg_page",
+     "msg_id": 1745,
+     "source": "%d-WAY"
+    },
+    {
+     "t_ms": 3328,
+     "str": "COMBO",
+     "font": 1,
+     "flags": 4,
+     "x": 39,
+     "y": 44,
+     "color": 0,
+     "width": -1,
+     "page": 14,
+     "call_site": "102f61c",
+     "helper": "text_printf_msg_page",
+     "msg_id": 1746,
+     "source": "COMBO"
+    },
+    {
+     "t_ms": 3328,
+     "str": "0 COMBOS",
+     "font": 1,
+     "flags": 4,
+     "x": 39,
+     "y": 44,
+     "color": 0,
+     "width": -1,
+     "page": 14,
+     "call_site": "102f6c8",
+     "helper": "text_printf_msg_page",
+     "msg_id": 1747,
+     "source": "%d COMBO%P1//S/%"
+    }
+   ]
+  },
+  {
+   "t_ms": 3376,
+   "fg": 15,
+   "bg": 16,
+   "images": [
+    {
+     "t_ms": 3376,
+     "img": 2106,
+     "page": 15,
+     "x": 41,
+     "y": 0,
+     "fn": null,
+     "lr": "1017e28"
+    }
+   ],
+   "texts": [
+    {
+     "t_ms": 3376,
+     "str": "00",
+     "font": 0,
+     "flags": 4,
+     "x": 38,
+     "y": 36,
+     "color": 8449868,
+     "width": -1,
+     "page": 16,
+     "call_site": "102f2e8",
+     "helper": "text_printf_msg_page",
+     "msg_id": 1282,
+     "source": "%,02lu"
+    },
+    {
+     "t_ms": 3376,
+     "str": "00",
+     "font": 0,
+     "flags": 4,
+     "x": 38,
+     "y": 5,
+     "color": 0,
+     "width": -1,
+     "page": 16,
+     "call_site": "102f368",
+     "helper": "text_printf_msg_page",
+     "msg_id": 1282,
+     "source": "%,02lu"
+    },
+    {
+     "t_ms": 3376,
+     "str": "0-WAY",
+     "font": 1,
+     "flags": 4,
+     "x": 39,
+     "y": 38,
+     "color": 0,
+     "width": -1,
+     "page": 16,
+     "call_site": "102f5a4",
+     "helper": "text_printf_msg_page",
+     "msg_id": 1745,
+     "source": "%d-WAY"
+    },
+    {
+     "t_ms": 3376,
+     "str": "COMBO",
+     "font": 1,
+     "flags": 4,
+     "x": 39,
+     "y": 44,
+     "color": 0,
+     "width": -1,
+     "page": 16,
+     "call_site": "102f61c",
+     "helper": "text_printf_msg_page",
+     "msg_id": 1746,
+     "source": "COMBO"
+    },
+    {
+     "t_ms": 3376,
+     "str": "0 COMBOS",
+     "font": 1,
+     "flags": 4,
+     "x": 39,
+     "y": 44,
+     "color": 0,
+     "width": -1,
+     "page": 16,
+     "call_site": "102f6c8",
+     "helper": "text_printf_msg_page",
+     "msg_id": 1747,
+     "source": "%d COMBO%P1//S/%"
+    }
+   ]
+  },
+  {
+   "t_ms": 3424,
+   "fg": 17,
+   "bg": 0,
+   "images": [
+    {
+     "t_ms": 3424,
+     "img": 2107,
+     "page": 17,
+     "x": 41,
+     "y": 0,
+     "fn": null,
+     "lr": "1017e28"
+    }
+   ],
+   "texts": [
+    {
+     "t_ms": 3424,
+     "str": "00",
+     "font": 0,
+     "flags": 4,
+     "x": 38,
+     "y": 36,
+     "color": 8449868,
+     "width": -1,
+     "page": 0,
+     "call_site": "102f2e8",
+     "helper": "text_printf_msg_page",
+     "msg_id": 1282,
+     "source": "%,02lu"
+    },
+    {
+     "t_ms": 3424,
+     "str": "00",
+     "font": 0,
+     "flags": 4,
+     "x": 38,
+     "y": 5,
+     "color": 0,
+     "width": -1,
+     "page": 0,
+     "call_site": "102f368",
+     "helper": "text_printf_msg_page",
+     "msg_id": 1282,
+     "source": "%,02lu"
+    },
+    {
+     "t_ms": 3424,
+     "str": "0-WAY",
+     "font": 1,
+     "flags": 4,
+     "x": 39,
+     "y": 38,
+     "color": 0,
+     "width": -1,
+     "page": 0,
+     "call_site": "102f5a4",
+     "helper": "text_printf_msg_page",
+     "msg_id": 1745,
+     "source": "%d-WAY"
+    },
+    {
+     "t_ms": 3424,
+     "str": "COMBO",
+     "font": 1,
+     "flags": 4,
+     "x": 39,
+     "y": 44,
+     "color": 0,
+     "width": -1,
+     "page": 0,
+     "call_site": "102f61c",
+     "helper": "text_printf_msg_page",
+     "msg_id": 1746,
+     "source": "COMBO"
+    },
+    {
+     "t_ms": 3424,
+     "str": "0 COMBOS",
+     "font": 1,
+     "flags": 4,
+     "x": 39,
+     "y": 44,
+     "color": 0,
+     "width": -1,
+     "page": 0,
+     "call_site": "102f6c8",
+     "helper": "text_printf_msg_page",
+     "msg_id": 1747,
+     "source": "%d COMBO%P1//S/%"
+    }
+   ]
+  },
+  {
+   "t_ms": 3472,
+   "fg": 1,
+   "bg": 2,
+   "images": [
+    {
+     "t_ms": 3472,
+     "img": 2108,
+     "page": 1,
+     "x": 41,
+     "y": 0,
+     "fn": null,
+     "lr": "1017e28"
+    }
+   ],
+   "texts": [
+    {
+     "t_ms": 3472,
+     "str": "00",
+     "font": 0,
+     "flags": 4,
+     "x": 38,
+     "y": 36,
+     "color": 8449868,
+     "width": -1,
+     "page": 2,
+     "call_site": "102f2e8",
+     "helper": "text_printf_msg_page",
+     "msg_id": 1282,
+     "source": "%,02lu"
+    },
+    {
+     "t_ms": 3472,
+     "str": "00",
+     "font": 0,
+     "flags": 4,
+     "x": 38,
+     "y": 5,
+     "color": 0,
+     "width": -1,
+     "page": 2,
+     "call_site": "102f368",
+     "helper": "text_printf_msg_page",
+     "msg_id": 1282,
+     "source": "%,02lu"
+    },
+    {
+     "t_ms": 3472,
+     "str": "0-WAY",
+     "font": 1,
+     "flags": 4,
+     "x": 39,
+     "y": 38,
+     "color": 0,
+     "width": -1,
+     "page": 2,
+     "call_site": "102f5a4",
+     "helper": "text_printf_msg_page",
+     "msg_id": 1745,
+     "source": "%d-WAY"
+    },
+    {
+     "t_ms": 3472,
+     "str": "COMBO",
+     "font": 1,
+     "flags": 4,
+     "x": 39,
+     "y": 44,
+     "color": 0,
+     "width": -1,
+     "page": 2,
+     "call_site": "102f61c",
+     "helper": "text_printf_msg_page",
+     "msg_id": 1746,
+     "source": "COMBO"
+    },
+    {
+     "t_ms": 3472,
+     "str": "0 COMBOS",
+     "font": 1,
+     "flags": 4,
+     "x": 39,
+     "y": 44,
+     "color": 0,
+     "width": -1,
+     "page": 2,
+     "call_site": "102f6c8",
+     "helper": "text_printf_msg_page",
+     "msg_id": 1747,
+     "source": "%d COMBO%P1//S/%"
+    }
+   ]
+  },
+  {
+   "t_ms": 3520,
+   "fg": 3,
+   "bg": 4,
+   "images": [
+    {
+     "t_ms": 3520,
+     "img": 2109,
+     "page": 3,
+     "x": 41,
+     "y": 0,
+     "fn": null,
+     "lr": "1017e28"
+    }
+   ],
+   "texts": [
+    {
+     "t_ms": 3520,
+     "str": "00",
+     "font": 0,
+     "flags": 4,
+     "x": 38,
+     "y": 36,
+     "color": 8449868,
+     "width": -1,
+     "page": 4,
+     "call_site": "102f2e8",
+     "helper": "text_printf_msg_page",
+     "msg_id": 1282,
+     "source": "%,02lu"
+    },
+    {
+     "t_ms": 3520,
+     "str": "00",
+     "font": 0,
+     "flags": 4,
+     "x": 38,
+     "y": 5,
+     "color": 0,
+     "width": -1,
+     "page": 4,
+     "call_site": "102f368",
+     "helper": "text_printf_msg_page",
+     "msg_id": 1282,
+     "source": "%,02lu"
+    },
+    {
+     "t_ms": 3520,
+     "str": "0-WAY",
+     "font": 1,
+     "flags": 4,
+     "x": 39,
+     "y": 38,
+     "color": 0,
+     "width": -1,
+     "page": 4,
+     "call_site": "102f5a4",
+     "helper": "text_printf_msg_page",
+     "msg_id": 1745,
+     "source": "%d-WAY"
+    },
+    {
+     "t_ms": 3520,
+     "str": "COMBO",
+     "font": 1,
+     "flags": 4,
+     "x": 39,
+     "y": 44,
+     "color": 0,
+     "width": -1,
+     "page": 4,
+     "call_site": "102f61c",
+     "helper": "text_printf_msg_page",
+     "msg_id": 1746,
+     "source": "COMBO"
+    },
+    {
+     "t_ms": 3520,
+     "str": "0 COMBOS",
+     "font": 1,
+     "flags": 4,
+     "x": 39,
+     "y": 44,
+     "color": 0,
+     "width": -1,
+     "page": 4,
+     "call_site": "102f6c8",
+     "helper": "text_printf_msg_page",
+     "msg_id": 1747,
+     "source": "%d COMBO%P1//S/%"
+    }
+   ]
+  },
+  {
+   "t_ms": 3568,
+   "fg": 5,
+   "bg": 6,
+   "images": [
+    {
+     "t_ms": 3568,
+     "img": 2110,
+     "page": 5,
+     "x": 41,
+     "y": 0,
+     "fn": null,
+     "lr": "1017e28"
+    }
+   ],
+   "texts": [
+    {
+     "t_ms": 3568,
+     "str": "00",
+     "font": 0,
+     "flags": 4,
+     "x": 38,
+     "y": 36,
+     "color": 8449868,
+     "width": -1,
+     "page": 6,
+     "call_site": "102f2e8",
+     "helper": "text_printf_msg_page",
+     "msg_id": 1282,
+     "source": "%,02lu"
+    },
+    {
+     "t_ms": 3568,
+     "str": "00",
+     "font": 0,
+     "flags": 4,
+     "x": 38,
+     "y": 5,
+     "color": 0,
+     "width": -1,
+     "page": 6,
+     "call_site": "102f368",
+     "helper": "text_printf_msg_page",
+     "msg_id": 1282,
+     "source": "%,02lu"
+    },
+    {
+     "t_ms": 3568,
+     "str": "0-WAY",
+     "font": 1,
+     "flags": 4,
+     "x": 39,
+     "y": 38,
+     "color": 0,
+     "width": -1,
+     "page": 6,
+     "call_site": "102f5a4",
+     "helper": "text_printf_msg_page",
+     "msg_id": 1745,
+     "source": "%d-WAY"
+    },
+    {
+     "t_ms": 3568,
+     "str": "COMBO",
+     "font": 1,
+     "flags": 4,
+     "x": 39,
+     "y": 44,
+     "color": 0,
+     "width": -1,
+     "page": 6,
+     "call_site": "102f61c",
+     "helper": "text_printf_msg_page",
+     "msg_id": 1746,
+     "source": "COMBO"
+    },
+    {
+     "t_ms": 3568,
+     "str": "0 COMBOS",
+     "font": 1,
+     "flags": 4,
+     "x": 39,
+     "y": 44,
+     "color": 0,
+     "width": -1,
+     "page": 6,
+     "call_site": "102f6c8",
+     "helper": "text_printf_msg_page",
+     "msg_id": 1747,
+     "source": "%d COMBO%P1//S/%"
+    }
+   ]
+  },
+  {
+   "t_ms": 3616,
+   "fg": 7,
+   "bg": 8,
+   "images": [
+    {
+     "t_ms": 3616,
+     "img": 2111,
+     "page": 7,
+     "x": 41,
+     "y": 0,
+     "fn": null,
+     "lr": "1017e28"
+    }
+   ],
+   "texts": [
+    {
+     "t_ms": 3616,
+     "str": "00",
+     "font": 0,
+     "flags": 4,
+     "x": 38,
+     "y": 36,
+     "color": 8449868,
+     "width": -1,
+     "page": 8,
+     "call_site": "102f2e8",
+     "helper": "text_printf_msg_page",
+     "msg_id": 1282,
+     "source": "%,02lu"
+    },
+    {
+     "t_ms": 3616,
+     "str": "00",
+     "font": 0,
+     "flags": 4,
+     "x": 38,
+     "y": 5,
+     "color": 0,
+     "width": -1,
+     "page": 8,
+     "call_site": "102f368",
+     "helper": "text_printf_msg_page",
+     "msg_id": 1282,
+     "source": "%,02lu"
+    },
+    {
+     "t_ms": 3616,
+     "str": "0-WAY",
+     "font": 1,
+     "flags": 4,
+     "x": 39,
+     "y": 38,
+     "color": 0,
+     "width": -1,
+     "page": 8,
+     "call_site": "102f5a4",
+     "helper": "text_printf_msg_page",
+     "msg_id": 1745,
+     "source": "%d-WAY"
+    },
+    {
+     "t_ms": 3616,
+     "str": "COMBO",
+     "font": 1,
+     "flags": 4,
+     "x": 39,
+     "y": 44,
+     "color": 0,
+     "width": -1,
+     "page": 8,
+     "call_site": "102f61c",
+     "helper": "text_printf_msg_page",
+     "msg_id": 1746,
+     "source": "COMBO"
+    },
+    {
+     "t_ms": 3616,
+     "str": "0 COMBOS",
+     "font": 1,
+     "flags": 4,
+     "x": 39,
+     "y": 44,
+     "color": 0,
+     "width": -1,
+     "page": 8,
+     "call_site": "102f6c8",
+     "helper": "text_printf_msg_page",
+     "msg_id": 1747,
+     "source": "%d COMBO%P1//S/%"
+    }
+   ]
+  },
+  {
+   "t_ms": 3664,
+   "fg": 9,
+   "bg": 10,
+   "images": [
+    {
+     "t_ms": 3664,
+     "img": 2112,
+     "page": 9,
+     "x": 41,
+     "y": 0,
+     "fn": null,
+     "lr": "1017e28"
+    }
+   ],
+   "texts": [
+    {
+     "t_ms": 3664,
+     "str": "00",
+     "font": 0,
+     "flags": 4,
+     "x": 38,
+     "y": 36,
+     "color": 8449868,
+     "width": -1,
+     "page": 10,
+     "call_site": "102f2e8",
+     "helper": "text_printf_msg_page",
+     "msg_id": 1282,
+     "source": "%,02lu"
+    },
+    {
+     "t_ms": 3664,
+     "str": "00",
+     "font": 0,
+     "flags": 4,
+     "x": 38,
+     "y": 5,
+     "color": 0,
+     "width": -1,
+     "page": 10,
+     "call_site": "102f368",
+     "helper": "text_printf_msg_page",
+     "msg_id": 1282,
+     "source": "%,02lu"
+    },
+    {
+     "t_ms": 3664,
+     "str": "0-WAY",
+     "font": 1,
+     "flags": 4,
+     "x": 39,
+     "y": 38,
+     "color": 0,
+     "width": -1,
+     "page": 10,
+     "call_site": "102f5a4",
+     "helper": "text_printf_msg_page",
+     "msg_id": 1745,
+     "source": "%d-WAY"
+    },
+    {
+     "t_ms": 3664,
+     "str": "COMBO",
+     "font": 1,
+     "flags": 4,
+     "x": 39,
+     "y": 44,
+     "color": 0,
+     "width": -1,
+     "page": 10,
+     "call_site": "102f61c",
+     "helper": "text_printf_msg_page",
+     "msg_id": 1746,
+     "source": "COMBO"
+    },
+    {
+     "t_ms": 3664,
+     "str": "0 COMBOS",
+     "font": 1,
+     "flags": 4,
+     "x": 39,
+     "y": 44,
+     "color": 0,
+     "width": -1,
+     "page": 10,
+     "call_site": "102f6c8",
+     "helper": "text_printf_msg_page",
+     "msg_id": 1747,
+     "source": "%d COMBO%P1//S/%"
+    }
+   ]
+  },
+  {
+   "t_ms": 3712,
+   "fg": 11,
+   "bg": 12,
+   "images": [
+    {
+     "t_ms": 3712,
+     "img": 2113,
+     "page": 11,
+     "x": 41,
+     "y": 0,
+     "fn": null,
+     "lr": "1017e28"
+    }
+   ],
+   "texts": [
+    {
+     "t_ms": 3712,
+     "str": "00",
+     "font": 0,
+     "flags": 4,
+     "x": 38,
+     "y": 36,
+     "color": 8449868,
+     "width": -1,
+     "page": 12,
+     "call_site": "102f2e8",
+     "helper": "text_printf_msg_page",
+     "msg_id": 1282,
+     "source": "%,02lu"
+    },
+    {
+     "t_ms": 3712,
+     "str": "00",
+     "font": 0,
+     "flags": 4,
+     "x": 38,
+     "y": 5,
+     "color": 0,
+     "width": -1,
+     "page": 12,
+     "call_site": "102f368",
+     "helper": "text_printf_msg_page",
+     "msg_id": 1282,
+     "source": "%,02lu"
+    },
+    {
+     "t_ms": 3712,
+     "str": "0-WAY",
+     "font": 1,
+     "flags": 4,
+     "x": 39,
+     "y": 38,
+     "color": 0,
+     "width": -1,
+     "page": 12,
+     "call_site": "102f5a4",
+     "helper": "text_printf_msg_page",
+     "msg_id": 1745,
+     "source": "%d-WAY"
+    },
+    {
+     "t_ms": 3712,
+     "str": "COMBO",
+     "font": 1,
+     "flags": 4,
+     "x": 39,
+     "y": 44,
+     "color": 0,
+     "width": -1,
+     "page": 12,
+     "call_site": "102f61c",
+     "helper": "text_printf_msg_page",
+     "msg_id": 1746,
+     "source": "COMBO"
+    },
+    {
+     "t_ms": 3712,
+     "str": "0 COMBOS",
+     "font": 1,
+     "flags": 4,
+     "x": 39,
+     "y": 44,
+     "color": 0,
+     "width": -1,
+     "page": 12,
+     "call_site": "102f6c8",
+     "helper": "text_printf_msg_page",
+     "msg_id": 1747,
+     "source": "%d COMBO%P1//S/%"
+    }
+   ]
+  },
+  {
+   "t_ms": 3760,
+   "fg": 13,
+   "bg": 14,
+   "images": [
+    {
+     "t_ms": 3760,
+     "img": 2114,
+     "page": 13,
+     "x": 41,
+     "y": 0,
+     "fn": null,
+     "lr": "1017e28"
+    }
+   ],
+   "texts": [
+    {
+     "t_ms": 3760,
+     "str": "00",
+     "font": 0,
+     "flags": 4,
+     "x": 38,
+     "y": 36,
+     "color": 8449868,
+     "width": -1,
+     "page": 14,
+     "call_site": "102f2e8",
+     "helper": "text_printf_msg_page",
+     "msg_id": 1282,
+     "source": "%,02lu"
+    },
+    {
+     "t_ms": 3760,
+     "str": "00",
+     "font": 0,
+     "flags": 4,
+     "x": 38,
+     "y": 5,
+     "color": 0,
+     "width": -1,
+     "page": 14,
+     "call_site": "102f368",
+     "helper": "text_printf_msg_page",
+     "msg_id": 1282,
+     "source": "%,02lu"
+    },
+    {
+     "t_ms": 3760,
+     "str": "0-WAY",
+     "font": 1,
+     "flags": 4,
+     "x": 39,
+     "y": 38,
+     "color": 0,
+     "width": -1,
+     "page": 14,
+     "call_site": "102f5a4",
+     "helper": "text_printf_msg_page",
+     "msg_id": 1745,
+     "source": "%d-WAY"
+    },
+    {
+     "t_ms": 3760,
+     "str": "COMBO",
+     "font": 1,
+     "flags": 4,
+     "x": 39,
+     "y": 44,
+     "color": 0,
+     "width": -1,
+     "page": 14,
+     "call_site": "102f61c",
+     "helper": "text_printf_msg_page",
+     "msg_id": 1746,
+     "source": "COMBO"
+    },
+    {
+     "t_ms": 3760,
+     "str": "0 COMBOS",
+     "font": 1,
+     "flags": 4,
+     "x": 39,
+     "y": 44,
+     "color": 0,
+     "width": -1,
+     "page": 14,
+     "call_site": "102f6c8",
+     "helper": "text_printf_msg_page",
+     "msg_id": 1747,
+     "source": "%d COMBO%P1//S/%"
+    }
+   ]
+  },
+  {
+   "t_ms": 3808,
+   "fg": 15,
+   "bg": 16,
+   "images": [
+    {
+     "t_ms": 3808,
+     "img": 2115,
+     "page": 15,
+     "x": 41,
+     "y": 0,
+     "fn": null,
+     "lr": "1017e28"
+    }
+   ],
+   "texts": [
+    {
+     "t_ms": 3808,
+     "str": "00",
+     "font": 0,
+     "flags": 4,
+     "x": 38,
+     "y": 36,
+     "color": 8449868,
+     "width": -1,
+     "page": 16,
+     "call_site": "102f2e8",
+     "helper": "text_printf_msg_page",
+     "msg_id": 1282,
+     "source": "%,02lu"
+    },
+    {
+     "t_ms": 3808,
+     "str": "00",
+     "font": 0,
+     "flags": 4,
+     "x": 38,
+     "y": 5,
+     "color": 0,
+     "width": -1,
+     "page": 16,
+     "call_site": "102f368",
+     "helper": "text_printf_msg_page",
+     "msg_id": 1282,
+     "source": "%,02lu"
+    },
+    {
+     "t_ms": 3808,
+     "str": "0-WAY",
+     "font": 1,
+     "flags": 4,
+     "x": 39,
+     "y": 38,
+     "color": 0,
+     "width": -1,
+     "page": 16,
+     "call_site": "102f5a4",
+     "helper": "text_printf_msg_page",
+     "msg_id": 1745,
+     "source": "%d-WAY"
+    },
+    {
+     "t_ms": 3808,
+     "str": "COMBO",
+     "font": 1,
+     "flags": 4,
+     "x": 39,
+     "y": 44,
+     "color": 0,
+     "width": -1,
+     "page": 16,
+     "call_site": "102f61c",
+     "helper": "text_printf_msg_page",
+     "msg_id": 1746,
+     "source": "COMBO"
+    },
+    {
+     "t_ms": 3808,
+     "str": "0 COMBOS",
+     "font": 1,
+     "flags": 4,
+     "x": 39,
+     "y": 44,
+     "color": 0,
+     "width": -1,
+     "page": 16,
+     "call_site": "102f6c8",
+     "helper": "text_printf_msg_page",
+     "msg_id": 1747,
+     "source": "%d COMBO%P1//S/%"
+    }
+   ]
+  },
+  {
+   "t_ms": 3856,
+   "fg": 17,
+   "bg": 0,
+   "images": [
+    {
+     "t_ms": 3856,
+     "img": 2116,
+     "page": 17,
+     "x": 41,
+     "y": 0,
+     "fn": null,
+     "lr": "1017e28"
+    }
+   ],
+   "texts": [
+    {
+     "t_ms": 3856,
+     "str": "00",
+     "font": 0,
+     "flags": 4,
+     "x": 38,
+     "y": 36,
+     "color": 8449868,
+     "width": -1,
+     "page": 0,
+     "call_site": "102f2e8",
+     "helper": "text_printf_msg_page",
+     "msg_id": 1282,
+     "source": "%,02lu"
+    },
+    {
+     "t_ms": 3856,
+     "str": "00",
+     "font": 0,
+     "flags": 4,
+     "x": 38,
+     "y": 5,
+     "color": 0,
+     "width": -1,
+     "page": 0,
+     "call_site": "102f368",
+     "helper": "text_printf_msg_page",
+     "msg_id": 1282,
+     "source": "%,02lu"
+    },
+    {
+     "t_ms": 3856,
+     "str": "0-WAY",
+     "font": 1,
+     "flags": 4,
+     "x": 39,
+     "y": 38,
+     "color": 0,
+     "width": -1,
+     "page": 0,
+     "call_site": "102f5a4",
+     "helper": "text_printf_msg_page",
+     "msg_id": 1745,
+     "source": "%d-WAY"
+    },
+    {
+     "t_ms": 3856,
+     "str": "COMBO",
+     "font": 1,
+     "flags": 4,
+     "x": 39,
+     "y": 44,
+     "color": 0,
+     "width": -1,
+     "page": 0,
+     "call_site": "102f61c",
+     "helper": "text_printf_msg_page",
+     "msg_id": 1746,
+     "source": "COMBO"
+    },
+    {
+     "t_ms": 3856,
+     "str": "0 COMBOS",
+     "font": 1,
+     "flags": 4,
+     "x": 39,
+     "y": 44,
+     "color": 0,
+     "width": -1,
+     "page": 0,
+     "call_site": "102f6c8",
+     "helper": "text_printf_msg_page",
+     "msg_id": 1747,
+     "source": "%d COMBO%P1//S/%"
+    }
+   ]
+  },
+  {
+   "t_ms": 3904,
+   "fg": 1,
+   "bg": 2,
+   "images": [
+    {
+     "t_ms": 3904,
+     "img": 2117,
+     "page": 1,
+     "x": 41,
+     "y": 0,
+     "fn": null,
+     "lr": "1017e28"
+    }
+   ],
+   "texts": [
+    {
+     "t_ms": 3904,
+     "str": "00",
+     "font": 0,
+     "flags": 4,
+     "x": 38,
+     "y": 36,
+     "color": 8449868,
+     "width": -1,
+     "page": 2,
+     "call_site": "102f2e8",
+     "helper": "text_printf_msg_page",
+     "msg_id": 1282,
+     "source": "%,02lu"
+    },
+    {
+     "t_ms": 3904,
+     "str": "00",
+     "font": 0,
+     "flags": 4,
+     "x": 38,
+     "y": 5,
+     "color": 0,
+     "width": -1,
+     "page": 2,
+     "call_site": "102f368",
+     "helper": "text_printf_msg_page",
+     "msg_id": 1282,
+     "source": "%,02lu"
+    },
+    {
+     "t_ms": 3904,
+     "str": "0-WAY",
+     "font": 1,
+     "flags": 4,
+     "x": 39,
+     "y": 38,
+     "color": 0,
+     "width": -1,
+     "page": 2,
+     "call_site": "102f5a4",
+     "helper": "text_printf_msg_page",
+     "msg_id": 1745,
+     "source": "%d-WAY"
+    },
+    {
+     "t_ms": 3904,
+     "str": "COMBO",
+     "font": 1,
+     "flags": 4,
+     "x": 39,
+     "y": 44,
+     "color": 0,
+     "width": -1,
+     "page": 2,
+     "call_site": "102f61c",
+     "helper": "text_printf_msg_page",
+     "msg_id": 1746,
+     "source": "COMBO"
+    },
+    {
+     "t_ms": 3904,
+     "str": "0 COMBOS",
+     "font": 1,
+     "flags": 4,
+     "x": 39,
+     "y": 44,
+     "color": 0,
+     "width": -1,
+     "page": 2,
+     "call_site": "102f6c8",
+     "helper": "text_printf_msg_page",
+     "msg_id": 1747,
+     "source": "%d COMBO%P1//S/%"
+    }
+   ]
+  },
+  {
+   "t_ms": 3952,
+   "fg": 3,
+   "bg": 4,
+   "images": [
+    {
+     "t_ms": 3952,
+     "img": 2118,
+     "page": 3,
+     "x": 41,
+     "y": 0,
+     "fn": null,
+     "lr": "1017e28"
+    }
+   ],
+   "texts": [
+    {
+     "t_ms": 3952,
+     "str": "00",
+     "font": 0,
+     "flags": 4,
+     "x": 38,
+     "y": 36,
+     "color": 8449868,
+     "width": -1,
+     "page": 4,
+     "call_site": "102f2e8",
+     "helper": "text_printf_msg_page",
+     "msg_id": 1282,
+     "source": "%,02lu"
+    },
+    {
+     "t_ms": 3952,
+     "str": "00",
+     "font": 0,
+     "flags": 4,
+     "x": 38,
+     "y": 5,
+     "color": 0,
+     "width": -1,
+     "page": 4,
+     "call_site": "102f368",
+     "helper": "text_printf_msg_page",
+     "msg_id": 1282,
+     "source": "%,02lu"
+    },
+    {
+     "t_ms": 3952,
+     "str": "0-WAY",
+     "font": 1,
+     "flags": 4,
+     "x": 39,
+     "y": 38,
+     "color": 0,
+     "width": -1,
+     "page": 4,
+     "call_site": "102f5a4",
+     "helper": "text_printf_msg_page",
+     "msg_id": 1745,
+     "source": "%d-WAY"
+    },
+    {
+     "t_ms": 3952,
+     "str": "COMBO",
+     "font": 1,
+     "flags": 4,
+     "x": 39,
+     "y": 44,
+     "color": 0,
+     "width": -1,
+     "page": 4,
+     "call_site": "102f61c",
+     "helper": "text_printf_msg_page",
+     "msg_id": 1746,
+     "source": "COMBO"
+    },
+    {
+     "t_ms": 3952,
+     "str": "0 COMBOS",
+     "font": 1,
+     "flags": 4,
+     "x": 39,
+     "y": 44,
+     "color": 0,
+     "width": -1,
+     "page": 4,
+     "call_site": "102f6c8",
+     "helper": "text_printf_msg_page",
+     "msg_id": 1747,
+     "source": "%d COMBO%P1//S/%"
+    }
+   ]
+  },
+  {
+   "t_ms": 4000,
+   "fg": 5,
+   "bg": 6,
+   "images": [
+    {
+     "t_ms": 4000,
+     "img": 2119,
+     "page": 5,
+     "x": 41,
+     "y": 0,
+     "fn": null,
+     "lr": "1017e28"
+    }
+   ],
+   "texts": [
+    {
+     "t_ms": 4000,
+     "str": "00",
+     "font": 0,
+     "flags": 4,
+     "x": 38,
+     "y": 36,
+     "color": 8449868,
+     "width": -1,
+     "page": 6,
+     "call_site": "102f2e8",
+     "helper": "text_printf_msg_page",
+     "msg_id": 1282,
+     "source": "%,02lu"
+    },
+    {
+     "t_ms": 4000,
+     "str": "00",
+     "font": 0,
+     "flags": 4,
+     "x": 38,
+     "y": 5,
+     "color": 0,
+     "width": -1,
+     "page": 6,
+     "call_site": "102f368",
+     "helper": "text_printf_msg_page",
+     "msg_id": 1282,
+     "source": "%,02lu"
+    },
+    {
+     "t_ms": 4000,
+     "str": "0-WAY",
+     "font": 1,
+     "flags": 4,
+     "x": 39,
+     "y": 38,
+     "color": 0,
+     "width": -1,
+     "page": 6,
+     "call_site": "102f5a4",
+     "helper": "text_printf_msg_page",
+     "msg_id": 1745,
+     "source": "%d-WAY"
+    },
+    {
+     "t_ms": 4000,
+     "str": "COMBO",
+     "font": 1,
+     "flags": 4,
+     "x": 39,
+     "y": 44,
+     "color": 0,
+     "width": -1,
+     "page": 6,
+     "call_site": "102f61c",
+     "helper": "text_printf_msg_page",
+     "msg_id": 1746,
+     "source": "COMBO"
+    },
+    {
+     "t_ms": 4000,
+     "str": "0 COMBOS",
+     "font": 1,
+     "flags": 4,
+     "x": 39,
+     "y": 44,
+     "color": 0,
+     "width": -1,
+     "page": 6,
+     "call_site": "102f6c8",
+     "helper": "text_printf_msg_page",
+     "msg_id": 1747,
+     "source": "%d COMBO%P1//S/%"
+    }
+   ]
+  },
+  {
+   "t_ms": 4048,
+   "fg": 7,
+   "bg": 8,
+   "images": [
+    {
+     "t_ms": 4048,
+     "img": 2120,
+     "page": 7,
+     "x": 41,
+     "y": 0,
+     "fn": null,
+     "lr": "1017e28"
+    }
+   ],
+   "texts": [
+    {
+     "t_ms": 4048,
+     "str": "00",
+     "font": 0,
+     "flags": 4,
+     "x": 38,
+     "y": 36,
+     "color": 8449868,
+     "width": -1,
+     "page": 8,
+     "call_site": "102f2e8",
+     "helper": "text_printf_msg_page",
+     "msg_id": 1282,
+     "source": "%,02lu"
+    },
+    {
+     "t_ms": 4048,
+     "str": "00",
+     "font": 0,
+     "flags": 4,
+     "x": 38,
+     "y": 5,
+     "color": 0,
+     "width": -1,
+     "page": 8,
+     "call_site": "102f368",
+     "helper": "text_printf_msg_page",
+     "msg_id": 1282,
+     "source": "%,02lu"
+    },
+    {
+     "t_ms": 4048,
+     "str": "0-WAY",
+     "font": 1,
+     "flags": 4,
+     "x": 39,
+     "y": 38,
+     "color": 0,
+     "width": -1,
+     "page": 8,
+     "call_site": "102f5a4",
+     "helper": "text_printf_msg_page",
+     "msg_id": 1745,
+     "source": "%d-WAY"
+    },
+    {
+     "t_ms": 4048,
+     "str": "COMBO",
+     "font": 1,
+     "flags": 4,
+     "x": 39,
+     "y": 44,
+     "color": 0,
+     "width": -1,
+     "page": 8,
+     "call_site": "102f61c",
+     "helper": "text_printf_msg_page",
+     "msg_id": 1746,
+     "source": "COMBO"
+    },
+    {
+     "t_ms": 4048,
+     "str": "0 COMBOS",
+     "font": 1,
+     "flags": 4,
+     "x": 39,
+     "y": 44,
+     "color": 0,
+     "width": -1,
+     "page": 8,
+     "call_site": "102f6c8",
+     "helper": "text_printf_msg_page",
+     "msg_id": 1747,
+     "source": "%d COMBO%P1//S/%"
+    }
+   ]
+  },
+  {
+   "t_ms": 4096,
+   "fg": 9,
+   "bg": 10,
+   "images": [
+    {
+     "t_ms": 4096,
+     "img": 2121,
+     "page": 9,
+     "x": 41,
+     "y": 0,
+     "fn": null,
+     "lr": "1017e28"
+    }
+   ],
+   "texts": [
+    {
+     "t_ms": 4096,
+     "str": "00",
+     "font": 0,
+     "flags": 4,
+     "x": 38,
+     "y": 36,
+     "color": 8449868,
+     "width": -1,
+     "page": 10,
+     "call_site": "102f2e8",
+     "helper": "text_printf_msg_page",
+     "msg_id": 1282,
+     "source": "%,02lu"
+    },
+    {
+     "t_ms": 4096,
+     "str": "00",
+     "font": 0,
+     "flags": 4,
+     "x": 38,
+     "y": 5,
+     "color": 0,
+     "width": -1,
+     "page": 10,
+     "call_site": "102f368",
+     "helper": "text_printf_msg_page",
+     "msg_id": 1282,
+     "source": "%,02lu"
+    },
+    {
+     "t_ms": 4096,
+     "str": "0-WAY",
+     "font": 1,
+     "flags": 4,
+     "x": 39,
+     "y": 38,
+     "color": 0,
+     "width": -1,
+     "page": 10,
+     "call_site": "102f5a4",
+     "helper": "text_printf_msg_page",
+     "msg_id": 1745,
+     "source": "%d-WAY"
+    },
+    {
+     "t_ms": 4096,
+     "str": "COMBO",
+     "font": 1,
+     "flags": 4,
+     "x": 39,
+     "y": 44,
+     "color": 0,
+     "width": -1,
+     "page": 10,
+     "call_site": "102f61c",
+     "helper": "text_printf_msg_page",
+     "msg_id": 1746,
+     "source": "COMBO"
+    },
+    {
+     "t_ms": 4096,
+     "str": "0 COMBOS",
+     "font": 1,
+     "flags": 4,
+     "x": 39,
+     "y": 44,
+     "color": 0,
+     "width": -1,
+     "page": 10,
+     "call_site": "102f6c8",
+     "helper": "text_printf_msg_page",
+     "msg_id": 1747,
+     "source": "%d COMBO%P1//S/%"
+    }
+   ]
+  },
+  {
+   "t_ms": 4144,
+   "fg": 11,
+   "bg": 12,
+   "images": [
+    {
+     "t_ms": 4144,
+     "img": 2122,
+     "page": 11,
+     "x": 41,
+     "y": 0,
+     "fn": null,
+     "lr": "1017e28"
+    }
+   ],
+   "texts": [
+    {
+     "t_ms": 4144,
+     "str": "00",
+     "font": 0,
+     "flags": 4,
+     "x": 38,
+     "y": 36,
+     "color": 8449868,
+     "width": -1,
+     "page": 12,
+     "call_site": "102f2e8",
+     "helper": "text_printf_msg_page",
+     "msg_id": 1282,
+     "source": "%,02lu"
+    },
+    {
+     "t_ms": 4144,
+     "str": "00",
+     "font": 0,
+     "flags": 4,
+     "x": 38,
+     "y": 5,
+     "color": 0,
+     "width": -1,
+     "page": 12,
+     "call_site": "102f368",
+     "helper": "text_printf_msg_page",
+     "msg_id": 1282,
+     "source": "%,02lu"
+    },
+    {
+     "t_ms": 4144,
+     "str": "0-WAY",
+     "font": 1,
+     "flags": 4,
+     "x": 39,
+     "y": 38,
+     "color": 0,
+     "width": -1,
+     "page": 12,
+     "call_site": "102f5a4",
+     "helper": "text_printf_msg_page",
+     "msg_id": 1745,
+     "source": "%d-WAY"
+    },
+    {
+     "t_ms": 4144,
+     "str": "COMBO",
+     "font": 1,
+     "flags": 4,
+     "x": 39,
+     "y": 44,
+     "color": 0,
+     "width": -1,
+     "page": 12,
+     "call_site": "102f61c",
+     "helper": "text_printf_msg_page",
+     "msg_id": 1746,
+     "source": "COMBO"
+    },
+    {
+     "t_ms": 4144,
+     "str": "0 COMBOS",
+     "font": 1,
+     "flags": 4,
+     "x": 39,
+     "y": 44,
+     "color": 0,
+     "width": -1,
+     "page": 12,
+     "call_site": "102f6c8",
+     "helper": "text_printf_msg_page",
+     "msg_id": 1747,
+     "source": "%d COMBO%P1//S/%"
+    }
+   ]
+  },
+  {
+   "t_ms": 4192,
+   "fg": 13,
+   "bg": 14,
+   "images": [
+    {
+     "t_ms": 4192,
+     "img": 2123,
+     "page": 13,
+     "x": 41,
+     "y": 0,
+     "fn": null,
+     "lr": "1017e28"
+    }
+   ],
+   "texts": [
+    {
+     "t_ms": 4192,
+     "str": "00",
+     "font": 0,
+     "flags": 4,
+     "x": 38,
+     "y": 36,
+     "color": 8449868,
+     "width": -1,
+     "page": 14,
+     "call_site": "102f2e8",
+     "helper": "text_printf_msg_page",
+     "msg_id": 1282,
+     "source": "%,02lu"
+    },
+    {
+     "t_ms": 4192,
+     "str": "00",
+     "font": 0,
+     "flags": 4,
+     "x": 38,
+     "y": 5,
+     "color": 0,
+     "width": -1,
+     "page": 14,
+     "call_site": "102f368",
+     "helper": "text_printf_msg_page",
+     "msg_id": 1282,
+     "source": "%,02lu"
+    },
+    {
+     "t_ms": 4192,
+     "str": "0-WAY",
+     "font": 1,
+     "flags": 4,
+     "x": 39,
+     "y": 38,
+     "color": 0,
+     "width": -1,
+     "page": 14,
+     "call_site": "102f5a4",
+     "helper": "text_printf_msg_page",
+     "msg_id": 1745,
+     "source": "%d-WAY"
+    },
+    {
+     "t_ms": 4192,
+     "str": "COMBO",
+     "font": 1,
+     "flags": 4,
+     "x": 39,
+     "y": 44,
+     "color": 0,
+     "width": -1,
+     "page": 14,
+     "call_site": "102f61c",
+     "helper": "text_printf_msg_page",
+     "msg_id": 1746,
+     "source": "COMBO"
+    },
+    {
+     "t_ms": 4192,
+     "str": "0 COMBOS",
+     "font": 1,
+     "flags": 4,
+     "x": 39,
+     "y": 44,
+     "color": 0,
+     "width": -1,
+     "page": 14,
+     "call_site": "102f6c8",
+     "helper": "text_printf_msg_page",
+     "msg_id": 1747,
+     "source": "%d COMBO%P1//S/%"
+    }
+   ]
+  },
+  {
+   "t_ms": 4240,
+   "fg": 15,
+   "bg": 16,
+   "images": [
+    {
+     "t_ms": 4240,
+     "img": 2124,
+     "page": 15,
+     "x": 41,
+     "y": 0,
+     "fn": null,
+     "lr": "1017e28"
+    }
+   ],
+   "texts": [
+    {
+     "t_ms": 4240,
+     "str": "00",
+     "font": 0,
+     "flags": 4,
+     "x": 38,
+     "y": 36,
+     "color": 8449868,
+     "width": -1,
+     "page": 16,
+     "call_site": "102f2e8",
+     "helper": "text_printf_msg_page",
+     "msg_id": 1282,
+     "source": "%,02lu"
+    },
+    {
+     "t_ms": 4240,
+     "str": "00",
+     "font": 0,
+     "flags": 4,
+     "x": 38,
+     "y": 5,
+     "color": 0,
+     "width": -1,
+     "page": 16,
+     "call_site": "102f368",
+     "helper": "text_printf_msg_page",
+     "msg_id": 1282,
+     "source": "%,02lu"
+    },
+    {
+     "t_ms": 4240,
+     "str": "0-WAY",
+     "font": 1,
+     "flags": 4,
+     "x": 39,
+     "y": 38,
+     "color": 0,
+     "width": -1,
+     "page": 16,
+     "call_site": "102f5a4",
+     "helper": "text_printf_msg_page",
+     "msg_id": 1745,
+     "source": "%d-WAY"
+    },
+    {
+     "t_ms": 4240,
+     "str": "COMBO",
+     "font": 1,
+     "flags": 4,
+     "x": 39,
+     "y": 44,
+     "color": 0,
+     "width": -1,
+     "page": 16,
+     "call_site": "102f61c",
+     "helper": "text_printf_msg_page",
+     "msg_id": 1746,
+     "source": "COMBO"
+    },
+    {
+     "t_ms": 4240,
+     "str": "0 COMBOS",
+     "font": 1,
+     "flags": 4,
+     "x": 39,
+     "y": 44,
+     "color": 0,
+     "width": -1,
+     "page": 16,
+     "call_site": "102f6c8",
+     "helper": "text_printf_msg_page",
+     "msg_id": 1747,
+     "source": "%d COMBO%P1//S/%"
+    }
+   ]
+  },
+  {
+   "t_ms": 4288,
+   "fg": 17,
+   "bg": 0,
+   "images": [
+    {
+     "t_ms": 4288,
+     "img": 2125,
+     "page": 17,
+     "x": 41,
+     "y": 0,
+     "fn": null,
+     "lr": "1017e28"
+    }
+   ],
+   "texts": [
+    {
+     "t_ms": 4288,
+     "str": "00",
+     "font": 0,
+     "flags": 4,
+     "x": 38,
+     "y": 36,
+     "color": 8449868,
+     "width": -1,
+     "page": 0,
+     "call_site": "102f2e8",
+     "helper": "text_printf_msg_page",
+     "msg_id": 1282,
+     "source": "%,02lu"
+    },
+    {
+     "t_ms": 4288,
+     "str": "00",
+     "font": 0,
+     "flags": 4,
+     "x": 38,
+     "y": 5,
+     "color": 0,
+     "width": -1,
+     "page": 0,
+     "call_site": "102f368",
+     "helper": "text_printf_msg_page",
+     "msg_id": 1282,
+     "source": "%,02lu"
+    },
+    {
+     "t_ms": 4288,
+     "str": "0-WAY",
+     "font": 1,
+     "flags": 4,
+     "x": 39,
+     "y": 38,
+     "color": 0,
+     "width": -1,
+     "page": 0,
+     "call_site": "102f5a4",
+     "helper": "text_printf_msg_page",
+     "msg_id": 1745,
+     "source": "%d-WAY"
+    },
+    {
+     "t_ms": 4288,
+     "str": "COMBO",
+     "font": 1,
+     "flags": 4,
+     "x": 39,
+     "y": 44,
+     "color": 0,
+     "width": -1,
+     "page": 0,
+     "call_site": "102f61c",
+     "helper": "text_printf_msg_page",
+     "msg_id": 1746,
+     "source": "COMBO"
+    },
+    {
+     "t_ms": 4288,
+     "str": "0 COMBOS",
+     "font": 1,
+     "flags": 4,
+     "x": 39,
+     "y": 44,
+     "color": 0,
+     "width": -1,
+     "page": 0,
+     "call_site": "102f6c8",
+     "helper": "text_printf_msg_page",
+     "msg_id": 1747,
+     "source": "%d COMBO%P1//S/%"
+    }
+   ]
+  },
+  {
+   "t_ms": 4336,
+   "fg": 1,
+   "bg": 2,
+   "images": [
+    {
+     "t_ms": 4336,
+     "img": 2126,
+     "page": 1,
+     "x": 41,
+     "y": 0,
+     "fn": null,
+     "lr": "1017e28"
+    }
+   ],
+   "texts": [
+    {
+     "t_ms": 4336,
+     "str": "00",
+     "font": 0,
+     "flags": 4,
+     "x": 38,
+     "y": 36,
+     "color": 8449868,
+     "width": -1,
+     "page": 2,
+     "call_site": "102f2e8",
+     "helper": "text_printf_msg_page",
+     "msg_id": 1282,
+     "source": "%,02lu"
+    },
+    {
+     "t_ms": 4336,
+     "str": "00",
+     "font": 0,
+     "flags": 4,
+     "x": 38,
+     "y": 5,
+     "color": 0,
+     "width": -1,
+     "page": 2,
+     "call_site": "102f368",
+     "helper": "text_printf_msg_page",
+     "msg_id": 1282,
+     "source": "%,02lu"
+    },
+    {
+     "t_ms": 4336,
+     "str": "0-WAY",
+     "font": 1,
+     "flags": 4,
+     "x": 39,
+     "y": 38,
+     "color": 0,
+     "width": -1,
+     "page": 2,
+     "call_site": "102f5a4",
+     "helper": "text_printf_msg_page",
+     "msg_id": 1745,
+     "source": "%d-WAY"
+    },
+    {
+     "t_ms": 4336,
+     "str": "COMBO",
+     "font": 1,
+     "flags": 4,
+     "x": 39,
+     "y": 44,
+     "color": 0,
+     "width": -1,
+     "page": 2,
+     "call_site": "102f61c",
+     "helper": "text_printf_msg_page",
+     "msg_id": 1746,
+     "source": "COMBO"
+    },
+    {
+     "t_ms": 4336,
+     "str": "0 COMBOS",
+     "font": 1,
+     "flags": 4,
+     "x": 39,
+     "y": 44,
+     "color": 0,
+     "width": -1,
+     "page": 2,
+     "call_site": "102f6c8",
+     "helper": "text_printf_msg_page",
+     "msg_id": 1747,
+     "source": "%d COMBO%P1//S/%"
+    }
+   ]
+  },
+  {
+   "t_ms": 4384,
+   "fg": 3,
+   "bg": 4,
+   "images": [
+    {
+     "t_ms": 4384,
+     "img": 2127,
+     "page": 3,
+     "x": 41,
+     "y": 0,
+     "fn": null,
+     "lr": "1017e28"
+    }
+   ],
+   "texts": [
+    {
+     "t_ms": 4384,
+     "str": "00",
+     "font": 0,
+     "flags": 4,
+     "x": 38,
+     "y": 36,
+     "color": 8449868,
+     "width": -1,
+     "page": 4,
+     "call_site": "102f2e8",
+     "helper": "text_printf_msg_page",
+     "msg_id": 1282,
+     "source": "%,02lu"
+    },
+    {
+     "t_ms": 4384,
+     "str": "00",
+     "font": 0,
+     "flags": 4,
+     "x": 38,
+     "y": 5,
+     "color": 0,
+     "width": -1,
+     "page": 4,
+     "call_site": "102f368",
+     "helper": "text_printf_msg_page",
+     "msg_id": 1282,
+     "source": "%,02lu"
+    },
+    {
+     "t_ms": 4384,
+     "str": "0-WAY",
+     "font": 1,
+     "flags": 4,
+     "x": 39,
+     "y": 38,
+     "color": 0,
+     "width": -1,
+     "page": 4,
+     "call_site": "102f5a4",
+     "helper": "text_printf_msg_page",
+     "msg_id": 1745,
+     "source": "%d-WAY"
+    },
+    {
+     "t_ms": 4384,
+     "str": "COMBO",
+     "font": 1,
+     "flags": 4,
+     "x": 39,
+     "y": 44,
+     "color": 0,
+     "width": -1,
+     "page": 4,
+     "call_site": "102f61c",
+     "helper": "text_printf_msg_page",
+     "msg_id": 1746,
+     "source": "COMBO"
+    },
+    {
+     "t_ms": 4384,
+     "str": "0 COMBOS",
+     "font": 1,
+     "flags": 4,
+     "x": 39,
+     "y": 44,
+     "color": 0,
+     "width": -1,
+     "page": 4,
+     "call_site": "102f6c8",
+     "helper": "text_printf_msg_page",
+     "msg_id": 1747,
+     "source": "%d COMBO%P1//S/%"
+    }
+   ]
+  },
+  {
+   "t_ms": 4432,
+   "fg": 5,
+   "bg": 6,
+   "images": [
+    {
+     "t_ms": 4432,
+     "img": 2128,
+     "page": 5,
+     "x": 41,
+     "y": 0,
+     "fn": null,
+     "lr": "1017e28"
+    }
+   ],
+   "texts": [
+    {
+     "t_ms": 4432,
+     "str": "00",
+     "font": 0,
+     "flags": 4,
+     "x": 38,
+     "y": 36,
+     "color": 8449868,
+     "width": -1,
+     "page": 6,
+     "call_site": "102f2e8",
+     "helper": "text_printf_msg_page",
+     "msg_id": 1282,
+     "source": "%,02lu"
+    },
+    {
+     "t_ms": 4432,
+     "str": "00",
+     "font": 0,
+     "flags": 4,
+     "x": 38,
+     "y": 5,
+     "color": 0,
+     "width": -1,
+     "page": 6,
+     "call_site": "102f368",
+     "helper": "text_printf_msg_page",
+     "msg_id": 1282,
+     "source": "%,02lu"
+    },
+    {
+     "t_ms": 4432,
+     "str": "0-WAY",
+     "font": 1,
+     "flags": 4,
+     "x": 39,
+     "y": 38,
+     "color": 0,
+     "width": -1,
+     "page": 6,
+     "call_site": "102f5a4",
+     "helper": "text_printf_msg_page",
+     "msg_id": 1745,
+     "source": "%d-WAY"
+    },
+    {
+     "t_ms": 4432,
+     "str": "COMBO",
+     "font": 1,
+     "flags": 4,
+     "x": 39,
+     "y": 44,
+     "color": 0,
+     "width": -1,
+     "page": 6,
+     "call_site": "102f61c",
+     "helper": "text_printf_msg_page",
+     "msg_id": 1746,
+     "source": "COMBO"
+    },
+    {
+     "t_ms": 4432,
+     "str": "0 COMBOS",
+     "font": 1,
+     "flags": 4,
+     "x": 39,
+     "y": 44,
+     "color": 0,
+     "width": -1,
+     "page": 6,
+     "call_site": "102f6c8",
+     "helper": "text_printf_msg_page",
+     "msg_id": 1747,
+     "source": "%d COMBO%P1//S/%"
+    }
+   ]
+  },
+  {
+   "t_ms": 4480,
+   "fg": 7,
+   "bg": 8,
+   "images": [
+    {
+     "t_ms": 4480,
+     "img": 2129,
+     "page": 7,
+     "x": 41,
+     "y": 0,
+     "fn": null,
+     "lr": "1017e28"
+    }
+   ],
+   "texts": [
+    {
+     "t_ms": 4480,
+     "str": "00",
+     "font": 0,
+     "flags": 4,
+     "x": 38,
+     "y": 36,
+     "color": 8449868,
+     "width": -1,
+     "page": 8,
+     "call_site": "102f2e8",
+     "helper": "text_printf_msg_page",
+     "msg_id": 1282,
+     "source": "%,02lu"
+    },
+    {
+     "t_ms": 4480,
+     "str": "00",
+     "font": 0,
+     "flags": 4,
+     "x": 38,
+     "y": 5,
+     "color": 0,
+     "width": -1,
+     "page": 8,
+     "call_site": "102f368",
+     "helper": "text_printf_msg_page",
+     "msg_id": 1282,
+     "source": "%,02lu"
+    },
+    {
+     "t_ms": 4480,
+     "str": "0-WAY",
+     "font": 1,
+     "flags": 4,
+     "x": 39,
+     "y": 38,
+     "color": 0,
+     "width": -1,
+     "page": 8,
+     "call_site": "102f5a4",
+     "helper": "text_printf_msg_page",
+     "msg_id": 1745,
+     "source": "%d-WAY"
+    },
+    {
+     "t_ms": 4480,
+     "str": "COMBO",
+     "font": 1,
+     "flags": 4,
+     "x": 39,
+     "y": 44,
+     "color": 0,
+     "width": -1,
+     "page": 8,
+     "call_site": "102f61c",
+     "helper": "text_printf_msg_page",
+     "msg_id": 1746,
+     "source": "COMBO"
+    },
+    {
+     "t_ms": 4480,
+     "str": "0 COMBOS",
+     "font": 1,
+     "flags": 4,
+     "x": 39,
+     "y": 44,
+     "color": 0,
+     "width": -1,
+     "page": 8,
+     "call_site": "102f6c8",
+     "helper": "text_printf_msg_page",
+     "msg_id": 1747,
+     "source": "%d COMBO%P1//S/%"
+    }
+   ]
+  },
+  {
+   "t_ms": 4528,
+   "fg": 9,
+   "bg": 10,
+   "images": [
+    {
+     "t_ms": 4528,
+     "img": 2130,
+     "page": 9,
+     "x": 41,
+     "y": 0,
+     "fn": null,
+     "lr": "1017e28"
+    }
+   ],
+   "texts": [
+    {
+     "t_ms": 4528,
+     "str": "00",
+     "font": 0,
+     "flags": 4,
+     "x": 38,
+     "y": 36,
+     "color": 8449868,
+     "width": -1,
+     "page": 10,
+     "call_site": "102f2e8",
+     "helper": "text_printf_msg_page",
+     "msg_id": 1282,
+     "source": "%,02lu"
+    },
+    {
+     "t_ms": 4528,
+     "str": "00",
+     "font": 0,
+     "flags": 4,
+     "x": 38,
+     "y": 5,
+     "color": 0,
+     "width": -1,
+     "page": 10,
+     "call_site": "102f368",
+     "helper": "text_printf_msg_page",
+     "msg_id": 1282,
+     "source": "%,02lu"
+    },
+    {
+     "t_ms": 4528,
+     "str": "0-WAY",
+     "font": 1,
+     "flags": 4,
+     "x": 39,
+     "y": 38,
+     "color": 0,
+     "width": -1,
+     "page": 10,
+     "call_site": "102f5a4",
+     "helper": "text_printf_msg_page",
+     "msg_id": 1745,
+     "source": "%d-WAY"
+    },
+    {
+     "t_ms": 4528,
+     "str": "COMBO",
+     "font": 1,
+     "flags": 4,
+     "x": 39,
+     "y": 44,
+     "color": 0,
+     "width": -1,
+     "page": 10,
+     "call_site": "102f61c",
+     "helper": "text_printf_msg_page",
+     "msg_id": 1746,
+     "source": "COMBO"
+    },
+    {
+     "t_ms": 4528,
+     "str": "0 COMBOS",
+     "font": 1,
+     "flags": 4,
+     "x": 39,
+     "y": 44,
+     "color": 0,
+     "width": -1,
+     "page": 10,
+     "call_site": "102f6c8",
+     "helper": "text_printf_msg_page",
+     "msg_id": 1747,
+     "source": "%d COMBO%P1//S/%"
+    }
+   ]
+  },
+  {
+   "t_ms": 4576,
+   "fg": 11,
+   "bg": 12,
+   "images": [
+    {
+     "t_ms": 4576,
+     "img": 2131,
+     "page": 11,
+     "x": 41,
+     "y": 0,
+     "fn": null,
+     "lr": "1017e28"
+    }
+   ],
+   "texts": [
+    {
+     "t_ms": 4576,
+     "str": "00",
+     "font": 0,
+     "flags": 4,
+     "x": 38,
+     "y": 36,
+     "color": 8449868,
+     "width": -1,
+     "page": 12,
+     "call_site": "102f2e8",
+     "helper": "text_printf_msg_page",
+     "msg_id": 1282,
+     "source": "%,02lu"
+    },
+    {
+     "t_ms": 4576,
+     "str": "00",
+     "font": 0,
+     "flags": 4,
+     "x": 38,
+     "y": 5,
+     "color": 0,
+     "width": -1,
+     "page": 12,
+     "call_site": "102f368",
+     "helper": "text_printf_msg_page",
+     "msg_id": 1282,
+     "source": "%,02lu"
+    },
+    {
+     "t_ms": 4576,
+     "str": "0-WAY",
+     "font": 1,
+     "flags": 4,
+     "x": 39,
+     "y": 38,
+     "color": 0,
+     "width": -1,
+     "page": 12,
+     "call_site": "102f5a4",
+     "helper": "text_printf_msg_page",
+     "msg_id": 1745,
+     "source": "%d-WAY"
+    },
+    {
+     "t_ms": 4576,
+     "str": "COMBO",
+     "font": 1,
+     "flags": 4,
+     "x": 39,
+     "y": 44,
+     "color": 0,
+     "width": -1,
+     "page": 12,
+     "call_site": "102f61c",
+     "helper": "text_printf_msg_page",
+     "msg_id": 1746,
+     "source": "COMBO"
+    },
+    {
+     "t_ms": 4576,
+     "str": "0 COMBOS",
+     "font": 1,
+     "flags": 4,
+     "x": 39,
+     "y": 44,
+     "color": 0,
+     "width": -1,
+     "page": 12,
+     "call_site": "102f6c8",
+     "helper": "text_printf_msg_page",
+     "msg_id": 1747,
+     "source": "%d COMBO%P1//S/%"
+    }
+   ]
+  },
+  {
+   "t_ms": 4624,
+   "fg": 13,
+   "bg": 14,
+   "images": [
+    {
+     "t_ms": 4624,
+     "img": 2132,
+     "page": 13,
+     "x": 41,
+     "y": 0,
+     "fn": null,
+     "lr": "1017e28"
+    }
+   ],
+   "texts": [
+    {
+     "t_ms": 4624,
+     "str": "00",
+     "font": 0,
+     "flags": 4,
+     "x": 38,
+     "y": 36,
+     "color": 8449868,
+     "width": -1,
+     "page": 14,
+     "call_site": "102f2e8",
+     "helper": "text_printf_msg_page",
+     "msg_id": 1282,
+     "source": "%,02lu"
+    },
+    {
+     "t_ms": 4624,
+     "str": "00",
+     "font": 0,
+     "flags": 4,
+     "x": 38,
+     "y": 5,
+     "color": 0,
+     "width": -1,
+     "page": 14,
+     "call_site": "102f368",
+     "helper": "text_printf_msg_page",
+     "msg_id": 1282,
+     "source": "%,02lu"
+    },
+    {
+     "t_ms": 4624,
+     "str": "0-WAY",
+     "font": 1,
+     "flags": 4,
+     "x": 39,
+     "y": 38,
+     "color": 0,
+     "width": -1,
+     "page": 14,
+     "call_site": "102f5a4",
+     "helper": "text_printf_msg_page",
+     "msg_id": 1745,
+     "source": "%d-WAY"
+    },
+    {
+     "t_ms": 4624,
+     "str": "COMBO",
+     "font": 1,
+     "flags": 4,
+     "x": 39,
+     "y": 44,
+     "color": 0,
+     "width": -1,
+     "page": 14,
+     "call_site": "102f61c",
+     "helper": "text_printf_msg_page",
+     "msg_id": 1746,
+     "source": "COMBO"
+    },
+    {
+     "t_ms": 4624,
+     "str": "0 COMBOS",
+     "font": 1,
+     "flags": 4,
+     "x": 39,
+     "y": 44,
+     "color": 0,
+     "width": -1,
+     "page": 14,
+     "call_site": "102f6c8",
+     "helper": "text_printf_msg_page",
+     "msg_id": 1747,
+     "source": "%d COMBO%P1//S/%"
+    }
+   ]
+  },
+  {
+   "t_ms": 4672,
+   "fg": 15,
+   "bg": 14,
+   "images": [],
+   "texts": [
+    {
+     "t_ms": 4672,
+     "str": "00",
+     "font": 0,
+     "flags": 4,
+     "x": 38,
+     "y": 36,
+     "color": 8449868,
+     "width": -1,
+     "page": 15,
+     "call_site": "102f2e8",
+     "helper": "text_printf_msg_page",
+     "msg_id": 1282,
+     "source": "%,02lu"
+    },
+    {
+     "t_ms": 4672,
+     "str": "00",
+     "font": 0,
+     "flags": 4,
+     "x": 38,
+     "y": 5,
+     "color": 0,
+     "width": -1,
+     "page": 15,
+     "call_site": "102f368",
+     "helper": "text_printf_msg_page",
+     "msg_id": 1282,
+     "source": "%,02lu"
+    },
+    {
+     "t_ms": 4672,
+     "str": "0-WAY",
+     "font": 1,
+     "flags": 4,
+     "x": 39,
+     "y": 38,
+     "color": 0,
+     "width": -1,
+     "page": 15,
+     "call_site": "102f5a4",
+     "helper": "text_printf_msg_page",
+     "msg_id": 1745,
+     "source": "%d-WAY"
+    },
+    {
+     "t_ms": 4672,
+     "str": "COMBO",
+     "font": 1,
+     "flags": 4,
+     "x": 39,
+     "y": 44,
+     "color": 0,
+     "width": -1,
+     "page": 15,
+     "call_site": "102f61c",
+     "helper": "text_printf_msg_page",
+     "msg_id": 1746,
+     "source": "COMBO"
+    },
+    {
+     "t_ms": 4672,
+     "str": "0 COMBOS",
+     "font": 1,
+     "flags": 4,
+     "x": 39,
+     "y": 44,
+     "color": 0,
+     "width": -1,
+     "page": 15,
+     "call_site": "102f6c8",
+     "helper": "text_printf_msg_page",
+     "msg_id": 1747,
+     "source": "%d COMBO%P1//S/%"
+    }
+   ]
+  }
+ ],
+ "sounds": [
+  {
+   "t_ms": 0,
+   "call": "0x181",
+   "via": "SNDPLAY",
+   "deff": 94,
+   "lr": "251e0"
+  },
+  {
+   "t_ms": 6688,
+   "call": "0x18e",
+   "via": "SNDPLAY",
+   "deff": 94,
+   "lr": "251e0"
+  }
+ ],
+ "leffs": [
+  {
+   "t_ms": 0,
+   "leff": 107,
+   "lr": "10189cc"
+  }
+ ],
+ "events": []
 }

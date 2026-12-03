@@ -1,78 +1,45 @@
 #show_version=6
-# ROM lamp effect (leff) 53, captured in the emulator (tools/emu/lfx.cpp). ends by itself after 4899 ms.
-# Colors: ffffff = on, 7f7f7f = second plane only (dim / blink phase), 000000 = off.
-- duration: 10ms
+# ROM lamp effect (leff) 53, from the ROM code run in Unicorn (replay, tools/replay/leff_replay.py). ends by itself after 4816 ms.
+# Colors: ffffff = on (both planes), 7f7f7f = one plane only (dim), 000000 = off. 16 ms per tick (inferred). Coils: coil_pulse 0x5e20 / coil_pulse_fn 0x5e70 calls of the effect (ms = 2nd argument).
+- duration: 96ms
   coils:
     c_flash_optimus_prime:
       action: pulse
       pulse_ms: 80
-- duration: 88ms
+- duration: 96ms
   lights:
     l_allspark_orange: "ffffff"
     l_allspark_purple: "ffffff"
-    l_allspark_red: "000000"
-    l_allspark_x: "000000"
     l_blackout: "ffffff"
     l_bottom_bumper: "ffffff"
     l_bumblebee: "ffffff"
-    l_bumblebee_captive_ball: "000000"
-    l_center_lane_orange: "000000"
-    l_center_lane_purple: "000000"
     l_center_lane_red: "ffffff"
     l_center_lane_x: "ffffff"
     l_challenge_megatron: "ffffff"
-    l_devastator: "000000"
-    l_energon_center: "000000"
-    l_energon_left: "000000"
     l_energon_right: "ffffff"
-    l_extra_ball: "000000"
-    l_ironhide: "000000"
     l_left_orbit_orange: "ffffff"
     l_left_orbit_purple: "ffffff"
-    l_left_orbit_red: "000000"
-    l_left_orbit_x: "000000"
-    l_left_outlane: "000000"
-    l_left_ramp_orange: "000000"
-    l_left_ramp_purple: "000000"
     l_left_ramp_red: "ffffff"
     l_left_ramp_x: "ffffff"
     l_left_return_lane: "ffffff"
     l_megatron: "ffffff"
-    l_megatron_bottom: "000000"
     l_megatron_top: "ffffff"
     l_mudflap_skids: "ffffff"
-    l_optimus_prime: "000000"
-    l_optimus_prime_challenge: "000000"
-    l_ratchet: "000000"
-    l_right_2_bank_target_bot: "000000"
     l_right_2_bank_target_top: "ffffff"
-    l_right_bumper: "000000"
     l_right_orbit_orange: "ffffff"
     l_right_orbit_purple: "ffffff"
-    l_right_orbit_red: "000000"
-    l_right_orbit_x: "000000"
     l_right_outlane: "ffffff"
-    l_right_ramp_orange: "000000"
-    l_right_ramp_purple: "000000"
     l_right_ramp_red: "ffffff"
     l_right_ramp_x: "ffffff"
-    l_right_return_lane: "000000"
-    l_roll_out: "000000"
-    l_sentinel_prime: "000000"
-    l_shockwave: "000000"
-    l_special: "000000"
     l_starscream: "ffffff"
     l_top_bumper: "ffffff"
-    l_top_lane_purple_bot: "000000"
     l_top_lane_purple_top: "ffffff"
     l_top_lane_red_bot: "ffffff"
-    l_top_lane_red_top: "000000"
-- duration: 10ms
   coils:
     c_flash_optimus_prime:
       action: pulse
       pulse_ms: 80
-- duration: 88ms
+- duration: 96ms
   lights:
     l_allspark_orange: "000000"
     l_allspark_purple: "000000"
@@ -130,12 +97,11 @@
     l_top_lane_purple_top: "000000"
     l_top_lane_red_bot: "000000"
     l_top_lane_red_top: "ffffff"
-- duration: 10ms
   coils:
     c_flash_optimus_prime:
       action: pulse
       pulse_ms: 80
-- duration: 87ms
+- duration: 96ms
   lights:
     l_allspark_orange: "ffffff"
     l_allspark_purple: "ffffff"
@@ -193,12 +159,11 @@
     l_top_lane_purple_top: "ffffff"
     l_top_lane_red_bot: "ffffff"
     l_top_lane_red_top: "000000"
-- duration: 10ms
   coils:
     c_flash_optimus_prime:
       action: pulse
       pulse_ms: 80
-- duration: 88ms
+- duration: 96ms
   lights:
     l_allspark_orange: "000000"
     l_allspark_purple: "000000"
@@ -256,12 +221,11 @@
     l_top_lane_purple_top: "000000"
     l_top_lane_red_bot: "000000"
     l_top_lane_red_top: "ffffff"
-- duration: 10ms
   coils:
     c_flash_optimus_prime:
       action: pulse
       pulse_ms: 80
-- duration: 88ms
+- duration: 96ms
   lights:
     l_allspark_orange: "ffffff"
     l_allspark_purple: "ffffff"
@@ -319,12 +283,11 @@
     l_top_lane_purple_top: "ffffff"
     l_top_lane_red_bot: "ffffff"
     l_top_lane_red_top: "000000"
-- duration: 10ms
   coils:
     c_flash_optimus_prime:
       action: pulse
       pulse_ms: 80
-- duration: 88ms
+- duration: 96ms
   lights:
     l_allspark_orange: "000000"
     l_allspark_purple: "000000"
@@ -382,12 +345,11 @@
     l_top_lane_purple_top: "000000"
     l_top_lane_red_bot: "000000"
     l_top_lane_red_top: "ffffff"
-- duration: 10ms
   coils:
     c_flash_optimus_prime:
       action: pulse
       pulse_ms: 80
-- duration: 88ms
+- duration: 96ms
   lights:
     l_allspark_orange: "ffffff"
     l_allspark_purple: "ffffff"
@@ -445,12 +407,11 @@
     l_top_lane_purple_top: "ffffff"
     l_top_lane_red_bot: "ffffff"
     l_top_lane_red_top: "000000"
-- duration: 10ms
   coils:
     c_flash_optimus_prime:
       action: pulse
       pulse_ms: 80
-- duration: 87ms
+- duration: 96ms
   lights:
     l_allspark_orange: "000000"
     l_allspark_purple: "000000"
@@ -508,12 +469,11 @@
     l_top_lane_purple_top: "000000"
     l_top_lane_red_bot: "000000"
     l_top_lane_red_top: "ffffff"
-- duration: 10ms
   coils:
     c_flash_optimus_prime:
       action: pulse
       pulse_ms: 80
-- duration: 88ms
+- duration: 96ms
   lights:
     l_allspark_orange: "ffffff"
     l_allspark_purple: "ffffff"
@@ -571,12 +531,11 @@
     l_top_lane_purple_top: "ffffff"
     l_top_lane_red_bot: "ffffff"
     l_top_lane_red_top: "000000"
-- duration: 10ms
   coils:
     c_flash_optimus_prime:
       action: pulse
       pulse_ms: 80
-- duration: 88ms
+- duration: 96ms
   lights:
     l_allspark_orange: "000000"
     l_allspark_purple: "000000"
@@ -634,12 +593,11 @@
     l_top_lane_purple_top: "000000"
     l_top_lane_red_bot: "000000"
     l_top_lane_red_top: "ffffff"
-- duration: 10ms
   coils:
     c_flash_optimus_prime:
       action: pulse
       pulse_ms: 80
-- duration: 88ms
+- duration: 96ms
   lights:
     l_allspark_orange: "ffffff"
     l_allspark_purple: "ffffff"
@@ -697,12 +655,11 @@
     l_top_lane_purple_top: "ffffff"
     l_top_lane_red_bot: "ffffff"
     l_top_lane_red_top: "000000"
-- duration: 9ms
   coils:
     c_flash_optimus_prime:
       action: pulse
       pulse_ms: 80
-- duration: 89ms
+- duration: 96ms
   lights:
     l_allspark_orange: "000000"
     l_allspark_purple: "000000"
@@ -760,12 +717,11 @@
     l_top_lane_purple_top: "000000"
     l_top_lane_red_bot: "000000"
     l_top_lane_red_top: "ffffff"
-- duration: 9ms
   coils:
     c_flash_optimus_prime:
       action: pulse
       pulse_ms: 80
-- duration: 88ms
+- duration: 96ms
   lights:
     l_allspark_orange: "ffffff"
     l_allspark_purple: "ffffff"
@@ -823,12 +779,11 @@
     l_top_lane_purple_top: "ffffff"
     l_top_lane_red_bot: "ffffff"
     l_top_lane_red_top: "000000"
-- duration: 10ms
   coils:
     c_flash_optimus_prime:
       action: pulse
       pulse_ms: 80
-- duration: 88ms
+- duration: 96ms
   lights:
     l_allspark_orange: "000000"
     l_allspark_purple: "000000"
@@ -886,12 +841,11 @@
     l_top_lane_purple_top: "000000"
     l_top_lane_red_bot: "000000"
     l_top_lane_red_top: "ffffff"
-- duration: 10ms
   coils:
     c_flash_optimus_prime:
       action: pulse
       pulse_ms: 80
-- duration: 88ms
+- duration: 96ms
   lights:
     l_allspark_orange: "ffffff"
     l_allspark_purple: "ffffff"
@@ -949,12 +903,11 @@
     l_top_lane_purple_top: "ffffff"
     l_top_lane_red_bot: "ffffff"
     l_top_lane_red_top: "000000"
-- duration: 10ms
   coils:
     c_flash_optimus_prime:
       action: pulse
       pulse_ms: 80
-- duration: 88ms
+- duration: 96ms
   lights:
     l_allspark_orange: "000000"
     l_allspark_purple: "000000"
@@ -1012,12 +965,11 @@
     l_top_lane_purple_top: "000000"
     l_top_lane_red_bot: "000000"
     l_top_lane_red_top: "ffffff"
-- duration: 10ms
   coils:
     c_flash_optimus_prime:
       action: pulse
       pulse_ms: 80
-- duration: 87ms
+- duration: 96ms
   lights:
     l_allspark_orange: "ffffff"
     l_allspark_purple: "ffffff"
@@ -1075,12 +1027,11 @@
     l_top_lane_purple_top: "ffffff"
     l_top_lane_red_bot: "ffffff"
     l_top_lane_red_top: "000000"
-- duration: 10ms
   coils:
     c_flash_optimus_prime:
       action: pulse
       pulse_ms: 80
-- duration: 88ms
+- duration: 96ms
   lights:
     l_allspark_orange: "000000"
     l_allspark_purple: "000000"
@@ -1138,12 +1089,11 @@
     l_top_lane_purple_top: "000000"
     l_top_lane_red_bot: "000000"
     l_top_lane_red_top: "ffffff"
-- duration: 10ms
   coils:
     c_flash_optimus_prime:
       action: pulse
       pulse_ms: 80
-- duration: 88ms
+- duration: 96ms
   lights:
     l_allspark_orange: "ffffff"
     l_allspark_purple: "ffffff"
@@ -1201,12 +1151,11 @@
     l_top_lane_purple_top: "ffffff"
     l_top_lane_red_bot: "ffffff"
     l_top_lane_red_top: "000000"
-- duration: 10ms
   coils:
     c_flash_optimus_prime:
       action: pulse
       pulse_ms: 80
-- duration: 87ms
+- duration: 96ms
   lights:
     l_allspark_orange: "000000"
     l_allspark_purple: "000000"
@@ -1264,12 +1213,11 @@
     l_top_lane_purple_top: "000000"
     l_top_lane_red_bot: "000000"
     l_top_lane_red_top: "ffffff"
-- duration: 10ms
   coils:
     c_flash_optimus_prime:
       action: pulse
       pulse_ms: 80
-- duration: 88ms
+- duration: 96ms
   lights:
     l_allspark_orange: "ffffff"
     l_allspark_purple: "ffffff"
@@ -1327,12 +1275,11 @@
     l_top_lane_purple_top: "ffffff"
     l_top_lane_red_bot: "ffffff"
     l_top_lane_red_top: "000000"
-- duration: 10ms
   coils:
     c_flash_optimus_prime:
       action: pulse
       pulse_ms: 80
-- duration: 88ms
+- duration: 96ms
   lights:
     l_allspark_orange: "000000"
     l_allspark_purple: "000000"
@@ -1390,12 +1337,11 @@
     l_top_lane_purple_top: "000000"
     l_top_lane_red_bot: "000000"
     l_top_lane_red_top: "ffffff"
-- duration: 10ms
   coils:
     c_flash_optimus_prime:
       action: pulse
       pulse_ms: 80
-- duration: 88ms
+- duration: 96ms
   lights:
     l_allspark_orange: "ffffff"
     l_allspark_purple: "ffffff"
@@ -1453,12 +1399,11 @@
     l_top_lane_purple_top: "ffffff"
     l_top_lane_red_bot: "ffffff"
     l_top_lane_red_top: "000000"
-- duration: 10ms
   coils:
     c_flash_optimus_prime:
       action: pulse
       pulse_ms: 80
-- duration: 88ms
+- duration: 96ms
   lights:
     l_allspark_orange: "000000"
     l_allspark_purple: "000000"
@@ -1516,12 +1461,11 @@
     l_top_lane_purple_top: "000000"
     l_top_lane_red_bot: "000000"
     l_top_lane_red_top: "ffffff"
-- duration: 10ms
   coils:
     c_flash_optimus_prime:
       action: pulse
       pulse_ms: 80
-- duration: 87ms
+- duration: 96ms
   lights:
     l_allspark_orange: "ffffff"
     l_allspark_purple: "ffffff"
@@ -1579,12 +1523,11 @@
     l_top_lane_purple_top: "ffffff"
     l_top_lane_red_bot: "ffffff"
     l_top_lane_red_top: "000000"
-- duration: 10ms
   coils:
     c_flash_optimus_prime:
       action: pulse
       pulse_ms: 80
-- duration: 88ms
+- duration: 96ms
   lights:
     l_allspark_orange: "000000"
     l_allspark_purple: "000000"
@@ -1642,12 +1585,11 @@
     l_top_lane_purple_top: "000000"
     l_top_lane_red_bot: "000000"
     l_top_lane_red_top: "ffffff"
-- duration: 10ms
   coils:
     c_flash_optimus_prime:
       action: pulse
       pulse_ms: 80
-- duration: 88ms
+- duration: 96ms
   lights:
     l_allspark_orange: "ffffff"
     l_allspark_purple: "ffffff"
@@ -1705,12 +1647,11 @@
     l_top_lane_purple_top: "ffffff"
     l_top_lane_red_bot: "ffffff"
     l_top_lane_red_top: "000000"
-- duration: 10ms
   coils:
     c_flash_optimus_prime:
       action: pulse
       pulse_ms: 80
-- duration: 88ms
+- duration: 96ms
   lights:
     l_allspark_orange: "000000"
     l_allspark_purple: "000000"
@@ -1768,12 +1709,11 @@
     l_top_lane_purple_top: "000000"
     l_top_lane_red_bot: "000000"
     l_top_lane_red_top: "ffffff"
-- duration: 10ms
   coils:
     c_flash_decepticon:
       action: pulse
       pulse_ms: 48
-- duration: 87ms
+- duration: 96ms
   lights:
     l_allspark_orange: "ffffff"
     l_allspark_purple: "ffffff"
@@ -1831,12 +1771,11 @@
     l_top_lane_purple_top: "ffffff"
     l_top_lane_red_bot: "ffffff"
     l_top_lane_red_top: "000000"
-- duration: 10ms
   coils:
     c_flash_left_ramp:
       action: pulse
       pulse_ms: 48
-- duration: 88ms
+- duration: 96ms
   lights:
     l_allspark_orange: "000000"
     l_allspark_purple: "000000"
@@ -1894,12 +1833,11 @@
     l_top_lane_purple_top: "000000"
     l_top_lane_red_bot: "000000"
     l_top_lane_red_top: "ffffff"
-- duration: 10ms
   coils:
     c_flash_right_side:
       action: pulse
       pulse_ms: 48
-- duration: 88ms
+- duration: 96ms
   lights:
     l_allspark_orange: "ffffff"
     l_allspark_purple: "ffffff"
@@ -1957,12 +1895,11 @@
     l_top_lane_purple_top: "ffffff"
     l_top_lane_red_bot: "ffffff"
     l_top_lane_red_top: "000000"
-- duration: 10ms
   coils:
     c_flash_bumblebee:
       action: pulse
       pulse_ms: 48
-- duration: 88ms
+- duration: 96ms
   lights:
     l_allspark_orange: "000000"
     l_allspark_purple: "000000"
@@ -2020,12 +1957,11 @@
     l_top_lane_purple_top: "000000"
     l_top_lane_red_bot: "000000"
     l_top_lane_red_top: "ffffff"
-- duration: 10ms
   coils:
     c_flash_pop_bumper:
       action: pulse
       pulse_ms: 48
-- duration: 88ms
+- duration: 96ms
   lights:
     l_allspark_orange: "ffffff"
     l_allspark_purple: "ffffff"
@@ -2083,12 +2019,11 @@
     l_top_lane_purple_top: "ffffff"
     l_top_lane_red_bot: "ffffff"
     l_top_lane_red_top: "000000"
-- duration: 9ms
   coils:
     c_flash_right_ramp:
       action: pulse
       pulse_ms: 48
-- duration: 88ms
+- duration: 96ms
   lights:
     l_allspark_orange: "000000"
     l_allspark_purple: "000000"
@@ -2146,12 +2081,11 @@
     l_top_lane_purple_top: "000000"
     l_top_lane_red_bot: "000000"
     l_top_lane_red_top: "ffffff"
-- duration: 10ms
   coils:
     c_flash_center_lane_arrow:
       action: pulse
       pulse_ms: 48
-- duration: 88ms
+- duration: 96ms
   lights:
     l_allspark_orange: "ffffff"
     l_allspark_purple: "ffffff"
@@ -2209,12 +2143,11 @@
     l_top_lane_purple_top: "ffffff"
     l_top_lane_red_bot: "ffffff"
     l_top_lane_red_top: "000000"
-- duration: 10ms
   coils:
     c_flash_slingshot_left:
       action: pulse
       pulse_ms: 48
-- duration: 88ms
+- duration: 96ms
   lights:
     l_allspark_orange: "000000"
     l_allspark_purple: "000000"
@@ -2272,12 +2205,11 @@
     l_top_lane_purple_top: "000000"
     l_top_lane_red_bot: "000000"
     l_top_lane_red_top: "ffffff"
-- duration: 10ms
   coils:
     c_flash_slingshot_right:
       action: pulse
       pulse_ms: 48
-- duration: 88ms
+- duration: 96ms
   lights:
     l_allspark_orange: "ffffff"
     l_allspark_purple: "ffffff"
@@ -2335,12 +2267,11 @@
     l_top_lane_purple_top: "ffffff"
     l_top_lane_red_bot: "ffffff"
     l_top_lane_red_top: "000000"
-- duration: 10ms
   coils:
     c_flash_megatron:
       action: pulse
       pulse_ms: 48
-- duration: 88ms
+- duration: 96ms
   lights:
     l_allspark_orange: "000000"
     l_allspark_purple: "000000"
@@ -2398,12 +2329,11 @@
     l_top_lane_purple_top: "000000"
     l_top_lane_red_bot: "000000"
     l_top_lane_red_top: "ffffff"
-- duration: 9ms
   coils:
     c_flash_optimus_prime:
       action: pulse
       pulse_ms: 48
-- duration: 88ms
+- duration: 96ms
   lights:
     l_allspark_orange: "ffffff"
     l_allspark_purple: "ffffff"
@@ -2461,17 +2391,16 @@
     l_top_lane_purple_top: "ffffff"
     l_top_lane_red_bot: "ffffff"
     l_top_lane_red_top: "000000"
-- duration: 98ms
   coils:
     c_flash_decepticon:
       action: pulse
       pulse_ms: 48
-- duration: 10ms
+- duration: 96ms
   coils:
     c_flash_left_ramp:
       action: pulse
       pulse_ms: 48
-- duration: 88ms
+- duration: 96ms
   lights:
     l_allspark_orange: "000000"
     l_allspark_purple: "000000"
@@ -2529,12 +2458,11 @@
     l_top_lane_purple_top: "000000"
     l_top_lane_red_bot: "000000"
     l_top_lane_red_top: "ffffff"
-- duration: 10ms
   coils:
     c_flash_right_side:
       action: pulse
       pulse_ms: 48
-- duration: 88ms
+- duration: 96ms
   lights:
     l_allspark_orange: "ffffff"
     l_allspark_purple: "ffffff"
@@ -2592,12 +2520,11 @@
     l_top_lane_purple_top: "ffffff"
     l_top_lane_red_bot: "ffffff"
     l_top_lane_red_top: "000000"
-- duration: 10ms
   coils:
     c_flash_bumblebee:
       action: pulse
       pulse_ms: 48
-- duration: 88ms
+- duration: 96ms
   lights:
     l_allspark_orange: "000000"
     l_allspark_purple: "000000"
@@ -2655,12 +2582,11 @@
     l_top_lane_purple_top: "000000"
     l_top_lane_red_bot: "000000"
     l_top_lane_red_top: "ffffff"
-- duration: 10ms
   coils:
     c_flash_pop_bumper:
       action: pulse
       pulse_ms: 48
-- duration: 88ms
+- duration: 96ms
   lights:
     l_allspark_orange: "ffffff"
     l_allspark_purple: "ffffff"
@@ -2718,12 +2644,11 @@
     l_top_lane_purple_top: "ffffff"
     l_top_lane_red_bot: "ffffff"
     l_top_lane_red_top: "000000"
-- duration: 9ms
   coils:
     c_flash_right_ramp:
       action: pulse
       pulse_ms: 48
-- duration: 88ms
+- duration: 96ms
   lights:
     l_allspark_orange: "000000"
     l_allspark_purple: "000000"
@@ -2781,12 +2706,11 @@
     l_top_lane_purple_top: "000000"
     l_top_lane_red_bot: "000000"
     l_top_lane_red_top: "ffffff"
-- duration: 10ms
   coils:
     c_flash_center_lane_arrow:
       action: pulse
       pulse_ms: 48
-- duration: 88ms
+- duration: 96ms
   lights:
     l_allspark_orange: "ffffff"
     l_allspark_purple: "ffffff"
@@ -2844,12 +2768,11 @@
     l_top_lane_purple_top: "ffffff"
     l_top_lane_red_bot: "ffffff"
     l_top_lane_red_top: "000000"
-- duration: 10ms
   coils:
     c_flash_slingshot_left:
       action: pulse
       pulse_ms: 48
-- duration: 88ms
+- duration: 96ms
   lights:
     l_allspark_orange: "000000"
     l_allspark_purple: "000000"
@@ -2907,12 +2830,11 @@
     l_top_lane_purple_top: "000000"
     l_top_lane_red_bot: "000000"
     l_top_lane_red_top: "ffffff"
-- duration: 10ms
   coils:
     c_flash_slingshot_right:
       action: pulse
       pulse_ms: 48
-- duration: 88ms
+- duration: 96ms
   lights:
     l_allspark_orange: "ffffff"
     l_allspark_purple: "ffffff"
@@ -2970,12 +2892,11 @@
     l_top_lane_purple_top: "ffffff"
     l_top_lane_red_bot: "ffffff"
     l_top_lane_red_top: "000000"
-- duration: 10ms
   coils:
     c_flash_megatron:
       action: pulse
       pulse_ms: 48
-- duration: 88ms
+- duration: 96ms
   lights:
     l_allspark_orange: "000000"
     l_allspark_purple: "000000"
@@ -3033,12 +2954,11 @@
     l_top_lane_purple_top: "000000"
     l_top_lane_red_bot: "000000"
     l_top_lane_red_top: "ffffff"
-- duration: 10ms
   coils:
     c_flash_optimus_prime:
       action: pulse
       pulse_ms: 48
-- duration: 97ms
+- duration: 16ms
   lights:
     l_allspark_orange: "ffffff"
     l_allspark_purple: "ffffff"

@@ -1,0 +1,6 @@
+address,name,source
+000083dc,lampgroup_count,"exact body match with the Star Trek LE decompile (st_arm.c, bundle of the Star Trek repository); name borrowed, inferred"
+000098a4,lang_select,"exact body match with the Star Trek LE decompile (st_arm.c, bundle of the Star Trek repository); name borrowed, inferred"
+00009f3c,nvram_lock_restore,"exact body match with the Star Trek LE decompile (st_arm.c, bundle of the Star Trek repository); name borrowed, inferred"
+000178a0,leff_rule_dtor,"exact body match with the Star Trek LE decompile (st_arm.c, bundle of the Star Trek repository); name borrowed, inferred"
+--,--,"Conflicts with the Iron Man names (exact bodies, both match): 0xe728 console_printf (IM) / debug_printf (ST); 0x17500 handler_register / rule_obj_init; 0x17834 handler_deff_init / lamp_rule_init; 0x1cce0 score_mult_set / pf_mult_set; 0x2d1b4 udivsi3 / __udivsi3; 0x2d71c umodsi3 / __umodsi3"

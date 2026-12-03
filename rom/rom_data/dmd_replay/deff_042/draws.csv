@@ -1,0 +1,1864 @@
+seq,tick,kind,arg,page,x,y,p5,p6,p7,caller,flips_before
+0,0,image,9299,1,41,0,0,,,0x1031b8c,0
+1,0,helper,text_printf_msg|1282,2,,,,,,0x102f2e8,0
+2,0,text,00,2,38,36,0,4,8449872,0x216c8,0
+3,0,helper,text_printf_msg|1282,2,,,,,,0x102f368,0
+4,0,text,00,2,38,5,0,4,0,0x216c8,0
+5,0,helper,text_printf_msg|1745,2,,,,,,0x102f5a4,0
+6,0,text,0-WAY,2,39,38,1,4,0,0x216c8,0
+7,0,helper,text_printf_msg|1746,2,,,,,,0x102f61c,0
+8,0,text,COMBO,2,39,44,1,4,0,0x216c8,0
+9,0,helper,text_printf_msg|1747,2,,,,,,0x102f6c8,0
+10,0,text,0 COMBOS,2,39,44,1,4,0,0x216c8,0
+11,1,helper,text_printf_msg|1282,3,,,,,,0x102f2e8,1
+12,1,text,00,3,38,36,0,4,8449872,0x216c8,1
+13,1,helper,text_printf_msg|1282,3,,,,,,0x102f368,1
+14,1,text,00,3,38,5,0,4,0,0x216c8,1
+15,1,helper,text_printf_msg|1745,3,,,,,,0x102f5a4,1
+16,1,text,0-WAY,3,39,38,1,4,0,0x216c8,1
+17,1,helper,text_printf_msg|1746,3,,,,,,0x102f61c,1
+18,1,text,COMBO,3,39,44,1,4,0,0x216c8,1
+19,1,helper,text_printf_msg|1747,3,,,,,,0x102f6c8,1
+20,1,text,0 COMBOS,3,39,44,1,4,0,0x216c8,1
+21,2,helper,text_printf_msg|1282,4,,,,,,0x102f2e8,2
+22,2,text,00,4,38,36,0,4,8449872,0x216c8,2
+23,2,helper,text_printf_msg|1282,4,,,,,,0x102f368,2
+24,2,text,00,4,38,5,0,4,0,0x216c8,2
+25,2,helper,text_printf_msg|1745,4,,,,,,0x102f5a4,2
+26,2,text,0-WAY,4,39,38,1,4,0,0x216c8,2
+27,2,helper,text_printf_msg|1746,4,,,,,,0x102f61c,2
+28,2,text,COMBO,4,39,44,1,4,0,0x216c8,2
+29,2,helper,text_printf_msg|1747,4,,,,,,0x102f6c8,2
+30,2,text,0 COMBOS,4,39,44,1,4,0,0x216c8,2
+31,3,image,9298,5,41,0,0,,,0x1031b8c,3
+32,3,helper,text_printf_msg|1282,6,,,,,,0x102f2e8,3
+33,3,text,00,6,38,36,0,4,8449872,0x216c8,3
+34,3,helper,text_printf_msg|1282,6,,,,,,0x102f368,3
+35,3,text,00,6,38,5,0,4,0,0x216c8,3
+36,3,helper,text_printf_msg|1745,6,,,,,,0x102f5a4,3
+37,3,text,0-WAY,6,39,38,1,4,0,0x216c8,3
+38,3,helper,text_printf_msg|1746,6,,,,,,0x102f61c,3
+39,3,text,COMBO,6,39,44,1,4,0,0x216c8,3
+40,3,helper,text_printf_msg|1747,6,,,,,,0x102f6c8,3
+41,3,text,0 COMBOS,6,39,44,1,4,0,0x216c8,3
+42,4,helper,text_printf_msg|1282,7,,,,,,0x102f2e8,4
+43,4,text,00,7,38,36,0,4,8449872,0x216c8,4
+44,4,helper,text_printf_msg|1282,7,,,,,,0x102f368,4
+45,4,text,00,7,38,5,0,4,0,0x216c8,4
+46,4,helper,text_printf_msg|1745,7,,,,,,0x102f5a4,4
+47,4,text,0-WAY,7,39,38,1,4,0,0x216c8,4
+48,4,helper,text_printf_msg|1746,7,,,,,,0x102f61c,4
+49,4,text,COMBO,7,39,44,1,4,0,0x216c8,4
+50,4,helper,text_printf_msg|1747,7,,,,,,0x102f6c8,4
+51,4,text,0 COMBOS,7,39,44,1,4,0,0x216c8,4
+52,5,helper,text_printf_msg|1282,8,,,,,,0x102f2e8,5
+53,5,text,00,8,38,36,0,4,8449872,0x216c8,5
+54,5,helper,text_printf_msg|1282,8,,,,,,0x102f368,5
+55,5,text,00,8,38,5,0,4,0,0x216c8,5
+56,5,helper,text_printf_msg|1745,8,,,,,,0x102f5a4,5
+57,5,text,0-WAY,8,39,38,1,4,0,0x216c8,5
+58,5,helper,text_printf_msg|1746,8,,,,,,0x102f61c,5
+59,5,text,COMBO,8,39,44,1,4,0,0x216c8,5
+60,5,helper,text_printf_msg|1747,8,,,,,,0x102f6c8,5
+61,5,text,0 COMBOS,8,39,44,1,4,0,0x216c8,5
+62,6,image,9297,9,41,0,0,,,0x1031b8c,6
+63,6,helper,text_printf_msg|1282,10,,,,,,0x102f2e8,6
+64,6,text,00,10,38,36,0,4,8449872,0x216c8,6
+65,6,helper,text_printf_msg|1282,10,,,,,,0x102f368,6
+66,6,text,00,10,38,5,0,4,0,0x216c8,6
+67,6,helper,text_printf_msg|1745,10,,,,,,0x102f5a4,6
+68,6,text,0-WAY,10,39,38,1,4,0,0x216c8,6
+69,6,helper,text_printf_msg|1746,10,,,,,,0x102f61c,6
+70,6,text,COMBO,10,39,44,1,4,0,0x216c8,6
+71,6,helper,text_printf_msg|1747,10,,,,,,0x102f6c8,6
+72,6,text,0 COMBOS,10,39,44,1,4,0,0x216c8,6
+73,7,helper,text_printf_msg|1282,11,,,,,,0x102f2e8,7
+74,7,text,00,11,38,36,0,4,8449872,0x216c8,7
+75,7,helper,text_printf_msg|1282,11,,,,,,0x102f368,7
+76,7,text,00,11,38,5,0,4,0,0x216c8,7
+77,7,helper,text_printf_msg|1745,11,,,,,,0x102f5a4,7
+78,7,text,0-WAY,11,39,38,1,4,0,0x216c8,7
+79,7,helper,text_printf_msg|1746,11,,,,,,0x102f61c,7
+80,7,text,COMBO,11,39,44,1,4,0,0x216c8,7
+81,7,helper,text_printf_msg|1747,11,,,,,,0x102f6c8,7
+82,7,text,0 COMBOS,11,39,44,1,4,0,0x216c8,7
+83,8,helper,text_printf_msg|1282,12,,,,,,0x102f2e8,8
+84,8,text,00,12,38,36,0,4,8449872,0x216c8,8
+85,8,helper,text_printf_msg|1282,12,,,,,,0x102f368,8
+86,8,text,00,12,38,5,0,4,0,0x216c8,8
+87,8,helper,text_printf_msg|1745,12,,,,,,0x102f5a4,8
+88,8,text,0-WAY,12,39,38,1,4,0,0x216c8,8
+89,8,helper,text_printf_msg|1746,12,,,,,,0x102f61c,8
+90,8,text,COMBO,12,39,44,1,4,0,0x216c8,8
+91,8,helper,text_printf_msg|1747,12,,,,,,0x102f6c8,8
+92,8,text,0 COMBOS,12,39,44,1,4,0,0x216c8,8
+93,9,image,9296,13,41,0,0,,,0x1031b8c,9
+94,9,helper,text_printf_msg|1282,14,,,,,,0x102f2e8,9
+95,9,text,00,14,38,36,0,4,8449872,0x216c8,9
+96,9,helper,text_printf_msg|1282,14,,,,,,0x102f368,9
+97,9,text,00,14,38,5,0,4,0,0x216c8,9
+98,9,helper,text_printf_msg|1745,14,,,,,,0x102f5a4,9
+99,9,text,0-WAY,14,39,38,1,4,0,0x216c8,9
+100,9,helper,text_printf_msg|1746,14,,,,,,0x102f61c,9
+101,9,text,COMBO,14,39,44,1,4,0,0x216c8,9
+102,9,helper,text_printf_msg|1747,14,,,,,,0x102f6c8,9
+103,9,text,0 COMBOS,14,39,44,1,4,0,0x216c8,9
+104,10,helper,text_printf_msg|1282,15,,,,,,0x102f2e8,10
+105,10,text,00,15,38,36,0,4,8449872,0x216c8,10
+106,10,helper,text_printf_msg|1282,15,,,,,,0x102f368,10
+107,10,text,00,15,38,5,0,4,0,0x216c8,10
+108,10,helper,text_printf_msg|1745,15,,,,,,0x102f5a4,10
+109,10,text,0-WAY,15,39,38,1,4,0,0x216c8,10
+110,10,helper,text_printf_msg|1746,15,,,,,,0x102f61c,10
+111,10,text,COMBO,15,39,44,1,4,0,0x216c8,10
+112,10,helper,text_printf_msg|1747,15,,,,,,0x102f6c8,10
+113,10,text,0 COMBOS,15,39,44,1,4,0,0x216c8,10
+114,11,helper,text_printf_msg|1282,16,,,,,,0x102f2e8,11
+115,11,text,00,16,38,36,0,4,8449872,0x216c8,11
+116,11,helper,text_printf_msg|1282,16,,,,,,0x102f368,11
+117,11,text,00,16,38,5,0,4,0,0x216c8,11
+118,11,helper,text_printf_msg|1745,16,,,,,,0x102f5a4,11
+119,11,text,0-WAY,16,39,38,1,4,0,0x216c8,11
+120,11,helper,text_printf_msg|1746,16,,,,,,0x102f61c,11
+121,11,text,COMBO,16,39,44,1,4,0,0x216c8,11
+122,11,helper,text_printf_msg|1747,16,,,,,,0x102f6c8,11
+123,11,text,0 COMBOS,16,39,44,1,4,0,0x216c8,11
+124,12,image,9295,17,41,0,0,,,0x1031b8c,12
+125,12,helper,text_printf_msg|1282,0,,,,,,0x102f2e8,12
+126,12,text,00,0,38,36,0,4,8449872,0x216c8,12
+127,12,helper,text_printf_msg|1282,0,,,,,,0x102f368,12
+128,12,text,00,0,38,5,0,4,0,0x216c8,12
+129,12,helper,text_printf_msg|1745,0,,,,,,0x102f5a4,12
+130,12,text,0-WAY,0,39,38,1,4,0,0x216c8,12
+131,12,helper,text_printf_msg|1746,0,,,,,,0x102f61c,12
+132,12,text,COMBO,0,39,44,1,4,0,0x216c8,12
+133,12,helper,text_printf_msg|1747,0,,,,,,0x102f6c8,12
+134,12,text,0 COMBOS,0,39,44,1,4,0,0x216c8,12
+135,13,helper,text_printf_msg|1282,1,,,,,,0x102f2e8,13
+136,13,text,00,1,38,36,0,4,8449872,0x216c8,13
+137,13,helper,text_printf_msg|1282,1,,,,,,0x102f368,13
+138,13,text,00,1,38,5,0,4,0,0x216c8,13
+139,13,helper,text_printf_msg|1745,1,,,,,,0x102f5a4,13
+140,13,text,0-WAY,1,39,38,1,4,0,0x216c8,13
+141,13,helper,text_printf_msg|1746,1,,,,,,0x102f61c,13
+142,13,text,COMBO,1,39,44,1,4,0,0x216c8,13
+143,13,helper,text_printf_msg|1747,1,,,,,,0x102f6c8,13
+144,13,text,0 COMBOS,1,39,44,1,4,0,0x216c8,13
+145,14,helper,text_printf_msg|1282,2,,,,,,0x102f2e8,14
+146,14,text,00,2,38,36,0,4,8449872,0x216c8,14
+147,14,helper,text_printf_msg|1282,2,,,,,,0x102f368,14
+148,14,text,00,2,38,5,0,4,0,0x216c8,14
+149,14,helper,text_printf_msg|1745,2,,,,,,0x102f5a4,14
+150,14,text,0-WAY,2,39,38,1,4,0,0x216c8,14
+151,14,helper,text_printf_msg|1746,2,,,,,,0x102f61c,14
+152,14,text,COMBO,2,39,44,1,4,0,0x216c8,14
+153,14,helper,text_printf_msg|1747,2,,,,,,0x102f6c8,14
+154,14,text,0 COMBOS,2,39,44,1,4,0,0x216c8,14
+155,15,image,9294,3,41,0,0,,,0x1031b8c,15
+156,15,helper,text_printf_msg|1282,4,,,,,,0x102f2e8,15
+157,15,text,00,4,38,36,0,4,8449872,0x216c8,15
+158,15,helper,text_printf_msg|1282,4,,,,,,0x102f368,15
+159,15,text,00,4,38,5,0,4,0,0x216c8,15
+160,15,helper,text_printf_msg|1745,4,,,,,,0x102f5a4,15
+161,15,text,0-WAY,4,39,38,1,4,0,0x216c8,15
+162,15,helper,text_printf_msg|1746,4,,,,,,0x102f61c,15
+163,15,text,COMBO,4,39,44,1,4,0,0x216c8,15
+164,15,helper,text_printf_msg|1747,4,,,,,,0x102f6c8,15
+165,15,text,0 COMBOS,4,39,44,1,4,0,0x216c8,15
+166,16,helper,text_printf_msg|1282,5,,,,,,0x102f2e8,16
+167,16,text,00,5,38,36,0,4,8449872,0x216c8,16
+168,16,helper,text_printf_msg|1282,5,,,,,,0x102f368,16
+169,16,text,00,5,38,5,0,4,0,0x216c8,16
+170,16,helper,text_printf_msg|1745,5,,,,,,0x102f5a4,16
+171,16,text,0-WAY,5,39,38,1,4,0,0x216c8,16
+172,16,helper,text_printf_msg|1746,5,,,,,,0x102f61c,16
+173,16,text,COMBO,5,39,44,1,4,0,0x216c8,16
+174,16,helper,text_printf_msg|1747,5,,,,,,0x102f6c8,16
+175,16,text,0 COMBOS,5,39,44,1,4,0,0x216c8,16
+176,17,helper,text_printf_msg|1282,6,,,,,,0x102f2e8,17
+177,17,text,00,6,38,36,0,4,8449872,0x216c8,17
+178,17,helper,text_printf_msg|1282,6,,,,,,0x102f368,17
+179,17,text,00,6,38,5,0,4,0,0x216c8,17
+180,17,helper,text_printf_msg|1745,6,,,,,,0x102f5a4,17
+181,17,text,0-WAY,6,39,38,1,4,0,0x216c8,17
+182,17,helper,text_printf_msg|1746,6,,,,,,0x102f61c,17
+183,17,text,COMBO,6,39,44,1,4,0,0x216c8,17
+184,17,helper,text_printf_msg|1747,6,,,,,,0x102f6c8,17
+185,17,text,0 COMBOS,6,39,44,1,4,0,0x216c8,17
+186,18,image,9293,7,41,0,0,,,0x1031b8c,18
+187,18,helper,text_printf_msg|1282,8,,,,,,0x102f2e8,18
+188,18,text,00,8,38,36,0,4,8449872,0x216c8,18
+189,18,helper,text_printf_msg|1282,8,,,,,,0x102f368,18
+190,18,text,00,8,38,5,0,4,0,0x216c8,18
+191,18,helper,text_printf_msg|1745,8,,,,,,0x102f5a4,18
+192,18,text,0-WAY,8,39,38,1,4,0,0x216c8,18
+193,18,helper,text_printf_msg|1746,8,,,,,,0x102f61c,18
+194,18,text,COMBO,8,39,44,1,4,0,0x216c8,18
+195,18,helper,text_printf_msg|1747,8,,,,,,0x102f6c8,18
+196,18,text,0 COMBOS,8,39,44,1,4,0,0x216c8,18
+197,19,helper,text_printf_msg|1282,9,,,,,,0x102f2e8,19
+198,19,text,00,9,38,36,0,4,8449872,0x216c8,19
+199,19,helper,text_printf_msg|1282,9,,,,,,0x102f368,19
+200,19,text,00,9,38,5,0,4,0,0x216c8,19
+201,19,helper,text_printf_msg|1745,9,,,,,,0x102f5a4,19
+202,19,text,0-WAY,9,39,38,1,4,0,0x216c8,19
+203,19,helper,text_printf_msg|1746,9,,,,,,0x102f61c,19
+204,19,text,COMBO,9,39,44,1,4,0,0x216c8,19
+205,19,helper,text_printf_msg|1747,9,,,,,,0x102f6c8,19
+206,19,text,0 COMBOS,9,39,44,1,4,0,0x216c8,19
+207,20,helper,text_printf_msg|1282,10,,,,,,0x102f2e8,20
+208,20,text,00,10,38,36,0,4,8449872,0x216c8,20
+209,20,helper,text_printf_msg|1282,10,,,,,,0x102f368,20
+210,20,text,00,10,38,5,0,4,0,0x216c8,20
+211,20,helper,text_printf_msg|1745,10,,,,,,0x102f5a4,20
+212,20,text,0-WAY,10,39,38,1,4,0,0x216c8,20
+213,20,helper,text_printf_msg|1746,10,,,,,,0x102f61c,20
+214,20,text,COMBO,10,39,44,1,4,0,0x216c8,20
+215,20,helper,text_printf_msg|1747,10,,,,,,0x102f6c8,20
+216,20,text,0 COMBOS,10,39,44,1,4,0,0x216c8,20
+217,21,image,9292,11,41,0,0,,,0x1031b8c,21
+218,21,helper,text_printf_msg|1282,12,,,,,,0x102f2e8,21
+219,21,text,00,12,38,36,0,4,8449872,0x216c8,21
+220,21,helper,text_printf_msg|1282,12,,,,,,0x102f368,21
+221,21,text,00,12,38,5,0,4,0,0x216c8,21
+222,21,helper,text_printf_msg|1745,12,,,,,,0x102f5a4,21
+223,21,text,0-WAY,12,39,38,1,4,0,0x216c8,21
+224,21,helper,text_printf_msg|1746,12,,,,,,0x102f61c,21
+225,21,text,COMBO,12,39,44,1,4,0,0x216c8,21
+226,21,helper,text_printf_msg|1747,12,,,,,,0x102f6c8,21
+227,21,text,0 COMBOS,12,39,44,1,4,0,0x216c8,21
+228,22,helper,text_printf_msg|1282,13,,,,,,0x102f2e8,22
+229,22,text,00,13,38,36,0,4,8449872,0x216c8,22
+230,22,helper,text_printf_msg|1282,13,,,,,,0x102f368,22
+231,22,text,00,13,38,5,0,4,0,0x216c8,22
+232,22,helper,text_printf_msg|1745,13,,,,,,0x102f5a4,22
+233,22,text,0-WAY,13,39,38,1,4,0,0x216c8,22
+234,22,helper,text_printf_msg|1746,13,,,,,,0x102f61c,22
+235,22,text,COMBO,13,39,44,1,4,0,0x216c8,22
+236,22,helper,text_printf_msg|1747,13,,,,,,0x102f6c8,22
+237,22,text,0 COMBOS,13,39,44,1,4,0,0x216c8,22
+238,23,helper,text_printf_msg|1282,14,,,,,,0x102f2e8,23
+239,23,text,00,14,38,36,0,4,8449872,0x216c8,23
+240,23,helper,text_printf_msg|1282,14,,,,,,0x102f368,23
+241,23,text,00,14,38,5,0,4,0,0x216c8,23
+242,23,helper,text_printf_msg|1745,14,,,,,,0x102f5a4,23
+243,23,text,0-WAY,14,39,38,1,4,0,0x216c8,23
+244,23,helper,text_printf_msg|1746,14,,,,,,0x102f61c,23
+245,23,text,COMBO,14,39,44,1,4,0,0x216c8,23
+246,23,helper,text_printf_msg|1747,14,,,,,,0x102f6c8,23
+247,23,text,0 COMBOS,14,39,44,1,4,0,0x216c8,23
+248,24,image,9291,15,41,0,0,,,0x1031b8c,24
+249,24,helper,text_printf_msg|1282,16,,,,,,0x102f2e8,24
+250,24,text,00,16,38,36,0,4,8449872,0x216c8,24
+251,24,helper,text_printf_msg|1282,16,,,,,,0x102f368,24
+252,24,text,00,16,38,5,0,4,0,0x216c8,24
+253,24,helper,text_printf_msg|1745,16,,,,,,0x102f5a4,24
+254,24,text,0-WAY,16,39,38,1,4,0,0x216c8,24
+255,24,helper,text_printf_msg|1746,16,,,,,,0x102f61c,24
+256,24,text,COMBO,16,39,44,1,4,0,0x216c8,24
+257,24,helper,text_printf_msg|1747,16,,,,,,0x102f6c8,24
+258,24,text,0 COMBOS,16,39,44,1,4,0,0x216c8,24
+259,25,helper,text_printf_msg|1282,17,,,,,,0x102f2e8,25
+260,25,text,00,17,38,36,0,4,8449872,0x216c8,25
+261,25,helper,text_printf_msg|1282,17,,,,,,0x102f368,25
+262,25,text,00,17,38,5,0,4,0,0x216c8,25
+263,25,helper,text_printf_msg|1745,17,,,,,,0x102f5a4,25
+264,25,text,0-WAY,17,39,38,1,4,0,0x216c8,25
+265,25,helper,text_printf_msg|1746,17,,,,,,0x102f61c,25
+266,25,text,COMBO,17,39,44,1,4,0,0x216c8,25
+267,25,helper,text_printf_msg|1747,17,,,,,,0x102f6c8,25
+268,25,text,0 COMBOS,17,39,44,1,4,0,0x216c8,25
+269,26,helper,text_printf_msg|1282,0,,,,,,0x102f2e8,26
+270,26,text,00,0,38,36,0,4,8449872,0x216c8,26
+271,26,helper,text_printf_msg|1282,0,,,,,,0x102f368,26
+272,26,text,00,0,38,5,0,4,0,0x216c8,26
+273,26,helper,text_printf_msg|1745,0,,,,,,0x102f5a4,26
+274,26,text,0-WAY,0,39,38,1,4,0,0x216c8,26
+275,26,helper,text_printf_msg|1746,0,,,,,,0x102f61c,26
+276,26,text,COMBO,0,39,44,1,4,0,0x216c8,26
+277,26,helper,text_printf_msg|1747,0,,,,,,0x102f6c8,26
+278,26,text,0 COMBOS,0,39,44,1,4,0,0x216c8,26
+279,27,image,9290,1,41,0,0,,,0x1031b8c,27
+280,27,helper,text_printf_msg|1282,2,,,,,,0x102f2e8,27
+281,27,text,00,2,38,36,0,4,8449872,0x216c8,27
+282,27,helper,text_printf_msg|1282,2,,,,,,0x102f368,27
+283,27,text,00,2,38,5,0,4,0,0x216c8,27
+284,27,helper,text_printf_msg|1745,2,,,,,,0x102f5a4,27
+285,27,text,0-WAY,2,39,38,1,4,0,0x216c8,27
+286,27,helper,text_printf_msg|1746,2,,,,,,0x102f61c,27
+287,27,text,COMBO,2,39,44,1,4,0,0x216c8,27
+288,27,helper,text_printf_msg|1747,2,,,,,,0x102f6c8,27
+289,27,text,0 COMBOS,2,39,44,1,4,0,0x216c8,27
+290,28,helper,text_printf_msg|1282,3,,,,,,0x102f2e8,28
+291,28,text,00,3,38,36,0,4,8449872,0x216c8,28
+292,28,helper,text_printf_msg|1282,3,,,,,,0x102f368,28
+293,28,text,00,3,38,5,0,4,0,0x216c8,28
+294,28,helper,text_printf_msg|1745,3,,,,,,0x102f5a4,28
+295,28,text,0-WAY,3,39,38,1,4,0,0x216c8,28
+296,28,helper,text_printf_msg|1746,3,,,,,,0x102f61c,28
+297,28,text,COMBO,3,39,44,1,4,0,0x216c8,28
+298,28,helper,text_printf_msg|1747,3,,,,,,0x102f6c8,28
+299,28,text,0 COMBOS,3,39,44,1,4,0,0x216c8,28
+300,29,helper,text_printf_msg|1282,4,,,,,,0x102f2e8,29
+301,29,text,00,4,38,36,0,4,8449872,0x216c8,29
+302,29,helper,text_printf_msg|1282,4,,,,,,0x102f368,29
+303,29,text,00,4,38,5,0,4,0,0x216c8,29
+304,29,helper,text_printf_msg|1745,4,,,,,,0x102f5a4,29
+305,29,text,0-WAY,4,39,38,1,4,0,0x216c8,29
+306,29,helper,text_printf_msg|1746,4,,,,,,0x102f61c,29
+307,29,text,COMBO,4,39,44,1,4,0,0x216c8,29
+308,29,helper,text_printf_msg|1747,4,,,,,,0x102f6c8,29
+309,29,text,0 COMBOS,4,39,44,1,4,0,0x216c8,29
+310,30,image,9289,5,41,0,0,,,0x1031b8c,30
+311,30,helper,text_printf_msg|1282,6,,,,,,0x102f2e8,30
+312,30,text,00,6,38,36,0,4,8449872,0x216c8,30
+313,30,helper,text_printf_msg|1282,6,,,,,,0x102f368,30
+314,30,text,00,6,38,5,0,4,0,0x216c8,30
+315,30,helper,text_printf_msg|1745,6,,,,,,0x102f5a4,30
+316,30,text,0-WAY,6,39,38,1,4,0,0x216c8,30
+317,30,helper,text_printf_msg|1746,6,,,,,,0x102f61c,30
+318,30,text,COMBO,6,39,44,1,4,0,0x216c8,30
+319,30,helper,text_printf_msg|1747,6,,,,,,0x102f6c8,30
+320,30,text,0 COMBOS,6,39,44,1,4,0,0x216c8,30
+321,31,helper,text_printf_msg|1282,7,,,,,,0x102f2e8,31
+322,31,text,00,7,38,36,0,4,8449872,0x216c8,31
+323,31,helper,text_printf_msg|1282,7,,,,,,0x102f368,31
+324,31,text,00,7,38,5,0,4,0,0x216c8,31
+325,31,helper,text_printf_msg|1745,7,,,,,,0x102f5a4,31
+326,31,text,0-WAY,7,39,38,1,4,0,0x216c8,31
+327,31,helper,text_printf_msg|1746,7,,,,,,0x102f61c,31
+328,31,text,COMBO,7,39,44,1,4,0,0x216c8,31
+329,31,helper,text_printf_msg|1747,7,,,,,,0x102f6c8,31
+330,31,text,0 COMBOS,7,39,44,1,4,0,0x216c8,31
+331,32,helper,text_printf_msg|1282,8,,,,,,0x102f2e8,32
+332,32,text,00,8,38,36,0,4,8449872,0x216c8,32
+333,32,helper,text_printf_msg|1282,8,,,,,,0x102f368,32
+334,32,text,00,8,38,5,0,4,0,0x216c8,32
+335,32,helper,text_printf_msg|1745,8,,,,,,0x102f5a4,32
+336,32,text,0-WAY,8,39,38,1,4,0,0x216c8,32
+337,32,helper,text_printf_msg|1746,8,,,,,,0x102f61c,32
+338,32,text,COMBO,8,39,44,1,4,0,0x216c8,32
+339,32,helper,text_printf_msg|1747,8,,,,,,0x102f6c8,32
+340,32,text,0 COMBOS,8,39,44,1,4,0,0x216c8,32
+341,33,image,9288,9,41,0,0,,,0x1031b8c,33
+342,33,helper,text_printf_msg|1282,10,,,,,,0x102f2e8,33
+343,33,text,00,10,38,36,0,4,8449872,0x216c8,33
+344,33,helper,text_printf_msg|1282,10,,,,,,0x102f368,33
+345,33,text,00,10,38,5,0,4,0,0x216c8,33
+346,33,helper,text_printf_msg|1745,10,,,,,,0x102f5a4,33
+347,33,text,0-WAY,10,39,38,1,4,0,0x216c8,33
+348,33,helper,text_printf_msg|1746,10,,,,,,0x102f61c,33
+349,33,text,COMBO,10,39,44,1,4,0,0x216c8,33
+350,33,helper,text_printf_msg|1747,10,,,,,,0x102f6c8,33
+351,33,text,0 COMBOS,10,39,44,1,4,0,0x216c8,33
+352,34,helper,text_printf_msg|1282,11,,,,,,0x102f2e8,34
+353,34,text,00,11,38,36,0,4,8449872,0x216c8,34
+354,34,helper,text_printf_msg|1282,11,,,,,,0x102f368,34
+355,34,text,00,11,38,5,0,4,0,0x216c8,34
+356,34,helper,text_printf_msg|1745,11,,,,,,0x102f5a4,34
+357,34,text,0-WAY,11,39,38,1,4,0,0x216c8,34
+358,34,helper,text_printf_msg|1746,11,,,,,,0x102f61c,34
+359,34,text,COMBO,11,39,44,1,4,0,0x216c8,34
+360,34,helper,text_printf_msg|1747,11,,,,,,0x102f6c8,34
+361,34,text,0 COMBOS,11,39,44,1,4,0,0x216c8,34
+362,35,helper,text_printf_msg|1282,12,,,,,,0x102f2e8,35
+363,35,text,00,12,38,36,0,4,8449872,0x216c8,35
+364,35,helper,text_printf_msg|1282,12,,,,,,0x102f368,35
+365,35,text,00,12,38,5,0,4,0,0x216c8,35
+366,35,helper,text_printf_msg|1745,12,,,,,,0x102f5a4,35
+367,35,text,0-WAY,12,39,38,1,4,0,0x216c8,35
+368,35,helper,text_printf_msg|1746,12,,,,,,0x102f61c,35
+369,35,text,COMBO,12,39,44,1,4,0,0x216c8,35
+370,35,helper,text_printf_msg|1747,12,,,,,,0x102f6c8,35
+371,35,text,0 COMBOS,12,39,44,1,4,0,0x216c8,35
+372,36,image,9287,13,41,0,0,,,0x1031b8c,36
+373,36,helper,text_printf_msg|1282,14,,,,,,0x102f2e8,36
+374,36,text,00,14,38,36,0,4,8449872,0x216c8,36
+375,36,helper,text_printf_msg|1282,14,,,,,,0x102f368,36
+376,36,text,00,14,38,5,0,4,0,0x216c8,36
+377,36,helper,text_printf_msg|1745,14,,,,,,0x102f5a4,36
+378,36,text,0-WAY,14,39,38,1,4,0,0x216c8,36
+379,36,helper,text_printf_msg|1746,14,,,,,,0x102f61c,36
+380,36,text,COMBO,14,39,44,1,4,0,0x216c8,36
+381,36,helper,text_printf_msg|1747,14,,,,,,0x102f6c8,36
+382,36,text,0 COMBOS,14,39,44,1,4,0,0x216c8,36
+383,37,helper,text_printf_msg|1282,15,,,,,,0x102f2e8,37
+384,37,text,00,15,38,36,0,4,8449872,0x216c8,37
+385,37,helper,text_printf_msg|1282,15,,,,,,0x102f368,37
+386,37,text,00,15,38,5,0,4,0,0x216c8,37
+387,37,helper,text_printf_msg|1745,15,,,,,,0x102f5a4,37
+388,37,text,0-WAY,15,39,38,1,4,0,0x216c8,37
+389,37,helper,text_printf_msg|1746,15,,,,,,0x102f61c,37
+390,37,text,COMBO,15,39,44,1,4,0,0x216c8,37
+391,37,helper,text_printf_msg|1747,15,,,,,,0x102f6c8,37
+392,37,text,0 COMBOS,15,39,44,1,4,0,0x216c8,37
+393,38,helper,text_printf_msg|1282,16,,,,,,0x102f2e8,38
+394,38,text,00,16,38,36,0,4,8449872,0x216c8,38
+395,38,helper,text_printf_msg|1282,16,,,,,,0x102f368,38
+396,38,text,00,16,38,5,0,4,0,0x216c8,38
+397,38,helper,text_printf_msg|1745,16,,,,,,0x102f5a4,38
+398,38,text,0-WAY,16,39,38,1,4,0,0x216c8,38
+399,38,helper,text_printf_msg|1746,16,,,,,,0x102f61c,38
+400,38,text,COMBO,16,39,44,1,4,0,0x216c8,38
+401,38,helper,text_printf_msg|1747,16,,,,,,0x102f6c8,38
+402,38,text,0 COMBOS,16,39,44,1,4,0,0x216c8,38
+403,39,image,9286,17,41,0,0,,,0x1031b8c,39
+404,39,helper,text_printf_msg|1282,0,,,,,,0x102f2e8,39
+405,39,text,00,0,38,36,0,4,8449872,0x216c8,39
+406,39,helper,text_printf_msg|1282,0,,,,,,0x102f368,39
+407,39,text,00,0,38,5,0,4,0,0x216c8,39
+408,39,helper,text_printf_msg|1745,0,,,,,,0x102f5a4,39
+409,39,text,0-WAY,0,39,38,1,4,0,0x216c8,39
+410,39,helper,text_printf_msg|1746,0,,,,,,0x102f61c,39
+411,39,text,COMBO,0,39,44,1,4,0,0x216c8,39
+412,39,helper,text_printf_msg|1747,0,,,,,,0x102f6c8,39
+413,39,text,0 COMBOS,0,39,44,1,4,0,0x216c8,39
+414,40,helper,text_printf_msg|1282,1,,,,,,0x102f2e8,40
+415,40,text,00,1,38,36,0,4,8449872,0x216c8,40
+416,40,helper,text_printf_msg|1282,1,,,,,,0x102f368,40
+417,40,text,00,1,38,5,0,4,0,0x216c8,40
+418,40,helper,text_printf_msg|1745,1,,,,,,0x102f5a4,40
+419,40,text,0-WAY,1,39,38,1,4,0,0x216c8,40
+420,40,helper,text_printf_msg|1746,1,,,,,,0x102f61c,40
+421,40,text,COMBO,1,39,44,1,4,0,0x216c8,40
+422,40,helper,text_printf_msg|1747,1,,,,,,0x102f6c8,40
+423,40,text,0 COMBOS,1,39,44,1,4,0,0x216c8,40
+424,41,helper,text_printf_msg|1282,2,,,,,,0x102f2e8,41
+425,41,text,00,2,38,36,0,4,8449872,0x216c8,41
+426,41,helper,text_printf_msg|1282,2,,,,,,0x102f368,41
+427,41,text,00,2,38,5,0,4,0,0x216c8,41
+428,41,helper,text_printf_msg|1745,2,,,,,,0x102f5a4,41
+429,41,text,0-WAY,2,39,38,1,4,0,0x216c8,41
+430,41,helper,text_printf_msg|1746,2,,,,,,0x102f61c,41
+431,41,text,COMBO,2,39,44,1,4,0,0x216c8,41
+432,41,helper,text_printf_msg|1747,2,,,,,,0x102f6c8,41
+433,41,text,0 COMBOS,2,39,44,1,4,0,0x216c8,41
+434,42,image,9285,3,41,0,0,,,0x1031b8c,42
+435,42,helper,text_printf_msg|1282,4,,,,,,0x102f2e8,42
+436,42,text,00,4,38,36,0,4,8449872,0x216c8,42
+437,42,helper,text_printf_msg|1282,4,,,,,,0x102f368,42
+438,42,text,00,4,38,5,0,4,0,0x216c8,42
+439,42,helper,text_printf_msg|1745,4,,,,,,0x102f5a4,42
+440,42,text,0-WAY,4,39,38,1,4,0,0x216c8,42
+441,42,helper,text_printf_msg|1746,4,,,,,,0x102f61c,42
+442,42,text,COMBO,4,39,44,1,4,0,0x216c8,42
+443,42,helper,text_printf_msg|1747,4,,,,,,0x102f6c8,42
+444,42,text,0 COMBOS,4,39,44,1,4,0,0x216c8,42
+445,43,helper,text_printf_msg|1282,5,,,,,,0x102f2e8,43
+446,43,text,00,5,38,36,0,4,8449872,0x216c8,43
+447,43,helper,text_printf_msg|1282,5,,,,,,0x102f368,43
+448,43,text,00,5,38,5,0,4,0,0x216c8,43
+449,43,helper,text_printf_msg|1745,5,,,,,,0x102f5a4,43
+450,43,text,0-WAY,5,39,38,1,4,0,0x216c8,43
+451,43,helper,text_printf_msg|1746,5,,,,,,0x102f61c,43
+452,43,text,COMBO,5,39,44,1,4,0,0x216c8,43
+453,43,helper,text_printf_msg|1747,5,,,,,,0x102f6c8,43
+454,43,text,0 COMBOS,5,39,44,1,4,0,0x216c8,43
+455,44,helper,text_printf_msg|1282,6,,,,,,0x102f2e8,44
+456,44,text,00,6,38,36,0,4,8449872,0x216c8,44
+457,44,helper,text_printf_msg|1282,6,,,,,,0x102f368,44
+458,44,text,00,6,38,5,0,4,0,0x216c8,44
+459,44,helper,text_printf_msg|1745,6,,,,,,0x102f5a4,44
+460,44,text,0-WAY,6,39,38,1,4,0,0x216c8,44
+461,44,helper,text_printf_msg|1746,6,,,,,,0x102f61c,44
+462,44,text,COMBO,6,39,44,1,4,0,0x216c8,44
+463,44,helper,text_printf_msg|1747,6,,,,,,0x102f6c8,44
+464,44,text,0 COMBOS,6,39,44,1,4,0,0x216c8,44
+465,45,image,9284,7,41,0,0,,,0x1031b8c,45
+466,45,helper,text_printf_msg|1282,8,,,,,,0x102f2e8,45
+467,45,text,00,8,38,36,0,4,8449872,0x216c8,45
+468,45,helper,text_printf_msg|1282,8,,,,,,0x102f368,45
+469,45,text,00,8,38,5,0,4,0,0x216c8,45
+470,45,helper,text_printf_msg|1745,8,,,,,,0x102f5a4,45
+471,45,text,0-WAY,8,39,38,1,4,0,0x216c8,45
+472,45,helper,text_printf_msg|1746,8,,,,,,0x102f61c,45
+473,45,text,COMBO,8,39,44,1,4,0,0x216c8,45
+474,45,helper,text_printf_msg|1747,8,,,,,,0x102f6c8,45
+475,45,text,0 COMBOS,8,39,44,1,4,0,0x216c8,45
+476,46,helper,text_printf_msg|1282,9,,,,,,0x102f2e8,46
+477,46,text,00,9,38,36,0,4,8449872,0x216c8,46
+478,46,helper,text_printf_msg|1282,9,,,,,,0x102f368,46
+479,46,text,00,9,38,5,0,4,0,0x216c8,46
+480,46,helper,text_printf_msg|1745,9,,,,,,0x102f5a4,46
+481,46,text,0-WAY,9,39,38,1,4,0,0x216c8,46
+482,46,helper,text_printf_msg|1746,9,,,,,,0x102f61c,46
+483,46,text,COMBO,9,39,44,1,4,0,0x216c8,46
+484,46,helper,text_printf_msg|1747,9,,,,,,0x102f6c8,46
+485,46,text,0 COMBOS,9,39,44,1,4,0,0x216c8,46
+486,47,helper,text_printf_msg|1282,10,,,,,,0x102f2e8,47
+487,47,text,00,10,38,36,0,4,8449872,0x216c8,47
+488,47,helper,text_printf_msg|1282,10,,,,,,0x102f368,47
+489,47,text,00,10,38,5,0,4,0,0x216c8,47
+490,47,helper,text_printf_msg|1745,10,,,,,,0x102f5a4,47
+491,47,text,0-WAY,10,39,38,1,4,0,0x216c8,47
+492,47,helper,text_printf_msg|1746,10,,,,,,0x102f61c,47
+493,47,text,COMBO,10,39,44,1,4,0,0x216c8,47
+494,47,helper,text_printf_msg|1747,10,,,,,,0x102f6c8,47
+495,47,text,0 COMBOS,10,39,44,1,4,0,0x216c8,47
+496,48,image,9285,11,41,0,0,,,0x1031b8c,48
+497,48,helper,text_printf_msg|1282,12,,,,,,0x102f2e8,48
+498,48,text,00,12,38,36,0,4,8449872,0x216c8,48
+499,48,helper,text_printf_msg|1282,12,,,,,,0x102f368,48
+500,48,text,00,12,38,5,0,4,0,0x216c8,48
+501,48,helper,text_printf_msg|1745,12,,,,,,0x102f5a4,48
+502,48,text,0-WAY,12,39,38,1,4,0,0x216c8,48
+503,48,helper,text_printf_msg|1746,12,,,,,,0x102f61c,48
+504,48,text,COMBO,12,39,44,1,4,0,0x216c8,48
+505,48,helper,text_printf_msg|1747,12,,,,,,0x102f6c8,48
+506,48,text,0 COMBOS,12,39,44,1,4,0,0x216c8,48
+507,49,helper,text_printf_msg|1282,13,,,,,,0x102f2e8,49
+508,49,text,00,13,38,36,0,4,8449872,0x216c8,49
+509,49,helper,text_printf_msg|1282,13,,,,,,0x102f368,49
+510,49,text,00,13,38,5,0,4,0,0x216c8,49
+511,49,helper,text_printf_msg|1745,13,,,,,,0x102f5a4,49
+512,49,text,0-WAY,13,39,38,1,4,0,0x216c8,49
+513,49,helper,text_printf_msg|1746,13,,,,,,0x102f61c,49
+514,49,text,COMBO,13,39,44,1,4,0,0x216c8,49
+515,49,helper,text_printf_msg|1747,13,,,,,,0x102f6c8,49
+516,49,text,0 COMBOS,13,39,44,1,4,0,0x216c8,49
+517,50,helper,text_printf_msg|1282,14,,,,,,0x102f2e8,50
+518,50,text,00,14,38,36,0,4,8449872,0x216c8,50
+519,50,helper,text_printf_msg|1282,14,,,,,,0x102f368,50
+520,50,text,00,14,38,5,0,4,0,0x216c8,50
+521,50,helper,text_printf_msg|1745,14,,,,,,0x102f5a4,50
+522,50,text,0-WAY,14,39,38,1,4,0,0x216c8,50
+523,50,helper,text_printf_msg|1746,14,,,,,,0x102f61c,50
+524,50,text,COMBO,14,39,44,1,4,0,0x216c8,50
+525,50,helper,text_printf_msg|1747,14,,,,,,0x102f6c8,50
+526,50,text,0 COMBOS,14,39,44,1,4,0,0x216c8,50
+527,51,image,9286,15,41,0,0,,,0x1031b8c,51
+528,51,helper,text_printf_msg|1282,16,,,,,,0x102f2e8,51
+529,51,text,00,16,38,36,0,4,8449872,0x216c8,51
+530,51,helper,text_printf_msg|1282,16,,,,,,0x102f368,51
+531,51,text,00,16,38,5,0,4,0,0x216c8,51
+532,51,helper,text_printf_msg|1745,16,,,,,,0x102f5a4,51
+533,51,text,0-WAY,16,39,38,1,4,0,0x216c8,51
+534,51,helper,text_printf_msg|1746,16,,,,,,0x102f61c,51
+535,51,text,COMBO,16,39,44,1,4,0,0x216c8,51
+536,51,helper,text_printf_msg|1747,16,,,,,,0x102f6c8,51
+537,51,text,0 COMBOS,16,39,44,1,4,0,0x216c8,51
+538,52,helper,text_printf_msg|1282,17,,,,,,0x102f2e8,52
+539,52,text,00,17,38,36,0,4,8449872,0x216c8,52
+540,52,helper,text_printf_msg|1282,17,,,,,,0x102f368,52
+541,52,text,00,17,38,5,0,4,0,0x216c8,52
+542,52,helper,text_printf_msg|1745,17,,,,,,0x102f5a4,52
+543,52,text,0-WAY,17,39,38,1,4,0,0x216c8,52
+544,52,helper,text_printf_msg|1746,17,,,,,,0x102f61c,52
+545,52,text,COMBO,17,39,44,1,4,0,0x216c8,52
+546,52,helper,text_printf_msg|1747,17,,,,,,0x102f6c8,52
+547,52,text,0 COMBOS,17,39,44,1,4,0,0x216c8,52
+548,53,helper,text_printf_msg|1282,0,,,,,,0x102f2e8,53
+549,53,text,00,0,38,36,0,4,8449872,0x216c8,53
+550,53,helper,text_printf_msg|1282,0,,,,,,0x102f368,53
+551,53,text,00,0,38,5,0,4,0,0x216c8,53
+552,53,helper,text_printf_msg|1745,0,,,,,,0x102f5a4,53
+553,53,text,0-WAY,0,39,38,1,4,0,0x216c8,53
+554,53,helper,text_printf_msg|1746,0,,,,,,0x102f61c,53
+555,53,text,COMBO,0,39,44,1,4,0,0x216c8,53
+556,53,helper,text_printf_msg|1747,0,,,,,,0x102f6c8,53
+557,53,text,0 COMBOS,0,39,44,1,4,0,0x216c8,53
+558,54,image,9287,1,41,0,0,,,0x1031b8c,54
+559,54,helper,text_printf_msg|1282,2,,,,,,0x102f2e8,54
+560,54,text,00,2,38,36,0,4,8449872,0x216c8,54
+561,54,helper,text_printf_msg|1282,2,,,,,,0x102f368,54
+562,54,text,00,2,38,5,0,4,0,0x216c8,54
+563,54,helper,text_printf_msg|1745,2,,,,,,0x102f5a4,54
+564,54,text,0-WAY,2,39,38,1,4,0,0x216c8,54
+565,54,helper,text_printf_msg|1746,2,,,,,,0x102f61c,54
+566,54,text,COMBO,2,39,44,1,4,0,0x216c8,54
+567,54,helper,text_printf_msg|1747,2,,,,,,0x102f6c8,54
+568,54,text,0 COMBOS,2,39,44,1,4,0,0x216c8,54
+569,55,helper,text_printf_msg|1282,3,,,,,,0x102f2e8,55
+570,55,text,00,3,38,36,0,4,8449872,0x216c8,55
+571,55,helper,text_printf_msg|1282,3,,,,,,0x102f368,55
+572,55,text,00,3,38,5,0,4,0,0x216c8,55
+573,55,helper,text_printf_msg|1745,3,,,,,,0x102f5a4,55
+574,55,text,0-WAY,3,39,38,1,4,0,0x216c8,55
+575,55,helper,text_printf_msg|1746,3,,,,,,0x102f61c,55
+576,55,text,COMBO,3,39,44,1,4,0,0x216c8,55
+577,55,helper,text_printf_msg|1747,3,,,,,,0x102f6c8,55
+578,55,text,0 COMBOS,3,39,44,1,4,0,0x216c8,55
+579,56,helper,text_printf_msg|1282,4,,,,,,0x102f2e8,56
+580,56,text,00,4,38,36,0,4,8449872,0x216c8,56
+581,56,helper,text_printf_msg|1282,4,,,,,,0x102f368,56
+582,56,text,00,4,38,5,0,4,0,0x216c8,56
+583,56,helper,text_printf_msg|1745,4,,,,,,0x102f5a4,56
+584,56,text,0-WAY,4,39,38,1,4,0,0x216c8,56
+585,56,helper,text_printf_msg|1746,4,,,,,,0x102f61c,56
+586,56,text,COMBO,4,39,44,1,4,0,0x216c8,56
+587,56,helper,text_printf_msg|1747,4,,,,,,0x102f6c8,56
+588,56,text,0 COMBOS,4,39,44,1,4,0,0x216c8,56
+589,57,image,9288,5,41,0,0,,,0x1031b8c,57
+590,57,helper,text_printf_msg|1282,6,,,,,,0x102f2e8,57
+591,57,text,00,6,38,36,0,4,8449872,0x216c8,57
+592,57,helper,text_printf_msg|1282,6,,,,,,0x102f368,57
+593,57,text,00,6,38,5,0,4,0,0x216c8,57
+594,57,helper,text_printf_msg|1745,6,,,,,,0x102f5a4,57
+595,57,text,0-WAY,6,39,38,1,4,0,0x216c8,57
+596,57,helper,text_printf_msg|1746,6,,,,,,0x102f61c,57
+597,57,text,COMBO,6,39,44,1,4,0,0x216c8,57
+598,57,helper,text_printf_msg|1747,6,,,,,,0x102f6c8,57
+599,57,text,0 COMBOS,6,39,44,1,4,0,0x216c8,57
+600,58,helper,text_printf_msg|1282,7,,,,,,0x102f2e8,58
+601,58,text,00,7,38,36,0,4,8449872,0x216c8,58
+602,58,helper,text_printf_msg|1282,7,,,,,,0x102f368,58
+603,58,text,00,7,38,5,0,4,0,0x216c8,58
+604,58,helper,text_printf_msg|1745,7,,,,,,0x102f5a4,58
+605,58,text,0-WAY,7,39,38,1,4,0,0x216c8,58
+606,58,helper,text_printf_msg|1746,7,,,,,,0x102f61c,58
+607,58,text,COMBO,7,39,44,1,4,0,0x216c8,58
+608,58,helper,text_printf_msg|1747,7,,,,,,0x102f6c8,58
+609,58,text,0 COMBOS,7,39,44,1,4,0,0x216c8,58
+610,59,helper,text_printf_msg|1282,8,,,,,,0x102f2e8,59
+611,59,text,00,8,38,36,0,4,8449872,0x216c8,59
+612,59,helper,text_printf_msg|1282,8,,,,,,0x102f368,59
+613,59,text,00,8,38,5,0,4,0,0x216c8,59
+614,59,helper,text_printf_msg|1745,8,,,,,,0x102f5a4,59
+615,59,text,0-WAY,8,39,38,1,4,0,0x216c8,59
+616,59,helper,text_printf_msg|1746,8,,,,,,0x102f61c,59
+617,59,text,COMBO,8,39,44,1,4,0,0x216c8,59
+618,59,helper,text_printf_msg|1747,8,,,,,,0x102f6c8,59
+619,59,text,0 COMBOS,8,39,44,1,4,0,0x216c8,59
+620,60,image,9289,9,41,0,0,,,0x1031b8c,60
+621,60,helper,text_printf_msg|1282,10,,,,,,0x102f2e8,60
+622,60,text,00,10,38,36,0,4,8449872,0x216c8,60
+623,60,helper,text_printf_msg|1282,10,,,,,,0x102f368,60
+624,60,text,00,10,38,5,0,4,0,0x216c8,60
+625,60,helper,text_printf_msg|1745,10,,,,,,0x102f5a4,60
+626,60,text,0-WAY,10,39,38,1,4,0,0x216c8,60
+627,60,helper,text_printf_msg|1746,10,,,,,,0x102f61c,60
+628,60,text,COMBO,10,39,44,1,4,0,0x216c8,60
+629,60,helper,text_printf_msg|1747,10,,,,,,0x102f6c8,60
+630,60,text,0 COMBOS,10,39,44,1,4,0,0x216c8,60
+631,61,helper,text_printf_msg|1282,11,,,,,,0x102f2e8,61
+632,61,text,00,11,38,36,0,4,8449872,0x216c8,61
+633,61,helper,text_printf_msg|1282,11,,,,,,0x102f368,61
+634,61,text,00,11,38,5,0,4,0,0x216c8,61
+635,61,helper,text_printf_msg|1745,11,,,,,,0x102f5a4,61
+636,61,text,0-WAY,11,39,38,1,4,0,0x216c8,61
+637,61,helper,text_printf_msg|1746,11,,,,,,0x102f61c,61
+638,61,text,COMBO,11,39,44,1,4,0,0x216c8,61
+639,61,helper,text_printf_msg|1747,11,,,,,,0x102f6c8,61
+640,61,text,0 COMBOS,11,39,44,1,4,0,0x216c8,61
+641,62,helper,text_printf_msg|1282,12,,,,,,0x102f2e8,62
+642,62,text,00,12,38,36,0,4,8449872,0x216c8,62
+643,62,helper,text_printf_msg|1282,12,,,,,,0x102f368,62
+644,62,text,00,12,38,5,0,4,0,0x216c8,62
+645,62,helper,text_printf_msg|1745,12,,,,,,0x102f5a4,62
+646,62,text,0-WAY,12,39,38,1,4,0,0x216c8,62
+647,62,helper,text_printf_msg|1746,12,,,,,,0x102f61c,62
+648,62,text,COMBO,12,39,44,1,4,0,0x216c8,62
+649,62,helper,text_printf_msg|1747,12,,,,,,0x102f6c8,62
+650,62,text,0 COMBOS,12,39,44,1,4,0,0x216c8,62
+651,63,image,9290,13,41,0,0,,,0x1031b8c,63
+652,63,helper,text_printf_msg|1282,14,,,,,,0x102f2e8,63
+653,63,text,00,14,38,36,0,4,8449872,0x216c8,63
+654,63,helper,text_printf_msg|1282,14,,,,,,0x102f368,63
+655,63,text,00,14,38,5,0,4,0,0x216c8,63
+656,63,helper,text_printf_msg|1745,14,,,,,,0x102f5a4,63
+657,63,text,0-WAY,14,39,38,1,4,0,0x216c8,63
+658,63,helper,text_printf_msg|1746,14,,,,,,0x102f61c,63
+659,63,text,COMBO,14,39,44,1,4,0,0x216c8,63
+660,63,helper,text_printf_msg|1747,14,,,,,,0x102f6c8,63
+661,63,text,0 COMBOS,14,39,44,1,4,0,0x216c8,63
+662,64,helper,text_printf_msg|1282,15,,,,,,0x102f2e8,64
+663,64,text,00,15,38,36,0,4,8449872,0x216c8,64
+664,64,helper,text_printf_msg|1282,15,,,,,,0x102f368,64
+665,64,text,00,15,38,5,0,4,0,0x216c8,64
+666,64,helper,text_printf_msg|1745,15,,,,,,0x102f5a4,64
+667,64,text,0-WAY,15,39,38,1,4,0,0x216c8,64
+668,64,helper,text_printf_msg|1746,15,,,,,,0x102f61c,64
+669,64,text,COMBO,15,39,44,1,4,0,0x216c8,64
+670,64,helper,text_printf_msg|1747,15,,,,,,0x102f6c8,64
+671,64,text,0 COMBOS,15,39,44,1,4,0,0x216c8,64
+672,65,helper,text_printf_msg|1282,16,,,,,,0x102f2e8,65
+673,65,text,00,16,38,36,0,4,8449872,0x216c8,65
+674,65,helper,text_printf_msg|1282,16,,,,,,0x102f368,65
+675,65,text,00,16,38,5,0,4,0,0x216c8,65
+676,65,helper,text_printf_msg|1745,16,,,,,,0x102f5a4,65
+677,65,text,0-WAY,16,39,38,1,4,0,0x216c8,65
+678,65,helper,text_printf_msg|1746,16,,,,,,0x102f61c,65
+679,65,text,COMBO,16,39,44,1,4,0,0x216c8,65
+680,65,helper,text_printf_msg|1747,16,,,,,,0x102f6c8,65
+681,65,text,0 COMBOS,16,39,44,1,4,0,0x216c8,65
+682,66,image,9291,17,41,0,0,,,0x1031b8c,66
+683,66,helper,text_printf_msg|1282,0,,,,,,0x102f2e8,66
+684,66,text,00,0,38,36,0,4,8449872,0x216c8,66
+685,66,helper,text_printf_msg|1282,0,,,,,,0x102f368,66
+686,66,text,00,0,38,5,0,4,0,0x216c8,66
+687,66,helper,text_printf_msg|1745,0,,,,,,0x102f5a4,66
+688,66,text,0-WAY,0,39,38,1,4,0,0x216c8,66
+689,66,helper,text_printf_msg|1746,0,,,,,,0x102f61c,66
+690,66,text,COMBO,0,39,44,1,4,0,0x216c8,66
+691,66,helper,text_printf_msg|1747,0,,,,,,0x102f6c8,66
+692,66,text,0 COMBOS,0,39,44,1,4,0,0x216c8,66
+693,67,helper,text_printf_msg|1282,1,,,,,,0x102f2e8,67
+694,67,text,00,1,38,36,0,4,8449872,0x216c8,67
+695,67,helper,text_printf_msg|1282,1,,,,,,0x102f368,67
+696,67,text,00,1,38,5,0,4,0,0x216c8,67
+697,67,helper,text_printf_msg|1745,1,,,,,,0x102f5a4,67
+698,67,text,0-WAY,1,39,38,1,4,0,0x216c8,67
+699,67,helper,text_printf_msg|1746,1,,,,,,0x102f61c,67
+700,67,text,COMBO,1,39,44,1,4,0,0x216c8,67
+701,67,helper,text_printf_msg|1747,1,,,,,,0x102f6c8,67
+702,67,text,0 COMBOS,1,39,44,1,4,0,0x216c8,67
+703,68,helper,text_printf_msg|1282,2,,,,,,0x102f2e8,68
+704,68,text,00,2,38,36,0,4,8449872,0x216c8,68
+705,68,helper,text_printf_msg|1282,2,,,,,,0x102f368,68
+706,68,text,00,2,38,5,0,4,0,0x216c8,68
+707,68,helper,text_printf_msg|1745,2,,,,,,0x102f5a4,68
+708,68,text,0-WAY,2,39,38,1,4,0,0x216c8,68
+709,68,helper,text_printf_msg|1746,2,,,,,,0x102f61c,68
+710,68,text,COMBO,2,39,44,1,4,0,0x216c8,68
+711,68,helper,text_printf_msg|1747,2,,,,,,0x102f6c8,68
+712,68,text,0 COMBOS,2,39,44,1,4,0,0x216c8,68
+713,69,image,9292,3,41,0,0,,,0x1031b8c,69
+714,69,helper,text_printf_msg|1282,4,,,,,,0x102f2e8,69
+715,69,text,00,4,38,36,0,4,8449872,0x216c8,69
+716,69,helper,text_printf_msg|1282,4,,,,,,0x102f368,69
+717,69,text,00,4,38,5,0,4,0,0x216c8,69
+718,69,helper,text_printf_msg|1745,4,,,,,,0x102f5a4,69
+719,69,text,0-WAY,4,39,38,1,4,0,0x216c8,69
+720,69,helper,text_printf_msg|1746,4,,,,,,0x102f61c,69
+721,69,text,COMBO,4,39,44,1,4,0,0x216c8,69
+722,69,helper,text_printf_msg|1747,4,,,,,,0x102f6c8,69
+723,69,text,0 COMBOS,4,39,44,1,4,0,0x216c8,69
+724,70,helper,text_printf_msg|1282,5,,,,,,0x102f2e8,70
+725,70,text,00,5,38,36,0,4,8449872,0x216c8,70
+726,70,helper,text_printf_msg|1282,5,,,,,,0x102f368,70
+727,70,text,00,5,38,5,0,4,0,0x216c8,70
+728,70,helper,text_printf_msg|1745,5,,,,,,0x102f5a4,70
+729,70,text,0-WAY,5,39,38,1,4,0,0x216c8,70
+730,70,helper,text_printf_msg|1746,5,,,,,,0x102f61c,70
+731,70,text,COMBO,5,39,44,1,4,0,0x216c8,70
+732,70,helper,text_printf_msg|1747,5,,,,,,0x102f6c8,70
+733,70,text,0 COMBOS,5,39,44,1,4,0,0x216c8,70
+734,71,helper,text_printf_msg|1282,6,,,,,,0x102f2e8,71
+735,71,text,00,6,38,36,0,4,8449872,0x216c8,71
+736,71,helper,text_printf_msg|1282,6,,,,,,0x102f368,71
+737,71,text,00,6,38,5,0,4,0,0x216c8,71
+738,71,helper,text_printf_msg|1745,6,,,,,,0x102f5a4,71
+739,71,text,0-WAY,6,39,38,1,4,0,0x216c8,71
+740,71,helper,text_printf_msg|1746,6,,,,,,0x102f61c,71
+741,71,text,COMBO,6,39,44,1,4,0,0x216c8,71
+742,71,helper,text_printf_msg|1747,6,,,,,,0x102f6c8,71
+743,71,text,0 COMBOS,6,39,44,1,4,0,0x216c8,71
+744,72,image,9293,7,41,0,0,,,0x1031b8c,72
+745,72,helper,text_printf_msg|1282,8,,,,,,0x102f2e8,72
+746,72,text,00,8,38,36,0,4,8449872,0x216c8,72
+747,72,helper,text_printf_msg|1282,8,,,,,,0x102f368,72
+748,72,text,00,8,38,5,0,4,0,0x216c8,72
+749,72,helper,text_printf_msg|1745,8,,,,,,0x102f5a4,72
+750,72,text,0-WAY,8,39,38,1,4,0,0x216c8,72
+751,72,helper,text_printf_msg|1746,8,,,,,,0x102f61c,72
+752,72,text,COMBO,8,39,44,1,4,0,0x216c8,72
+753,72,helper,text_printf_msg|1747,8,,,,,,0x102f6c8,72
+754,72,text,0 COMBOS,8,39,44,1,4,0,0x216c8,72
+755,73,helper,text_printf_msg|1282,9,,,,,,0x102f2e8,73
+756,73,text,00,9,38,36,0,4,8449872,0x216c8,73
+757,73,helper,text_printf_msg|1282,9,,,,,,0x102f368,73
+758,73,text,00,9,38,5,0,4,0,0x216c8,73
+759,73,helper,text_printf_msg|1745,9,,,,,,0x102f5a4,73
+760,73,text,0-WAY,9,39,38,1,4,0,0x216c8,73
+761,73,helper,text_printf_msg|1746,9,,,,,,0x102f61c,73
+762,73,text,COMBO,9,39,44,1,4,0,0x216c8,73
+763,73,helper,text_printf_msg|1747,9,,,,,,0x102f6c8,73
+764,73,text,0 COMBOS,9,39,44,1,4,0,0x216c8,73
+765,74,helper,text_printf_msg|1282,10,,,,,,0x102f2e8,74
+766,74,text,00,10,38,36,0,4,8449872,0x216c8,74
+767,74,helper,text_printf_msg|1282,10,,,,,,0x102f368,74
+768,74,text,00,10,38,5,0,4,0,0x216c8,74
+769,74,helper,text_printf_msg|1745,10,,,,,,0x102f5a4,74
+770,74,text,0-WAY,10,39,38,1,4,0,0x216c8,74
+771,74,helper,text_printf_msg|1746,10,,,,,,0x102f61c,74
+772,74,text,COMBO,10,39,44,1,4,0,0x216c8,74
+773,74,helper,text_printf_msg|1747,10,,,,,,0x102f6c8,74
+774,74,text,0 COMBOS,10,39,44,1,4,0,0x216c8,74
+775,75,image,9294,11,41,0,0,,,0x1031b8c,75
+776,75,helper,text_printf_msg|1282,12,,,,,,0x102f2e8,75
+777,75,text,00,12,38,36,0,4,8449872,0x216c8,75
+778,75,helper,text_printf_msg|1282,12,,,,,,0x102f368,75
+779,75,text,00,12,38,5,0,4,0,0x216c8,75
+780,75,helper,text_printf_msg|1745,12,,,,,,0x102f5a4,75
+781,75,text,0-WAY,12,39,38,1,4,0,0x216c8,75
+782,75,helper,text_printf_msg|1746,12,,,,,,0x102f61c,75
+783,75,text,COMBO,12,39,44,1,4,0,0x216c8,75
+784,75,helper,text_printf_msg|1747,12,,,,,,0x102f6c8,75
+785,75,text,0 COMBOS,12,39,44,1,4,0,0x216c8,75
+786,76,helper,text_printf_msg|1282,13,,,,,,0x102f2e8,76
+787,76,text,00,13,38,36,0,4,8449872,0x216c8,76
+788,76,helper,text_printf_msg|1282,13,,,,,,0x102f368,76
+789,76,text,00,13,38,5,0,4,0,0x216c8,76
+790,76,helper,text_printf_msg|1745,13,,,,,,0x102f5a4,76
+791,76,text,0-WAY,13,39,38,1,4,0,0x216c8,76
+792,76,helper,text_printf_msg|1746,13,,,,,,0x102f61c,76
+793,76,text,COMBO,13,39,44,1,4,0,0x216c8,76
+794,76,helper,text_printf_msg|1747,13,,,,,,0x102f6c8,76
+795,76,text,0 COMBOS,13,39,44,1,4,0,0x216c8,76
+796,77,helper,text_printf_msg|1282,14,,,,,,0x102f2e8,77
+797,77,text,00,14,38,36,0,4,8449872,0x216c8,77
+798,77,helper,text_printf_msg|1282,14,,,,,,0x102f368,77
+799,77,text,00,14,38,5,0,4,0,0x216c8,77
+800,77,helper,text_printf_msg|1745,14,,,,,,0x102f5a4,77
+801,77,text,0-WAY,14,39,38,1,4,0,0x216c8,77
+802,77,helper,text_printf_msg|1746,14,,,,,,0x102f61c,77
+803,77,text,COMBO,14,39,44,1,4,0,0x216c8,77
+804,77,helper,text_printf_msg|1747,14,,,,,,0x102f6c8,77
+805,77,text,0 COMBOS,14,39,44,1,4,0,0x216c8,77
+806,78,image,9295,15,41,0,0,,,0x1031b8c,78
+807,78,helper,text_printf_msg|1282,16,,,,,,0x102f2e8,78
+808,78,text,00,16,38,36,0,4,8449872,0x216c8,78
+809,78,helper,text_printf_msg|1282,16,,,,,,0x102f368,78
+810,78,text,00,16,38,5,0,4,0,0x216c8,78
+811,78,helper,text_printf_msg|1745,16,,,,,,0x102f5a4,78
+812,78,text,0-WAY,16,39,38,1,4,0,0x216c8,78
+813,78,helper,text_printf_msg|1746,16,,,,,,0x102f61c,78
+814,78,text,COMBO,16,39,44,1,4,0,0x216c8,78
+815,78,helper,text_printf_msg|1747,16,,,,,,0x102f6c8,78
+816,78,text,0 COMBOS,16,39,44,1,4,0,0x216c8,78
+817,79,helper,text_printf_msg|1282,17,,,,,,0x102f2e8,79
+818,79,text,00,17,38,36,0,4,8449872,0x216c8,79
+819,79,helper,text_printf_msg|1282,17,,,,,,0x102f368,79
+820,79,text,00,17,38,5,0,4,0,0x216c8,79
+821,79,helper,text_printf_msg|1745,17,,,,,,0x102f5a4,79
+822,79,text,0-WAY,17,39,38,1,4,0,0x216c8,79
+823,79,helper,text_printf_msg|1746,17,,,,,,0x102f61c,79
+824,79,text,COMBO,17,39,44,1,4,0,0x216c8,79
+825,79,helper,text_printf_msg|1747,17,,,,,,0x102f6c8,79
+826,79,text,0 COMBOS,17,39,44,1,4,0,0x216c8,79
+827,80,helper,text_printf_msg|1282,0,,,,,,0x102f2e8,80
+828,80,text,00,0,38,36,0,4,8449872,0x216c8,80
+829,80,helper,text_printf_msg|1282,0,,,,,,0x102f368,80
+830,80,text,00,0,38,5,0,4,0,0x216c8,80
+831,80,helper,text_printf_msg|1745,0,,,,,,0x102f5a4,80
+832,80,text,0-WAY,0,39,38,1,4,0,0x216c8,80
+833,80,helper,text_printf_msg|1746,0,,,,,,0x102f61c,80
+834,80,text,COMBO,0,39,44,1,4,0,0x216c8,80
+835,80,helper,text_printf_msg|1747,0,,,,,,0x102f6c8,80
+836,80,text,0 COMBOS,0,39,44,1,4,0,0x216c8,80
+837,81,image,9296,1,41,0,0,,,0x1031b8c,81
+838,81,helper,text_printf_msg|1282,2,,,,,,0x102f2e8,81
+839,81,text,00,2,38,36,0,4,8449872,0x216c8,81
+840,81,helper,text_printf_msg|1282,2,,,,,,0x102f368,81
+841,81,text,00,2,38,5,0,4,0,0x216c8,81
+842,81,helper,text_printf_msg|1745,2,,,,,,0x102f5a4,81
+843,81,text,0-WAY,2,39,38,1,4,0,0x216c8,81
+844,81,helper,text_printf_msg|1746,2,,,,,,0x102f61c,81
+845,81,text,COMBO,2,39,44,1,4,0,0x216c8,81
+846,81,helper,text_printf_msg|1747,2,,,,,,0x102f6c8,81
+847,81,text,0 COMBOS,2,39,44,1,4,0,0x216c8,81
+848,82,helper,text_printf_msg|1282,3,,,,,,0x102f2e8,82
+849,82,text,00,3,38,36,0,4,8449872,0x216c8,82
+850,82,helper,text_printf_msg|1282,3,,,,,,0x102f368,82
+851,82,text,00,3,38,5,0,4,0,0x216c8,82
+852,82,helper,text_printf_msg|1745,3,,,,,,0x102f5a4,82
+853,82,text,0-WAY,3,39,38,1,4,0,0x216c8,82
+854,82,helper,text_printf_msg|1746,3,,,,,,0x102f61c,82
+855,82,text,COMBO,3,39,44,1,4,0,0x216c8,82
+856,82,helper,text_printf_msg|1747,3,,,,,,0x102f6c8,82
+857,82,text,0 COMBOS,3,39,44,1,4,0,0x216c8,82
+858,83,helper,text_printf_msg|1282,4,,,,,,0x102f2e8,83
+859,83,text,00,4,38,36,0,4,8449872,0x216c8,83
+860,83,helper,text_printf_msg|1282,4,,,,,,0x102f368,83
+861,83,text,00,4,38,5,0,4,0,0x216c8,83
+862,83,helper,text_printf_msg|1745,4,,,,,,0x102f5a4,83
+863,83,text,0-WAY,4,39,38,1,4,0,0x216c8,83
+864,83,helper,text_printf_msg|1746,4,,,,,,0x102f61c,83
+865,83,text,COMBO,4,39,44,1,4,0,0x216c8,83
+866,83,helper,text_printf_msg|1747,4,,,,,,0x102f6c8,83
+867,83,text,0 COMBOS,4,39,44,1,4,0,0x216c8,83
+868,84,image,9297,5,41,0,0,,,0x1031b8c,84
+869,84,helper,text_printf_msg|1282,6,,,,,,0x102f2e8,84
+870,84,text,00,6,38,36,0,4,8449872,0x216c8,84
+871,84,helper,text_printf_msg|1282,6,,,,,,0x102f368,84
+872,84,text,00,6,38,5,0,4,0,0x216c8,84
+873,84,helper,text_printf_msg|1745,6,,,,,,0x102f5a4,84
+874,84,text,0-WAY,6,39,38,1,4,0,0x216c8,84
+875,84,helper,text_printf_msg|1746,6,,,,,,0x102f61c,84
+876,84,text,COMBO,6,39,44,1,4,0,0x216c8,84
+877,84,helper,text_printf_msg|1747,6,,,,,,0x102f6c8,84
+878,84,text,0 COMBOS,6,39,44,1,4,0,0x216c8,84
+879,85,helper,text_printf_msg|1282,7,,,,,,0x102f2e8,85
+880,85,text,00,7,38,36,0,4,8449872,0x216c8,85
+881,85,helper,text_printf_msg|1282,7,,,,,,0x102f368,85
+882,85,text,00,7,38,5,0,4,0,0x216c8,85
+883,85,helper,text_printf_msg|1745,7,,,,,,0x102f5a4,85
+884,85,text,0-WAY,7,39,38,1,4,0,0x216c8,85
+885,85,helper,text_printf_msg|1746,7,,,,,,0x102f61c,85
+886,85,text,COMBO,7,39,44,1,4,0,0x216c8,85
+887,85,helper,text_printf_msg|1747,7,,,,,,0x102f6c8,85
+888,85,text,0 COMBOS,7,39,44,1,4,0,0x216c8,85
+889,86,helper,text_printf_msg|1282,8,,,,,,0x102f2e8,86
+890,86,text,00,8,38,36,0,4,8449872,0x216c8,86
+891,86,helper,text_printf_msg|1282,8,,,,,,0x102f368,86
+892,86,text,00,8,38,5,0,4,0,0x216c8,86
+893,86,helper,text_printf_msg|1745,8,,,,,,0x102f5a4,86
+894,86,text,0-WAY,8,39,38,1,4,0,0x216c8,86
+895,86,helper,text_printf_msg|1746,8,,,,,,0x102f61c,86
+896,86,text,COMBO,8,39,44,1,4,0,0x216c8,86
+897,86,helper,text_printf_msg|1747,8,,,,,,0x102f6c8,86
+898,86,text,0 COMBOS,8,39,44,1,4,0,0x216c8,86
+899,87,image,9298,9,41,0,0,,,0x1031b8c,87
+900,87,helper,text_printf_msg|1282,10,,,,,,0x102f2e8,87
+901,87,text,00,10,38,36,0,4,8449872,0x216c8,87
+902,87,helper,text_printf_msg|1282,10,,,,,,0x102f368,87
+903,87,text,00,10,38,5,0,4,0,0x216c8,87
+904,87,helper,text_printf_msg|1745,10,,,,,,0x102f5a4,87
+905,87,text,0-WAY,10,39,38,1,4,0,0x216c8,87
+906,87,helper,text_printf_msg|1746,10,,,,,,0x102f61c,87
+907,87,text,COMBO,10,39,44,1,4,0,0x216c8,87
+908,87,helper,text_printf_msg|1747,10,,,,,,0x102f6c8,87
+909,87,text,0 COMBOS,10,39,44,1,4,0,0x216c8,87
+910,88,helper,text_printf_msg|1282,11,,,,,,0x102f2e8,88
+911,88,text,00,11,38,36,0,4,8449872,0x216c8,88
+912,88,helper,text_printf_msg|1282,11,,,,,,0x102f368,88
+913,88,text,00,11,38,5,0,4,0,0x216c8,88
+914,88,helper,text_printf_msg|1745,11,,,,,,0x102f5a4,88
+915,88,text,0-WAY,11,39,38,1,4,0,0x216c8,88
+916,88,helper,text_printf_msg|1746,11,,,,,,0x102f61c,88
+917,88,text,COMBO,11,39,44,1,4,0,0x216c8,88
+918,88,helper,text_printf_msg|1747,11,,,,,,0x102f6c8,88
+919,88,text,0 COMBOS,11,39,44,1,4,0,0x216c8,88
+920,89,helper,text_printf_msg|1282,12,,,,,,0x102f2e8,89
+921,89,text,00,12,38,36,0,4,8449872,0x216c8,89
+922,89,helper,text_printf_msg|1282,12,,,,,,0x102f368,89
+923,89,text,00,12,38,5,0,4,0,0x216c8,89
+924,89,helper,text_printf_msg|1745,12,,,,,,0x102f5a4,89
+925,89,text,0-WAY,12,39,38,1,4,0,0x216c8,89
+926,89,helper,text_printf_msg|1746,12,,,,,,0x102f61c,89
+927,89,text,COMBO,12,39,44,1,4,0,0x216c8,89
+928,89,helper,text_printf_msg|1747,12,,,,,,0x102f6c8,89
+929,89,text,0 COMBOS,12,39,44,1,4,0,0x216c8,89
+930,90,image,9299,13,41,0,0,,,0x1031b8c,90
+931,90,helper,text_printf_msg|1282,14,,,,,,0x102f2e8,90
+932,90,text,00,14,38,36,0,4,8449872,0x216c8,90
+933,90,helper,text_printf_msg|1282,14,,,,,,0x102f368,90
+934,90,text,00,14,38,5,0,4,0,0x216c8,90
+935,90,helper,text_printf_msg|1745,14,,,,,,0x102f5a4,90
+936,90,text,0-WAY,14,39,38,1,4,0,0x216c8,90
+937,90,helper,text_printf_msg|1746,14,,,,,,0x102f61c,90
+938,90,text,COMBO,14,39,44,1,4,0,0x216c8,90
+939,90,helper,text_printf_msg|1747,14,,,,,,0x102f6c8,90
+940,90,text,0 COMBOS,14,39,44,1,4,0,0x216c8,90
+941,91,helper,text_printf_msg|1282,15,,,,,,0x102f2e8,91
+942,91,text,00,15,38,36,0,4,8449872,0x216c8,91
+943,91,helper,text_printf_msg|1282,15,,,,,,0x102f368,91
+944,91,text,00,15,38,5,0,4,0,0x216c8,91
+945,91,helper,text_printf_msg|1745,15,,,,,,0x102f5a4,91
+946,91,text,0-WAY,15,39,38,1,4,0,0x216c8,91
+947,91,helper,text_printf_msg|1746,15,,,,,,0x102f61c,91
+948,91,text,COMBO,15,39,44,1,4,0,0x216c8,91
+949,91,helper,text_printf_msg|1747,15,,,,,,0x102f6c8,91
+950,91,text,0 COMBOS,15,39,44,1,4,0,0x216c8,91
+951,92,helper,text_printf_msg|1282,16,,,,,,0x102f2e8,92
+952,92,text,00,16,38,36,0,4,8449872,0x216c8,92
+953,92,helper,text_printf_msg|1282,16,,,,,,0x102f368,92
+954,92,text,00,16,38,5,0,4,0,0x216c8,92
+955,92,helper,text_printf_msg|1745,16,,,,,,0x102f5a4,92
+956,92,text,0-WAY,16,39,38,1,4,0,0x216c8,92
+957,92,helper,text_printf_msg|1746,16,,,,,,0x102f61c,92
+958,92,text,COMBO,16,39,44,1,4,0,0x216c8,92
+959,92,helper,text_printf_msg|1747,16,,,,,,0x102f6c8,92
+960,92,text,0 COMBOS,16,39,44,1,4,0,0x216c8,92
+961,93,image,9299,17,41,0,0,,,0x1031b8c,93
+962,93,helper,text_printf_msg|1282,0,,,,,,0x102f2e8,93
+963,93,text,00,0,38,36,0,4,8449872,0x216c8,93
+964,93,helper,text_printf_msg|1282,0,,,,,,0x102f368,93
+965,93,text,00,0,38,5,0,4,0,0x216c8,93
+966,93,helper,text_printf_msg|1745,0,,,,,,0x102f5a4,93
+967,93,text,0-WAY,0,39,38,1,4,0,0x216c8,93
+968,93,helper,text_printf_msg|1746,0,,,,,,0x102f61c,93
+969,93,text,COMBO,0,39,44,1,4,0,0x216c8,93
+970,93,helper,text_printf_msg|1747,0,,,,,,0x102f6c8,93
+971,93,text,0 COMBOS,0,39,44,1,4,0,0x216c8,93
+972,94,helper,text_printf_msg|1282,1,,,,,,0x102f2e8,94
+973,94,text,00,1,38,36,0,4,8449872,0x216c8,94
+974,94,helper,text_printf_msg|1282,1,,,,,,0x102f368,94
+975,94,text,00,1,38,5,0,4,0,0x216c8,94
+976,94,helper,text_printf_msg|1745,1,,,,,,0x102f5a4,94
+977,94,text,0-WAY,1,39,38,1,4,0,0x216c8,94
+978,94,helper,text_printf_msg|1746,1,,,,,,0x102f61c,94
+979,94,text,COMBO,1,39,44,1,4,0,0x216c8,94
+980,94,helper,text_printf_msg|1747,1,,,,,,0x102f6c8,94
+981,94,text,0 COMBOS,1,39,44,1,4,0,0x216c8,94
+982,95,helper,text_printf_msg|1282,2,,,,,,0x102f2e8,95
+983,95,text,00,2,38,36,0,4,8449872,0x216c8,95
+984,95,helper,text_printf_msg|1282,2,,,,,,0x102f368,95
+985,95,text,00,2,38,5,0,4,0,0x216c8,95
+986,95,helper,text_printf_msg|1745,2,,,,,,0x102f5a4,95
+987,95,text,0-WAY,2,39,38,1,4,0,0x216c8,95
+988,95,helper,text_printf_msg|1746,2,,,,,,0x102f61c,95
+989,95,text,COMBO,2,39,44,1,4,0,0x216c8,95
+990,95,helper,text_printf_msg|1747,2,,,,,,0x102f6c8,95
+991,95,text,0 COMBOS,2,39,44,1,4,0,0x216c8,95
+992,96,image,9299,3,41,0,0,,,0x1031c08,96
+993,96,helper,text_draw_msg_page|1537,3,,,,,,0x1031c3c,96
+994,96,text,HANDS FREE,3,84,6,3,2,8449984,0x215f8,96
+995,96,helper,text_draw_msg_page|1538,3,,,,,,0x1031c64,96
+996,96,text,SKILL SHOT,3,84,15,13,2,8449984,0x215f8,96
+997,96,helper,text_printf_msg_fit_page|1282,3,,,,,,0x1031cb0,96
+998,96,text,00,3,84,29,18,2,8450000,0x21c78,96
+999,96,helper,text_printf_msg|1282,4,,,,,,0x102f2e8,96
+1000,96,text,00,4,38,36,0,4,8449872,0x216c8,96
+1001,96,helper,text_printf_msg|1282,4,,,,,,0x102f368,96
+1002,96,text,00,4,38,5,0,4,0,0x216c8,96
+1003,96,helper,text_printf_msg|1745,4,,,,,,0x102f5a4,96
+1004,96,text,0-WAY,4,39,38,1,4,0,0x216c8,96
+1005,96,helper,text_printf_msg|1746,4,,,,,,0x102f61c,96
+1006,96,text,COMBO,4,39,44,1,4,0,0x216c8,96
+1007,96,helper,text_printf_msg|1747,4,,,,,,0x102f6c8,96
+1008,96,text,0 COMBOS,4,39,44,1,4,0,0x216c8,96
+1009,97,helper,text_printf_msg|1282,5,,,,,,0x102f2e8,97
+1010,97,text,00,5,38,36,0,4,8449872,0x216c8,97
+1011,97,helper,text_printf_msg|1282,5,,,,,,0x102f368,97
+1012,97,text,00,5,38,5,0,4,0,0x216c8,97
+1013,97,helper,text_printf_msg|1745,5,,,,,,0x102f5a4,97
+1014,97,text,0-WAY,5,39,38,1,4,0,0x216c8,97
+1015,97,helper,text_printf_msg|1746,5,,,,,,0x102f61c,97
+1016,97,text,COMBO,5,39,44,1,4,0,0x216c8,97
+1017,97,helper,text_printf_msg|1747,5,,,,,,0x102f6c8,97
+1018,97,text,0 COMBOS,5,39,44,1,4,0,0x216c8,97
+1019,98,helper,text_printf_msg|1282,6,,,,,,0x102f2e8,98
+1020,98,text,00,6,38,36,0,4,8449872,0x216c8,98
+1021,98,helper,text_printf_msg|1282,6,,,,,,0x102f368,98
+1022,98,text,00,6,38,5,0,4,0,0x216c8,98
+1023,98,helper,text_printf_msg|1745,6,,,,,,0x102f5a4,98
+1024,98,text,0-WAY,6,39,38,1,4,0,0x216c8,98
+1025,98,helper,text_printf_msg|1746,6,,,,,,0x102f61c,98
+1026,98,text,COMBO,6,39,44,1,4,0,0x216c8,98
+1027,98,helper,text_printf_msg|1747,6,,,,,,0x102f6c8,98
+1028,98,text,0 COMBOS,6,39,44,1,4,0,0x216c8,98
+1029,99,image,9299,7,41,0,0,,,0x1031c08,99
+1030,99,helper,text_draw_msg_page|1537,7,,,,,,0x1031c3c,99
+1031,99,text,HANDS FREE,7,84,6,3,2,8449984,0x215f8,99
+1032,99,helper,text_draw_msg_page|1538,7,,,,,,0x1031c64,99
+1033,99,text,SKILL SHOT,7,84,15,13,2,8449984,0x215f8,99
+1034,99,helper,text_printf_msg_fit_page|1282,7,,,,,,0x1031cb0,99
+1035,99,text,00,7,84,29,18,2,8450000,0x21c78,99
+1036,99,helper,text_printf_msg|1282,8,,,,,,0x102f2e8,99
+1037,99,text,00,8,38,36,0,4,8449872,0x216c8,99
+1038,99,helper,text_printf_msg|1282,8,,,,,,0x102f368,99
+1039,99,text,00,8,38,5,0,4,0,0x216c8,99
+1040,99,helper,text_printf_msg|1745,8,,,,,,0x102f5a4,99
+1041,99,text,0-WAY,8,39,38,1,4,0,0x216c8,99
+1042,99,helper,text_printf_msg|1746,8,,,,,,0x102f61c,99
+1043,99,text,COMBO,8,39,44,1,4,0,0x216c8,99
+1044,99,helper,text_printf_msg|1747,8,,,,,,0x102f6c8,99
+1045,99,text,0 COMBOS,8,39,44,1,4,0,0x216c8,99
+1046,100,helper,text_printf_msg|1282,9,,,,,,0x102f2e8,100
+1047,100,text,00,9,38,36,0,4,8449872,0x216c8,100
+1048,100,helper,text_printf_msg|1282,9,,,,,,0x102f368,100
+1049,100,text,00,9,38,5,0,4,0,0x216c8,100
+1050,100,helper,text_printf_msg|1745,9,,,,,,0x102f5a4,100
+1051,100,text,0-WAY,9,39,38,1,4,0,0x216c8,100
+1052,100,helper,text_printf_msg|1746,9,,,,,,0x102f61c,100
+1053,100,text,COMBO,9,39,44,1,4,0,0x216c8,100
+1054,100,helper,text_printf_msg|1747,9,,,,,,0x102f6c8,100
+1055,100,text,0 COMBOS,9,39,44,1,4,0,0x216c8,100
+1056,101,helper,text_printf_msg|1282,10,,,,,,0x102f2e8,101
+1057,101,text,00,10,38,36,0,4,8449872,0x216c8,101
+1058,101,helper,text_printf_msg|1282,10,,,,,,0x102f368,101
+1059,101,text,00,10,38,5,0,4,0,0x216c8,101
+1060,101,helper,text_printf_msg|1745,10,,,,,,0x102f5a4,101
+1061,101,text,0-WAY,10,39,38,1,4,0,0x216c8,101
+1062,101,helper,text_printf_msg|1746,10,,,,,,0x102f61c,101
+1063,101,text,COMBO,10,39,44,1,4,0,0x216c8,101
+1064,101,helper,text_printf_msg|1747,10,,,,,,0x102f6c8,101
+1065,101,text,0 COMBOS,10,39,44,1,4,0,0x216c8,101
+1066,102,image,9299,11,41,0,0,,,0x1031c08,102
+1067,102,helper,text_draw_msg_page|1537,11,,,,,,0x1031c3c,102
+1068,102,text,HANDS FREE,11,84,6,3,2,8449984,0x215f8,102
+1069,102,helper,text_draw_msg_page|1538,11,,,,,,0x1031c64,102
+1070,102,text,SKILL SHOT,11,84,15,13,2,8449984,0x215f8,102
+1071,102,helper,text_printf_msg_fit_page|1282,11,,,,,,0x1031cb0,102
+1072,102,text,00,11,84,29,18,2,0,0x21c78,102
+1073,102,helper,text_printf_msg|1282,12,,,,,,0x102f2e8,102
+1074,102,text,00,12,38,36,0,4,8449872,0x216c8,102
+1075,102,helper,text_printf_msg|1282,12,,,,,,0x102f368,102
+1076,102,text,00,12,38,5,0,4,0,0x216c8,102
+1077,102,helper,text_printf_msg|1745,12,,,,,,0x102f5a4,102
+1078,102,text,0-WAY,12,39,38,1,4,0,0x216c8,102
+1079,102,helper,text_printf_msg|1746,12,,,,,,0x102f61c,102
+1080,102,text,COMBO,12,39,44,1,4,0,0x216c8,102
+1081,102,helper,text_printf_msg|1747,12,,,,,,0x102f6c8,102
+1082,102,text,0 COMBOS,12,39,44,1,4,0,0x216c8,102
+1083,103,helper,text_printf_msg|1282,13,,,,,,0x102f2e8,103
+1084,103,text,00,13,38,36,0,4,8449872,0x216c8,103
+1085,103,helper,text_printf_msg|1282,13,,,,,,0x102f368,103
+1086,103,text,00,13,38,5,0,4,0,0x216c8,103
+1087,103,helper,text_printf_msg|1745,13,,,,,,0x102f5a4,103
+1088,103,text,0-WAY,13,39,38,1,4,0,0x216c8,103
+1089,103,helper,text_printf_msg|1746,13,,,,,,0x102f61c,103
+1090,103,text,COMBO,13,39,44,1,4,0,0x216c8,103
+1091,103,helper,text_printf_msg|1747,13,,,,,,0x102f6c8,103
+1092,103,text,0 COMBOS,13,39,44,1,4,0,0x216c8,103
+1093,104,helper,text_printf_msg|1282,14,,,,,,0x102f2e8,104
+1094,104,text,00,14,38,36,0,4,8449872,0x216c8,104
+1095,104,helper,text_printf_msg|1282,14,,,,,,0x102f368,104
+1096,104,text,00,14,38,5,0,4,0,0x216c8,104
+1097,104,helper,text_printf_msg|1745,14,,,,,,0x102f5a4,104
+1098,104,text,0-WAY,14,39,38,1,4,0,0x216c8,104
+1099,104,helper,text_printf_msg|1746,14,,,,,,0x102f61c,104
+1100,104,text,COMBO,14,39,44,1,4,0,0x216c8,104
+1101,104,helper,text_printf_msg|1747,14,,,,,,0x102f6c8,104
+1102,104,text,0 COMBOS,14,39,44,1,4,0,0x216c8,104
+1103,105,image,9299,15,41,0,0,,,0x1031c08,105
+1104,105,helper,text_draw_msg_page|1537,15,,,,,,0x1031c3c,105
+1105,105,text,HANDS FREE,15,84,6,3,2,8449984,0x215f8,105
+1106,105,helper,text_draw_msg_page|1538,15,,,,,,0x1031c64,105
+1107,105,text,SKILL SHOT,15,84,15,13,2,8449984,0x215f8,105
+1108,105,helper,text_printf_msg_fit_page|1282,15,,,,,,0x1031cb0,105
+1109,105,text,00,15,84,29,18,2,0,0x21c78,105
+1110,105,helper,text_printf_msg|1282,16,,,,,,0x102f2e8,105
+1111,105,text,00,16,38,36,0,4,8449872,0x216c8,105
+1112,105,helper,text_printf_msg|1282,16,,,,,,0x102f368,105
+1113,105,text,00,16,38,5,0,4,0,0x216c8,105
+1114,105,helper,text_printf_msg|1745,16,,,,,,0x102f5a4,105
+1115,105,text,0-WAY,16,39,38,1,4,0,0x216c8,105
+1116,105,helper,text_printf_msg|1746,16,,,,,,0x102f61c,105
+1117,105,text,COMBO,16,39,44,1,4,0,0x216c8,105
+1118,105,helper,text_printf_msg|1747,16,,,,,,0x102f6c8,105
+1119,105,text,0 COMBOS,16,39,44,1,4,0,0x216c8,105
+1120,106,helper,text_printf_msg|1282,17,,,,,,0x102f2e8,106
+1121,106,text,00,17,38,36,0,4,8449872,0x216c8,106
+1122,106,helper,text_printf_msg|1282,17,,,,,,0x102f368,106
+1123,106,text,00,17,38,5,0,4,0,0x216c8,106
+1124,106,helper,text_printf_msg|1745,17,,,,,,0x102f5a4,106
+1125,106,text,0-WAY,17,39,38,1,4,0,0x216c8,106
+1126,106,helper,text_printf_msg|1746,17,,,,,,0x102f61c,106
+1127,106,text,COMBO,17,39,44,1,4,0,0x216c8,106
+1128,106,helper,text_printf_msg|1747,17,,,,,,0x102f6c8,106
+1129,106,text,0 COMBOS,17,39,44,1,4,0,0x216c8,106
+1130,107,helper,text_printf_msg|1282,0,,,,,,0x102f2e8,107
+1131,107,text,00,0,38,36,0,4,8449872,0x216c8,107
+1132,107,helper,text_printf_msg|1282,0,,,,,,0x102f368,107
+1133,107,text,00,0,38,5,0,4,0,0x216c8,107
+1134,107,helper,text_printf_msg|1745,0,,,,,,0x102f5a4,107
+1135,107,text,0-WAY,0,39,38,1,4,0,0x216c8,107
+1136,107,helper,text_printf_msg|1746,0,,,,,,0x102f61c,107
+1137,107,text,COMBO,0,39,44,1,4,0,0x216c8,107
+1138,107,helper,text_printf_msg|1747,0,,,,,,0x102f6c8,107
+1139,107,text,0 COMBOS,0,39,44,1,4,0,0x216c8,107
+1140,108,image,9299,1,41,0,0,,,0x1031c08,108
+1141,108,helper,text_draw_msg_page|1537,1,,,,,,0x1031c3c,108
+1142,108,text,HANDS FREE,1,84,6,3,2,8449984,0x215f8,108
+1143,108,helper,text_draw_msg_page|1538,1,,,,,,0x1031c64,108
+1144,108,text,SKILL SHOT,1,84,15,13,2,8449984,0x215f8,108
+1145,108,helper,text_printf_msg_fit_page|1282,1,,,,,,0x1031cb0,108
+1146,108,text,00,1,84,29,18,2,8450000,0x21c78,108
+1147,108,helper,text_printf_msg|1282,2,,,,,,0x102f2e8,108
+1148,108,text,00,2,38,36,0,4,8449872,0x216c8,108
+1149,108,helper,text_printf_msg|1282,2,,,,,,0x102f368,108
+1150,108,text,00,2,38,5,0,4,0,0x216c8,108
+1151,108,helper,text_printf_msg|1745,2,,,,,,0x102f5a4,108
+1152,108,text,0-WAY,2,39,38,1,4,0,0x216c8,108
+1153,108,helper,text_printf_msg|1746,2,,,,,,0x102f61c,108
+1154,108,text,COMBO,2,39,44,1,4,0,0x216c8,108
+1155,108,helper,text_printf_msg|1747,2,,,,,,0x102f6c8,108
+1156,108,text,0 COMBOS,2,39,44,1,4,0,0x216c8,108
+1157,109,helper,text_printf_msg|1282,3,,,,,,0x102f2e8,109
+1158,109,text,00,3,38,36,0,4,8449872,0x216c8,109
+1159,109,helper,text_printf_msg|1282,3,,,,,,0x102f368,109
+1160,109,text,00,3,38,5,0,4,0,0x216c8,109
+1161,109,helper,text_printf_msg|1745,3,,,,,,0x102f5a4,109
+1162,109,text,0-WAY,3,39,38,1,4,0,0x216c8,109
+1163,109,helper,text_printf_msg|1746,3,,,,,,0x102f61c,109
+1164,109,text,COMBO,3,39,44,1,4,0,0x216c8,109
+1165,109,helper,text_printf_msg|1747,3,,,,,,0x102f6c8,109
+1166,109,text,0 COMBOS,3,39,44,1,4,0,0x216c8,109
+1167,110,helper,text_printf_msg|1282,4,,,,,,0x102f2e8,110
+1168,110,text,00,4,38,36,0,4,8449872,0x216c8,110
+1169,110,helper,text_printf_msg|1282,4,,,,,,0x102f368,110
+1170,110,text,00,4,38,5,0,4,0,0x216c8,110
+1171,110,helper,text_printf_msg|1745,4,,,,,,0x102f5a4,110
+1172,110,text,0-WAY,4,39,38,1,4,0,0x216c8,110
+1173,110,helper,text_printf_msg|1746,4,,,,,,0x102f61c,110
+1174,110,text,COMBO,4,39,44,1,4,0,0x216c8,110
+1175,110,helper,text_printf_msg|1747,4,,,,,,0x102f6c8,110
+1176,110,text,0 COMBOS,4,39,44,1,4,0,0x216c8,110
+1177,111,image,9299,5,41,0,0,,,0x1031c08,111
+1178,111,helper,text_draw_msg_page|1537,5,,,,,,0x1031c3c,111
+1179,111,text,HANDS FREE,5,84,6,3,2,8449984,0x215f8,111
+1180,111,helper,text_draw_msg_page|1538,5,,,,,,0x1031c64,111
+1181,111,text,SKILL SHOT,5,84,15,13,2,8449984,0x215f8,111
+1182,111,helper,text_printf_msg_fit_page|1282,5,,,,,,0x1031cb0,111
+1183,111,text,00,5,84,29,18,2,8450000,0x21c78,111
+1184,111,helper,text_printf_msg|1282,6,,,,,,0x102f2e8,111
+1185,111,text,00,6,38,36,0,4,8449872,0x216c8,111
+1186,111,helper,text_printf_msg|1282,6,,,,,,0x102f368,111
+1187,111,text,00,6,38,5,0,4,0,0x216c8,111
+1188,111,helper,text_printf_msg|1745,6,,,,,,0x102f5a4,111
+1189,111,text,0-WAY,6,39,38,1,4,0,0x216c8,111
+1190,111,helper,text_printf_msg|1746,6,,,,,,0x102f61c,111
+1191,111,text,COMBO,6,39,44,1,4,0,0x216c8,111
+1192,111,helper,text_printf_msg|1747,6,,,,,,0x102f6c8,111
+1193,111,text,0 COMBOS,6,39,44,1,4,0,0x216c8,111
+1194,112,helper,text_printf_msg|1282,7,,,,,,0x102f2e8,112
+1195,112,text,00,7,38,36,0,4,8449872,0x216c8,112
+1196,112,helper,text_printf_msg|1282,7,,,,,,0x102f368,112
+1197,112,text,00,7,38,5,0,4,0,0x216c8,112
+1198,112,helper,text_printf_msg|1745,7,,,,,,0x102f5a4,112
+1199,112,text,0-WAY,7,39,38,1,4,0,0x216c8,112
+1200,112,helper,text_printf_msg|1746,7,,,,,,0x102f61c,112
+1201,112,text,COMBO,7,39,44,1,4,0,0x216c8,112
+1202,112,helper,text_printf_msg|1747,7,,,,,,0x102f6c8,112
+1203,112,text,0 COMBOS,7,39,44,1,4,0,0x216c8,112
+1204,113,helper,text_printf_msg|1282,8,,,,,,0x102f2e8,113
+1205,113,text,00,8,38,36,0,4,8449872,0x216c8,113
+1206,113,helper,text_printf_msg|1282,8,,,,,,0x102f368,113
+1207,113,text,00,8,38,5,0,4,0,0x216c8,113
+1208,113,helper,text_printf_msg|1745,8,,,,,,0x102f5a4,113
+1209,113,text,0-WAY,8,39,38,1,4,0,0x216c8,113
+1210,113,helper,text_printf_msg|1746,8,,,,,,0x102f61c,113
+1211,113,text,COMBO,8,39,44,1,4,0,0x216c8,113
+1212,113,helper,text_printf_msg|1747,8,,,,,,0x102f6c8,113
+1213,113,text,0 COMBOS,8,39,44,1,4,0,0x216c8,113
+1214,114,image,9299,9,41,0,0,,,0x1031c08,114
+1215,114,helper,text_draw_msg_page|1537,9,,,,,,0x1031c3c,114
+1216,114,text,HANDS FREE,9,84,6,3,2,8449984,0x215f8,114
+1217,114,helper,text_draw_msg_page|1538,9,,,,,,0x1031c64,114
+1218,114,text,SKILL SHOT,9,84,15,13,2,8449984,0x215f8,114
+1219,114,helper,text_printf_msg_fit_page|1282,9,,,,,,0x1031cb0,114
+1220,114,text,00,9,84,29,18,2,0,0x21c78,114
+1221,114,helper,text_printf_msg|1282,10,,,,,,0x102f2e8,114
+1222,114,text,00,10,38,36,0,4,8449872,0x216c8,114
+1223,114,helper,text_printf_msg|1282,10,,,,,,0x102f368,114
+1224,114,text,00,10,38,5,0,4,0,0x216c8,114
+1225,114,helper,text_printf_msg|1745,10,,,,,,0x102f5a4,114
+1226,114,text,0-WAY,10,39,38,1,4,0,0x216c8,114
+1227,114,helper,text_printf_msg|1746,10,,,,,,0x102f61c,114
+1228,114,text,COMBO,10,39,44,1,4,0,0x216c8,114
+1229,114,helper,text_printf_msg|1747,10,,,,,,0x102f6c8,114
+1230,114,text,0 COMBOS,10,39,44,1,4,0,0x216c8,114
+1231,115,helper,text_printf_msg|1282,11,,,,,,0x102f2e8,115
+1232,115,text,00,11,38,36,0,4,8449872,0x216c8,115
+1233,115,helper,text_printf_msg|1282,11,,,,,,0x102f368,115
+1234,115,text,00,11,38,5,0,4,0,0x216c8,115
+1235,115,helper,text_printf_msg|1745,11,,,,,,0x102f5a4,115
+1236,115,text,0-WAY,11,39,38,1,4,0,0x216c8,115
+1237,115,helper,text_printf_msg|1746,11,,,,,,0x102f61c,115
+1238,115,text,COMBO,11,39,44,1,4,0,0x216c8,115
+1239,115,helper,text_printf_msg|1747,11,,,,,,0x102f6c8,115
+1240,115,text,0 COMBOS,11,39,44,1,4,0,0x216c8,115
+1241,116,helper,text_printf_msg|1282,12,,,,,,0x102f2e8,116
+1242,116,text,00,12,38,36,0,4,8449872,0x216c8,116
+1243,116,helper,text_printf_msg|1282,12,,,,,,0x102f368,116
+1244,116,text,00,12,38,5,0,4,0,0x216c8,116
+1245,116,helper,text_printf_msg|1745,12,,,,,,0x102f5a4,116
+1246,116,text,0-WAY,12,39,38,1,4,0,0x216c8,116
+1247,116,helper,text_printf_msg|1746,12,,,,,,0x102f61c,116
+1248,116,text,COMBO,12,39,44,1,4,0,0x216c8,116
+1249,116,helper,text_printf_msg|1747,12,,,,,,0x102f6c8,116
+1250,116,text,0 COMBOS,12,39,44,1,4,0,0x216c8,116
+1251,117,image,9299,13,41,0,0,,,0x1031c08,117
+1252,117,helper,text_draw_msg_page|1537,13,,,,,,0x1031c3c,117
+1253,117,text,HANDS FREE,13,84,6,3,2,8449984,0x215f8,117
+1254,117,helper,text_draw_msg_page|1538,13,,,,,,0x1031c64,117
+1255,117,text,SKILL SHOT,13,84,15,13,2,8449984,0x215f8,117
+1256,117,helper,text_printf_msg_fit_page|1282,13,,,,,,0x1031cb0,117
+1257,117,text,00,13,84,29,18,2,0,0x21c78,117
+1258,117,helper,text_printf_msg|1282,14,,,,,,0x102f2e8,117
+1259,117,text,00,14,38,36,0,4,8449872,0x216c8,117
+1260,117,helper,text_printf_msg|1282,14,,,,,,0x102f368,117
+1261,117,text,00,14,38,5,0,4,0,0x216c8,117
+1262,117,helper,text_printf_msg|1745,14,,,,,,0x102f5a4,117
+1263,117,text,0-WAY,14,39,38,1,4,0,0x216c8,117
+1264,117,helper,text_printf_msg|1746,14,,,,,,0x102f61c,117
+1265,117,text,COMBO,14,39,44,1,4,0,0x216c8,117
+1266,117,helper,text_printf_msg|1747,14,,,,,,0x102f6c8,117
+1267,117,text,0 COMBOS,14,39,44,1,4,0,0x216c8,117
+1268,118,helper,text_printf_msg|1282,15,,,,,,0x102f2e8,118
+1269,118,text,00,15,38,36,0,4,8449872,0x216c8,118
+1270,118,helper,text_printf_msg|1282,15,,,,,,0x102f368,118
+1271,118,text,00,15,38,5,0,4,0,0x216c8,118
+1272,118,helper,text_printf_msg|1745,15,,,,,,0x102f5a4,118
+1273,118,text,0-WAY,15,39,38,1,4,0,0x216c8,118
+1274,118,helper,text_printf_msg|1746,15,,,,,,0x102f61c,118
+1275,118,text,COMBO,15,39,44,1,4,0,0x216c8,118
+1276,118,helper,text_printf_msg|1747,15,,,,,,0x102f6c8,118
+1277,118,text,0 COMBOS,15,39,44,1,4,0,0x216c8,118
+1278,119,helper,text_printf_msg|1282,16,,,,,,0x102f2e8,119
+1279,119,text,00,16,38,36,0,4,8449872,0x216c8,119
+1280,119,helper,text_printf_msg|1282,16,,,,,,0x102f368,119
+1281,119,text,00,16,38,5,0,4,0,0x216c8,119
+1282,119,helper,text_printf_msg|1745,16,,,,,,0x102f5a4,119
+1283,119,text,0-WAY,16,39,38,1,4,0,0x216c8,119
+1284,119,helper,text_printf_msg|1746,16,,,,,,0x102f61c,119
+1285,119,text,COMBO,16,39,44,1,4,0,0x216c8,119
+1286,119,helper,text_printf_msg|1747,16,,,,,,0x102f6c8,119
+1287,119,text,0 COMBOS,16,39,44,1,4,0,0x216c8,119
+1288,120,image,9299,17,41,0,0,,,0x1031c08,120
+1289,120,helper,text_draw_msg_page|1537,17,,,,,,0x1031c3c,120
+1290,120,text,HANDS FREE,17,84,6,3,2,8449984,0x215f8,120
+1291,120,helper,text_draw_msg_page|1538,17,,,,,,0x1031c64,120
+1292,120,text,SKILL SHOT,17,84,15,13,2,8449984,0x215f8,120
+1293,120,helper,text_printf_msg_fit_page|1282,17,,,,,,0x1031cb0,120
+1294,120,text,00,17,84,29,18,2,8450000,0x21c78,120
+1295,120,helper,text_printf_msg|1282,0,,,,,,0x102f2e8,120
+1296,120,text,00,0,38,36,0,4,8449872,0x216c8,120
+1297,120,helper,text_printf_msg|1282,0,,,,,,0x102f368,120
+1298,120,text,00,0,38,5,0,4,0,0x216c8,120
+1299,120,helper,text_printf_msg|1745,0,,,,,,0x102f5a4,120
+1300,120,text,0-WAY,0,39,38,1,4,0,0x216c8,120
+1301,120,helper,text_printf_msg|1746,0,,,,,,0x102f61c,120
+1302,120,text,COMBO,0,39,44,1,4,0,0x216c8,120
+1303,120,helper,text_printf_msg|1747,0,,,,,,0x102f6c8,120
+1304,120,text,0 COMBOS,0,39,44,1,4,0,0x216c8,120
+1305,121,helper,text_printf_msg|1282,1,,,,,,0x102f2e8,121
+1306,121,text,00,1,38,36,0,4,8449872,0x216c8,121
+1307,121,helper,text_printf_msg|1282,1,,,,,,0x102f368,121
+1308,121,text,00,1,38,5,0,4,0,0x216c8,121
+1309,121,helper,text_printf_msg|1745,1,,,,,,0x102f5a4,121
+1310,121,text,0-WAY,1,39,38,1,4,0,0x216c8,121
+1311,121,helper,text_printf_msg|1746,1,,,,,,0x102f61c,121
+1312,121,text,COMBO,1,39,44,1,4,0,0x216c8,121
+1313,121,helper,text_printf_msg|1747,1,,,,,,0x102f6c8,121
+1314,121,text,0 COMBOS,1,39,44,1,4,0,0x216c8,121
+1315,122,helper,text_printf_msg|1282,2,,,,,,0x102f2e8,122
+1316,122,text,00,2,38,36,0,4,8449872,0x216c8,122
+1317,122,helper,text_printf_msg|1282,2,,,,,,0x102f368,122
+1318,122,text,00,2,38,5,0,4,0,0x216c8,122
+1319,122,helper,text_printf_msg|1745,2,,,,,,0x102f5a4,122
+1320,122,text,0-WAY,2,39,38,1,4,0,0x216c8,122
+1321,122,helper,text_printf_msg|1746,2,,,,,,0x102f61c,122
+1322,122,text,COMBO,2,39,44,1,4,0,0x216c8,122
+1323,122,helper,text_printf_msg|1747,2,,,,,,0x102f6c8,122
+1324,122,text,0 COMBOS,2,39,44,1,4,0,0x216c8,122
+1325,123,image,9299,3,41,0,0,,,0x1031c08,123
+1326,123,helper,text_draw_msg_page|1537,3,,,,,,0x1031c3c,123
+1327,123,text,HANDS FREE,3,84,6,3,2,8449984,0x215f8,123
+1328,123,helper,text_draw_msg_page|1538,3,,,,,,0x1031c64,123
+1329,123,text,SKILL SHOT,3,84,15,13,2,8449984,0x215f8,123
+1330,123,helper,text_printf_msg_fit_page|1282,3,,,,,,0x1031cb0,123
+1331,123,text,00,3,84,29,18,2,8450000,0x21c78,123
+1332,123,helper,text_printf_msg|1282,4,,,,,,0x102f2e8,123
+1333,123,text,00,4,38,36,0,4,8449872,0x216c8,123
+1334,123,helper,text_printf_msg|1282,4,,,,,,0x102f368,123
+1335,123,text,00,4,38,5,0,4,0,0x216c8,123
+1336,123,helper,text_printf_msg|1745,4,,,,,,0x102f5a4,123
+1337,123,text,0-WAY,4,39,38,1,4,0,0x216c8,123
+1338,123,helper,text_printf_msg|1746,4,,,,,,0x102f61c,123
+1339,123,text,COMBO,4,39,44,1,4,0,0x216c8,123
+1340,123,helper,text_printf_msg|1747,4,,,,,,0x102f6c8,123
+1341,123,text,0 COMBOS,4,39,44,1,4,0,0x216c8,123
+1342,124,helper,text_printf_msg|1282,5,,,,,,0x102f2e8,124
+1343,124,text,00,5,38,36,0,4,8449872,0x216c8,124
+1344,124,helper,text_printf_msg|1282,5,,,,,,0x102f368,124
+1345,124,text,00,5,38,5,0,4,0,0x216c8,124
+1346,124,helper,text_printf_msg|1745,5,,,,,,0x102f5a4,124
+1347,124,text,0-WAY,5,39,38,1,4,0,0x216c8,124
+1348,124,helper,text_printf_msg|1746,5,,,,,,0x102f61c,124
+1349,124,text,COMBO,5,39,44,1,4,0,0x216c8,124
+1350,124,helper,text_printf_msg|1747,5,,,,,,0x102f6c8,124
+1351,124,text,0 COMBOS,5,39,44,1,4,0,0x216c8,124
+1352,125,helper,text_printf_msg|1282,6,,,,,,0x102f2e8,125
+1353,125,text,00,6,38,36,0,4,8449872,0x216c8,125
+1354,125,helper,text_printf_msg|1282,6,,,,,,0x102f368,125
+1355,125,text,00,6,38,5,0,4,0,0x216c8,125
+1356,125,helper,text_printf_msg|1745,6,,,,,,0x102f5a4,125
+1357,125,text,0-WAY,6,39,38,1,4,0,0x216c8,125
+1358,125,helper,text_printf_msg|1746,6,,,,,,0x102f61c,125
+1359,125,text,COMBO,6,39,44,1,4,0,0x216c8,125
+1360,125,helper,text_printf_msg|1747,6,,,,,,0x102f6c8,125
+1361,125,text,0 COMBOS,6,39,44,1,4,0,0x216c8,125
+1362,126,image,9299,7,41,0,0,,,0x1031c08,126
+1363,126,helper,text_draw_msg_page|1537,7,,,,,,0x1031c3c,126
+1364,126,text,HANDS FREE,7,84,6,3,2,8449984,0x215f8,126
+1365,126,helper,text_draw_msg_page|1538,7,,,,,,0x1031c64,126
+1366,126,text,SKILL SHOT,7,84,15,13,2,8449984,0x215f8,126
+1367,126,helper,text_printf_msg_fit_page|1282,7,,,,,,0x1031cb0,126
+1368,126,text,00,7,84,29,18,2,0,0x21c78,126
+1369,126,helper,text_printf_msg|1282,8,,,,,,0x102f2e8,126
+1370,126,text,00,8,38,36,0,4,8449872,0x216c8,126
+1371,126,helper,text_printf_msg|1282,8,,,,,,0x102f368,126
+1372,126,text,00,8,38,5,0,4,0,0x216c8,126
+1373,126,helper,text_printf_msg|1745,8,,,,,,0x102f5a4,126
+1374,126,text,0-WAY,8,39,38,1,4,0,0x216c8,126
+1375,126,helper,text_printf_msg|1746,8,,,,,,0x102f61c,126
+1376,126,text,COMBO,8,39,44,1,4,0,0x216c8,126
+1377,126,helper,text_printf_msg|1747,8,,,,,,0x102f6c8,126
+1378,126,text,0 COMBOS,8,39,44,1,4,0,0x216c8,126
+1379,127,helper,text_printf_msg|1282,9,,,,,,0x102f2e8,127
+1380,127,text,00,9,38,36,0,4,8449872,0x216c8,127
+1381,127,helper,text_printf_msg|1282,9,,,,,,0x102f368,127
+1382,127,text,00,9,38,5,0,4,0,0x216c8,127
+1383,127,helper,text_printf_msg|1745,9,,,,,,0x102f5a4,127
+1384,127,text,0-WAY,9,39,38,1,4,0,0x216c8,127
+1385,127,helper,text_printf_msg|1746,9,,,,,,0x102f61c,127
+1386,127,text,COMBO,9,39,44,1,4,0,0x216c8,127
+1387,127,helper,text_printf_msg|1747,9,,,,,,0x102f6c8,127
+1388,127,text,0 COMBOS,9,39,44,1,4,0,0x216c8,127
+1389,128,helper,text_printf_msg|1282,10,,,,,,0x102f2e8,128
+1390,128,text,00,10,38,36,0,4,8449872,0x216c8,128
+1391,128,helper,text_printf_msg|1282,10,,,,,,0x102f368,128
+1392,128,text,00,10,38,5,0,4,0,0x216c8,128
+1393,128,helper,text_printf_msg|1745,10,,,,,,0x102f5a4,128
+1394,128,text,0-WAY,10,39,38,1,4,0,0x216c8,128
+1395,128,helper,text_printf_msg|1746,10,,,,,,0x102f61c,128
+1396,128,text,COMBO,10,39,44,1,4,0,0x216c8,128
+1397,128,helper,text_printf_msg|1747,10,,,,,,0x102f6c8,128
+1398,128,text,0 COMBOS,10,39,44,1,4,0,0x216c8,128
+1399,129,image,9299,11,41,0,0,,,0x1031c08,129
+1400,129,helper,text_draw_msg_page|1537,11,,,,,,0x1031c3c,129
+1401,129,text,HANDS FREE,11,84,6,3,2,8449984,0x215f8,129
+1402,129,helper,text_draw_msg_page|1538,11,,,,,,0x1031c64,129
+1403,129,text,SKILL SHOT,11,84,15,13,2,8449984,0x215f8,129
+1404,129,helper,text_printf_msg_fit_page|1282,11,,,,,,0x1031cb0,129
+1405,129,text,00,11,84,29,18,2,0,0x21c78,129
+1406,129,helper,text_printf_msg|1282,12,,,,,,0x102f2e8,129
+1407,129,text,00,12,38,36,0,4,8449872,0x216c8,129
+1408,129,helper,text_printf_msg|1282,12,,,,,,0x102f368,129
+1409,129,text,00,12,38,5,0,4,0,0x216c8,129
+1410,129,helper,text_printf_msg|1745,12,,,,,,0x102f5a4,129
+1411,129,text,0-WAY,12,39,38,1,4,0,0x216c8,129
+1412,129,helper,text_printf_msg|1746,12,,,,,,0x102f61c,129
+1413,129,text,COMBO,12,39,44,1,4,0,0x216c8,129
+1414,129,helper,text_printf_msg|1747,12,,,,,,0x102f6c8,129
+1415,129,text,0 COMBOS,12,39,44,1,4,0,0x216c8,129
+1416,130,helper,text_printf_msg|1282,13,,,,,,0x102f2e8,130
+1417,130,text,00,13,38,36,0,4,8449872,0x216c8,130
+1418,130,helper,text_printf_msg|1282,13,,,,,,0x102f368,130
+1419,130,text,00,13,38,5,0,4,0,0x216c8,130
+1420,130,helper,text_printf_msg|1745,13,,,,,,0x102f5a4,130
+1421,130,text,0-WAY,13,39,38,1,4,0,0x216c8,130
+1422,130,helper,text_printf_msg|1746,13,,,,,,0x102f61c,130
+1423,130,text,COMBO,13,39,44,1,4,0,0x216c8,130
+1424,130,helper,text_printf_msg|1747,13,,,,,,0x102f6c8,130
+1425,130,text,0 COMBOS,13,39,44,1,4,0,0x216c8,130
+1426,131,helper,text_printf_msg|1282,14,,,,,,0x102f2e8,131
+1427,131,text,00,14,38,36,0,4,8449872,0x216c8,131
+1428,131,helper,text_printf_msg|1282,14,,,,,,0x102f368,131
+1429,131,text,00,14,38,5,0,4,0,0x216c8,131
+1430,131,helper,text_printf_msg|1745,14,,,,,,0x102f5a4,131
+1431,131,text,0-WAY,14,39,38,1,4,0,0x216c8,131
+1432,131,helper,text_printf_msg|1746,14,,,,,,0x102f61c,131
+1433,131,text,COMBO,14,39,44,1,4,0,0x216c8,131
+1434,131,helper,text_printf_msg|1747,14,,,,,,0x102f6c8,131
+1435,131,text,0 COMBOS,14,39,44,1,4,0,0x216c8,131
+1436,132,image,9299,15,41,0,0,,,0x1031c08,132
+1437,132,helper,text_draw_msg_page|1537,15,,,,,,0x1031c3c,132
+1438,132,text,HANDS FREE,15,84,6,3,2,8449984,0x215f8,132
+1439,132,helper,text_draw_msg_page|1538,15,,,,,,0x1031c64,132
+1440,132,text,SKILL SHOT,15,84,15,13,2,8449984,0x215f8,132
+1441,132,helper,text_printf_msg_fit_page|1282,15,,,,,,0x1031cb0,132
+1442,132,text,00,15,84,29,18,2,8450000,0x21c78,132
+1443,132,helper,text_printf_msg|1282,16,,,,,,0x102f2e8,132
+1444,132,text,00,16,38,36,0,4,8449872,0x216c8,132
+1445,132,helper,text_printf_msg|1282,16,,,,,,0x102f368,132
+1446,132,text,00,16,38,5,0,4,0,0x216c8,132
+1447,132,helper,text_printf_msg|1745,16,,,,,,0x102f5a4,132
+1448,132,text,0-WAY,16,39,38,1,4,0,0x216c8,132
+1449,132,helper,text_printf_msg|1746,16,,,,,,0x102f61c,132
+1450,132,text,COMBO,16,39,44,1,4,0,0x216c8,132
+1451,132,helper,text_printf_msg|1747,16,,,,,,0x102f6c8,132
+1452,132,text,0 COMBOS,16,39,44,1,4,0,0x216c8,132
+1453,133,helper,text_printf_msg|1282,17,,,,,,0x102f2e8,133
+1454,133,text,00,17,38,36,0,4,8449872,0x216c8,133
+1455,133,helper,text_printf_msg|1282,17,,,,,,0x102f368,133
+1456,133,text,00,17,38,5,0,4,0,0x216c8,133
+1457,133,helper,text_printf_msg|1745,17,,,,,,0x102f5a4,133
+1458,133,text,0-WAY,17,39,38,1,4,0,0x216c8,133
+1459,133,helper,text_printf_msg|1746,17,,,,,,0x102f61c,133
+1460,133,text,COMBO,17,39,44,1,4,0,0x216c8,133
+1461,133,helper,text_printf_msg|1747,17,,,,,,0x102f6c8,133
+1462,133,text,0 COMBOS,17,39,44,1,4,0,0x216c8,133
+1463,134,helper,text_printf_msg|1282,0,,,,,,0x102f2e8,134
+1464,134,text,00,0,38,36,0,4,8449872,0x216c8,134
+1465,134,helper,text_printf_msg|1282,0,,,,,,0x102f368,134
+1466,134,text,00,0,38,5,0,4,0,0x216c8,134
+1467,134,helper,text_printf_msg|1745,0,,,,,,0x102f5a4,134
+1468,134,text,0-WAY,0,39,38,1,4,0,0x216c8,134
+1469,134,helper,text_printf_msg|1746,0,,,,,,0x102f61c,134
+1470,134,text,COMBO,0,39,44,1,4,0,0x216c8,134
+1471,134,helper,text_printf_msg|1747,0,,,,,,0x102f6c8,134
+1472,134,text,0 COMBOS,0,39,44,1,4,0,0x216c8,134
+1473,135,image,9299,1,41,0,0,,,0x1031c08,135
+1474,135,helper,text_draw_msg_page|1537,1,,,,,,0x1031c3c,135
+1475,135,text,HANDS FREE,1,84,6,3,2,8449984,0x215f8,135
+1476,135,helper,text_draw_msg_page|1538,1,,,,,,0x1031c64,135
+1477,135,text,SKILL SHOT,1,84,15,13,2,8449984,0x215f8,135
+1478,135,helper,text_printf_msg_fit_page|1282,1,,,,,,0x1031cb0,135
+1479,135,text,00,1,84,29,18,2,8450000,0x21c78,135
+1480,135,helper,text_printf_msg|1282,2,,,,,,0x102f2e8,135
+1481,135,text,00,2,38,36,0,4,8449872,0x216c8,135
+1482,135,helper,text_printf_msg|1282,2,,,,,,0x102f368,135
+1483,135,text,00,2,38,5,0,4,0,0x216c8,135
+1484,135,helper,text_printf_msg|1745,2,,,,,,0x102f5a4,135
+1485,135,text,0-WAY,2,39,38,1,4,0,0x216c8,135
+1486,135,helper,text_printf_msg|1746,2,,,,,,0x102f61c,135
+1487,135,text,COMBO,2,39,44,1,4,0,0x216c8,135
+1488,135,helper,text_printf_msg|1747,2,,,,,,0x102f6c8,135
+1489,135,text,0 COMBOS,2,39,44,1,4,0,0x216c8,135
+1490,136,helper,text_printf_msg|1282,3,,,,,,0x102f2e8,136
+1491,136,text,00,3,38,36,0,4,8449872,0x216c8,136
+1492,136,helper,text_printf_msg|1282,3,,,,,,0x102f368,136
+1493,136,text,00,3,38,5,0,4,0,0x216c8,136
+1494,136,helper,text_printf_msg|1745,3,,,,,,0x102f5a4,136
+1495,136,text,0-WAY,3,39,38,1,4,0,0x216c8,136
+1496,136,helper,text_printf_msg|1746,3,,,,,,0x102f61c,136
+1497,136,text,COMBO,3,39,44,1,4,0,0x216c8,136
+1498,136,helper,text_printf_msg|1747,3,,,,,,0x102f6c8,136
+1499,136,text,0 COMBOS,3,39,44,1,4,0,0x216c8,136
+1500,137,helper,text_printf_msg|1282,4,,,,,,0x102f2e8,137
+1501,137,text,00,4,38,36,0,4,8449872,0x216c8,137
+1502,137,helper,text_printf_msg|1282,4,,,,,,0x102f368,137
+1503,137,text,00,4,38,5,0,4,0,0x216c8,137
+1504,137,helper,text_printf_msg|1745,4,,,,,,0x102f5a4,137
+1505,137,text,0-WAY,4,39,38,1,4,0,0x216c8,137
+1506,137,helper,text_printf_msg|1746,4,,,,,,0x102f61c,137
+1507,137,text,COMBO,4,39,44,1,4,0,0x216c8,137
+1508,137,helper,text_printf_msg|1747,4,,,,,,0x102f6c8,137
+1509,137,text,0 COMBOS,4,39,44,1,4,0,0x216c8,137
+1510,138,image,9299,5,41,0,0,,,0x1031c08,138
+1511,138,helper,text_draw_msg_page|1537,5,,,,,,0x1031c3c,138
+1512,138,text,HANDS FREE,5,84,6,3,2,8449984,0x215f8,138
+1513,138,helper,text_draw_msg_page|1538,5,,,,,,0x1031c64,138
+1514,138,text,SKILL SHOT,5,84,15,13,2,8449984,0x215f8,138
+1515,138,helper,text_printf_msg_fit_page|1282,5,,,,,,0x1031cb0,138
+1516,138,text,00,5,84,29,18,2,0,0x21c78,138
+1517,138,helper,text_printf_msg|1282,6,,,,,,0x102f2e8,138
+1518,138,text,00,6,38,36,0,4,8449872,0x216c8,138
+1519,138,helper,text_printf_msg|1282,6,,,,,,0x102f368,138
+1520,138,text,00,6,38,5,0,4,0,0x216c8,138
+1521,138,helper,text_printf_msg|1745,6,,,,,,0x102f5a4,138
+1522,138,text,0-WAY,6,39,38,1,4,0,0x216c8,138
+1523,138,helper,text_printf_msg|1746,6,,,,,,0x102f61c,138
+1524,138,text,COMBO,6,39,44,1,4,0,0x216c8,138
+1525,138,helper,text_printf_msg|1747,6,,,,,,0x102f6c8,138
+1526,138,text,0 COMBOS,6,39,44,1,4,0,0x216c8,138
+1527,139,helper,text_printf_msg|1282,7,,,,,,0x102f2e8,139
+1528,139,text,00,7,38,36,0,4,8449872,0x216c8,139
+1529,139,helper,text_printf_msg|1282,7,,,,,,0x102f368,139
+1530,139,text,00,7,38,5,0,4,0,0x216c8,139
+1531,139,helper,text_printf_msg|1745,7,,,,,,0x102f5a4,139
+1532,139,text,0-WAY,7,39,38,1,4,0,0x216c8,139
+1533,139,helper,text_printf_msg|1746,7,,,,,,0x102f61c,139
+1534,139,text,COMBO,7,39,44,1,4,0,0x216c8,139
+1535,139,helper,text_printf_msg|1747,7,,,,,,0x102f6c8,139
+1536,139,text,0 COMBOS,7,39,44,1,4,0,0x216c8,139
+1537,140,helper,text_printf_msg|1282,8,,,,,,0x102f2e8,140
+1538,140,text,00,8,38,36,0,4,8449872,0x216c8,140
+1539,140,helper,text_printf_msg|1282,8,,,,,,0x102f368,140
+1540,140,text,00,8,38,5,0,4,0,0x216c8,140
+1541,140,helper,text_printf_msg|1745,8,,,,,,0x102f5a4,140
+1542,140,text,0-WAY,8,39,38,1,4,0,0x216c8,140
+1543,140,helper,text_printf_msg|1746,8,,,,,,0x102f61c,140
+1544,140,text,COMBO,8,39,44,1,4,0,0x216c8,140
+1545,140,helper,text_printf_msg|1747,8,,,,,,0x102f6c8,140
+1546,140,text,0 COMBOS,8,39,44,1,4,0,0x216c8,140
+1547,141,image,9299,9,41,0,0,,,0x1031c08,141
+1548,141,helper,text_draw_msg_page|1537,9,,,,,,0x1031c3c,141
+1549,141,text,HANDS FREE,9,84,6,3,2,8449984,0x215f8,141
+1550,141,helper,text_draw_msg_page|1538,9,,,,,,0x1031c64,141
+1551,141,text,SKILL SHOT,9,84,15,13,2,8449984,0x215f8,141
+1552,141,helper,text_printf_msg_fit_page|1282,9,,,,,,0x1031cb0,141
+1553,141,text,00,9,84,29,18,2,0,0x21c78,141
+1554,141,helper,text_printf_msg|1282,10,,,,,,0x102f2e8,141
+1555,141,text,00,10,38,36,0,4,8449872,0x216c8,141
+1556,141,helper,text_printf_msg|1282,10,,,,,,0x102f368,141
+1557,141,text,00,10,38,5,0,4,0,0x216c8,141
+1558,141,helper,text_printf_msg|1745,10,,,,,,0x102f5a4,141
+1559,141,text,0-WAY,10,39,38,1,4,0,0x216c8,141
+1560,141,helper,text_printf_msg|1746,10,,,,,,0x102f61c,141
+1561,141,text,COMBO,10,39,44,1,4,0,0x216c8,141
+1562,141,helper,text_printf_msg|1747,10,,,,,,0x102f6c8,141
+1563,141,text,0 COMBOS,10,39,44,1,4,0,0x216c8,141
+1564,142,helper,text_printf_msg|1282,11,,,,,,0x102f2e8,142
+1565,142,text,00,11,38,36,0,4,8449872,0x216c8,142
+1566,142,helper,text_printf_msg|1282,11,,,,,,0x102f368,142
+1567,142,text,00,11,38,5,0,4,0,0x216c8,142
+1568,142,helper,text_printf_msg|1745,11,,,,,,0x102f5a4,142
+1569,142,text,0-WAY,11,39,38,1,4,0,0x216c8,142
+1570,142,helper,text_printf_msg|1746,11,,,,,,0x102f61c,142
+1571,142,text,COMBO,11,39,44,1,4,0,0x216c8,142
+1572,142,helper,text_printf_msg|1747,11,,,,,,0x102f6c8,142
+1573,142,text,0 COMBOS,11,39,44,1,4,0,0x216c8,142
+1574,143,helper,text_printf_msg|1282,12,,,,,,0x102f2e8,143
+1575,143,text,00,12,38,36,0,4,8449872,0x216c8,143
+1576,143,helper,text_printf_msg|1282,12,,,,,,0x102f368,143
+1577,143,text,00,12,38,5,0,4,0,0x216c8,143
+1578,143,helper,text_printf_msg|1745,12,,,,,,0x102f5a4,143
+1579,143,text,0-WAY,12,39,38,1,4,0,0x216c8,143
+1580,143,helper,text_printf_msg|1746,12,,,,,,0x102f61c,143
+1581,143,text,COMBO,12,39,44,1,4,0,0x216c8,143
+1582,143,helper,text_printf_msg|1747,12,,,,,,0x102f6c8,143
+1583,143,text,0 COMBOS,12,39,44,1,4,0,0x216c8,143
+1584,144,image,9299,13,41,0,0,,,0x1031c08,144
+1585,144,helper,text_draw_msg_page|1537,13,,,,,,0x1031c3c,144
+1586,144,text,HANDS FREE,13,84,6,3,2,8449984,0x215f8,144
+1587,144,helper,text_draw_msg_page|1538,13,,,,,,0x1031c64,144
+1588,144,text,SKILL SHOT,13,84,15,13,2,8449984,0x215f8,144
+1589,144,helper,text_printf_msg_fit_page|1282,13,,,,,,0x1031cb0,144
+1590,144,text,00,13,84,29,18,2,8450000,0x21c78,144
+1591,144,helper,text_printf_msg|1282,14,,,,,,0x102f2e8,144
+1592,144,text,00,14,38,36,0,4,8449872,0x216c8,144
+1593,144,helper,text_printf_msg|1282,14,,,,,,0x102f368,144
+1594,144,text,00,14,38,5,0,4,0,0x216c8,144
+1595,144,helper,text_printf_msg|1745,14,,,,,,0x102f5a4,144
+1596,144,text,0-WAY,14,39,38,1,4,0,0x216c8,144
+1597,144,helper,text_printf_msg|1746,14,,,,,,0x102f61c,144
+1598,144,text,COMBO,14,39,44,1,4,0,0x216c8,144
+1599,144,helper,text_printf_msg|1747,14,,,,,,0x102f6c8,144
+1600,144,text,0 COMBOS,14,39,44,1,4,0,0x216c8,144
+1601,145,helper,text_printf_msg|1282,15,,,,,,0x102f2e8,145
+1602,145,text,00,15,38,36,0,4,8449872,0x216c8,145
+1603,145,helper,text_printf_msg|1282,15,,,,,,0x102f368,145
+1604,145,text,00,15,38,5,0,4,0,0x216c8,145
+1605,145,helper,text_printf_msg|1745,15,,,,,,0x102f5a4,145
+1606,145,text,0-WAY,15,39,38,1,4,0,0x216c8,145
+1607,145,helper,text_printf_msg|1746,15,,,,,,0x102f61c,145
+1608,145,text,COMBO,15,39,44,1,4,0,0x216c8,145
+1609,145,helper,text_printf_msg|1747,15,,,,,,0x102f6c8,145
+1610,145,text,0 COMBOS,15,39,44,1,4,0,0x216c8,145
+1611,146,helper,text_printf_msg|1282,16,,,,,,0x102f2e8,146
+1612,146,text,00,16,38,36,0,4,8449872,0x216c8,146
+1613,146,helper,text_printf_msg|1282,16,,,,,,0x102f368,146
+1614,146,text,00,16,38,5,0,4,0,0x216c8,146
+1615,146,helper,text_printf_msg|1745,16,,,,,,0x102f5a4,146
+1616,146,text,0-WAY,16,39,38,1,4,0,0x216c8,146
+1617,146,helper,text_printf_msg|1746,16,,,,,,0x102f61c,146
+1618,146,text,COMBO,16,39,44,1,4,0,0x216c8,146
+1619,146,helper,text_printf_msg|1747,16,,,,,,0x102f6c8,146
+1620,146,text,0 COMBOS,16,39,44,1,4,0,0x216c8,146
+1621,147,image,9299,17,41,0,0,,,0x1031c08,147
+1622,147,helper,text_draw_msg_page|1537,17,,,,,,0x1031c3c,147
+1623,147,text,HANDS FREE,17,84,6,3,2,8449984,0x215f8,147
+1624,147,helper,text_draw_msg_page|1538,17,,,,,,0x1031c64,147
+1625,147,text,SKILL SHOT,17,84,15,13,2,8449984,0x215f8,147
+1626,147,helper,text_printf_msg_fit_page|1282,17,,,,,,0x1031cb0,147
+1627,147,text,00,17,84,29,18,2,8450000,0x21c78,147
+1628,147,helper,text_printf_msg|1282,0,,,,,,0x102f2e8,147
+1629,147,text,00,0,38,36,0,4,8449872,0x216c8,147
+1630,147,helper,text_printf_msg|1282,0,,,,,,0x102f368,147
+1631,147,text,00,0,38,5,0,4,0,0x216c8,147
+1632,147,helper,text_printf_msg|1745,0,,,,,,0x102f5a4,147
+1633,147,text,0-WAY,0,39,38,1,4,0,0x216c8,147
+1634,147,helper,text_printf_msg|1746,0,,,,,,0x102f61c,147
+1635,147,text,COMBO,0,39,44,1,4,0,0x216c8,147
+1636,147,helper,text_printf_msg|1747,0,,,,,,0x102f6c8,147
+1637,147,text,0 COMBOS,0,39,44,1,4,0,0x216c8,147
+1638,148,helper,text_printf_msg|1282,1,,,,,,0x102f2e8,148
+1639,148,text,00,1,38,36,0,4,8449872,0x216c8,148
+1640,148,helper,text_printf_msg|1282,1,,,,,,0x102f368,148
+1641,148,text,00,1,38,5,0,4,0,0x216c8,148
+1642,148,helper,text_printf_msg|1745,1,,,,,,0x102f5a4,148
+1643,148,text,0-WAY,1,39,38,1,4,0,0x216c8,148
+1644,148,helper,text_printf_msg|1746,1,,,,,,0x102f61c,148
+1645,148,text,COMBO,1,39,44,1,4,0,0x216c8,148
+1646,148,helper,text_printf_msg|1747,1,,,,,,0x102f6c8,148
+1647,148,text,0 COMBOS,1,39,44,1,4,0,0x216c8,148
+1648,149,helper,text_printf_msg|1282,2,,,,,,0x102f2e8,149
+1649,149,text,00,2,38,36,0,4,8449872,0x216c8,149
+1650,149,helper,text_printf_msg|1282,2,,,,,,0x102f368,149
+1651,149,text,00,2,38,5,0,4,0,0x216c8,149
+1652,149,helper,text_printf_msg|1745,2,,,,,,0x102f5a4,149
+1653,149,text,0-WAY,2,39,38,1,4,0,0x216c8,149
+1654,149,helper,text_printf_msg|1746,2,,,,,,0x102f61c,149
+1655,149,text,COMBO,2,39,44,1,4,0,0x216c8,149
+1656,149,helper,text_printf_msg|1747,2,,,,,,0x102f6c8,149
+1657,149,text,0 COMBOS,2,39,44,1,4,0,0x216c8,149
+1658,150,image,9299,3,41,0,0,,,0x1031c08,150
+1659,150,helper,text_draw_msg_page|1537,3,,,,,,0x1031c3c,150
+1660,150,text,HANDS FREE,3,84,6,3,2,8449984,0x215f8,150
+1661,150,helper,text_draw_msg_page|1538,3,,,,,,0x1031c64,150
+1662,150,text,SKILL SHOT,3,84,15,13,2,8449984,0x215f8,150
+1663,150,helper,text_printf_msg_fit_page|1282,3,,,,,,0x1031cb0,150
+1664,150,text,00,3,84,29,18,2,0,0x21c78,150
+1665,150,helper,text_printf_msg|1282,4,,,,,,0x102f2e8,150
+1666,150,text,00,4,38,36,0,4,8449872,0x216c8,150
+1667,150,helper,text_printf_msg|1282,4,,,,,,0x102f368,150
+1668,150,text,00,4,38,5,0,4,0,0x216c8,150
+1669,150,helper,text_printf_msg|1745,4,,,,,,0x102f5a4,150
+1670,150,text,0-WAY,4,39,38,1,4,0,0x216c8,150
+1671,150,helper,text_printf_msg|1746,4,,,,,,0x102f61c,150
+1672,150,text,COMBO,4,39,44,1,4,0,0x216c8,150
+1673,150,helper,text_printf_msg|1747,4,,,,,,0x102f6c8,150
+1674,150,text,0 COMBOS,4,39,44,1,4,0,0x216c8,150
+1675,151,helper,text_printf_msg|1282,5,,,,,,0x102f2e8,151
+1676,151,text,00,5,38,36,0,4,8449872,0x216c8,151
+1677,151,helper,text_printf_msg|1282,5,,,,,,0x102f368,151
+1678,151,text,00,5,38,5,0,4,0,0x216c8,151
+1679,151,helper,text_printf_msg|1745,5,,,,,,0x102f5a4,151
+1680,151,text,0-WAY,5,39,38,1,4,0,0x216c8,151
+1681,151,helper,text_printf_msg|1746,5,,,,,,0x102f61c,151
+1682,151,text,COMBO,5,39,44,1,4,0,0x216c8,151
+1683,151,helper,text_printf_msg|1747,5,,,,,,0x102f6c8,151
+1684,151,text,0 COMBOS,5,39,44,1,4,0,0x216c8,151
+1685,152,helper,text_printf_msg|1282,6,,,,,,0x102f2e8,152
+1686,152,text,00,6,38,36,0,4,8449872,0x216c8,152
+1687,152,helper,text_printf_msg|1282,6,,,,,,0x102f368,152
+1688,152,text,00,6,38,5,0,4,0,0x216c8,152
+1689,152,helper,text_printf_msg|1745,6,,,,,,0x102f5a4,152
+1690,152,text,0-WAY,6,39,38,1,4,0,0x216c8,152
+1691,152,helper,text_printf_msg|1746,6,,,,,,0x102f61c,152
+1692,152,text,COMBO,6,39,44,1,4,0,0x216c8,152
+1693,152,helper,text_printf_msg|1747,6,,,,,,0x102f6c8,152
+1694,152,text,0 COMBOS,6,39,44,1,4,0,0x216c8,152
+1695,153,image,9299,7,41,0,0,,,0x1031c08,153
+1696,153,helper,text_draw_msg_page|1537,7,,,,,,0x1031c3c,153
+1697,153,text,HANDS FREE,7,84,6,3,2,8449984,0x215f8,153
+1698,153,helper,text_draw_msg_page|1538,7,,,,,,0x1031c64,153
+1699,153,text,SKILL SHOT,7,84,15,13,2,8449984,0x215f8,153
+1700,153,helper,text_printf_msg_fit_page|1282,7,,,,,,0x1031cb0,153
+1701,153,text,00,7,84,29,18,2,0,0x21c78,153
+1702,153,helper,text_printf_msg|1282,8,,,,,,0x102f2e8,153
+1703,153,text,00,8,38,36,0,4,8449872,0x216c8,153
+1704,153,helper,text_printf_msg|1282,8,,,,,,0x102f368,153
+1705,153,text,00,8,38,5,0,4,0,0x216c8,153
+1706,153,helper,text_printf_msg|1745,8,,,,,,0x102f5a4,153
+1707,153,text,0-WAY,8,39,38,1,4,0,0x216c8,153
+1708,153,helper,text_printf_msg|1746,8,,,,,,0x102f61c,153
+1709,153,text,COMBO,8,39,44,1,4,0,0x216c8,153
+1710,153,helper,text_printf_msg|1747,8,,,,,,0x102f6c8,153
+1711,153,text,0 COMBOS,8,39,44,1,4,0,0x216c8,153
+1712,154,helper,text_printf_msg|1282,9,,,,,,0x102f2e8,154
+1713,154,text,00,9,38,36,0,4,8449872,0x216c8,154
+1714,154,helper,text_printf_msg|1282,9,,,,,,0x102f368,154
+1715,154,text,00,9,38,5,0,4,0,0x216c8,154
+1716,154,helper,text_printf_msg|1745,9,,,,,,0x102f5a4,154
+1717,154,text,0-WAY,9,39,38,1,4,0,0x216c8,154
+1718,154,helper,text_printf_msg|1746,9,,,,,,0x102f61c,154
+1719,154,text,COMBO,9,39,44,1,4,0,0x216c8,154
+1720,154,helper,text_printf_msg|1747,9,,,,,,0x102f6c8,154
+1721,154,text,0 COMBOS,9,39,44,1,4,0,0x216c8,154
+1722,155,helper,text_printf_msg|1282,10,,,,,,0x102f2e8,155
+1723,155,text,00,10,38,36,0,4,8449872,0x216c8,155
+1724,155,helper,text_printf_msg|1282,10,,,,,,0x102f368,155
+1725,155,text,00,10,38,5,0,4,0,0x216c8,155
+1726,155,helper,text_printf_msg|1745,10,,,,,,0x102f5a4,155
+1727,155,text,0-WAY,10,39,38,1,4,0,0x216c8,155
+1728,155,helper,text_printf_msg|1746,10,,,,,,0x102f61c,155
+1729,155,text,COMBO,10,39,44,1,4,0,0x216c8,155
+1730,155,helper,text_printf_msg|1747,10,,,,,,0x102f6c8,155
+1731,155,text,0 COMBOS,10,39,44,1,4,0,0x216c8,155
+1732,156,image,9299,11,41,0,0,,,0x1031c08,156
+1733,156,helper,text_draw_msg_page|1537,11,,,,,,0x1031c3c,156
+1734,156,text,HANDS FREE,11,84,6,3,2,8449984,0x215f8,156
+1735,156,helper,text_draw_msg_page|1538,11,,,,,,0x1031c64,156
+1736,156,text,SKILL SHOT,11,84,15,13,2,8449984,0x215f8,156
+1737,156,helper,text_printf_msg_fit_page|1282,11,,,,,,0x1031cb0,156
+1738,156,text,00,11,84,29,18,2,8450000,0x21c78,156
+1739,156,helper,text_printf_msg|1282,12,,,,,,0x102f2e8,156
+1740,156,text,00,12,38,36,0,4,8449872,0x216c8,156
+1741,156,helper,text_printf_msg|1282,12,,,,,,0x102f368,156
+1742,156,text,00,12,38,5,0,4,0,0x216c8,156
+1743,156,helper,text_printf_msg|1745,12,,,,,,0x102f5a4,156
+1744,156,text,0-WAY,12,39,38,1,4,0,0x216c8,156
+1745,156,helper,text_printf_msg|1746,12,,,,,,0x102f61c,156
+1746,156,text,COMBO,12,39,44,1,4,0,0x216c8,156
+1747,156,helper,text_printf_msg|1747,12,,,,,,0x102f6c8,156
+1748,156,text,0 COMBOS,12,39,44,1,4,0,0x216c8,156
+1749,157,helper,text_printf_msg|1282,13,,,,,,0x102f2e8,157
+1750,157,text,00,13,38,36,0,4,8449872,0x216c8,157
+1751,157,helper,text_printf_msg|1282,13,,,,,,0x102f368,157
+1752,157,text,00,13,38,5,0,4,0,0x216c8,157
+1753,157,helper,text_printf_msg|1745,13,,,,,,0x102f5a4,157
+1754,157,text,0-WAY,13,39,38,1,4,0,0x216c8,157
+1755,157,helper,text_printf_msg|1746,13,,,,,,0x102f61c,157
+1756,157,text,COMBO,13,39,44,1,4,0,0x216c8,157
+1757,157,helper,text_printf_msg|1747,13,,,,,,0x102f6c8,157
+1758,157,text,0 COMBOS,13,39,44,1,4,0,0x216c8,157
+1759,158,helper,text_printf_msg|1282,14,,,,,,0x102f2e8,158
+1760,158,text,00,14,38,36,0,4,8449872,0x216c8,158
+1761,158,helper,text_printf_msg|1282,14,,,,,,0x102f368,158
+1762,158,text,00,14,38,5,0,4,0,0x216c8,158
+1763,158,helper,text_printf_msg|1745,14,,,,,,0x102f5a4,158
+1764,158,text,0-WAY,14,39,38,1,4,0,0x216c8,158
+1765,158,helper,text_printf_msg|1746,14,,,,,,0x102f61c,158
+1766,158,text,COMBO,14,39,44,1,4,0,0x216c8,158
+1767,158,helper,text_printf_msg|1747,14,,,,,,0x102f6c8,158
+1768,158,text,0 COMBOS,14,39,44,1,4,0,0x216c8,158
+1769,159,image,9299,15,41,0,0,,,0x1031c08,159
+1770,159,helper,text_draw_msg_page|1537,15,,,,,,0x1031c3c,159
+1771,159,text,HANDS FREE,15,84,6,3,2,8449984,0x215f8,159
+1772,159,helper,text_draw_msg_page|1538,15,,,,,,0x1031c64,159
+1773,159,text,SKILL SHOT,15,84,15,13,2,8449984,0x215f8,159
+1774,159,helper,text_printf_msg_fit_page|1282,15,,,,,,0x1031cb0,159
+1775,159,text,00,15,84,29,18,2,8450000,0x21c78,159
+1776,159,helper,text_printf_msg|1282,16,,,,,,0x102f2e8,159
+1777,159,text,00,16,38,36,0,4,8449872,0x216c8,159
+1778,159,helper,text_printf_msg|1282,16,,,,,,0x102f368,159
+1779,159,text,00,16,38,5,0,4,0,0x216c8,159
+1780,159,helper,text_printf_msg|1745,16,,,,,,0x102f5a4,159
+1781,159,text,0-WAY,16,39,38,1,4,0,0x216c8,159
+1782,159,helper,text_printf_msg|1746,16,,,,,,0x102f61c,159
+1783,159,text,COMBO,16,39,44,1,4,0,0x216c8,159
+1784,159,helper,text_printf_msg|1747,16,,,,,,0x102f6c8,159
+1785,159,text,0 COMBOS,16,39,44,1,4,0,0x216c8,159
+1786,160,helper,text_printf_msg|1282,17,,,,,,0x102f2e8,160
+1787,160,text,00,17,38,36,0,4,8449872,0x216c8,160
+1788,160,helper,text_printf_msg|1282,17,,,,,,0x102f368,160
+1789,160,text,00,17,38,5,0,4,0,0x216c8,160
+1790,160,helper,text_printf_msg|1745,17,,,,,,0x102f5a4,160
+1791,160,text,0-WAY,17,39,38,1,4,0,0x216c8,160
+1792,160,helper,text_printf_msg|1746,17,,,,,,0x102f61c,160
+1793,160,text,COMBO,17,39,44,1,4,0,0x216c8,160
+1794,160,helper,text_printf_msg|1747,17,,,,,,0x102f6c8,160
+1795,160,text,0 COMBOS,17,39,44,1,4,0,0x216c8,160
+1796,161,helper,text_printf_msg|1282,0,,,,,,0x102f2e8,161
+1797,161,text,00,0,38,36,0,4,8449872,0x216c8,161
+1798,161,helper,text_printf_msg|1282,0,,,,,,0x102f368,161
+1799,161,text,00,0,38,5,0,4,0,0x216c8,161
+1800,161,helper,text_printf_msg|1745,0,,,,,,0x102f5a4,161
+1801,161,text,0-WAY,0,39,38,1,4,0,0x216c8,161
+1802,161,helper,text_printf_msg|1746,0,,,,,,0x102f61c,161
+1803,161,text,COMBO,0,39,44,1,4,0,0x216c8,161
+1804,161,helper,text_printf_msg|1747,0,,,,,,0x102f6c8,161
+1805,161,text,0 COMBOS,0,39,44,1,4,0,0x216c8,161
+1806,162,image,9299,1,41,0,0,,,0x1031c08,162
+1807,162,helper,text_draw_msg_page|1537,1,,,,,,0x1031c3c,162
+1808,162,text,HANDS FREE,1,84,6,3,2,8449984,0x215f8,162
+1809,162,helper,text_draw_msg_page|1538,1,,,,,,0x1031c64,162
+1810,162,text,SKILL SHOT,1,84,15,13,2,8449984,0x215f8,162
+1811,162,helper,text_printf_msg_fit_page|1282,1,,,,,,0x1031cb0,162
+1812,162,text,00,1,84,29,18,2,0,0x21c78,162
+1813,162,helper,text_printf_msg|1282,2,,,,,,0x102f2e8,162
+1814,162,text,00,2,38,36,0,4,8449872,0x216c8,162
+1815,162,helper,text_printf_msg|1282,2,,,,,,0x102f368,162
+1816,162,text,00,2,38,5,0,4,0,0x216c8,162
+1817,162,helper,text_printf_msg|1745,2,,,,,,0x102f5a4,162
+1818,162,text,0-WAY,2,39,38,1,4,0,0x216c8,162
+1819,162,helper,text_printf_msg|1746,2,,,,,,0x102f61c,162
+1820,162,text,COMBO,2,39,44,1,4,0,0x216c8,162
+1821,162,helper,text_printf_msg|1747,2,,,,,,0x102f6c8,162
+1822,162,text,0 COMBOS,2,39,44,1,4,0,0x216c8,162
+1823,163,helper,text_printf_msg|1282,3,,,,,,0x102f2e8,163
+1824,163,text,00,3,38,36,0,4,8449872,0x216c8,163
+1825,163,helper,text_printf_msg|1282,3,,,,,,0x102f368,163
+1826,163,text,00,3,38,5,0,4,0,0x216c8,163
+1827,163,helper,text_printf_msg|1745,3,,,,,,0x102f5a4,163
+1828,163,text,0-WAY,3,39,38,1,4,0,0x216c8,163
+1829,163,helper,text_printf_msg|1746,3,,,,,,0x102f61c,163
+1830,163,text,COMBO,3,39,44,1,4,0,0x216c8,163
+1831,163,helper,text_printf_msg|1747,3,,,,,,0x102f6c8,163
+1832,163,text,0 COMBOS,3,39,44,1,4,0,0x216c8,163
+1833,164,helper,text_printf_msg|1282,4,,,,,,0x102f2e8,164
+1834,164,text,00,4,38,36,0,4,8449872,0x216c8,164
+1835,164,helper,text_printf_msg|1282,4,,,,,,0x102f368,164
+1836,164,text,00,4,38,5,0,4,0,0x216c8,164
+1837,164,helper,text_printf_msg|1745,4,,,,,,0x102f5a4,164
+1838,164,text,0-WAY,4,39,38,1,4,0,0x216c8,164
+1839,164,helper,text_printf_msg|1746,4,,,,,,0x102f61c,164
+1840,164,text,COMBO,4,39,44,1,4,0,0x216c8,164
+1841,164,helper,text_printf_msg|1747,4,,,,,,0x102f6c8,164
+1842,164,text,0 COMBOS,4,39,44,1,4,0,0x216c8,164
+1843,165,helper,text_printf_msg|1282,5,,,,,,0x102f2e8,165
+1844,165,text,00,5,38,36,0,4,8449868,0x216c8,165
+1845,165,helper,text_printf_msg|1282,5,,,,,,0x102f368,165
+1846,165,text,00,5,38,5,0,4,0,0x216c8,165
+1847,165,helper,text_printf_msg|1745,5,,,,,,0x102f5a4,165
+1848,165,text,0-WAY,5,39,38,1,4,0,0x216c8,165
+1849,165,helper,text_printf_msg|1746,5,,,,,,0x102f61c,165
+1850,165,text,COMBO,5,39,44,1,4,0,0x216c8,165
+1851,165,helper,text_printf_msg|1747,5,,,,,,0x102f6c8,165
+1852,165,text,0 COMBOS,5,39,44,1,4,0,0x216c8,165
+1853,166,helper,text_printf_msg|1282,6,,,,,,0x102f2e8,166
+1854,166,text,00,6,38,36,0,4,8449868,0x216c8,166
+1855,166,helper,text_printf_msg|1282,6,,,,,,0x102f368,166
+1856,166,text,00,6,38,5,0,4,0,0x216c8,166
+1857,166,helper,text_printf_msg|1745,6,,,,,,0x102f5a4,166
+1858,166,text,0-WAY,6,39,38,1,4,0,0x216c8,166
+1859,166,helper,text_printf_msg|1746,6,,,,,,0x102f61c,166
+1860,166,text,COMBO,6,39,44,1,4,0,0x216c8,166
+1861,166,helper,text_printf_msg|1747,6,,,,,,0x102f6c8,166
+1862,166,text,0 COMBOS,6,39,44,1,4,0,0x216c8,166

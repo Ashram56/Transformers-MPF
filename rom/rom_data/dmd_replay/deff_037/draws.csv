@@ -1,0 +1,11 @@
+seq,tick,kind,arg,page,x,y,p5,p6,p7,caller,flips_before
+0,0,image,208,0,0,0,0,,,0x103e9a8,0
+1,0,helper,text_printf_msg|1224,0,,,,,,0x103e944,0
+2,0,text,PLAYER 0,0,64,15,12,2,0,0x216c8,0
+3,0,helper,text_printf_msg|1225,0,,,,,,0x103e96c,0
+4,0,text,YOU ARE IN  PLACE!,0,64,23,2,2,0,0x216c8,0
+5,8,image,209,1,0,0,0,,,0x103e9d8,1
+6,8,helper,text_printf_msg|1224,1,,,,,,0x103e944,1
+7,8,text,PLAYER 0,1,64,15,12,2,0,0x216c8,1
+8,8,helper,text_printf_msg|1225,1,,,,,,0x103e96c,1
+9,8,text,YOU ARE IN  PLACE!,1,64,23,2,2,0,0x216c8,1

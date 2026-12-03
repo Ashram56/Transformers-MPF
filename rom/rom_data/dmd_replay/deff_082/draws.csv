@@ -1,0 +1,3001 @@
+seq,tick,kind,arg,page,x,y,p5,p6,p7,caller,flips_before
+0,0,helper,text_printf_msg|1282,0,,,,,,0x102f2e8,0
+1,0,text,00,0,38,36,0,4,8449936,0x216c8,0
+2,0,helper,text_printf_msg|1282,0,,,,,,0x102f368,0
+3,0,text,00,0,38,5,0,4,0,0x216c8,0
+4,0,helper,text_printf_msg|1745,0,,,,,,0x102f5a4,0
+5,0,text,0-WAY,0,39,38,1,4,0,0x216c8,0
+6,0,helper,text_printf_msg|1746,0,,,,,,0x102f61c,0
+7,0,text,COMBO,0,39,44,1,4,0,0x216c8,0
+8,0,helper,text_printf_msg|1747,0,,,,,,0x102f6c8,0
+9,0,text,0 COMBOS,0,39,44,1,4,0,0x216c8,0
+10,0,helper,text_draw_msg_page|1481,0,,,,,,0x1010854,0
+11,0,text,AUTOBOTS ROLL OUT,0,84,8,1,2,0,0x215f8,0
+12,0,helper,text_printf_msg|1482,0,,,,,,0x101090c,0
+13,0,text,"NEXT SHOT = 500,000",0,84,23,1,2,0,0x216c8,0
+14,0,helper,text_printf_msg|1483,0,,,,,,0x1010934,0
+15,0,text,SUPER = 00,0,84,29,1,2,0,0x216c8,0
+16,4,helper,text_printf_msg|1282,1,,,,,,0x102f2e8,1
+17,4,text,00,1,38,36,0,4,8449936,0x216c8,1
+18,4,helper,text_printf_msg|1282,1,,,,,,0x102f368,1
+19,4,text,00,1,38,5,0,4,0,0x216c8,1
+20,4,helper,text_printf_msg|1745,1,,,,,,0x102f5a4,1
+21,4,text,0-WAY,1,39,38,1,4,0,0x216c8,1
+22,4,helper,text_printf_msg|1746,1,,,,,,0x102f61c,1
+23,4,text,COMBO,1,39,44,1,4,0,0x216c8,1
+24,4,helper,text_printf_msg|1747,1,,,,,,0x102f6c8,1
+25,4,text,0 COMBOS,1,39,44,1,4,0,0x216c8,1
+26,4,helper,text_draw_msg_page|1481,1,,,,,,0x1010854,1
+27,4,text,AUTOBOTS ROLL OUT,1,84,8,1,2,0,0x215f8,1
+28,4,helper,text_printf_msg|1482,1,,,,,,0x101090c,1
+29,4,text,"NEXT SHOT = 500,000",1,84,23,1,2,0,0x216c8,1
+30,4,helper,text_printf_msg|1483,1,,,,,,0x1010934,1
+31,4,text,SUPER = 00,1,84,29,1,2,0,0x216c8,1
+32,8,helper,text_printf_msg|1282,3,,,,,,0x102f2e8,2
+33,8,text,00,3,38,36,0,4,8449936,0x216c8,2
+34,8,helper,text_printf_msg|1282,3,,,,,,0x102f368,2
+35,8,text,00,3,38,5,0,4,0,0x216c8,2
+36,8,helper,text_printf_msg|1745,3,,,,,,0x102f5a4,2
+37,8,text,0-WAY,3,39,38,1,4,0,0x216c8,2
+38,8,helper,text_printf_msg|1746,3,,,,,,0x102f61c,2
+39,8,text,COMBO,3,39,44,1,4,0,0x216c8,2
+40,8,helper,text_printf_msg|1747,3,,,,,,0x102f6c8,2
+41,8,text,0 COMBOS,3,39,44,1,4,0,0x216c8,2
+42,8,helper,text_draw_msg_page|1481,3,,,,,,0x1010854,2
+43,8,text,AUTOBOTS ROLL OUT,3,84,8,1,2,0,0x215f8,2
+44,8,helper,text_printf_msg|1482,3,,,,,,0x101090c,2
+45,8,text,"NEXT SHOT = 500,000",3,84,23,1,2,0,0x216c8,2
+46,8,helper,text_printf_msg|1483,3,,,,,,0x1010934,2
+47,8,text,SUPER = 00,3,84,29,1,2,0,0x216c8,2
+48,12,helper,text_printf_msg|1282,5,,,,,,0x102f2e8,3
+49,12,text,00,5,38,36,0,4,8449936,0x216c8,3
+50,12,helper,text_printf_msg|1282,5,,,,,,0x102f368,3
+51,12,text,00,5,38,5,0,4,0,0x216c8,3
+52,12,helper,text_printf_msg|1745,5,,,,,,0x102f5a4,3
+53,12,text,0-WAY,5,39,38,1,4,0,0x216c8,3
+54,12,helper,text_printf_msg|1746,5,,,,,,0x102f61c,3
+55,12,text,COMBO,5,39,44,1,4,0,0x216c8,3
+56,12,helper,text_printf_msg|1747,5,,,,,,0x102f6c8,3
+57,12,text,0 COMBOS,5,39,44,1,4,0,0x216c8,3
+58,12,helper,text_draw_msg_page|1481,5,,,,,,0x1010854,3
+59,12,text,AUTOBOTS ROLL OUT,5,84,8,1,2,0,0x215f8,3
+60,12,helper,text_printf_msg|1482,5,,,,,,0x101090c,3
+61,12,text,"NEXT SHOT = 500,000",5,84,23,1,2,0,0x216c8,3
+62,12,helper,text_printf_msg|1483,5,,,,,,0x1010934,3
+63,12,text,SUPER = 00,5,84,29,1,2,0,0x216c8,3
+64,16,helper,text_printf_msg|1282,7,,,,,,0x102f2e8,4
+65,16,text,00,7,38,36,0,4,8449936,0x216c8,4
+66,16,helper,text_printf_msg|1282,7,,,,,,0x102f368,4
+67,16,text,00,7,38,5,0,4,0,0x216c8,4
+68,16,helper,text_printf_msg|1745,7,,,,,,0x102f5a4,4
+69,16,text,0-WAY,7,39,38,1,4,0,0x216c8,4
+70,16,helper,text_printf_msg|1746,7,,,,,,0x102f61c,4
+71,16,text,COMBO,7,39,44,1,4,0,0x216c8,4
+72,16,helper,text_printf_msg|1747,7,,,,,,0x102f6c8,4
+73,16,text,0 COMBOS,7,39,44,1,4,0,0x216c8,4
+74,16,helper,text_draw_msg_page|1481,7,,,,,,0x1010854,4
+75,16,text,AUTOBOTS ROLL OUT,7,84,8,1,2,0,0x215f8,4
+76,16,helper,text_printf_msg|1482,7,,,,,,0x101090c,4
+77,16,text,"NEXT SHOT = 500,000",7,84,23,1,2,0,0x216c8,4
+78,16,helper,text_printf_msg|1483,7,,,,,,0x1010934,4
+79,16,text,SUPER = 00,7,84,29,1,2,0,0x216c8,4
+80,20,helper,text_printf_msg|1282,9,,,,,,0x102f2e8,5
+81,20,text,00,9,38,36,0,4,8449936,0x216c8,5
+82,20,helper,text_printf_msg|1282,9,,,,,,0x102f368,5
+83,20,text,00,9,38,5,0,4,0,0x216c8,5
+84,20,helper,text_printf_msg|1745,9,,,,,,0x102f5a4,5
+85,20,text,0-WAY,9,39,38,1,4,0,0x216c8,5
+86,20,helper,text_printf_msg|1746,9,,,,,,0x102f61c,5
+87,20,text,COMBO,9,39,44,1,4,0,0x216c8,5
+88,20,helper,text_printf_msg|1747,9,,,,,,0x102f6c8,5
+89,20,text,0 COMBOS,9,39,44,1,4,0,0x216c8,5
+90,20,helper,text_draw_msg_page|1481,9,,,,,,0x1010854,5
+91,20,text,AUTOBOTS ROLL OUT,9,84,8,1,2,0,0x215f8,5
+92,20,helper,text_printf_msg|1482,9,,,,,,0x101090c,5
+93,20,text,"NEXT SHOT = 500,000",9,84,23,1,2,0,0x216c8,5
+94,20,helper,text_printf_msg|1483,9,,,,,,0x1010934,5
+95,20,text,SUPER = 00,9,84,29,1,2,0,0x216c8,5
+96,24,helper,text_printf_msg|1282,11,,,,,,0x102f2e8,6
+97,24,text,00,11,38,36,0,4,8449936,0x216c8,6
+98,24,helper,text_printf_msg|1282,11,,,,,,0x102f368,6
+99,24,text,00,11,38,5,0,4,0,0x216c8,6
+100,24,helper,text_printf_msg|1745,11,,,,,,0x102f5a4,6
+101,24,text,0-WAY,11,39,38,1,4,0,0x216c8,6
+102,24,helper,text_printf_msg|1746,11,,,,,,0x102f61c,6
+103,24,text,COMBO,11,39,44,1,4,0,0x216c8,6
+104,24,helper,text_printf_msg|1747,11,,,,,,0x102f6c8,6
+105,24,text,0 COMBOS,11,39,44,1,4,0,0x216c8,6
+106,24,helper,text_draw_msg_page|1481,11,,,,,,0x1010854,6
+107,24,text,AUTOBOTS ROLL OUT,11,84,8,1,2,0,0x215f8,6
+108,24,helper,text_printf_msg|1482,11,,,,,,0x101090c,6
+109,24,text,"NEXT SHOT = 500,000",11,84,23,1,2,0,0x216c8,6
+110,24,helper,text_printf_msg|1483,11,,,,,,0x1010934,6
+111,24,text,SUPER = 00,11,84,29,1,2,0,0x216c8,6
+112,28,helper,text_printf_msg|1282,13,,,,,,0x102f2e8,7
+113,28,text,00,13,38,36,0,4,8449936,0x216c8,7
+114,28,helper,text_printf_msg|1282,13,,,,,,0x102f368,7
+115,28,text,00,13,38,5,0,4,0,0x216c8,7
+116,28,helper,text_printf_msg|1745,13,,,,,,0x102f5a4,7
+117,28,text,0-WAY,13,39,38,1,4,0,0x216c8,7
+118,28,helper,text_printf_msg|1746,13,,,,,,0x102f61c,7
+119,28,text,COMBO,13,39,44,1,4,0,0x216c8,7
+120,28,helper,text_printf_msg|1747,13,,,,,,0x102f6c8,7
+121,28,text,0 COMBOS,13,39,44,1,4,0,0x216c8,7
+122,28,helper,text_draw_msg_page|1481,13,,,,,,0x1010854,7
+123,28,text,AUTOBOTS ROLL OUT,13,84,8,1,2,0,0x215f8,7
+124,28,helper,text_printf_msg|1482,13,,,,,,0x101090c,7
+125,28,text,"NEXT SHOT = 500,000",13,84,23,1,2,0,0x216c8,7
+126,28,helper,text_printf_msg|1483,13,,,,,,0x1010934,7
+127,28,text,SUPER = 00,13,84,29,1,2,0,0x216c8,7
+128,32,helper,text_printf_msg|1282,15,,,,,,0x102f2e8,8
+129,32,text,00,15,38,36,0,4,8449936,0x216c8,8
+130,32,helper,text_printf_msg|1282,15,,,,,,0x102f368,8
+131,32,text,00,15,38,5,0,4,0,0x216c8,8
+132,32,helper,text_printf_msg|1745,15,,,,,,0x102f5a4,8
+133,32,text,0-WAY,15,39,38,1,4,0,0x216c8,8
+134,32,helper,text_printf_msg|1746,15,,,,,,0x102f61c,8
+135,32,text,COMBO,15,39,44,1,4,0,0x216c8,8
+136,32,helper,text_printf_msg|1747,15,,,,,,0x102f6c8,8
+137,32,text,0 COMBOS,15,39,44,1,4,0,0x216c8,8
+138,32,helper,text_draw_msg_page|1481,15,,,,,,0x1010854,8
+139,32,text,AUTOBOTS ROLL OUT,15,84,8,1,2,0,0x215f8,8
+140,32,helper,text_printf_msg|1482,15,,,,,,0x101090c,8
+141,32,text,"NEXT SHOT = 500,000",15,84,23,1,2,0,0x216c8,8
+142,32,helper,text_printf_msg|1483,15,,,,,,0x1010934,8
+143,32,text,SUPER = 00,15,84,29,1,2,0,0x216c8,8
+144,36,helper,text_printf_msg|1282,17,,,,,,0x102f2e8,9
+145,36,text,00,17,38,36,0,4,8449936,0x216c8,9
+146,36,helper,text_printf_msg|1282,17,,,,,,0x102f368,9
+147,36,text,00,17,38,5,0,4,0,0x216c8,9
+148,36,helper,text_printf_msg|1745,17,,,,,,0x102f5a4,9
+149,36,text,0-WAY,17,39,38,1,4,0,0x216c8,9
+150,36,helper,text_printf_msg|1746,17,,,,,,0x102f61c,9
+151,36,text,COMBO,17,39,44,1,4,0,0x216c8,9
+152,36,helper,text_printf_msg|1747,17,,,,,,0x102f6c8,9
+153,36,text,0 COMBOS,17,39,44,1,4,0,0x216c8,9
+154,36,helper,text_draw_msg_page|1481,17,,,,,,0x1010854,9
+155,36,text,AUTOBOTS ROLL OUT,17,84,8,1,2,0,0x215f8,9
+156,36,helper,text_printf_msg|1482,17,,,,,,0x101090c,9
+157,36,text,"NEXT SHOT = 500,000",17,84,23,1,2,0,0x216c8,9
+158,36,helper,text_printf_msg|1483,17,,,,,,0x1010934,9
+159,36,text,SUPER = 00,17,84,29,1,2,0,0x216c8,9
+160,40,helper,text_printf_msg|1282,1,,,,,,0x102f2e8,10
+161,40,text,00,1,38,36,0,4,8449936,0x216c8,10
+162,40,helper,text_printf_msg|1282,1,,,,,,0x102f368,10
+163,40,text,00,1,38,5,0,4,0,0x216c8,10
+164,40,helper,text_printf_msg|1745,1,,,,,,0x102f5a4,10
+165,40,text,0-WAY,1,39,38,1,4,0,0x216c8,10
+166,40,helper,text_printf_msg|1746,1,,,,,,0x102f61c,10
+167,40,text,COMBO,1,39,44,1,4,0,0x216c8,10
+168,40,helper,text_printf_msg|1747,1,,,,,,0x102f6c8,10
+169,40,text,0 COMBOS,1,39,44,1,4,0,0x216c8,10
+170,40,helper,text_draw_msg_page|1481,1,,,,,,0x1010854,10
+171,40,text,AUTOBOTS ROLL OUT,1,84,8,1,2,0,0x215f8,10
+172,40,helper,text_printf_msg|1482,1,,,,,,0x101090c,10
+173,40,text,"NEXT SHOT = 500,000",1,84,23,1,2,0,0x216c8,10
+174,40,helper,text_printf_msg|1483,1,,,,,,0x1010934,10
+175,40,text,SUPER = 00,1,84,29,1,2,0,0x216c8,10
+176,44,helper,text_printf_msg|1282,3,,,,,,0x102f2e8,11
+177,44,text,00,3,38,36,0,4,8449936,0x216c8,11
+178,44,helper,text_printf_msg|1282,3,,,,,,0x102f368,11
+179,44,text,00,3,38,5,0,4,0,0x216c8,11
+180,44,helper,text_printf_msg|1745,3,,,,,,0x102f5a4,11
+181,44,text,0-WAY,3,39,38,1,4,0,0x216c8,11
+182,44,helper,text_printf_msg|1746,3,,,,,,0x102f61c,11
+183,44,text,COMBO,3,39,44,1,4,0,0x216c8,11
+184,44,helper,text_printf_msg|1747,3,,,,,,0x102f6c8,11
+185,44,text,0 COMBOS,3,39,44,1,4,0,0x216c8,11
+186,44,helper,text_draw_msg_page|1481,3,,,,,,0x1010854,11
+187,44,text,AUTOBOTS ROLL OUT,3,84,8,1,2,0,0x215f8,11
+188,44,helper,text_printf_msg|1482,3,,,,,,0x101090c,11
+189,44,text,"NEXT SHOT = 500,000",3,84,23,1,2,0,0x216c8,11
+190,44,helper,text_printf_msg|1483,3,,,,,,0x1010934,11
+191,44,text,SUPER = 00,3,84,29,1,2,0,0x216c8,11
+192,48,helper,text_printf_msg|1282,5,,,,,,0x102f2e8,12
+193,48,text,00,5,38,36,0,4,8449936,0x216c8,12
+194,48,helper,text_printf_msg|1282,5,,,,,,0x102f368,12
+195,48,text,00,5,38,5,0,4,0,0x216c8,12
+196,48,helper,text_printf_msg|1745,5,,,,,,0x102f5a4,12
+197,48,text,0-WAY,5,39,38,1,4,0,0x216c8,12
+198,48,helper,text_printf_msg|1746,5,,,,,,0x102f61c,12
+199,48,text,COMBO,5,39,44,1,4,0,0x216c8,12
+200,48,helper,text_printf_msg|1747,5,,,,,,0x102f6c8,12
+201,48,text,0 COMBOS,5,39,44,1,4,0,0x216c8,12
+202,48,helper,text_draw_msg_page|1481,5,,,,,,0x1010854,12
+203,48,text,AUTOBOTS ROLL OUT,5,84,8,1,2,0,0x215f8,12
+204,48,helper,text_printf_msg|1482,5,,,,,,0x101090c,12
+205,48,text,"NEXT SHOT = 500,000",5,84,23,1,2,0,0x216c8,12
+206,48,helper,text_printf_msg|1483,5,,,,,,0x1010934,12
+207,48,text,SUPER = 00,5,84,29,1,2,0,0x216c8,12
+208,52,helper,text_printf_msg|1282,7,,,,,,0x102f2e8,13
+209,52,text,00,7,38,36,0,4,8449936,0x216c8,13
+210,52,helper,text_printf_msg|1282,7,,,,,,0x102f368,13
+211,52,text,00,7,38,5,0,4,0,0x216c8,13
+212,52,helper,text_printf_msg|1745,7,,,,,,0x102f5a4,13
+213,52,text,0-WAY,7,39,38,1,4,0,0x216c8,13
+214,52,helper,text_printf_msg|1746,7,,,,,,0x102f61c,13
+215,52,text,COMBO,7,39,44,1,4,0,0x216c8,13
+216,52,helper,text_printf_msg|1747,7,,,,,,0x102f6c8,13
+217,52,text,0 COMBOS,7,39,44,1,4,0,0x216c8,13
+218,52,helper,text_draw_msg_page|1481,7,,,,,,0x1010854,13
+219,52,text,AUTOBOTS ROLL OUT,7,84,8,1,2,0,0x215f8,13
+220,52,helper,text_printf_msg|1482,7,,,,,,0x101090c,13
+221,52,text,"NEXT SHOT = 500,000",7,84,23,1,2,0,0x216c8,13
+222,52,helper,text_printf_msg|1483,7,,,,,,0x1010934,13
+223,52,text,SUPER = 00,7,84,29,1,2,0,0x216c8,13
+224,56,helper,text_printf_msg|1282,9,,,,,,0x102f2e8,14
+225,56,text,00,9,38,36,0,4,8449936,0x216c8,14
+226,56,helper,text_printf_msg|1282,9,,,,,,0x102f368,14
+227,56,text,00,9,38,5,0,4,0,0x216c8,14
+228,56,helper,text_printf_msg|1745,9,,,,,,0x102f5a4,14
+229,56,text,0-WAY,9,39,38,1,4,0,0x216c8,14
+230,56,helper,text_printf_msg|1746,9,,,,,,0x102f61c,14
+231,56,text,COMBO,9,39,44,1,4,0,0x216c8,14
+232,56,helper,text_printf_msg|1747,9,,,,,,0x102f6c8,14
+233,56,text,0 COMBOS,9,39,44,1,4,0,0x216c8,14
+234,56,helper,text_draw_msg_page|1481,9,,,,,,0x1010854,14
+235,56,text,AUTOBOTS ROLL OUT,9,84,8,1,2,0,0x215f8,14
+236,56,helper,text_printf_msg|1482,9,,,,,,0x101090c,14
+237,56,text,"NEXT SHOT = 500,000",9,84,23,1,2,0,0x216c8,14
+238,56,helper,text_printf_msg|1483,9,,,,,,0x1010934,14
+239,56,text,SUPER = 00,9,84,29,1,2,0,0x216c8,14
+240,60,helper,text_printf_msg|1282,11,,,,,,0x102f2e8,15
+241,60,text,00,11,38,36,0,4,8449936,0x216c8,15
+242,60,helper,text_printf_msg|1282,11,,,,,,0x102f368,15
+243,60,text,00,11,38,5,0,4,0,0x216c8,15
+244,60,helper,text_printf_msg|1745,11,,,,,,0x102f5a4,15
+245,60,text,0-WAY,11,39,38,1,4,0,0x216c8,15
+246,60,helper,text_printf_msg|1746,11,,,,,,0x102f61c,15
+247,60,text,COMBO,11,39,44,1,4,0,0x216c8,15
+248,60,helper,text_printf_msg|1747,11,,,,,,0x102f6c8,15
+249,60,text,0 COMBOS,11,39,44,1,4,0,0x216c8,15
+250,60,helper,text_draw_msg_page|1481,11,,,,,,0x1010854,15
+251,60,text,AUTOBOTS ROLL OUT,11,84,8,1,2,0,0x215f8,15
+252,60,helper,text_printf_msg|1482,11,,,,,,0x101090c,15
+253,60,text,"NEXT SHOT = 500,000",11,84,23,1,2,0,0x216c8,15
+254,60,helper,text_printf_msg|1483,11,,,,,,0x1010934,15
+255,60,text,SUPER = 00,11,84,29,1,2,0,0x216c8,15
+256,64,helper,text_printf_msg|1282,13,,,,,,0x102f2e8,16
+257,64,text,00,13,38,36,0,4,8449936,0x216c8,16
+258,64,helper,text_printf_msg|1282,13,,,,,,0x102f368,16
+259,64,text,00,13,38,5,0,4,0,0x216c8,16
+260,64,helper,text_printf_msg|1745,13,,,,,,0x102f5a4,16
+261,64,text,0-WAY,13,39,38,1,4,0,0x216c8,16
+262,64,helper,text_printf_msg|1746,13,,,,,,0x102f61c,16
+263,64,text,COMBO,13,39,44,1,4,0,0x216c8,16
+264,64,helper,text_printf_msg|1747,13,,,,,,0x102f6c8,16
+265,64,text,0 COMBOS,13,39,44,1,4,0,0x216c8,16
+266,64,helper,text_draw_msg_page|1481,13,,,,,,0x1010854,16
+267,64,text,AUTOBOTS ROLL OUT,13,84,8,1,2,0,0x215f8,16
+268,64,helper,text_printf_msg|1482,13,,,,,,0x101090c,16
+269,64,text,"NEXT SHOT = 500,000",13,84,23,1,2,0,0x216c8,16
+270,64,helper,text_printf_msg|1483,13,,,,,,0x1010934,16
+271,64,text,SUPER = 00,13,84,29,1,2,0,0x216c8,16
+272,68,helper,text_printf_msg|1282,15,,,,,,0x102f2e8,17
+273,68,text,00,15,38,36,0,4,8449936,0x216c8,17
+274,68,helper,text_printf_msg|1282,15,,,,,,0x102f368,17
+275,68,text,00,15,38,5,0,4,0,0x216c8,17
+276,68,helper,text_printf_msg|1745,15,,,,,,0x102f5a4,17
+277,68,text,0-WAY,15,39,38,1,4,0,0x216c8,17
+278,68,helper,text_printf_msg|1746,15,,,,,,0x102f61c,17
+279,68,text,COMBO,15,39,44,1,4,0,0x216c8,17
+280,68,helper,text_printf_msg|1747,15,,,,,,0x102f6c8,17
+281,68,text,0 COMBOS,15,39,44,1,4,0,0x216c8,17
+282,68,helper,text_draw_msg_page|1481,15,,,,,,0x1010854,17
+283,68,text,AUTOBOTS ROLL OUT,15,84,8,1,2,0,0x215f8,17
+284,68,helper,text_printf_msg|1482,15,,,,,,0x101090c,17
+285,68,text,"NEXT SHOT = 500,000",15,84,23,1,2,0,0x216c8,17
+286,68,helper,text_printf_msg|1483,15,,,,,,0x1010934,17
+287,68,text,SUPER = 00,15,84,29,1,2,0,0x216c8,17
+288,72,helper,text_printf_msg|1282,17,,,,,,0x102f2e8,18
+289,72,text,00,17,38,36,0,4,8449936,0x216c8,18
+290,72,helper,text_printf_msg|1282,17,,,,,,0x102f368,18
+291,72,text,00,17,38,5,0,4,0,0x216c8,18
+292,72,helper,text_printf_msg|1745,17,,,,,,0x102f5a4,18
+293,72,text,0-WAY,17,39,38,1,4,0,0x216c8,18
+294,72,helper,text_printf_msg|1746,17,,,,,,0x102f61c,18
+295,72,text,COMBO,17,39,44,1,4,0,0x216c8,18
+296,72,helper,text_printf_msg|1747,17,,,,,,0x102f6c8,18
+297,72,text,0 COMBOS,17,39,44,1,4,0,0x216c8,18
+298,72,helper,text_draw_msg_page|1481,17,,,,,,0x1010854,18
+299,72,text,AUTOBOTS ROLL OUT,17,84,8,1,2,0,0x215f8,18
+300,72,helper,text_printf_msg|1482,17,,,,,,0x101090c,18
+301,72,text,"NEXT SHOT = 500,000",17,84,23,1,2,0,0x216c8,18
+302,72,helper,text_printf_msg|1483,17,,,,,,0x1010934,18
+303,72,text,SUPER = 00,17,84,29,1,2,0,0x216c8,18
+304,76,helper,text_printf_msg|1282,1,,,,,,0x102f2e8,19
+305,76,text,00,1,38,36,0,4,8449936,0x216c8,19
+306,76,helper,text_printf_msg|1282,1,,,,,,0x102f368,19
+307,76,text,00,1,38,5,0,4,0,0x216c8,19
+308,76,helper,text_printf_msg|1745,1,,,,,,0x102f5a4,19
+309,76,text,0-WAY,1,39,38,1,4,0,0x216c8,19
+310,76,helper,text_printf_msg|1746,1,,,,,,0x102f61c,19
+311,76,text,COMBO,1,39,44,1,4,0,0x216c8,19
+312,76,helper,text_printf_msg|1747,1,,,,,,0x102f6c8,19
+313,76,text,0 COMBOS,1,39,44,1,4,0,0x216c8,19
+314,76,helper,text_draw_msg_page|1481,1,,,,,,0x1010854,19
+315,76,text,AUTOBOTS ROLL OUT,1,84,8,1,2,0,0x215f8,19
+316,76,helper,text_printf_msg|1482,1,,,,,,0x101090c,19
+317,76,text,"NEXT SHOT = 500,000",1,84,23,1,2,0,0x216c8,19
+318,76,helper,text_printf_msg|1483,1,,,,,,0x1010934,19
+319,76,text,SUPER = 00,1,84,29,1,2,0,0x216c8,19
+320,80,helper,text_printf_msg|1282,3,,,,,,0x102f2e8,20
+321,80,text,00,3,38,36,0,4,8449936,0x216c8,20
+322,80,helper,text_printf_msg|1282,3,,,,,,0x102f368,20
+323,80,text,00,3,38,5,0,4,0,0x216c8,20
+324,80,helper,text_printf_msg|1745,3,,,,,,0x102f5a4,20
+325,80,text,0-WAY,3,39,38,1,4,0,0x216c8,20
+326,80,helper,text_printf_msg|1746,3,,,,,,0x102f61c,20
+327,80,text,COMBO,3,39,44,1,4,0,0x216c8,20
+328,80,helper,text_printf_msg|1747,3,,,,,,0x102f6c8,20
+329,80,text,0 COMBOS,3,39,44,1,4,0,0x216c8,20
+330,80,helper,text_draw_msg_page|1481,3,,,,,,0x1010854,20
+331,80,text,AUTOBOTS ROLL OUT,3,84,8,1,2,0,0x215f8,20
+332,80,helper,text_printf_msg|1482,3,,,,,,0x101090c,20
+333,80,text,"NEXT SHOT = 500,000",3,84,23,1,2,0,0x216c8,20
+334,80,helper,text_printf_msg|1483,3,,,,,,0x1010934,20
+335,80,text,SUPER = 00,3,84,29,1,2,0,0x216c8,20
+336,84,helper,text_printf_msg|1282,5,,,,,,0x102f2e8,21
+337,84,text,00,5,38,36,0,4,8449936,0x216c8,21
+338,84,helper,text_printf_msg|1282,5,,,,,,0x102f368,21
+339,84,text,00,5,38,5,0,4,0,0x216c8,21
+340,84,helper,text_printf_msg|1745,5,,,,,,0x102f5a4,21
+341,84,text,0-WAY,5,39,38,1,4,0,0x216c8,21
+342,84,helper,text_printf_msg|1746,5,,,,,,0x102f61c,21
+343,84,text,COMBO,5,39,44,1,4,0,0x216c8,21
+344,84,helper,text_printf_msg|1747,5,,,,,,0x102f6c8,21
+345,84,text,0 COMBOS,5,39,44,1,4,0,0x216c8,21
+346,84,helper,text_draw_msg_page|1481,5,,,,,,0x1010854,21
+347,84,text,AUTOBOTS ROLL OUT,5,84,8,1,2,0,0x215f8,21
+348,84,helper,text_printf_msg|1482,5,,,,,,0x101090c,21
+349,84,text,"NEXT SHOT = 500,000",5,84,23,1,2,0,0x216c8,21
+350,84,helper,text_printf_msg|1483,5,,,,,,0x1010934,21
+351,84,text,SUPER = 00,5,84,29,1,2,0,0x216c8,21
+352,88,helper,text_printf_msg|1282,7,,,,,,0x102f2e8,22
+353,88,text,00,7,38,36,0,4,8449936,0x216c8,22
+354,88,helper,text_printf_msg|1282,7,,,,,,0x102f368,22
+355,88,text,00,7,38,5,0,4,0,0x216c8,22
+356,88,helper,text_printf_msg|1745,7,,,,,,0x102f5a4,22
+357,88,text,0-WAY,7,39,38,1,4,0,0x216c8,22
+358,88,helper,text_printf_msg|1746,7,,,,,,0x102f61c,22
+359,88,text,COMBO,7,39,44,1,4,0,0x216c8,22
+360,88,helper,text_printf_msg|1747,7,,,,,,0x102f6c8,22
+361,88,text,0 COMBOS,7,39,44,1,4,0,0x216c8,22
+362,88,helper,text_draw_msg_page|1481,7,,,,,,0x1010854,22
+363,88,text,AUTOBOTS ROLL OUT,7,84,8,1,2,0,0x215f8,22
+364,88,helper,text_printf_msg|1482,7,,,,,,0x101090c,22
+365,88,text,"NEXT SHOT = 500,000",7,84,23,1,2,0,0x216c8,22
+366,88,helper,text_printf_msg|1483,7,,,,,,0x1010934,22
+367,88,text,SUPER = 00,7,84,29,1,2,0,0x216c8,22
+368,92,helper,text_printf_msg|1282,9,,,,,,0x102f2e8,23
+369,92,text,00,9,38,36,0,4,8449936,0x216c8,23
+370,92,helper,text_printf_msg|1282,9,,,,,,0x102f368,23
+371,92,text,00,9,38,5,0,4,0,0x216c8,23
+372,92,helper,text_printf_msg|1745,9,,,,,,0x102f5a4,23
+373,92,text,0-WAY,9,39,38,1,4,0,0x216c8,23
+374,92,helper,text_printf_msg|1746,9,,,,,,0x102f61c,23
+375,92,text,COMBO,9,39,44,1,4,0,0x216c8,23
+376,92,helper,text_printf_msg|1747,9,,,,,,0x102f6c8,23
+377,92,text,0 COMBOS,9,39,44,1,4,0,0x216c8,23
+378,92,helper,text_draw_msg_page|1481,9,,,,,,0x1010854,23
+379,92,text,AUTOBOTS ROLL OUT,9,84,8,1,2,0,0x215f8,23
+380,92,helper,text_printf_msg|1482,9,,,,,,0x101090c,23
+381,92,text,"NEXT SHOT = 500,000",9,84,23,1,2,0,0x216c8,23
+382,92,helper,text_printf_msg|1483,9,,,,,,0x1010934,23
+383,92,text,SUPER = 00,9,84,29,1,2,0,0x216c8,23
+384,96,helper,text_printf_msg|1282,11,,,,,,0x102f2e8,24
+385,96,text,00,11,38,36,0,4,8449936,0x216c8,24
+386,96,helper,text_printf_msg|1282,11,,,,,,0x102f368,24
+387,96,text,00,11,38,5,0,4,0,0x216c8,24
+388,96,helper,text_printf_msg|1745,11,,,,,,0x102f5a4,24
+389,96,text,0-WAY,11,39,38,1,4,0,0x216c8,24
+390,96,helper,text_printf_msg|1746,11,,,,,,0x102f61c,24
+391,96,text,COMBO,11,39,44,1,4,0,0x216c8,24
+392,96,helper,text_printf_msg|1747,11,,,,,,0x102f6c8,24
+393,96,text,0 COMBOS,11,39,44,1,4,0,0x216c8,24
+394,96,helper,text_draw_msg_page|1481,11,,,,,,0x1010854,24
+395,96,text,AUTOBOTS ROLL OUT,11,84,8,1,2,0,0x215f8,24
+396,96,helper,text_printf_msg|1482,11,,,,,,0x101090c,24
+397,96,text,"NEXT SHOT = 500,000",11,84,23,1,2,0,0x216c8,24
+398,96,helper,text_printf_msg|1483,11,,,,,,0x1010934,24
+399,96,text,SUPER = 00,11,84,29,1,2,0,0x216c8,24
+400,100,helper,text_printf_msg|1282,13,,,,,,0x102f2e8,25
+401,100,text,00,13,38,36,0,4,8449936,0x216c8,25
+402,100,helper,text_printf_msg|1282,13,,,,,,0x102f368,25
+403,100,text,00,13,38,5,0,4,0,0x216c8,25
+404,100,helper,text_printf_msg|1745,13,,,,,,0x102f5a4,25
+405,100,text,0-WAY,13,39,38,1,4,0,0x216c8,25
+406,100,helper,text_printf_msg|1746,13,,,,,,0x102f61c,25
+407,100,text,COMBO,13,39,44,1,4,0,0x216c8,25
+408,100,helper,text_printf_msg|1747,13,,,,,,0x102f6c8,25
+409,100,text,0 COMBOS,13,39,44,1,4,0,0x216c8,25
+410,100,helper,text_draw_msg_page|1481,13,,,,,,0x1010854,25
+411,100,text,AUTOBOTS ROLL OUT,13,84,8,1,2,0,0x215f8,25
+412,100,helper,text_printf_msg|1482,13,,,,,,0x101090c,25
+413,100,text,"NEXT SHOT = 500,000",13,84,23,1,2,0,0x216c8,25
+414,100,helper,text_printf_msg|1483,13,,,,,,0x1010934,25
+415,100,text,SUPER = 00,13,84,29,1,2,0,0x216c8,25
+416,104,helper,text_printf_msg|1282,15,,,,,,0x102f2e8,26
+417,104,text,00,15,38,36,0,4,8449936,0x216c8,26
+418,104,helper,text_printf_msg|1282,15,,,,,,0x102f368,26
+419,104,text,00,15,38,5,0,4,0,0x216c8,26
+420,104,helper,text_printf_msg|1745,15,,,,,,0x102f5a4,26
+421,104,text,0-WAY,15,39,38,1,4,0,0x216c8,26
+422,104,helper,text_printf_msg|1746,15,,,,,,0x102f61c,26
+423,104,text,COMBO,15,39,44,1,4,0,0x216c8,26
+424,104,helper,text_printf_msg|1747,15,,,,,,0x102f6c8,26
+425,104,text,0 COMBOS,15,39,44,1,4,0,0x216c8,26
+426,104,helper,text_draw_msg_page|1481,15,,,,,,0x1010854,26
+427,104,text,AUTOBOTS ROLL OUT,15,84,8,1,2,0,0x215f8,26
+428,104,helper,text_printf_msg|1482,15,,,,,,0x101090c,26
+429,104,text,"NEXT SHOT = 500,000",15,84,23,1,2,0,0x216c8,26
+430,104,helper,text_printf_msg|1483,15,,,,,,0x1010934,26
+431,104,text,SUPER = 00,15,84,29,1,2,0,0x216c8,26
+432,108,helper,text_printf_msg|1282,17,,,,,,0x102f2e8,27
+433,108,text,00,17,38,36,0,4,8449936,0x216c8,27
+434,108,helper,text_printf_msg|1282,17,,,,,,0x102f368,27
+435,108,text,00,17,38,5,0,4,0,0x216c8,27
+436,108,helper,text_printf_msg|1745,17,,,,,,0x102f5a4,27
+437,108,text,0-WAY,17,39,38,1,4,0,0x216c8,27
+438,108,helper,text_printf_msg|1746,17,,,,,,0x102f61c,27
+439,108,text,COMBO,17,39,44,1,4,0,0x216c8,27
+440,108,helper,text_printf_msg|1747,17,,,,,,0x102f6c8,27
+441,108,text,0 COMBOS,17,39,44,1,4,0,0x216c8,27
+442,108,helper,text_draw_msg_page|1481,17,,,,,,0x1010854,27
+443,108,text,AUTOBOTS ROLL OUT,17,84,8,1,2,0,0x215f8,27
+444,108,helper,text_printf_msg|1482,17,,,,,,0x101090c,27
+445,108,text,"NEXT SHOT = 500,000",17,84,23,1,2,0,0x216c8,27
+446,108,helper,text_printf_msg|1483,17,,,,,,0x1010934,27
+447,108,text,SUPER = 00,17,84,29,1,2,0,0x216c8,27
+448,112,helper,text_printf_msg|1282,1,,,,,,0x102f2e8,28
+449,112,text,00,1,38,36,0,4,8449936,0x216c8,28
+450,112,helper,text_printf_msg|1282,1,,,,,,0x102f368,28
+451,112,text,00,1,38,5,0,4,0,0x216c8,28
+452,112,helper,text_printf_msg|1745,1,,,,,,0x102f5a4,28
+453,112,text,0-WAY,1,39,38,1,4,0,0x216c8,28
+454,112,helper,text_printf_msg|1746,1,,,,,,0x102f61c,28
+455,112,text,COMBO,1,39,44,1,4,0,0x216c8,28
+456,112,helper,text_printf_msg|1747,1,,,,,,0x102f6c8,28
+457,112,text,0 COMBOS,1,39,44,1,4,0,0x216c8,28
+458,112,helper,text_draw_msg_page|1481,1,,,,,,0x1010854,28
+459,112,text,AUTOBOTS ROLL OUT,1,84,8,1,2,0,0x215f8,28
+460,112,helper,text_printf_msg|1482,1,,,,,,0x101090c,28
+461,112,text,"NEXT SHOT = 500,000",1,84,23,1,2,0,0x216c8,28
+462,112,helper,text_printf_msg|1483,1,,,,,,0x1010934,28
+463,112,text,SUPER = 00,1,84,29,1,2,0,0x216c8,28
+464,116,helper,text_printf_msg|1282,3,,,,,,0x102f2e8,29
+465,116,text,00,3,38,36,0,4,8449936,0x216c8,29
+466,116,helper,text_printf_msg|1282,3,,,,,,0x102f368,29
+467,116,text,00,3,38,5,0,4,0,0x216c8,29
+468,116,helper,text_printf_msg|1745,3,,,,,,0x102f5a4,29
+469,116,text,0-WAY,3,39,38,1,4,0,0x216c8,29
+470,116,helper,text_printf_msg|1746,3,,,,,,0x102f61c,29
+471,116,text,COMBO,3,39,44,1,4,0,0x216c8,29
+472,116,helper,text_printf_msg|1747,3,,,,,,0x102f6c8,29
+473,116,text,0 COMBOS,3,39,44,1,4,0,0x216c8,29
+474,116,helper,text_draw_msg_page|1481,3,,,,,,0x1010854,29
+475,116,text,AUTOBOTS ROLL OUT,3,84,8,1,2,0,0x215f8,29
+476,116,helper,text_printf_msg|1482,3,,,,,,0x101090c,29
+477,116,text,"NEXT SHOT = 500,000",3,84,23,1,2,0,0x216c8,29
+478,116,helper,text_printf_msg|1483,3,,,,,,0x1010934,29
+479,116,text,SUPER = 00,3,84,29,1,2,0,0x216c8,29
+480,120,helper,text_printf_msg|1282,5,,,,,,0x102f2e8,30
+481,120,text,00,5,38,36,0,4,8449936,0x216c8,30
+482,120,helper,text_printf_msg|1282,5,,,,,,0x102f368,30
+483,120,text,00,5,38,5,0,4,0,0x216c8,30
+484,120,helper,text_printf_msg|1745,5,,,,,,0x102f5a4,30
+485,120,text,0-WAY,5,39,38,1,4,0,0x216c8,30
+486,120,helper,text_printf_msg|1746,5,,,,,,0x102f61c,30
+487,120,text,COMBO,5,39,44,1,4,0,0x216c8,30
+488,120,helper,text_printf_msg|1747,5,,,,,,0x102f6c8,30
+489,120,text,0 COMBOS,5,39,44,1,4,0,0x216c8,30
+490,120,helper,text_draw_msg_page|1481,5,,,,,,0x1010854,30
+491,120,text,AUTOBOTS ROLL OUT,5,84,8,1,2,0,0x215f8,30
+492,120,helper,text_printf_msg|1482,5,,,,,,0x101090c,30
+493,120,text,"NEXT SHOT = 500,000",5,84,23,1,2,0,0x216c8,30
+494,120,helper,text_printf_msg|1483,5,,,,,,0x1010934,30
+495,120,text,SUPER = 00,5,84,29,1,2,0,0x216c8,30
+496,124,helper,text_printf_msg|1282,7,,,,,,0x102f2e8,31
+497,124,text,00,7,38,36,0,4,8449936,0x216c8,31
+498,124,helper,text_printf_msg|1282,7,,,,,,0x102f368,31
+499,124,text,00,7,38,5,0,4,0,0x216c8,31
+500,124,helper,text_printf_msg|1745,7,,,,,,0x102f5a4,31
+501,124,text,0-WAY,7,39,38,1,4,0,0x216c8,31
+502,124,helper,text_printf_msg|1746,7,,,,,,0x102f61c,31
+503,124,text,COMBO,7,39,44,1,4,0,0x216c8,31
+504,124,helper,text_printf_msg|1747,7,,,,,,0x102f6c8,31
+505,124,text,0 COMBOS,7,39,44,1,4,0,0x216c8,31
+506,124,helper,text_draw_msg_page|1481,7,,,,,,0x1010854,31
+507,124,text,AUTOBOTS ROLL OUT,7,84,8,1,2,0,0x215f8,31
+508,124,helper,text_printf_msg|1482,7,,,,,,0x101090c,31
+509,124,text,"NEXT SHOT = 500,000",7,84,23,1,2,0,0x216c8,31
+510,124,helper,text_printf_msg|1483,7,,,,,,0x1010934,31
+511,124,text,SUPER = 00,7,84,29,1,2,0,0x216c8,31
+512,128,helper,text_printf_msg|1282,9,,,,,,0x102f2e8,32
+513,128,text,00,9,38,36,0,4,8449936,0x216c8,32
+514,128,helper,text_printf_msg|1282,9,,,,,,0x102f368,32
+515,128,text,00,9,38,5,0,4,0,0x216c8,32
+516,128,helper,text_printf_msg|1745,9,,,,,,0x102f5a4,32
+517,128,text,0-WAY,9,39,38,1,4,0,0x216c8,32
+518,128,helper,text_printf_msg|1746,9,,,,,,0x102f61c,32
+519,128,text,COMBO,9,39,44,1,4,0,0x216c8,32
+520,128,helper,text_printf_msg|1747,9,,,,,,0x102f6c8,32
+521,128,text,0 COMBOS,9,39,44,1,4,0,0x216c8,32
+522,128,helper,text_draw_msg_page|1481,9,,,,,,0x1010854,32
+523,128,text,AUTOBOTS ROLL OUT,9,84,8,1,2,0,0x215f8,32
+524,128,helper,text_printf_msg|1482,9,,,,,,0x101090c,32
+525,128,text,"NEXT SHOT = 500,000",9,84,23,1,2,0,0x216c8,32
+526,128,helper,text_printf_msg|1483,9,,,,,,0x1010934,32
+527,128,text,SUPER = 00,9,84,29,1,2,0,0x216c8,32
+528,132,helper,text_printf_msg|1282,11,,,,,,0x102f2e8,33
+529,132,text,00,11,38,36,0,4,8449936,0x216c8,33
+530,132,helper,text_printf_msg|1282,11,,,,,,0x102f368,33
+531,132,text,00,11,38,5,0,4,0,0x216c8,33
+532,132,helper,text_printf_msg|1745,11,,,,,,0x102f5a4,33
+533,132,text,0-WAY,11,39,38,1,4,0,0x216c8,33
+534,132,helper,text_printf_msg|1746,11,,,,,,0x102f61c,33
+535,132,text,COMBO,11,39,44,1,4,0,0x216c8,33
+536,132,helper,text_printf_msg|1747,11,,,,,,0x102f6c8,33
+537,132,text,0 COMBOS,11,39,44,1,4,0,0x216c8,33
+538,132,helper,text_draw_msg_page|1481,11,,,,,,0x1010854,33
+539,132,text,AUTOBOTS ROLL OUT,11,84,8,1,2,0,0x215f8,33
+540,132,helper,text_printf_msg|1482,11,,,,,,0x101090c,33
+541,132,text,"NEXT SHOT = 500,000",11,84,23,1,2,0,0x216c8,33
+542,132,helper,text_printf_msg|1483,11,,,,,,0x1010934,33
+543,132,text,SUPER = 00,11,84,29,1,2,0,0x216c8,33
+544,136,helper,text_printf_msg|1282,13,,,,,,0x102f2e8,34
+545,136,text,00,13,38,36,0,4,8449936,0x216c8,34
+546,136,helper,text_printf_msg|1282,13,,,,,,0x102f368,34
+547,136,text,00,13,38,5,0,4,0,0x216c8,34
+548,136,helper,text_printf_msg|1745,13,,,,,,0x102f5a4,34
+549,136,text,0-WAY,13,39,38,1,4,0,0x216c8,34
+550,136,helper,text_printf_msg|1746,13,,,,,,0x102f61c,34
+551,136,text,COMBO,13,39,44,1,4,0,0x216c8,34
+552,136,helper,text_printf_msg|1747,13,,,,,,0x102f6c8,34
+553,136,text,0 COMBOS,13,39,44,1,4,0,0x216c8,34
+554,136,helper,text_draw_msg_page|1481,13,,,,,,0x1010854,34
+555,136,text,AUTOBOTS ROLL OUT,13,84,8,1,2,0,0x215f8,34
+556,136,helper,text_printf_msg|1482,13,,,,,,0x101090c,34
+557,136,text,"NEXT SHOT = 500,000",13,84,23,1,2,0,0x216c8,34
+558,136,helper,text_printf_msg|1483,13,,,,,,0x1010934,34
+559,136,text,SUPER = 00,13,84,29,1,2,0,0x216c8,34
+560,140,helper,text_printf_msg|1282,15,,,,,,0x102f2e8,35
+561,140,text,00,15,38,36,0,4,8449936,0x216c8,35
+562,140,helper,text_printf_msg|1282,15,,,,,,0x102f368,35
+563,140,text,00,15,38,5,0,4,0,0x216c8,35
+564,140,helper,text_printf_msg|1745,15,,,,,,0x102f5a4,35
+565,140,text,0-WAY,15,39,38,1,4,0,0x216c8,35
+566,140,helper,text_printf_msg|1746,15,,,,,,0x102f61c,35
+567,140,text,COMBO,15,39,44,1,4,0,0x216c8,35
+568,140,helper,text_printf_msg|1747,15,,,,,,0x102f6c8,35
+569,140,text,0 COMBOS,15,39,44,1,4,0,0x216c8,35
+570,140,helper,text_draw_msg_page|1481,15,,,,,,0x1010854,35
+571,140,text,AUTOBOTS ROLL OUT,15,84,8,1,2,0,0x215f8,35
+572,140,helper,text_printf_msg|1482,15,,,,,,0x101090c,35
+573,140,text,"NEXT SHOT = 500,000",15,84,23,1,2,0,0x216c8,35
+574,140,helper,text_printf_msg|1483,15,,,,,,0x1010934,35
+575,140,text,SUPER = 00,15,84,29,1,2,0,0x216c8,35
+576,144,helper,text_printf_msg|1282,17,,,,,,0x102f2e8,36
+577,144,text,00,17,38,36,0,4,8449936,0x216c8,36
+578,144,helper,text_printf_msg|1282,17,,,,,,0x102f368,36
+579,144,text,00,17,38,5,0,4,0,0x216c8,36
+580,144,helper,text_printf_msg|1745,17,,,,,,0x102f5a4,36
+581,144,text,0-WAY,17,39,38,1,4,0,0x216c8,36
+582,144,helper,text_printf_msg|1746,17,,,,,,0x102f61c,36
+583,144,text,COMBO,17,39,44,1,4,0,0x216c8,36
+584,144,helper,text_printf_msg|1747,17,,,,,,0x102f6c8,36
+585,144,text,0 COMBOS,17,39,44,1,4,0,0x216c8,36
+586,144,helper,text_draw_msg_page|1481,17,,,,,,0x1010854,36
+587,144,text,AUTOBOTS ROLL OUT,17,84,8,1,2,0,0x215f8,36
+588,144,helper,text_printf_msg|1482,17,,,,,,0x101090c,36
+589,144,text,"NEXT SHOT = 500,000",17,84,23,1,2,0,0x216c8,36
+590,144,helper,text_printf_msg|1483,17,,,,,,0x1010934,36
+591,144,text,SUPER = 00,17,84,29,1,2,0,0x216c8,36
+592,148,helper,text_printf_msg|1282,1,,,,,,0x102f2e8,37
+593,148,text,00,1,38,36,0,4,8449936,0x216c8,37
+594,148,helper,text_printf_msg|1282,1,,,,,,0x102f368,37
+595,148,text,00,1,38,5,0,4,0,0x216c8,37
+596,148,helper,text_printf_msg|1745,1,,,,,,0x102f5a4,37
+597,148,text,0-WAY,1,39,38,1,4,0,0x216c8,37
+598,148,helper,text_printf_msg|1746,1,,,,,,0x102f61c,37
+599,148,text,COMBO,1,39,44,1,4,0,0x216c8,37
+600,148,helper,text_printf_msg|1747,1,,,,,,0x102f6c8,37
+601,148,text,0 COMBOS,1,39,44,1,4,0,0x216c8,37
+602,148,helper,text_draw_msg_page|1481,1,,,,,,0x1010854,37
+603,148,text,AUTOBOTS ROLL OUT,1,84,8,1,2,0,0x215f8,37
+604,148,helper,text_printf_msg|1482,1,,,,,,0x101090c,37
+605,148,text,"NEXT SHOT = 500,000",1,84,23,1,2,0,0x216c8,37
+606,148,helper,text_printf_msg|1483,1,,,,,,0x1010934,37
+607,148,text,SUPER = 00,1,84,29,1,2,0,0x216c8,37
+608,152,helper,text_printf_msg|1282,3,,,,,,0x102f2e8,38
+609,152,text,00,3,38,36,0,4,8449936,0x216c8,38
+610,152,helper,text_printf_msg|1282,3,,,,,,0x102f368,38
+611,152,text,00,3,38,5,0,4,0,0x216c8,38
+612,152,helper,text_printf_msg|1745,3,,,,,,0x102f5a4,38
+613,152,text,0-WAY,3,39,38,1,4,0,0x216c8,38
+614,152,helper,text_printf_msg|1746,3,,,,,,0x102f61c,38
+615,152,text,COMBO,3,39,44,1,4,0,0x216c8,38
+616,152,helper,text_printf_msg|1747,3,,,,,,0x102f6c8,38
+617,152,text,0 COMBOS,3,39,44,1,4,0,0x216c8,38
+618,152,helper,text_draw_msg_page|1481,3,,,,,,0x1010854,38
+619,152,text,AUTOBOTS ROLL OUT,3,84,8,1,2,0,0x215f8,38
+620,152,helper,text_printf_msg|1482,3,,,,,,0x101090c,38
+621,152,text,"NEXT SHOT = 500,000",3,84,23,1,2,0,0x216c8,38
+622,152,helper,text_printf_msg|1483,3,,,,,,0x1010934,38
+623,152,text,SUPER = 00,3,84,29,1,2,0,0x216c8,38
+624,156,helper,text_printf_msg|1282,5,,,,,,0x102f2e8,39
+625,156,text,00,5,38,36,0,4,8449936,0x216c8,39
+626,156,helper,text_printf_msg|1282,5,,,,,,0x102f368,39
+627,156,text,00,5,38,5,0,4,0,0x216c8,39
+628,156,helper,text_printf_msg|1745,5,,,,,,0x102f5a4,39
+629,156,text,0-WAY,5,39,38,1,4,0,0x216c8,39
+630,156,helper,text_printf_msg|1746,5,,,,,,0x102f61c,39
+631,156,text,COMBO,5,39,44,1,4,0,0x216c8,39
+632,156,helper,text_printf_msg|1747,5,,,,,,0x102f6c8,39
+633,156,text,0 COMBOS,5,39,44,1,4,0,0x216c8,39
+634,156,helper,text_draw_msg_page|1481,5,,,,,,0x1010854,39
+635,156,text,AUTOBOTS ROLL OUT,5,84,8,1,2,0,0x215f8,39
+636,156,helper,text_printf_msg|1482,5,,,,,,0x101090c,39
+637,156,text,"NEXT SHOT = 500,000",5,84,23,1,2,0,0x216c8,39
+638,156,helper,text_printf_msg|1483,5,,,,,,0x1010934,39
+639,156,text,SUPER = 00,5,84,29,1,2,0,0x216c8,39
+640,160,helper,text_printf_msg|1282,7,,,,,,0x102f2e8,40
+641,160,text,00,7,38,36,0,4,8449936,0x216c8,40
+642,160,helper,text_printf_msg|1282,7,,,,,,0x102f368,40
+643,160,text,00,7,38,5,0,4,0,0x216c8,40
+644,160,helper,text_printf_msg|1745,7,,,,,,0x102f5a4,40
+645,160,text,0-WAY,7,39,38,1,4,0,0x216c8,40
+646,160,helper,text_printf_msg|1746,7,,,,,,0x102f61c,40
+647,160,text,COMBO,7,39,44,1,4,0,0x216c8,40
+648,160,helper,text_printf_msg|1747,7,,,,,,0x102f6c8,40
+649,160,text,0 COMBOS,7,39,44,1,4,0,0x216c8,40
+650,160,helper,text_draw_msg_page|1481,7,,,,,,0x1010854,40
+651,160,text,AUTOBOTS ROLL OUT,7,84,8,1,2,0,0x215f8,40
+652,160,helper,text_printf_msg|1482,7,,,,,,0x101090c,40
+653,160,text,"NEXT SHOT = 500,000",7,84,23,1,2,0,0x216c8,40
+654,160,helper,text_printf_msg|1483,7,,,,,,0x1010934,40
+655,160,text,SUPER = 00,7,84,29,1,2,0,0x216c8,40
+656,164,helper,text_printf_msg|1282,9,,,,,,0x102f2e8,41
+657,164,text,00,9,38,36,0,4,8449936,0x216c8,41
+658,164,helper,text_printf_msg|1282,9,,,,,,0x102f368,41
+659,164,text,00,9,38,5,0,4,0,0x216c8,41
+660,164,helper,text_printf_msg|1745,9,,,,,,0x102f5a4,41
+661,164,text,0-WAY,9,39,38,1,4,0,0x216c8,41
+662,164,helper,text_printf_msg|1746,9,,,,,,0x102f61c,41
+663,164,text,COMBO,9,39,44,1,4,0,0x216c8,41
+664,164,helper,text_printf_msg|1747,9,,,,,,0x102f6c8,41
+665,164,text,0 COMBOS,9,39,44,1,4,0,0x216c8,41
+666,164,helper,text_draw_msg_page|1481,9,,,,,,0x1010854,41
+667,164,text,AUTOBOTS ROLL OUT,9,84,8,1,2,0,0x215f8,41
+668,164,helper,text_printf_msg|1482,9,,,,,,0x101090c,41
+669,164,text,"NEXT SHOT = 500,000",9,84,23,1,2,0,0x216c8,41
+670,164,helper,text_printf_msg|1483,9,,,,,,0x1010934,41
+671,164,text,SUPER = 00,9,84,29,1,2,0,0x216c8,41
+672,168,helper,text_printf_msg|1282,11,,,,,,0x102f2e8,42
+673,168,text,00,11,38,36,0,4,8449936,0x216c8,42
+674,168,helper,text_printf_msg|1282,11,,,,,,0x102f368,42
+675,168,text,00,11,38,5,0,4,0,0x216c8,42
+676,168,helper,text_printf_msg|1745,11,,,,,,0x102f5a4,42
+677,168,text,0-WAY,11,39,38,1,4,0,0x216c8,42
+678,168,helper,text_printf_msg|1746,11,,,,,,0x102f61c,42
+679,168,text,COMBO,11,39,44,1,4,0,0x216c8,42
+680,168,helper,text_printf_msg|1747,11,,,,,,0x102f6c8,42
+681,168,text,0 COMBOS,11,39,44,1,4,0,0x216c8,42
+682,168,helper,text_draw_msg_page|1481,11,,,,,,0x1010854,42
+683,168,text,AUTOBOTS ROLL OUT,11,84,8,1,2,0,0x215f8,42
+684,168,helper,text_printf_msg|1482,11,,,,,,0x101090c,42
+685,168,text,"NEXT SHOT = 500,000",11,84,23,1,2,0,0x216c8,42
+686,168,helper,text_printf_msg|1483,11,,,,,,0x1010934,42
+687,168,text,SUPER = 00,11,84,29,1,2,0,0x216c8,42
+688,172,helper,text_printf_msg|1282,13,,,,,,0x102f2e8,43
+689,172,text,00,13,38,36,0,4,8449936,0x216c8,43
+690,172,helper,text_printf_msg|1282,13,,,,,,0x102f368,43
+691,172,text,00,13,38,5,0,4,0,0x216c8,43
+692,172,helper,text_printf_msg|1745,13,,,,,,0x102f5a4,43
+693,172,text,0-WAY,13,39,38,1,4,0,0x216c8,43
+694,172,helper,text_printf_msg|1746,13,,,,,,0x102f61c,43
+695,172,text,COMBO,13,39,44,1,4,0,0x216c8,43
+696,172,helper,text_printf_msg|1747,13,,,,,,0x102f6c8,43
+697,172,text,0 COMBOS,13,39,44,1,4,0,0x216c8,43
+698,172,helper,text_draw_msg_page|1481,13,,,,,,0x1010854,43
+699,172,text,AUTOBOTS ROLL OUT,13,84,8,1,2,0,0x215f8,43
+700,172,helper,text_printf_msg|1482,13,,,,,,0x101090c,43
+701,172,text,"NEXT SHOT = 500,000",13,84,23,1,2,0,0x216c8,43
+702,172,helper,text_printf_msg|1483,13,,,,,,0x1010934,43
+703,172,text,SUPER = 00,13,84,29,1,2,0,0x216c8,43
+704,176,helper,text_printf_msg|1282,15,,,,,,0x102f2e8,44
+705,176,text,00,15,38,36,0,4,8449936,0x216c8,44
+706,176,helper,text_printf_msg|1282,15,,,,,,0x102f368,44
+707,176,text,00,15,38,5,0,4,0,0x216c8,44
+708,176,helper,text_printf_msg|1745,15,,,,,,0x102f5a4,44
+709,176,text,0-WAY,15,39,38,1,4,0,0x216c8,44
+710,176,helper,text_printf_msg|1746,15,,,,,,0x102f61c,44
+711,176,text,COMBO,15,39,44,1,4,0,0x216c8,44
+712,176,helper,text_printf_msg|1747,15,,,,,,0x102f6c8,44
+713,176,text,0 COMBOS,15,39,44,1,4,0,0x216c8,44
+714,176,helper,text_draw_msg_page|1481,15,,,,,,0x1010854,44
+715,176,text,AUTOBOTS ROLL OUT,15,84,8,1,2,0,0x215f8,44
+716,176,helper,text_printf_msg|1482,15,,,,,,0x101090c,44
+717,176,text,"NEXT SHOT = 500,000",15,84,23,1,2,0,0x216c8,44
+718,176,helper,text_printf_msg|1483,15,,,,,,0x1010934,44
+719,176,text,SUPER = 00,15,84,29,1,2,0,0x216c8,44
+720,180,helper,text_printf_msg|1282,17,,,,,,0x102f2e8,45
+721,180,text,00,17,38,36,0,4,8449936,0x216c8,45
+722,180,helper,text_printf_msg|1282,17,,,,,,0x102f368,45
+723,180,text,00,17,38,5,0,4,0,0x216c8,45
+724,180,helper,text_printf_msg|1745,17,,,,,,0x102f5a4,45
+725,180,text,0-WAY,17,39,38,1,4,0,0x216c8,45
+726,180,helper,text_printf_msg|1746,17,,,,,,0x102f61c,45
+727,180,text,COMBO,17,39,44,1,4,0,0x216c8,45
+728,180,helper,text_printf_msg|1747,17,,,,,,0x102f6c8,45
+729,180,text,0 COMBOS,17,39,44,1,4,0,0x216c8,45
+730,180,helper,text_draw_msg_page|1481,17,,,,,,0x1010854,45
+731,180,text,AUTOBOTS ROLL OUT,17,84,8,1,2,0,0x215f8,45
+732,180,helper,text_printf_msg|1482,17,,,,,,0x101090c,45
+733,180,text,"NEXT SHOT = 500,000",17,84,23,1,2,0,0x216c8,45
+734,180,helper,text_printf_msg|1483,17,,,,,,0x1010934,45
+735,180,text,SUPER = 00,17,84,29,1,2,0,0x216c8,45
+736,184,helper,text_printf_msg|1282,1,,,,,,0x102f2e8,46
+737,184,text,00,1,38,36,0,4,8449936,0x216c8,46
+738,184,helper,text_printf_msg|1282,1,,,,,,0x102f368,46
+739,184,text,00,1,38,5,0,4,0,0x216c8,46
+740,184,helper,text_printf_msg|1745,1,,,,,,0x102f5a4,46
+741,184,text,0-WAY,1,39,38,1,4,0,0x216c8,46
+742,184,helper,text_printf_msg|1746,1,,,,,,0x102f61c,46
+743,184,text,COMBO,1,39,44,1,4,0,0x216c8,46
+744,184,helper,text_printf_msg|1747,1,,,,,,0x102f6c8,46
+745,184,text,0 COMBOS,1,39,44,1,4,0,0x216c8,46
+746,184,helper,text_draw_msg_page|1481,1,,,,,,0x1010854,46
+747,184,text,AUTOBOTS ROLL OUT,1,84,8,1,2,0,0x215f8,46
+748,184,helper,text_printf_msg|1482,1,,,,,,0x101090c,46
+749,184,text,"NEXT SHOT = 500,000",1,84,23,1,2,0,0x216c8,46
+750,184,helper,text_printf_msg|1483,1,,,,,,0x1010934,46
+751,184,text,SUPER = 00,1,84,29,1,2,0,0x216c8,46
+752,188,helper,text_printf_msg|1282,3,,,,,,0x102f2e8,47
+753,188,text,00,3,38,36,0,4,8449936,0x216c8,47
+754,188,helper,text_printf_msg|1282,3,,,,,,0x102f368,47
+755,188,text,00,3,38,5,0,4,0,0x216c8,47
+756,188,helper,text_printf_msg|1745,3,,,,,,0x102f5a4,47
+757,188,text,0-WAY,3,39,38,1,4,0,0x216c8,47
+758,188,helper,text_printf_msg|1746,3,,,,,,0x102f61c,47
+759,188,text,COMBO,3,39,44,1,4,0,0x216c8,47
+760,188,helper,text_printf_msg|1747,3,,,,,,0x102f6c8,47
+761,188,text,0 COMBOS,3,39,44,1,4,0,0x216c8,47
+762,188,helper,text_draw_msg_page|1481,3,,,,,,0x1010854,47
+763,188,text,AUTOBOTS ROLL OUT,3,84,8,1,2,0,0x215f8,47
+764,188,helper,text_printf_msg|1482,3,,,,,,0x101090c,47
+765,188,text,"NEXT SHOT = 500,000",3,84,23,1,2,0,0x216c8,47
+766,188,helper,text_printf_msg|1483,3,,,,,,0x1010934,47
+767,188,text,SUPER = 00,3,84,29,1,2,0,0x216c8,47
+768,192,helper,text_printf_msg|1282,5,,,,,,0x102f2e8,48
+769,192,text,00,5,38,36,0,4,8449936,0x216c8,48
+770,192,helper,text_printf_msg|1282,5,,,,,,0x102f368,48
+771,192,text,00,5,38,5,0,4,0,0x216c8,48
+772,192,helper,text_printf_msg|1745,5,,,,,,0x102f5a4,48
+773,192,text,0-WAY,5,39,38,1,4,0,0x216c8,48
+774,192,helper,text_printf_msg|1746,5,,,,,,0x102f61c,48
+775,192,text,COMBO,5,39,44,1,4,0,0x216c8,48
+776,192,helper,text_printf_msg|1747,5,,,,,,0x102f6c8,48
+777,192,text,0 COMBOS,5,39,44,1,4,0,0x216c8,48
+778,192,helper,text_draw_msg_page|1481,5,,,,,,0x1010854,48
+779,192,text,AUTOBOTS ROLL OUT,5,84,8,1,2,0,0x215f8,48
+780,192,helper,text_printf_msg|1482,5,,,,,,0x101090c,48
+781,192,text,"NEXT SHOT = 500,000",5,84,23,1,2,0,0x216c8,48
+782,192,helper,text_printf_msg|1483,5,,,,,,0x1010934,48
+783,192,text,SUPER = 00,5,84,29,1,2,0,0x216c8,48
+784,196,helper,text_printf_msg|1282,7,,,,,,0x102f2e8,49
+785,196,text,00,7,38,36,0,4,8449936,0x216c8,49
+786,196,helper,text_printf_msg|1282,7,,,,,,0x102f368,49
+787,196,text,00,7,38,5,0,4,0,0x216c8,49
+788,196,helper,text_printf_msg|1745,7,,,,,,0x102f5a4,49
+789,196,text,0-WAY,7,39,38,1,4,0,0x216c8,49
+790,196,helper,text_printf_msg|1746,7,,,,,,0x102f61c,49
+791,196,text,COMBO,7,39,44,1,4,0,0x216c8,49
+792,196,helper,text_printf_msg|1747,7,,,,,,0x102f6c8,49
+793,196,text,0 COMBOS,7,39,44,1,4,0,0x216c8,49
+794,196,helper,text_draw_msg_page|1481,7,,,,,,0x1010854,49
+795,196,text,AUTOBOTS ROLL OUT,7,84,8,1,2,0,0x215f8,49
+796,196,helper,text_printf_msg|1482,7,,,,,,0x101090c,49
+797,196,text,"NEXT SHOT = 500,000",7,84,23,1,2,0,0x216c8,49
+798,196,helper,text_printf_msg|1483,7,,,,,,0x1010934,49
+799,196,text,SUPER = 00,7,84,29,1,2,0,0x216c8,49
+800,200,helper,text_printf_msg|1282,9,,,,,,0x102f2e8,50
+801,200,text,00,9,38,36,0,4,8449936,0x216c8,50
+802,200,helper,text_printf_msg|1282,9,,,,,,0x102f368,50
+803,200,text,00,9,38,5,0,4,0,0x216c8,50
+804,200,helper,text_printf_msg|1745,9,,,,,,0x102f5a4,50
+805,200,text,0-WAY,9,39,38,1,4,0,0x216c8,50
+806,200,helper,text_printf_msg|1746,9,,,,,,0x102f61c,50
+807,200,text,COMBO,9,39,44,1,4,0,0x216c8,50
+808,200,helper,text_printf_msg|1747,9,,,,,,0x102f6c8,50
+809,200,text,0 COMBOS,9,39,44,1,4,0,0x216c8,50
+810,200,helper,text_draw_msg_page|1481,9,,,,,,0x1010854,50
+811,200,text,AUTOBOTS ROLL OUT,9,84,8,1,2,0,0x215f8,50
+812,200,helper,text_printf_msg|1482,9,,,,,,0x101090c,50
+813,200,text,"NEXT SHOT = 500,000",9,84,23,1,2,0,0x216c8,50
+814,200,helper,text_printf_msg|1483,9,,,,,,0x1010934,50
+815,200,text,SUPER = 00,9,84,29,1,2,0,0x216c8,50
+816,204,helper,text_printf_msg|1282,11,,,,,,0x102f2e8,51
+817,204,text,00,11,38,36,0,4,8449936,0x216c8,51
+818,204,helper,text_printf_msg|1282,11,,,,,,0x102f368,51
+819,204,text,00,11,38,5,0,4,0,0x216c8,51
+820,204,helper,text_printf_msg|1745,11,,,,,,0x102f5a4,51
+821,204,text,0-WAY,11,39,38,1,4,0,0x216c8,51
+822,204,helper,text_printf_msg|1746,11,,,,,,0x102f61c,51
+823,204,text,COMBO,11,39,44,1,4,0,0x216c8,51
+824,204,helper,text_printf_msg|1747,11,,,,,,0x102f6c8,51
+825,204,text,0 COMBOS,11,39,44,1,4,0,0x216c8,51
+826,204,helper,text_draw_msg_page|1481,11,,,,,,0x1010854,51
+827,204,text,AUTOBOTS ROLL OUT,11,84,8,1,2,0,0x215f8,51
+828,204,helper,text_printf_msg|1482,11,,,,,,0x101090c,51
+829,204,text,"NEXT SHOT = 500,000",11,84,23,1,2,0,0x216c8,51
+830,204,helper,text_printf_msg|1483,11,,,,,,0x1010934,51
+831,204,text,SUPER = 00,11,84,29,1,2,0,0x216c8,51
+832,208,helper,text_printf_msg|1282,13,,,,,,0x102f2e8,52
+833,208,text,00,13,38,36,0,4,8449936,0x216c8,52
+834,208,helper,text_printf_msg|1282,13,,,,,,0x102f368,52
+835,208,text,00,13,38,5,0,4,0,0x216c8,52
+836,208,helper,text_printf_msg|1745,13,,,,,,0x102f5a4,52
+837,208,text,0-WAY,13,39,38,1,4,0,0x216c8,52
+838,208,helper,text_printf_msg|1746,13,,,,,,0x102f61c,52
+839,208,text,COMBO,13,39,44,1,4,0,0x216c8,52
+840,208,helper,text_printf_msg|1747,13,,,,,,0x102f6c8,52
+841,208,text,0 COMBOS,13,39,44,1,4,0,0x216c8,52
+842,208,helper,text_draw_msg_page|1481,13,,,,,,0x1010854,52
+843,208,text,AUTOBOTS ROLL OUT,13,84,8,1,2,0,0x215f8,52
+844,208,helper,text_printf_msg|1482,13,,,,,,0x101090c,52
+845,208,text,"NEXT SHOT = 500,000",13,84,23,1,2,0,0x216c8,52
+846,208,helper,text_printf_msg|1483,13,,,,,,0x1010934,52
+847,208,text,SUPER = 00,13,84,29,1,2,0,0x216c8,52
+848,212,helper,text_printf_msg|1282,15,,,,,,0x102f2e8,53
+849,212,text,00,15,38,36,0,4,8449936,0x216c8,53
+850,212,helper,text_printf_msg|1282,15,,,,,,0x102f368,53
+851,212,text,00,15,38,5,0,4,0,0x216c8,53
+852,212,helper,text_printf_msg|1745,15,,,,,,0x102f5a4,53
+853,212,text,0-WAY,15,39,38,1,4,0,0x216c8,53
+854,212,helper,text_printf_msg|1746,15,,,,,,0x102f61c,53
+855,212,text,COMBO,15,39,44,1,4,0,0x216c8,53
+856,212,helper,text_printf_msg|1747,15,,,,,,0x102f6c8,53
+857,212,text,0 COMBOS,15,39,44,1,4,0,0x216c8,53
+858,212,helper,text_draw_msg_page|1481,15,,,,,,0x1010854,53
+859,212,text,AUTOBOTS ROLL OUT,15,84,8,1,2,0,0x215f8,53
+860,212,helper,text_printf_msg|1482,15,,,,,,0x101090c,53
+861,212,text,"NEXT SHOT = 500,000",15,84,23,1,2,0,0x216c8,53
+862,212,helper,text_printf_msg|1483,15,,,,,,0x1010934,53
+863,212,text,SUPER = 00,15,84,29,1,2,0,0x216c8,53
+864,216,helper,text_printf_msg|1282,17,,,,,,0x102f2e8,54
+865,216,text,00,17,38,36,0,4,8449936,0x216c8,54
+866,216,helper,text_printf_msg|1282,17,,,,,,0x102f368,54
+867,216,text,00,17,38,5,0,4,0,0x216c8,54
+868,216,helper,text_printf_msg|1745,17,,,,,,0x102f5a4,54
+869,216,text,0-WAY,17,39,38,1,4,0,0x216c8,54
+870,216,helper,text_printf_msg|1746,17,,,,,,0x102f61c,54
+871,216,text,COMBO,17,39,44,1,4,0,0x216c8,54
+872,216,helper,text_printf_msg|1747,17,,,,,,0x102f6c8,54
+873,216,text,0 COMBOS,17,39,44,1,4,0,0x216c8,54
+874,216,helper,text_draw_msg_page|1481,17,,,,,,0x1010854,54
+875,216,text,AUTOBOTS ROLL OUT,17,84,8,1,2,0,0x215f8,54
+876,216,helper,text_printf_msg|1482,17,,,,,,0x101090c,54
+877,216,text,"NEXT SHOT = 500,000",17,84,23,1,2,0,0x216c8,54
+878,216,helper,text_printf_msg|1483,17,,,,,,0x1010934,54
+879,216,text,SUPER = 00,17,84,29,1,2,0,0x216c8,54
+880,220,helper,text_printf_msg|1282,1,,,,,,0x102f2e8,55
+881,220,text,00,1,38,36,0,4,8449936,0x216c8,55
+882,220,helper,text_printf_msg|1282,1,,,,,,0x102f368,55
+883,220,text,00,1,38,5,0,4,0,0x216c8,55
+884,220,helper,text_printf_msg|1745,1,,,,,,0x102f5a4,55
+885,220,text,0-WAY,1,39,38,1,4,0,0x216c8,55
+886,220,helper,text_printf_msg|1746,1,,,,,,0x102f61c,55
+887,220,text,COMBO,1,39,44,1,4,0,0x216c8,55
+888,220,helper,text_printf_msg|1747,1,,,,,,0x102f6c8,55
+889,220,text,0 COMBOS,1,39,44,1,4,0,0x216c8,55
+890,220,helper,text_draw_msg_page|1481,1,,,,,,0x1010854,55
+891,220,text,AUTOBOTS ROLL OUT,1,84,8,1,2,0,0x215f8,55
+892,220,helper,text_printf_msg|1482,1,,,,,,0x101090c,55
+893,220,text,"NEXT SHOT = 500,000",1,84,23,1,2,0,0x216c8,55
+894,220,helper,text_printf_msg|1483,1,,,,,,0x1010934,55
+895,220,text,SUPER = 00,1,84,29,1,2,0,0x216c8,55
+896,224,helper,text_printf_msg|1282,3,,,,,,0x102f2e8,56
+897,224,text,00,3,38,36,0,4,8449936,0x216c8,56
+898,224,helper,text_printf_msg|1282,3,,,,,,0x102f368,56
+899,224,text,00,3,38,5,0,4,0,0x216c8,56
+900,224,helper,text_printf_msg|1745,3,,,,,,0x102f5a4,56
+901,224,text,0-WAY,3,39,38,1,4,0,0x216c8,56
+902,224,helper,text_printf_msg|1746,3,,,,,,0x102f61c,56
+903,224,text,COMBO,3,39,44,1,4,0,0x216c8,56
+904,224,helper,text_printf_msg|1747,3,,,,,,0x102f6c8,56
+905,224,text,0 COMBOS,3,39,44,1,4,0,0x216c8,56
+906,224,helper,text_draw_msg_page|1481,3,,,,,,0x1010854,56
+907,224,text,AUTOBOTS ROLL OUT,3,84,8,1,2,0,0x215f8,56
+908,224,helper,text_printf_msg|1482,3,,,,,,0x101090c,56
+909,224,text,"NEXT SHOT = 500,000",3,84,23,1,2,0,0x216c8,56
+910,224,helper,text_printf_msg|1483,3,,,,,,0x1010934,56
+911,224,text,SUPER = 00,3,84,29,1,2,0,0x216c8,56
+912,228,helper,text_printf_msg|1282,5,,,,,,0x102f2e8,57
+913,228,text,00,5,38,36,0,4,8449936,0x216c8,57
+914,228,helper,text_printf_msg|1282,5,,,,,,0x102f368,57
+915,228,text,00,5,38,5,0,4,0,0x216c8,57
+916,228,helper,text_printf_msg|1745,5,,,,,,0x102f5a4,57
+917,228,text,0-WAY,5,39,38,1,4,0,0x216c8,57
+918,228,helper,text_printf_msg|1746,5,,,,,,0x102f61c,57
+919,228,text,COMBO,5,39,44,1,4,0,0x216c8,57
+920,228,helper,text_printf_msg|1747,5,,,,,,0x102f6c8,57
+921,228,text,0 COMBOS,5,39,44,1,4,0,0x216c8,57
+922,228,helper,text_draw_msg_page|1481,5,,,,,,0x1010854,57
+923,228,text,AUTOBOTS ROLL OUT,5,84,8,1,2,0,0x215f8,57
+924,228,helper,text_printf_msg|1482,5,,,,,,0x101090c,57
+925,228,text,"NEXT SHOT = 500,000",5,84,23,1,2,0,0x216c8,57
+926,228,helper,text_printf_msg|1483,5,,,,,,0x1010934,57
+927,228,text,SUPER = 00,5,84,29,1,2,0,0x216c8,57
+928,232,helper,text_printf_msg|1282,7,,,,,,0x102f2e8,58
+929,232,text,00,7,38,36,0,4,8449936,0x216c8,58
+930,232,helper,text_printf_msg|1282,7,,,,,,0x102f368,58
+931,232,text,00,7,38,5,0,4,0,0x216c8,58
+932,232,helper,text_printf_msg|1745,7,,,,,,0x102f5a4,58
+933,232,text,0-WAY,7,39,38,1,4,0,0x216c8,58
+934,232,helper,text_printf_msg|1746,7,,,,,,0x102f61c,58
+935,232,text,COMBO,7,39,44,1,4,0,0x216c8,58
+936,232,helper,text_printf_msg|1747,7,,,,,,0x102f6c8,58
+937,232,text,0 COMBOS,7,39,44,1,4,0,0x216c8,58
+938,232,helper,text_draw_msg_page|1481,7,,,,,,0x1010854,58
+939,232,text,AUTOBOTS ROLL OUT,7,84,8,1,2,0,0x215f8,58
+940,232,helper,text_printf_msg|1482,7,,,,,,0x101090c,58
+941,232,text,"NEXT SHOT = 500,000",7,84,23,1,2,0,0x216c8,58
+942,232,helper,text_printf_msg|1483,7,,,,,,0x1010934,58
+943,232,text,SUPER = 00,7,84,29,1,2,0,0x216c8,58
+944,236,helper,text_printf_msg|1282,9,,,,,,0x102f2e8,59
+945,236,text,00,9,38,36,0,4,8449936,0x216c8,59
+946,236,helper,text_printf_msg|1282,9,,,,,,0x102f368,59
+947,236,text,00,9,38,5,0,4,0,0x216c8,59
+948,236,helper,text_printf_msg|1745,9,,,,,,0x102f5a4,59
+949,236,text,0-WAY,9,39,38,1,4,0,0x216c8,59
+950,236,helper,text_printf_msg|1746,9,,,,,,0x102f61c,59
+951,236,text,COMBO,9,39,44,1,4,0,0x216c8,59
+952,236,helper,text_printf_msg|1747,9,,,,,,0x102f6c8,59
+953,236,text,0 COMBOS,9,39,44,1,4,0,0x216c8,59
+954,236,helper,text_draw_msg_page|1481,9,,,,,,0x1010854,59
+955,236,text,AUTOBOTS ROLL OUT,9,84,8,1,2,0,0x215f8,59
+956,236,helper,text_printf_msg|1482,9,,,,,,0x101090c,59
+957,236,text,"NEXT SHOT = 500,000",9,84,23,1,2,0,0x216c8,59
+958,236,helper,text_printf_msg|1483,9,,,,,,0x1010934,59
+959,236,text,SUPER = 00,9,84,29,1,2,0,0x216c8,59
+960,240,helper,text_printf_msg|1282,11,,,,,,0x102f2e8,60
+961,240,text,00,11,38,36,0,4,8449936,0x216c8,60
+962,240,helper,text_printf_msg|1282,11,,,,,,0x102f368,60
+963,240,text,00,11,38,5,0,4,0,0x216c8,60
+964,240,helper,text_printf_msg|1745,11,,,,,,0x102f5a4,60
+965,240,text,0-WAY,11,39,38,1,4,0,0x216c8,60
+966,240,helper,text_printf_msg|1746,11,,,,,,0x102f61c,60
+967,240,text,COMBO,11,39,44,1,4,0,0x216c8,60
+968,240,helper,text_printf_msg|1747,11,,,,,,0x102f6c8,60
+969,240,text,0 COMBOS,11,39,44,1,4,0,0x216c8,60
+970,240,helper,text_draw_msg_page|1481,11,,,,,,0x1010854,60
+971,240,text,AUTOBOTS ROLL OUT,11,84,8,1,2,0,0x215f8,60
+972,240,helper,text_printf_msg|1482,11,,,,,,0x101090c,60
+973,240,text,"NEXT SHOT = 500,000",11,84,23,1,2,0,0x216c8,60
+974,240,helper,text_printf_msg|1483,11,,,,,,0x1010934,60
+975,240,text,SUPER = 00,11,84,29,1,2,0,0x216c8,60
+976,244,helper,text_printf_msg|1282,13,,,,,,0x102f2e8,61
+977,244,text,00,13,38,36,0,4,8449936,0x216c8,61
+978,244,helper,text_printf_msg|1282,13,,,,,,0x102f368,61
+979,244,text,00,13,38,5,0,4,0,0x216c8,61
+980,244,helper,text_printf_msg|1745,13,,,,,,0x102f5a4,61
+981,244,text,0-WAY,13,39,38,1,4,0,0x216c8,61
+982,244,helper,text_printf_msg|1746,13,,,,,,0x102f61c,61
+983,244,text,COMBO,13,39,44,1,4,0,0x216c8,61
+984,244,helper,text_printf_msg|1747,13,,,,,,0x102f6c8,61
+985,244,text,0 COMBOS,13,39,44,1,4,0,0x216c8,61
+986,244,helper,text_draw_msg_page|1481,13,,,,,,0x1010854,61
+987,244,text,AUTOBOTS ROLL OUT,13,84,8,1,2,0,0x215f8,61
+988,244,helper,text_printf_msg|1482,13,,,,,,0x101090c,61
+989,244,text,"NEXT SHOT = 500,000",13,84,23,1,2,0,0x216c8,61
+990,244,helper,text_printf_msg|1483,13,,,,,,0x1010934,61
+991,244,text,SUPER = 00,13,84,29,1,2,0,0x216c8,61
+992,248,helper,text_printf_msg|1282,15,,,,,,0x102f2e8,62
+993,248,text,00,15,38,36,0,4,8449936,0x216c8,62
+994,248,helper,text_printf_msg|1282,15,,,,,,0x102f368,62
+995,248,text,00,15,38,5,0,4,0,0x216c8,62
+996,248,helper,text_printf_msg|1745,15,,,,,,0x102f5a4,62
+997,248,text,0-WAY,15,39,38,1,4,0,0x216c8,62
+998,248,helper,text_printf_msg|1746,15,,,,,,0x102f61c,62
+999,248,text,COMBO,15,39,44,1,4,0,0x216c8,62
+1000,248,helper,text_printf_msg|1747,15,,,,,,0x102f6c8,62
+1001,248,text,0 COMBOS,15,39,44,1,4,0,0x216c8,62
+1002,248,helper,text_draw_msg_page|1481,15,,,,,,0x1010854,62
+1003,248,text,AUTOBOTS ROLL OUT,15,84,8,1,2,0,0x215f8,62
+1004,248,helper,text_printf_msg|1482,15,,,,,,0x101090c,62
+1005,248,text,"NEXT SHOT = 500,000",15,84,23,1,2,0,0x216c8,62
+1006,248,helper,text_printf_msg|1483,15,,,,,,0x1010934,62
+1007,248,text,SUPER = 00,15,84,29,1,2,0,0x216c8,62
+1008,252,helper,text_printf_msg|1282,17,,,,,,0x102f2e8,63
+1009,252,text,00,17,38,36,0,4,8449936,0x216c8,63
+1010,252,helper,text_printf_msg|1282,17,,,,,,0x102f368,63
+1011,252,text,00,17,38,5,0,4,0,0x216c8,63
+1012,252,helper,text_printf_msg|1745,17,,,,,,0x102f5a4,63
+1013,252,text,0-WAY,17,39,38,1,4,0,0x216c8,63
+1014,252,helper,text_printf_msg|1746,17,,,,,,0x102f61c,63
+1015,252,text,COMBO,17,39,44,1,4,0,0x216c8,63
+1016,252,helper,text_printf_msg|1747,17,,,,,,0x102f6c8,63
+1017,252,text,0 COMBOS,17,39,44,1,4,0,0x216c8,63
+1018,252,helper,text_draw_msg_page|1481,17,,,,,,0x1010854,63
+1019,252,text,AUTOBOTS ROLL OUT,17,84,8,1,2,0,0x215f8,63
+1020,252,helper,text_printf_msg|1482,17,,,,,,0x101090c,63
+1021,252,text,"NEXT SHOT = 500,000",17,84,23,1,2,0,0x216c8,63
+1022,252,helper,text_printf_msg|1483,17,,,,,,0x1010934,63
+1023,252,text,SUPER = 00,17,84,29,1,2,0,0x216c8,63
+1024,256,helper,text_printf_msg|1282,1,,,,,,0x102f2e8,64
+1025,256,text,00,1,38,36,0,4,8449936,0x216c8,64
+1026,256,helper,text_printf_msg|1282,1,,,,,,0x102f368,64
+1027,256,text,00,1,38,5,0,4,0,0x216c8,64
+1028,256,helper,text_printf_msg|1745,1,,,,,,0x102f5a4,64
+1029,256,text,0-WAY,1,39,38,1,4,0,0x216c8,64
+1030,256,helper,text_printf_msg|1746,1,,,,,,0x102f61c,64
+1031,256,text,COMBO,1,39,44,1,4,0,0x216c8,64
+1032,256,helper,text_printf_msg|1747,1,,,,,,0x102f6c8,64
+1033,256,text,0 COMBOS,1,39,44,1,4,0,0x216c8,64
+1034,256,helper,text_draw_msg_page|1481,1,,,,,,0x1010854,64
+1035,256,text,AUTOBOTS ROLL OUT,1,84,8,1,2,0,0x215f8,64
+1036,256,helper,text_printf_msg|1482,1,,,,,,0x101090c,64
+1037,256,text,"NEXT SHOT = 500,000",1,84,23,1,2,0,0x216c8,64
+1038,256,helper,text_printf_msg|1483,1,,,,,,0x1010934,64
+1039,256,text,SUPER = 00,1,84,29,1,2,0,0x216c8,64
+1040,260,helper,text_printf_msg|1282,3,,,,,,0x102f2e8,65
+1041,260,text,00,3,38,36,0,4,8449936,0x216c8,65
+1042,260,helper,text_printf_msg|1282,3,,,,,,0x102f368,65
+1043,260,text,00,3,38,5,0,4,0,0x216c8,65
+1044,260,helper,text_printf_msg|1745,3,,,,,,0x102f5a4,65
+1045,260,text,0-WAY,3,39,38,1,4,0,0x216c8,65
+1046,260,helper,text_printf_msg|1746,3,,,,,,0x102f61c,65
+1047,260,text,COMBO,3,39,44,1,4,0,0x216c8,65
+1048,260,helper,text_printf_msg|1747,3,,,,,,0x102f6c8,65
+1049,260,text,0 COMBOS,3,39,44,1,4,0,0x216c8,65
+1050,260,helper,text_draw_msg_page|1481,3,,,,,,0x1010854,65
+1051,260,text,AUTOBOTS ROLL OUT,3,84,8,1,2,0,0x215f8,65
+1052,260,helper,text_printf_msg|1482,3,,,,,,0x101090c,65
+1053,260,text,"NEXT SHOT = 500,000",3,84,23,1,2,0,0x216c8,65
+1054,260,helper,text_printf_msg|1483,3,,,,,,0x1010934,65
+1055,260,text,SUPER = 00,3,84,29,1,2,0,0x216c8,65
+1056,264,helper,text_printf_msg|1282,5,,,,,,0x102f2e8,66
+1057,264,text,00,5,38,36,0,4,8449936,0x216c8,66
+1058,264,helper,text_printf_msg|1282,5,,,,,,0x102f368,66
+1059,264,text,00,5,38,5,0,4,0,0x216c8,66
+1060,264,helper,text_printf_msg|1745,5,,,,,,0x102f5a4,66
+1061,264,text,0-WAY,5,39,38,1,4,0,0x216c8,66
+1062,264,helper,text_printf_msg|1746,5,,,,,,0x102f61c,66
+1063,264,text,COMBO,5,39,44,1,4,0,0x216c8,66
+1064,264,helper,text_printf_msg|1747,5,,,,,,0x102f6c8,66
+1065,264,text,0 COMBOS,5,39,44,1,4,0,0x216c8,66
+1066,264,helper,text_draw_msg_page|1481,5,,,,,,0x1010854,66
+1067,264,text,AUTOBOTS ROLL OUT,5,84,8,1,2,0,0x215f8,66
+1068,264,helper,text_printf_msg|1482,5,,,,,,0x101090c,66
+1069,264,text,"NEXT SHOT = 500,000",5,84,23,1,2,0,0x216c8,66
+1070,264,helper,text_printf_msg|1483,5,,,,,,0x1010934,66
+1071,264,text,SUPER = 00,5,84,29,1,2,0,0x216c8,66
+1072,268,helper,text_printf_msg|1282,7,,,,,,0x102f2e8,67
+1073,268,text,00,7,38,36,0,4,8449936,0x216c8,67
+1074,268,helper,text_printf_msg|1282,7,,,,,,0x102f368,67
+1075,268,text,00,7,38,5,0,4,0,0x216c8,67
+1076,268,helper,text_printf_msg|1745,7,,,,,,0x102f5a4,67
+1077,268,text,0-WAY,7,39,38,1,4,0,0x216c8,67
+1078,268,helper,text_printf_msg|1746,7,,,,,,0x102f61c,67
+1079,268,text,COMBO,7,39,44,1,4,0,0x216c8,67
+1080,268,helper,text_printf_msg|1747,7,,,,,,0x102f6c8,67
+1081,268,text,0 COMBOS,7,39,44,1,4,0,0x216c8,67
+1082,268,helper,text_draw_msg_page|1481,7,,,,,,0x1010854,67
+1083,268,text,AUTOBOTS ROLL OUT,7,84,8,1,2,0,0x215f8,67
+1084,268,helper,text_printf_msg|1482,7,,,,,,0x101090c,67
+1085,268,text,"NEXT SHOT = 500,000",7,84,23,1,2,0,0x216c8,67
+1086,268,helper,text_printf_msg|1483,7,,,,,,0x1010934,67
+1087,268,text,SUPER = 00,7,84,29,1,2,0,0x216c8,67
+1088,272,helper,text_printf_msg|1282,9,,,,,,0x102f2e8,68
+1089,272,text,00,9,38,36,0,4,8449936,0x216c8,68
+1090,272,helper,text_printf_msg|1282,9,,,,,,0x102f368,68
+1091,272,text,00,9,38,5,0,4,0,0x216c8,68
+1092,272,helper,text_printf_msg|1745,9,,,,,,0x102f5a4,68
+1093,272,text,0-WAY,9,39,38,1,4,0,0x216c8,68
+1094,272,helper,text_printf_msg|1746,9,,,,,,0x102f61c,68
+1095,272,text,COMBO,9,39,44,1,4,0,0x216c8,68
+1096,272,helper,text_printf_msg|1747,9,,,,,,0x102f6c8,68
+1097,272,text,0 COMBOS,9,39,44,1,4,0,0x216c8,68
+1098,272,helper,text_draw_msg_page|1481,9,,,,,,0x1010854,68
+1099,272,text,AUTOBOTS ROLL OUT,9,84,8,1,2,0,0x215f8,68
+1100,272,helper,text_printf_msg|1482,9,,,,,,0x101090c,68
+1101,272,text,"NEXT SHOT = 500,000",9,84,23,1,2,0,0x216c8,68
+1102,272,helper,text_printf_msg|1483,9,,,,,,0x1010934,68
+1103,272,text,SUPER = 00,9,84,29,1,2,0,0x216c8,68
+1104,276,helper,text_printf_msg|1282,11,,,,,,0x102f2e8,69
+1105,276,text,00,11,38,36,0,4,8449936,0x216c8,69
+1106,276,helper,text_printf_msg|1282,11,,,,,,0x102f368,69
+1107,276,text,00,11,38,5,0,4,0,0x216c8,69
+1108,276,helper,text_printf_msg|1745,11,,,,,,0x102f5a4,69
+1109,276,text,0-WAY,11,39,38,1,4,0,0x216c8,69
+1110,276,helper,text_printf_msg|1746,11,,,,,,0x102f61c,69
+1111,276,text,COMBO,11,39,44,1,4,0,0x216c8,69
+1112,276,helper,text_printf_msg|1747,11,,,,,,0x102f6c8,69
+1113,276,text,0 COMBOS,11,39,44,1,4,0,0x216c8,69
+1114,276,helper,text_draw_msg_page|1481,11,,,,,,0x1010854,69
+1115,276,text,AUTOBOTS ROLL OUT,11,84,8,1,2,0,0x215f8,69
+1116,276,helper,text_printf_msg|1482,11,,,,,,0x101090c,69
+1117,276,text,"NEXT SHOT = 500,000",11,84,23,1,2,0,0x216c8,69
+1118,276,helper,text_printf_msg|1483,11,,,,,,0x1010934,69
+1119,276,text,SUPER = 00,11,84,29,1,2,0,0x216c8,69
+1120,280,helper,text_printf_msg|1282,13,,,,,,0x102f2e8,70
+1121,280,text,00,13,38,36,0,4,8449936,0x216c8,70
+1122,280,helper,text_printf_msg|1282,13,,,,,,0x102f368,70
+1123,280,text,00,13,38,5,0,4,0,0x216c8,70
+1124,280,helper,text_printf_msg|1745,13,,,,,,0x102f5a4,70
+1125,280,text,0-WAY,13,39,38,1,4,0,0x216c8,70
+1126,280,helper,text_printf_msg|1746,13,,,,,,0x102f61c,70
+1127,280,text,COMBO,13,39,44,1,4,0,0x216c8,70
+1128,280,helper,text_printf_msg|1747,13,,,,,,0x102f6c8,70
+1129,280,text,0 COMBOS,13,39,44,1,4,0,0x216c8,70
+1130,280,helper,text_draw_msg_page|1481,13,,,,,,0x1010854,70
+1131,280,text,AUTOBOTS ROLL OUT,13,84,8,1,2,0,0x215f8,70
+1132,280,helper,text_printf_msg|1482,13,,,,,,0x101090c,70
+1133,280,text,"NEXT SHOT = 500,000",13,84,23,1,2,0,0x216c8,70
+1134,280,helper,text_printf_msg|1483,13,,,,,,0x1010934,70
+1135,280,text,SUPER = 00,13,84,29,1,2,0,0x216c8,70
+1136,284,helper,text_printf_msg|1282,15,,,,,,0x102f2e8,71
+1137,284,text,00,15,38,36,0,4,8449936,0x216c8,71
+1138,284,helper,text_printf_msg|1282,15,,,,,,0x102f368,71
+1139,284,text,00,15,38,5,0,4,0,0x216c8,71
+1140,284,helper,text_printf_msg|1745,15,,,,,,0x102f5a4,71
+1141,284,text,0-WAY,15,39,38,1,4,0,0x216c8,71
+1142,284,helper,text_printf_msg|1746,15,,,,,,0x102f61c,71
+1143,284,text,COMBO,15,39,44,1,4,0,0x216c8,71
+1144,284,helper,text_printf_msg|1747,15,,,,,,0x102f6c8,71
+1145,284,text,0 COMBOS,15,39,44,1,4,0,0x216c8,71
+1146,284,helper,text_draw_msg_page|1481,15,,,,,,0x1010854,71
+1147,284,text,AUTOBOTS ROLL OUT,15,84,8,1,2,0,0x215f8,71
+1148,284,helper,text_printf_msg|1482,15,,,,,,0x101090c,71
+1149,284,text,"NEXT SHOT = 500,000",15,84,23,1,2,0,0x216c8,71
+1150,284,helper,text_printf_msg|1483,15,,,,,,0x1010934,71
+1151,284,text,SUPER = 00,15,84,29,1,2,0,0x216c8,71
+1152,288,helper,text_printf_msg|1282,17,,,,,,0x102f2e8,72
+1153,288,text,00,17,38,36,0,4,8449936,0x216c8,72
+1154,288,helper,text_printf_msg|1282,17,,,,,,0x102f368,72
+1155,288,text,00,17,38,5,0,4,0,0x216c8,72
+1156,288,helper,text_printf_msg|1745,17,,,,,,0x102f5a4,72
+1157,288,text,0-WAY,17,39,38,1,4,0,0x216c8,72
+1158,288,helper,text_printf_msg|1746,17,,,,,,0x102f61c,72
+1159,288,text,COMBO,17,39,44,1,4,0,0x216c8,72
+1160,288,helper,text_printf_msg|1747,17,,,,,,0x102f6c8,72
+1161,288,text,0 COMBOS,17,39,44,1,4,0,0x216c8,72
+1162,288,helper,text_draw_msg_page|1481,17,,,,,,0x1010854,72
+1163,288,text,AUTOBOTS ROLL OUT,17,84,8,1,2,0,0x215f8,72
+1164,288,helper,text_printf_msg|1482,17,,,,,,0x101090c,72
+1165,288,text,"NEXT SHOT = 500,000",17,84,23,1,2,0,0x216c8,72
+1166,288,helper,text_printf_msg|1483,17,,,,,,0x1010934,72
+1167,288,text,SUPER = 00,17,84,29,1,2,0,0x216c8,72
+1168,292,helper,text_printf_msg|1282,1,,,,,,0x102f2e8,73
+1169,292,text,00,1,38,36,0,4,8449936,0x216c8,73
+1170,292,helper,text_printf_msg|1282,1,,,,,,0x102f368,73
+1171,292,text,00,1,38,5,0,4,0,0x216c8,73
+1172,292,helper,text_printf_msg|1745,1,,,,,,0x102f5a4,73
+1173,292,text,0-WAY,1,39,38,1,4,0,0x216c8,73
+1174,292,helper,text_printf_msg|1746,1,,,,,,0x102f61c,73
+1175,292,text,COMBO,1,39,44,1,4,0,0x216c8,73
+1176,292,helper,text_printf_msg|1747,1,,,,,,0x102f6c8,73
+1177,292,text,0 COMBOS,1,39,44,1,4,0,0x216c8,73
+1178,292,helper,text_draw_msg_page|1481,1,,,,,,0x1010854,73
+1179,292,text,AUTOBOTS ROLL OUT,1,84,8,1,2,0,0x215f8,73
+1180,292,helper,text_printf_msg|1482,1,,,,,,0x101090c,73
+1181,292,text,"NEXT SHOT = 500,000",1,84,23,1,2,0,0x216c8,73
+1182,292,helper,text_printf_msg|1483,1,,,,,,0x1010934,73
+1183,292,text,SUPER = 00,1,84,29,1,2,0,0x216c8,73
+1184,296,helper,text_printf_msg|1282,3,,,,,,0x102f2e8,74
+1185,296,text,00,3,38,36,0,4,8449936,0x216c8,74
+1186,296,helper,text_printf_msg|1282,3,,,,,,0x102f368,74
+1187,296,text,00,3,38,5,0,4,0,0x216c8,74
+1188,296,helper,text_printf_msg|1745,3,,,,,,0x102f5a4,74
+1189,296,text,0-WAY,3,39,38,1,4,0,0x216c8,74
+1190,296,helper,text_printf_msg|1746,3,,,,,,0x102f61c,74
+1191,296,text,COMBO,3,39,44,1,4,0,0x216c8,74
+1192,296,helper,text_printf_msg|1747,3,,,,,,0x102f6c8,74
+1193,296,text,0 COMBOS,3,39,44,1,4,0,0x216c8,74
+1194,296,helper,text_draw_msg_page|1481,3,,,,,,0x1010854,74
+1195,296,text,AUTOBOTS ROLL OUT,3,84,8,1,2,0,0x215f8,74
+1196,296,helper,text_printf_msg|1482,3,,,,,,0x101090c,74
+1197,296,text,"NEXT SHOT = 500,000",3,84,23,1,2,0,0x216c8,74
+1198,296,helper,text_printf_msg|1483,3,,,,,,0x1010934,74
+1199,296,text,SUPER = 00,3,84,29,1,2,0,0x216c8,74
+1200,300,helper,text_printf_msg|1282,5,,,,,,0x102f2e8,75
+1201,300,text,00,5,38,36,0,4,8449936,0x216c8,75
+1202,300,helper,text_printf_msg|1282,5,,,,,,0x102f368,75
+1203,300,text,00,5,38,5,0,4,0,0x216c8,75
+1204,300,helper,text_printf_msg|1745,5,,,,,,0x102f5a4,75
+1205,300,text,0-WAY,5,39,38,1,4,0,0x216c8,75
+1206,300,helper,text_printf_msg|1746,5,,,,,,0x102f61c,75
+1207,300,text,COMBO,5,39,44,1,4,0,0x216c8,75
+1208,300,helper,text_printf_msg|1747,5,,,,,,0x102f6c8,75
+1209,300,text,0 COMBOS,5,39,44,1,4,0,0x216c8,75
+1210,300,helper,text_draw_msg_page|1481,5,,,,,,0x1010854,75
+1211,300,text,AUTOBOTS ROLL OUT,5,84,8,1,2,0,0x215f8,75
+1212,300,helper,text_printf_msg|1482,5,,,,,,0x101090c,75
+1213,300,text,"NEXT SHOT = 500,000",5,84,23,1,2,0,0x216c8,75
+1214,300,helper,text_printf_msg|1483,5,,,,,,0x1010934,75
+1215,300,text,SUPER = 00,5,84,29,1,2,0,0x216c8,75
+1216,304,helper,text_printf_msg|1282,7,,,,,,0x102f2e8,76
+1217,304,text,00,7,38,36,0,4,8449936,0x216c8,76
+1218,304,helper,text_printf_msg|1282,7,,,,,,0x102f368,76
+1219,304,text,00,7,38,5,0,4,0,0x216c8,76
+1220,304,helper,text_printf_msg|1745,7,,,,,,0x102f5a4,76
+1221,304,text,0-WAY,7,39,38,1,4,0,0x216c8,76
+1222,304,helper,text_printf_msg|1746,7,,,,,,0x102f61c,76
+1223,304,text,COMBO,7,39,44,1,4,0,0x216c8,76
+1224,304,helper,text_printf_msg|1747,7,,,,,,0x102f6c8,76
+1225,304,text,0 COMBOS,7,39,44,1,4,0,0x216c8,76
+1226,304,helper,text_draw_msg_page|1481,7,,,,,,0x1010854,76
+1227,304,text,AUTOBOTS ROLL OUT,7,84,8,1,2,0,0x215f8,76
+1228,304,helper,text_printf_msg|1482,7,,,,,,0x101090c,76
+1229,304,text,"NEXT SHOT = 500,000",7,84,23,1,2,0,0x216c8,76
+1230,304,helper,text_printf_msg|1483,7,,,,,,0x1010934,76
+1231,304,text,SUPER = 00,7,84,29,1,2,0,0x216c8,76
+1232,308,helper,text_printf_msg|1282,9,,,,,,0x102f2e8,77
+1233,308,text,00,9,38,36,0,4,8449936,0x216c8,77
+1234,308,helper,text_printf_msg|1282,9,,,,,,0x102f368,77
+1235,308,text,00,9,38,5,0,4,0,0x216c8,77
+1236,308,helper,text_printf_msg|1745,9,,,,,,0x102f5a4,77
+1237,308,text,0-WAY,9,39,38,1,4,0,0x216c8,77
+1238,308,helper,text_printf_msg|1746,9,,,,,,0x102f61c,77
+1239,308,text,COMBO,9,39,44,1,4,0,0x216c8,77
+1240,308,helper,text_printf_msg|1747,9,,,,,,0x102f6c8,77
+1241,308,text,0 COMBOS,9,39,44,1,4,0,0x216c8,77
+1242,308,helper,text_draw_msg_page|1481,9,,,,,,0x1010854,77
+1243,308,text,AUTOBOTS ROLL OUT,9,84,8,1,2,0,0x215f8,77
+1244,308,helper,text_printf_msg|1482,9,,,,,,0x101090c,77
+1245,308,text,"NEXT SHOT = 500,000",9,84,23,1,2,0,0x216c8,77
+1246,308,helper,text_printf_msg|1483,9,,,,,,0x1010934,77
+1247,308,text,SUPER = 00,9,84,29,1,2,0,0x216c8,77
+1248,312,helper,text_printf_msg|1282,11,,,,,,0x102f2e8,78
+1249,312,text,00,11,38,36,0,4,8449936,0x216c8,78
+1250,312,helper,text_printf_msg|1282,11,,,,,,0x102f368,78
+1251,312,text,00,11,38,5,0,4,0,0x216c8,78
+1252,312,helper,text_printf_msg|1745,11,,,,,,0x102f5a4,78
+1253,312,text,0-WAY,11,39,38,1,4,0,0x216c8,78
+1254,312,helper,text_printf_msg|1746,11,,,,,,0x102f61c,78
+1255,312,text,COMBO,11,39,44,1,4,0,0x216c8,78
+1256,312,helper,text_printf_msg|1747,11,,,,,,0x102f6c8,78
+1257,312,text,0 COMBOS,11,39,44,1,4,0,0x216c8,78
+1258,312,helper,text_draw_msg_page|1481,11,,,,,,0x1010854,78
+1259,312,text,AUTOBOTS ROLL OUT,11,84,8,1,2,0,0x215f8,78
+1260,312,helper,text_printf_msg|1482,11,,,,,,0x101090c,78
+1261,312,text,"NEXT SHOT = 500,000",11,84,23,1,2,0,0x216c8,78
+1262,312,helper,text_printf_msg|1483,11,,,,,,0x1010934,78
+1263,312,text,SUPER = 00,11,84,29,1,2,0,0x216c8,78
+1264,316,helper,text_printf_msg|1282,13,,,,,,0x102f2e8,79
+1265,316,text,00,13,38,36,0,4,8449936,0x216c8,79
+1266,316,helper,text_printf_msg|1282,13,,,,,,0x102f368,79
+1267,316,text,00,13,38,5,0,4,0,0x216c8,79
+1268,316,helper,text_printf_msg|1745,13,,,,,,0x102f5a4,79
+1269,316,text,0-WAY,13,39,38,1,4,0,0x216c8,79
+1270,316,helper,text_printf_msg|1746,13,,,,,,0x102f61c,79
+1271,316,text,COMBO,13,39,44,1,4,0,0x216c8,79
+1272,316,helper,text_printf_msg|1747,13,,,,,,0x102f6c8,79
+1273,316,text,0 COMBOS,13,39,44,1,4,0,0x216c8,79
+1274,316,helper,text_draw_msg_page|1481,13,,,,,,0x1010854,79
+1275,316,text,AUTOBOTS ROLL OUT,13,84,8,1,2,0,0x215f8,79
+1276,316,helper,text_printf_msg|1482,13,,,,,,0x101090c,79
+1277,316,text,"NEXT SHOT = 500,000",13,84,23,1,2,0,0x216c8,79
+1278,316,helper,text_printf_msg|1483,13,,,,,,0x1010934,79
+1279,316,text,SUPER = 00,13,84,29,1,2,0,0x216c8,79
+1280,320,helper,text_printf_msg|1282,15,,,,,,0x102f2e8,80
+1281,320,text,00,15,38,36,0,4,8449936,0x216c8,80
+1282,320,helper,text_printf_msg|1282,15,,,,,,0x102f368,80
+1283,320,text,00,15,38,5,0,4,0,0x216c8,80
+1284,320,helper,text_printf_msg|1745,15,,,,,,0x102f5a4,80
+1285,320,text,0-WAY,15,39,38,1,4,0,0x216c8,80
+1286,320,helper,text_printf_msg|1746,15,,,,,,0x102f61c,80
+1287,320,text,COMBO,15,39,44,1,4,0,0x216c8,80
+1288,320,helper,text_printf_msg|1747,15,,,,,,0x102f6c8,80
+1289,320,text,0 COMBOS,15,39,44,1,4,0,0x216c8,80
+1290,320,helper,text_draw_msg_page|1481,15,,,,,,0x1010854,80
+1291,320,text,AUTOBOTS ROLL OUT,15,84,8,1,2,0,0x215f8,80
+1292,320,helper,text_printf_msg|1482,15,,,,,,0x101090c,80
+1293,320,text,"NEXT SHOT = 500,000",15,84,23,1,2,0,0x216c8,80
+1294,320,helper,text_printf_msg|1483,15,,,,,,0x1010934,80
+1295,320,text,SUPER = 00,15,84,29,1,2,0,0x216c8,80
+1296,324,helper,text_printf_msg|1282,17,,,,,,0x102f2e8,81
+1297,324,text,00,17,38,36,0,4,8449936,0x216c8,81
+1298,324,helper,text_printf_msg|1282,17,,,,,,0x102f368,81
+1299,324,text,00,17,38,5,0,4,0,0x216c8,81
+1300,324,helper,text_printf_msg|1745,17,,,,,,0x102f5a4,81
+1301,324,text,0-WAY,17,39,38,1,4,0,0x216c8,81
+1302,324,helper,text_printf_msg|1746,17,,,,,,0x102f61c,81
+1303,324,text,COMBO,17,39,44,1,4,0,0x216c8,81
+1304,324,helper,text_printf_msg|1747,17,,,,,,0x102f6c8,81
+1305,324,text,0 COMBOS,17,39,44,1,4,0,0x216c8,81
+1306,324,helper,text_draw_msg_page|1481,17,,,,,,0x1010854,81
+1307,324,text,AUTOBOTS ROLL OUT,17,84,8,1,2,0,0x215f8,81
+1308,324,helper,text_printf_msg|1482,17,,,,,,0x101090c,81
+1309,324,text,"NEXT SHOT = 500,000",17,84,23,1,2,0,0x216c8,81
+1310,324,helper,text_printf_msg|1483,17,,,,,,0x1010934,81
+1311,324,text,SUPER = 00,17,84,29,1,2,0,0x216c8,81
+1312,328,helper,text_printf_msg|1282,1,,,,,,0x102f2e8,82
+1313,328,text,00,1,38,36,0,4,8449936,0x216c8,82
+1314,328,helper,text_printf_msg|1282,1,,,,,,0x102f368,82
+1315,328,text,00,1,38,5,0,4,0,0x216c8,82
+1316,328,helper,text_printf_msg|1745,1,,,,,,0x102f5a4,82
+1317,328,text,0-WAY,1,39,38,1,4,0,0x216c8,82
+1318,328,helper,text_printf_msg|1746,1,,,,,,0x102f61c,82
+1319,328,text,COMBO,1,39,44,1,4,0,0x216c8,82
+1320,328,helper,text_printf_msg|1747,1,,,,,,0x102f6c8,82
+1321,328,text,0 COMBOS,1,39,44,1,4,0,0x216c8,82
+1322,328,helper,text_draw_msg_page|1481,1,,,,,,0x1010854,82
+1323,328,text,AUTOBOTS ROLL OUT,1,84,8,1,2,0,0x215f8,82
+1324,328,helper,text_printf_msg|1482,1,,,,,,0x101090c,82
+1325,328,text,"NEXT SHOT = 500,000",1,84,23,1,2,0,0x216c8,82
+1326,328,helper,text_printf_msg|1483,1,,,,,,0x1010934,82
+1327,328,text,SUPER = 00,1,84,29,1,2,0,0x216c8,82
+1328,332,helper,text_printf_msg|1282,3,,,,,,0x102f2e8,83
+1329,332,text,00,3,38,36,0,4,8449936,0x216c8,83
+1330,332,helper,text_printf_msg|1282,3,,,,,,0x102f368,83
+1331,332,text,00,3,38,5,0,4,0,0x216c8,83
+1332,332,helper,text_printf_msg|1745,3,,,,,,0x102f5a4,83
+1333,332,text,0-WAY,3,39,38,1,4,0,0x216c8,83
+1334,332,helper,text_printf_msg|1746,3,,,,,,0x102f61c,83
+1335,332,text,COMBO,3,39,44,1,4,0,0x216c8,83
+1336,332,helper,text_printf_msg|1747,3,,,,,,0x102f6c8,83
+1337,332,text,0 COMBOS,3,39,44,1,4,0,0x216c8,83
+1338,332,helper,text_draw_msg_page|1481,3,,,,,,0x1010854,83
+1339,332,text,AUTOBOTS ROLL OUT,3,84,8,1,2,0,0x215f8,83
+1340,332,helper,text_printf_msg|1482,3,,,,,,0x101090c,83
+1341,332,text,"NEXT SHOT = 500,000",3,84,23,1,2,0,0x216c8,83
+1342,332,helper,text_printf_msg|1483,3,,,,,,0x1010934,83
+1343,332,text,SUPER = 00,3,84,29,1,2,0,0x216c8,83
+1344,336,helper,text_printf_msg|1282,5,,,,,,0x102f2e8,84
+1345,336,text,00,5,38,36,0,4,8449936,0x216c8,84
+1346,336,helper,text_printf_msg|1282,5,,,,,,0x102f368,84
+1347,336,text,00,5,38,5,0,4,0,0x216c8,84
+1348,336,helper,text_printf_msg|1745,5,,,,,,0x102f5a4,84
+1349,336,text,0-WAY,5,39,38,1,4,0,0x216c8,84
+1350,336,helper,text_printf_msg|1746,5,,,,,,0x102f61c,84
+1351,336,text,COMBO,5,39,44,1,4,0,0x216c8,84
+1352,336,helper,text_printf_msg|1747,5,,,,,,0x102f6c8,84
+1353,336,text,0 COMBOS,5,39,44,1,4,0,0x216c8,84
+1354,336,helper,text_draw_msg_page|1481,5,,,,,,0x1010854,84
+1355,336,text,AUTOBOTS ROLL OUT,5,84,8,1,2,0,0x215f8,84
+1356,336,helper,text_printf_msg|1482,5,,,,,,0x101090c,84
+1357,336,text,"NEXT SHOT = 500,000",5,84,23,1,2,0,0x216c8,84
+1358,336,helper,text_printf_msg|1483,5,,,,,,0x1010934,84
+1359,336,text,SUPER = 00,5,84,29,1,2,0,0x216c8,84
+1360,340,helper,text_printf_msg|1282,7,,,,,,0x102f2e8,85
+1361,340,text,00,7,38,36,0,4,8449936,0x216c8,85
+1362,340,helper,text_printf_msg|1282,7,,,,,,0x102f368,85
+1363,340,text,00,7,38,5,0,4,0,0x216c8,85
+1364,340,helper,text_printf_msg|1745,7,,,,,,0x102f5a4,85
+1365,340,text,0-WAY,7,39,38,1,4,0,0x216c8,85
+1366,340,helper,text_printf_msg|1746,7,,,,,,0x102f61c,85
+1367,340,text,COMBO,7,39,44,1,4,0,0x216c8,85
+1368,340,helper,text_printf_msg|1747,7,,,,,,0x102f6c8,85
+1369,340,text,0 COMBOS,7,39,44,1,4,0,0x216c8,85
+1370,340,helper,text_draw_msg_page|1481,7,,,,,,0x1010854,85
+1371,340,text,AUTOBOTS ROLL OUT,7,84,8,1,2,0,0x215f8,85
+1372,340,helper,text_printf_msg|1482,7,,,,,,0x101090c,85
+1373,340,text,"NEXT SHOT = 500,000",7,84,23,1,2,0,0x216c8,85
+1374,340,helper,text_printf_msg|1483,7,,,,,,0x1010934,85
+1375,340,text,SUPER = 00,7,84,29,1,2,0,0x216c8,85
+1376,344,helper,text_printf_msg|1282,9,,,,,,0x102f2e8,86
+1377,344,text,00,9,38,36,0,4,8449936,0x216c8,86
+1378,344,helper,text_printf_msg|1282,9,,,,,,0x102f368,86
+1379,344,text,00,9,38,5,0,4,0,0x216c8,86
+1380,344,helper,text_printf_msg|1745,9,,,,,,0x102f5a4,86
+1381,344,text,0-WAY,9,39,38,1,4,0,0x216c8,86
+1382,344,helper,text_printf_msg|1746,9,,,,,,0x102f61c,86
+1383,344,text,COMBO,9,39,44,1,4,0,0x216c8,86
+1384,344,helper,text_printf_msg|1747,9,,,,,,0x102f6c8,86
+1385,344,text,0 COMBOS,9,39,44,1,4,0,0x216c8,86
+1386,344,helper,text_draw_msg_page|1481,9,,,,,,0x1010854,86
+1387,344,text,AUTOBOTS ROLL OUT,9,84,8,1,2,0,0x215f8,86
+1388,344,helper,text_printf_msg|1482,9,,,,,,0x101090c,86
+1389,344,text,"NEXT SHOT = 500,000",9,84,23,1,2,0,0x216c8,86
+1390,344,helper,text_printf_msg|1483,9,,,,,,0x1010934,86
+1391,344,text,SUPER = 00,9,84,29,1,2,0,0x216c8,86
+1392,348,helper,text_printf_msg|1282,11,,,,,,0x102f2e8,87
+1393,348,text,00,11,38,36,0,4,8449936,0x216c8,87
+1394,348,helper,text_printf_msg|1282,11,,,,,,0x102f368,87
+1395,348,text,00,11,38,5,0,4,0,0x216c8,87
+1396,348,helper,text_printf_msg|1745,11,,,,,,0x102f5a4,87
+1397,348,text,0-WAY,11,39,38,1,4,0,0x216c8,87
+1398,348,helper,text_printf_msg|1746,11,,,,,,0x102f61c,87
+1399,348,text,COMBO,11,39,44,1,4,0,0x216c8,87
+1400,348,helper,text_printf_msg|1747,11,,,,,,0x102f6c8,87
+1401,348,text,0 COMBOS,11,39,44,1,4,0,0x216c8,87
+1402,348,helper,text_draw_msg_page|1481,11,,,,,,0x1010854,87
+1403,348,text,AUTOBOTS ROLL OUT,11,84,8,1,2,0,0x215f8,87
+1404,348,helper,text_printf_msg|1482,11,,,,,,0x101090c,87
+1405,348,text,"NEXT SHOT = 500,000",11,84,23,1,2,0,0x216c8,87
+1406,348,helper,text_printf_msg|1483,11,,,,,,0x1010934,87
+1407,348,text,SUPER = 00,11,84,29,1,2,0,0x216c8,87
+1408,352,helper,text_printf_msg|1282,13,,,,,,0x102f2e8,88
+1409,352,text,00,13,38,36,0,4,8449936,0x216c8,88
+1410,352,helper,text_printf_msg|1282,13,,,,,,0x102f368,88
+1411,352,text,00,13,38,5,0,4,0,0x216c8,88
+1412,352,helper,text_printf_msg|1745,13,,,,,,0x102f5a4,88
+1413,352,text,0-WAY,13,39,38,1,4,0,0x216c8,88
+1414,352,helper,text_printf_msg|1746,13,,,,,,0x102f61c,88
+1415,352,text,COMBO,13,39,44,1,4,0,0x216c8,88
+1416,352,helper,text_printf_msg|1747,13,,,,,,0x102f6c8,88
+1417,352,text,0 COMBOS,13,39,44,1,4,0,0x216c8,88
+1418,352,helper,text_draw_msg_page|1481,13,,,,,,0x1010854,88
+1419,352,text,AUTOBOTS ROLL OUT,13,84,8,1,2,0,0x215f8,88
+1420,352,helper,text_printf_msg|1482,13,,,,,,0x101090c,88
+1421,352,text,"NEXT SHOT = 500,000",13,84,23,1,2,0,0x216c8,88
+1422,352,helper,text_printf_msg|1483,13,,,,,,0x1010934,88
+1423,352,text,SUPER = 00,13,84,29,1,2,0,0x216c8,88
+1424,356,helper,text_printf_msg|1282,15,,,,,,0x102f2e8,89
+1425,356,text,00,15,38,36,0,4,8449936,0x216c8,89
+1426,356,helper,text_printf_msg|1282,15,,,,,,0x102f368,89
+1427,356,text,00,15,38,5,0,4,0,0x216c8,89
+1428,356,helper,text_printf_msg|1745,15,,,,,,0x102f5a4,89
+1429,356,text,0-WAY,15,39,38,1,4,0,0x216c8,89
+1430,356,helper,text_printf_msg|1746,15,,,,,,0x102f61c,89
+1431,356,text,COMBO,15,39,44,1,4,0,0x216c8,89
+1432,356,helper,text_printf_msg|1747,15,,,,,,0x102f6c8,89
+1433,356,text,0 COMBOS,15,39,44,1,4,0,0x216c8,89
+1434,356,helper,text_draw_msg_page|1481,15,,,,,,0x1010854,89
+1435,356,text,AUTOBOTS ROLL OUT,15,84,8,1,2,0,0x215f8,89
+1436,356,helper,text_printf_msg|1482,15,,,,,,0x101090c,89
+1437,356,text,"NEXT SHOT = 500,000",15,84,23,1,2,0,0x216c8,89
+1438,356,helper,text_printf_msg|1483,15,,,,,,0x1010934,89
+1439,356,text,SUPER = 00,15,84,29,1,2,0,0x216c8,89
+1440,360,helper,text_printf_msg|1282,17,,,,,,0x102f2e8,90
+1441,360,text,00,17,38,36,0,4,8449936,0x216c8,90
+1442,360,helper,text_printf_msg|1282,17,,,,,,0x102f368,90
+1443,360,text,00,17,38,5,0,4,0,0x216c8,90
+1444,360,helper,text_printf_msg|1745,17,,,,,,0x102f5a4,90
+1445,360,text,0-WAY,17,39,38,1,4,0,0x216c8,90
+1446,360,helper,text_printf_msg|1746,17,,,,,,0x102f61c,90
+1447,360,text,COMBO,17,39,44,1,4,0,0x216c8,90
+1448,360,helper,text_printf_msg|1747,17,,,,,,0x102f6c8,90
+1449,360,text,0 COMBOS,17,39,44,1,4,0,0x216c8,90
+1450,360,helper,text_draw_msg_page|1481,17,,,,,,0x1010854,90
+1451,360,text,AUTOBOTS ROLL OUT,17,84,8,1,2,0,0x215f8,90
+1452,360,helper,text_printf_msg|1482,17,,,,,,0x101090c,90
+1453,360,text,"NEXT SHOT = 500,000",17,84,23,1,2,0,0x216c8,90
+1454,360,helper,text_printf_msg|1483,17,,,,,,0x1010934,90
+1455,360,text,SUPER = 00,17,84,29,1,2,0,0x216c8,90
+1456,364,helper,text_printf_msg|1282,1,,,,,,0x102f2e8,91
+1457,364,text,00,1,38,36,0,4,8449936,0x216c8,91
+1458,364,helper,text_printf_msg|1282,1,,,,,,0x102f368,91
+1459,364,text,00,1,38,5,0,4,0,0x216c8,91
+1460,364,helper,text_printf_msg|1745,1,,,,,,0x102f5a4,91
+1461,364,text,0-WAY,1,39,38,1,4,0,0x216c8,91
+1462,364,helper,text_printf_msg|1746,1,,,,,,0x102f61c,91
+1463,364,text,COMBO,1,39,44,1,4,0,0x216c8,91
+1464,364,helper,text_printf_msg|1747,1,,,,,,0x102f6c8,91
+1465,364,text,0 COMBOS,1,39,44,1,4,0,0x216c8,91
+1466,364,helper,text_draw_msg_page|1481,1,,,,,,0x1010854,91
+1467,364,text,AUTOBOTS ROLL OUT,1,84,8,1,2,0,0x215f8,91
+1468,364,helper,text_printf_msg|1482,1,,,,,,0x101090c,91
+1469,364,text,"NEXT SHOT = 500,000",1,84,23,1,2,0,0x216c8,91
+1470,364,helper,text_printf_msg|1483,1,,,,,,0x1010934,91
+1471,364,text,SUPER = 00,1,84,29,1,2,0,0x216c8,91
+1472,368,helper,text_printf_msg|1282,3,,,,,,0x102f2e8,92
+1473,368,text,00,3,38,36,0,4,8449936,0x216c8,92
+1474,368,helper,text_printf_msg|1282,3,,,,,,0x102f368,92
+1475,368,text,00,3,38,5,0,4,0,0x216c8,92
+1476,368,helper,text_printf_msg|1745,3,,,,,,0x102f5a4,92
+1477,368,text,0-WAY,3,39,38,1,4,0,0x216c8,92
+1478,368,helper,text_printf_msg|1746,3,,,,,,0x102f61c,92
+1479,368,text,COMBO,3,39,44,1,4,0,0x216c8,92
+1480,368,helper,text_printf_msg|1747,3,,,,,,0x102f6c8,92
+1481,368,text,0 COMBOS,3,39,44,1,4,0,0x216c8,92
+1482,368,helper,text_draw_msg_page|1481,3,,,,,,0x1010854,92
+1483,368,text,AUTOBOTS ROLL OUT,3,84,8,1,2,0,0x215f8,92
+1484,368,helper,text_printf_msg|1482,3,,,,,,0x101090c,92
+1485,368,text,"NEXT SHOT = 500,000",3,84,23,1,2,0,0x216c8,92
+1486,368,helper,text_printf_msg|1483,3,,,,,,0x1010934,92
+1487,368,text,SUPER = 00,3,84,29,1,2,0,0x216c8,92
+1488,372,helper,text_printf_msg|1282,5,,,,,,0x102f2e8,93
+1489,372,text,00,5,38,36,0,4,8449936,0x216c8,93
+1490,372,helper,text_printf_msg|1282,5,,,,,,0x102f368,93
+1491,372,text,00,5,38,5,0,4,0,0x216c8,93
+1492,372,helper,text_printf_msg|1745,5,,,,,,0x102f5a4,93
+1493,372,text,0-WAY,5,39,38,1,4,0,0x216c8,93
+1494,372,helper,text_printf_msg|1746,5,,,,,,0x102f61c,93
+1495,372,text,COMBO,5,39,44,1,4,0,0x216c8,93
+1496,372,helper,text_printf_msg|1747,5,,,,,,0x102f6c8,93
+1497,372,text,0 COMBOS,5,39,44,1,4,0,0x216c8,93
+1498,372,helper,text_draw_msg_page|1481,5,,,,,,0x1010854,93
+1499,372,text,AUTOBOTS ROLL OUT,5,84,8,1,2,0,0x215f8,93
+1500,372,helper,text_printf_msg|1482,5,,,,,,0x101090c,93
+1501,372,text,"NEXT SHOT = 500,000",5,84,23,1,2,0,0x216c8,93
+1502,372,helper,text_printf_msg|1483,5,,,,,,0x1010934,93
+1503,372,text,SUPER = 00,5,84,29,1,2,0,0x216c8,93
+1504,376,helper,text_printf_msg|1282,7,,,,,,0x102f2e8,94
+1505,376,text,00,7,38,36,0,4,8449936,0x216c8,94
+1506,376,helper,text_printf_msg|1282,7,,,,,,0x102f368,94
+1507,376,text,00,7,38,5,0,4,0,0x216c8,94
+1508,376,helper,text_printf_msg|1745,7,,,,,,0x102f5a4,94
+1509,376,text,0-WAY,7,39,38,1,4,0,0x216c8,94
+1510,376,helper,text_printf_msg|1746,7,,,,,,0x102f61c,94
+1511,376,text,COMBO,7,39,44,1,4,0,0x216c8,94
+1512,376,helper,text_printf_msg|1747,7,,,,,,0x102f6c8,94
+1513,376,text,0 COMBOS,7,39,44,1,4,0,0x216c8,94
+1514,376,helper,text_draw_msg_page|1481,7,,,,,,0x1010854,94
+1515,376,text,AUTOBOTS ROLL OUT,7,84,8,1,2,0,0x215f8,94
+1516,376,helper,text_printf_msg|1482,7,,,,,,0x101090c,94
+1517,376,text,"NEXT SHOT = 500,000",7,84,23,1,2,0,0x216c8,94
+1518,376,helper,text_printf_msg|1483,7,,,,,,0x1010934,94
+1519,376,text,SUPER = 00,7,84,29,1,2,0,0x216c8,94
+1520,380,helper,text_printf_msg|1282,9,,,,,,0x102f2e8,95
+1521,380,text,00,9,38,36,0,4,8449936,0x216c8,95
+1522,380,helper,text_printf_msg|1282,9,,,,,,0x102f368,95
+1523,380,text,00,9,38,5,0,4,0,0x216c8,95
+1524,380,helper,text_printf_msg|1745,9,,,,,,0x102f5a4,95
+1525,380,text,0-WAY,9,39,38,1,4,0,0x216c8,95
+1526,380,helper,text_printf_msg|1746,9,,,,,,0x102f61c,95
+1527,380,text,COMBO,9,39,44,1,4,0,0x216c8,95
+1528,380,helper,text_printf_msg|1747,9,,,,,,0x102f6c8,95
+1529,380,text,0 COMBOS,9,39,44,1,4,0,0x216c8,95
+1530,380,helper,text_draw_msg_page|1481,9,,,,,,0x1010854,95
+1531,380,text,AUTOBOTS ROLL OUT,9,84,8,1,2,0,0x215f8,95
+1532,380,helper,text_printf_msg|1482,9,,,,,,0x101090c,95
+1533,380,text,"NEXT SHOT = 500,000",9,84,23,1,2,0,0x216c8,95
+1534,380,helper,text_printf_msg|1483,9,,,,,,0x1010934,95
+1535,380,text,SUPER = 00,9,84,29,1,2,0,0x216c8,95
+1536,384,helper,text_printf_msg|1282,11,,,,,,0x102f2e8,96
+1537,384,text,00,11,38,36,0,4,8449936,0x216c8,96
+1538,384,helper,text_printf_msg|1282,11,,,,,,0x102f368,96
+1539,384,text,00,11,38,5,0,4,0,0x216c8,96
+1540,384,helper,text_printf_msg|1745,11,,,,,,0x102f5a4,96
+1541,384,text,0-WAY,11,39,38,1,4,0,0x216c8,96
+1542,384,helper,text_printf_msg|1746,11,,,,,,0x102f61c,96
+1543,384,text,COMBO,11,39,44,1,4,0,0x216c8,96
+1544,384,helper,text_printf_msg|1747,11,,,,,,0x102f6c8,96
+1545,384,text,0 COMBOS,11,39,44,1,4,0,0x216c8,96
+1546,384,helper,text_draw_msg_page|1481,11,,,,,,0x1010854,96
+1547,384,text,AUTOBOTS ROLL OUT,11,84,8,1,2,0,0x215f8,96
+1548,384,helper,text_printf_msg|1482,11,,,,,,0x101090c,96
+1549,384,text,"NEXT SHOT = 500,000",11,84,23,1,2,0,0x216c8,96
+1550,384,helper,text_printf_msg|1483,11,,,,,,0x1010934,96
+1551,384,text,SUPER = 00,11,84,29,1,2,0,0x216c8,96
+1552,388,helper,text_printf_msg|1282,13,,,,,,0x102f2e8,97
+1553,388,text,00,13,38,36,0,4,8449936,0x216c8,97
+1554,388,helper,text_printf_msg|1282,13,,,,,,0x102f368,97
+1555,388,text,00,13,38,5,0,4,0,0x216c8,97
+1556,388,helper,text_printf_msg|1745,13,,,,,,0x102f5a4,97
+1557,388,text,0-WAY,13,39,38,1,4,0,0x216c8,97
+1558,388,helper,text_printf_msg|1746,13,,,,,,0x102f61c,97
+1559,388,text,COMBO,13,39,44,1,4,0,0x216c8,97
+1560,388,helper,text_printf_msg|1747,13,,,,,,0x102f6c8,97
+1561,388,text,0 COMBOS,13,39,44,1,4,0,0x216c8,97
+1562,388,helper,text_draw_msg_page|1481,13,,,,,,0x1010854,97
+1563,388,text,AUTOBOTS ROLL OUT,13,84,8,1,2,0,0x215f8,97
+1564,388,helper,text_printf_msg|1482,13,,,,,,0x101090c,97
+1565,388,text,"NEXT SHOT = 500,000",13,84,23,1,2,0,0x216c8,97
+1566,388,helper,text_printf_msg|1483,13,,,,,,0x1010934,97
+1567,388,text,SUPER = 00,13,84,29,1,2,0,0x216c8,97
+1568,392,helper,text_printf_msg|1282,15,,,,,,0x102f2e8,98
+1569,392,text,00,15,38,36,0,4,8449936,0x216c8,98
+1570,392,helper,text_printf_msg|1282,15,,,,,,0x102f368,98
+1571,392,text,00,15,38,5,0,4,0,0x216c8,98
+1572,392,helper,text_printf_msg|1745,15,,,,,,0x102f5a4,98
+1573,392,text,0-WAY,15,39,38,1,4,0,0x216c8,98
+1574,392,helper,text_printf_msg|1746,15,,,,,,0x102f61c,98
+1575,392,text,COMBO,15,39,44,1,4,0,0x216c8,98
+1576,392,helper,text_printf_msg|1747,15,,,,,,0x102f6c8,98
+1577,392,text,0 COMBOS,15,39,44,1,4,0,0x216c8,98
+1578,392,helper,text_draw_msg_page|1481,15,,,,,,0x1010854,98
+1579,392,text,AUTOBOTS ROLL OUT,15,84,8,1,2,0,0x215f8,98
+1580,392,helper,text_printf_msg|1482,15,,,,,,0x101090c,98
+1581,392,text,"NEXT SHOT = 500,000",15,84,23,1,2,0,0x216c8,98
+1582,392,helper,text_printf_msg|1483,15,,,,,,0x1010934,98
+1583,392,text,SUPER = 00,15,84,29,1,2,0,0x216c8,98
+1584,396,helper,text_printf_msg|1282,17,,,,,,0x102f2e8,99
+1585,396,text,00,17,38,36,0,4,8449936,0x216c8,99
+1586,396,helper,text_printf_msg|1282,17,,,,,,0x102f368,99
+1587,396,text,00,17,38,5,0,4,0,0x216c8,99
+1588,396,helper,text_printf_msg|1745,17,,,,,,0x102f5a4,99
+1589,396,text,0-WAY,17,39,38,1,4,0,0x216c8,99
+1590,396,helper,text_printf_msg|1746,17,,,,,,0x102f61c,99
+1591,396,text,COMBO,17,39,44,1,4,0,0x216c8,99
+1592,396,helper,text_printf_msg|1747,17,,,,,,0x102f6c8,99
+1593,396,text,0 COMBOS,17,39,44,1,4,0,0x216c8,99
+1594,396,helper,text_draw_msg_page|1481,17,,,,,,0x1010854,99
+1595,396,text,AUTOBOTS ROLL OUT,17,84,8,1,2,0,0x215f8,99
+1596,396,helper,text_printf_msg|1482,17,,,,,,0x101090c,99
+1597,396,text,"NEXT SHOT = 500,000",17,84,23,1,2,0,0x216c8,99
+1598,396,helper,text_printf_msg|1483,17,,,,,,0x1010934,99
+1599,396,text,SUPER = 00,17,84,29,1,2,0,0x216c8,99
+1600,400,helper,text_printf_msg|1282,1,,,,,,0x102f2e8,100
+1601,400,text,00,1,38,36,0,4,8449936,0x216c8,100
+1602,400,helper,text_printf_msg|1282,1,,,,,,0x102f368,100
+1603,400,text,00,1,38,5,0,4,0,0x216c8,100
+1604,400,helper,text_printf_msg|1745,1,,,,,,0x102f5a4,100
+1605,400,text,0-WAY,1,39,38,1,4,0,0x216c8,100
+1606,400,helper,text_printf_msg|1746,1,,,,,,0x102f61c,100
+1607,400,text,COMBO,1,39,44,1,4,0,0x216c8,100
+1608,400,helper,text_printf_msg|1747,1,,,,,,0x102f6c8,100
+1609,400,text,0 COMBOS,1,39,44,1,4,0,0x216c8,100
+1610,400,helper,text_draw_msg_page|1481,1,,,,,,0x1010854,100
+1611,400,text,AUTOBOTS ROLL OUT,1,84,8,1,2,0,0x215f8,100
+1612,400,helper,text_printf_msg|1482,1,,,,,,0x101090c,100
+1613,400,text,"NEXT SHOT = 500,000",1,84,23,1,2,0,0x216c8,100
+1614,400,helper,text_printf_msg|1483,1,,,,,,0x1010934,100
+1615,400,text,SUPER = 00,1,84,29,1,2,0,0x216c8,100
+1616,404,helper,text_printf_msg|1282,3,,,,,,0x102f2e8,101
+1617,404,text,00,3,38,36,0,4,8449936,0x216c8,101
+1618,404,helper,text_printf_msg|1282,3,,,,,,0x102f368,101
+1619,404,text,00,3,38,5,0,4,0,0x216c8,101
+1620,404,helper,text_printf_msg|1745,3,,,,,,0x102f5a4,101
+1621,404,text,0-WAY,3,39,38,1,4,0,0x216c8,101
+1622,404,helper,text_printf_msg|1746,3,,,,,,0x102f61c,101
+1623,404,text,COMBO,3,39,44,1,4,0,0x216c8,101
+1624,404,helper,text_printf_msg|1747,3,,,,,,0x102f6c8,101
+1625,404,text,0 COMBOS,3,39,44,1,4,0,0x216c8,101
+1626,404,helper,text_draw_msg_page|1481,3,,,,,,0x1010854,101
+1627,404,text,AUTOBOTS ROLL OUT,3,84,8,1,2,0,0x215f8,101
+1628,404,helper,text_printf_msg|1482,3,,,,,,0x101090c,101
+1629,404,text,"NEXT SHOT = 500,000",3,84,23,1,2,0,0x216c8,101
+1630,404,helper,text_printf_msg|1483,3,,,,,,0x1010934,101
+1631,404,text,SUPER = 00,3,84,29,1,2,0,0x216c8,101
+1632,408,helper,text_printf_msg|1282,5,,,,,,0x102f2e8,102
+1633,408,text,00,5,38,36,0,4,8449936,0x216c8,102
+1634,408,helper,text_printf_msg|1282,5,,,,,,0x102f368,102
+1635,408,text,00,5,38,5,0,4,0,0x216c8,102
+1636,408,helper,text_printf_msg|1745,5,,,,,,0x102f5a4,102
+1637,408,text,0-WAY,5,39,38,1,4,0,0x216c8,102
+1638,408,helper,text_printf_msg|1746,5,,,,,,0x102f61c,102
+1639,408,text,COMBO,5,39,44,1,4,0,0x216c8,102
+1640,408,helper,text_printf_msg|1747,5,,,,,,0x102f6c8,102
+1641,408,text,0 COMBOS,5,39,44,1,4,0,0x216c8,102
+1642,408,helper,text_draw_msg_page|1481,5,,,,,,0x1010854,102
+1643,408,text,AUTOBOTS ROLL OUT,5,84,8,1,2,0,0x215f8,102
+1644,408,helper,text_printf_msg|1482,5,,,,,,0x101090c,102
+1645,408,text,"NEXT SHOT = 500,000",5,84,23,1,2,0,0x216c8,102
+1646,408,helper,text_printf_msg|1483,5,,,,,,0x1010934,102
+1647,408,text,SUPER = 00,5,84,29,1,2,0,0x216c8,102
+1648,412,helper,text_printf_msg|1282,7,,,,,,0x102f2e8,103
+1649,412,text,00,7,38,36,0,4,8449936,0x216c8,103
+1650,412,helper,text_printf_msg|1282,7,,,,,,0x102f368,103
+1651,412,text,00,7,38,5,0,4,0,0x216c8,103
+1652,412,helper,text_printf_msg|1745,7,,,,,,0x102f5a4,103
+1653,412,text,0-WAY,7,39,38,1,4,0,0x216c8,103
+1654,412,helper,text_printf_msg|1746,7,,,,,,0x102f61c,103
+1655,412,text,COMBO,7,39,44,1,4,0,0x216c8,103
+1656,412,helper,text_printf_msg|1747,7,,,,,,0x102f6c8,103
+1657,412,text,0 COMBOS,7,39,44,1,4,0,0x216c8,103
+1658,412,helper,text_draw_msg_page|1481,7,,,,,,0x1010854,103
+1659,412,text,AUTOBOTS ROLL OUT,7,84,8,1,2,0,0x215f8,103
+1660,412,helper,text_printf_msg|1482,7,,,,,,0x101090c,103
+1661,412,text,"NEXT SHOT = 500,000",7,84,23,1,2,0,0x216c8,103
+1662,412,helper,text_printf_msg|1483,7,,,,,,0x1010934,103
+1663,412,text,SUPER = 00,7,84,29,1,2,0,0x216c8,103
+1664,416,helper,text_printf_msg|1282,9,,,,,,0x102f2e8,104
+1665,416,text,00,9,38,36,0,4,8449936,0x216c8,104
+1666,416,helper,text_printf_msg|1282,9,,,,,,0x102f368,104
+1667,416,text,00,9,38,5,0,4,0,0x216c8,104
+1668,416,helper,text_printf_msg|1745,9,,,,,,0x102f5a4,104
+1669,416,text,0-WAY,9,39,38,1,4,0,0x216c8,104
+1670,416,helper,text_printf_msg|1746,9,,,,,,0x102f61c,104
+1671,416,text,COMBO,9,39,44,1,4,0,0x216c8,104
+1672,416,helper,text_printf_msg|1747,9,,,,,,0x102f6c8,104
+1673,416,text,0 COMBOS,9,39,44,1,4,0,0x216c8,104
+1674,416,helper,text_draw_msg_page|1481,9,,,,,,0x1010854,104
+1675,416,text,AUTOBOTS ROLL OUT,9,84,8,1,2,0,0x215f8,104
+1676,416,helper,text_printf_msg|1482,9,,,,,,0x101090c,104
+1677,416,text,"NEXT SHOT = 500,000",9,84,23,1,2,0,0x216c8,104
+1678,416,helper,text_printf_msg|1483,9,,,,,,0x1010934,104
+1679,416,text,SUPER = 00,9,84,29,1,2,0,0x216c8,104
+1680,420,helper,text_printf_msg|1282,11,,,,,,0x102f2e8,105
+1681,420,text,00,11,38,36,0,4,8449936,0x216c8,105
+1682,420,helper,text_printf_msg|1282,11,,,,,,0x102f368,105
+1683,420,text,00,11,38,5,0,4,0,0x216c8,105
+1684,420,helper,text_printf_msg|1745,11,,,,,,0x102f5a4,105
+1685,420,text,0-WAY,11,39,38,1,4,0,0x216c8,105
+1686,420,helper,text_printf_msg|1746,11,,,,,,0x102f61c,105
+1687,420,text,COMBO,11,39,44,1,4,0,0x216c8,105
+1688,420,helper,text_printf_msg|1747,11,,,,,,0x102f6c8,105
+1689,420,text,0 COMBOS,11,39,44,1,4,0,0x216c8,105
+1690,420,helper,text_draw_msg_page|1481,11,,,,,,0x1010854,105
+1691,420,text,AUTOBOTS ROLL OUT,11,84,8,1,2,0,0x215f8,105
+1692,420,helper,text_printf_msg|1482,11,,,,,,0x101090c,105
+1693,420,text,"NEXT SHOT = 500,000",11,84,23,1,2,0,0x216c8,105
+1694,420,helper,text_printf_msg|1483,11,,,,,,0x1010934,105
+1695,420,text,SUPER = 00,11,84,29,1,2,0,0x216c8,105
+1696,424,helper,text_printf_msg|1282,13,,,,,,0x102f2e8,106
+1697,424,text,00,13,38,36,0,4,8449936,0x216c8,106
+1698,424,helper,text_printf_msg|1282,13,,,,,,0x102f368,106
+1699,424,text,00,13,38,5,0,4,0,0x216c8,106
+1700,424,helper,text_printf_msg|1745,13,,,,,,0x102f5a4,106
+1701,424,text,0-WAY,13,39,38,1,4,0,0x216c8,106
+1702,424,helper,text_printf_msg|1746,13,,,,,,0x102f61c,106
+1703,424,text,COMBO,13,39,44,1,4,0,0x216c8,106
+1704,424,helper,text_printf_msg|1747,13,,,,,,0x102f6c8,106
+1705,424,text,0 COMBOS,13,39,44,1,4,0,0x216c8,106
+1706,424,helper,text_draw_msg_page|1481,13,,,,,,0x1010854,106
+1707,424,text,AUTOBOTS ROLL OUT,13,84,8,1,2,0,0x215f8,106
+1708,424,helper,text_printf_msg|1482,13,,,,,,0x101090c,106
+1709,424,text,"NEXT SHOT = 500,000",13,84,23,1,2,0,0x216c8,106
+1710,424,helper,text_printf_msg|1483,13,,,,,,0x1010934,106
+1711,424,text,SUPER = 00,13,84,29,1,2,0,0x216c8,106
+1712,428,helper,text_printf_msg|1282,15,,,,,,0x102f2e8,107
+1713,428,text,00,15,38,36,0,4,8449936,0x216c8,107
+1714,428,helper,text_printf_msg|1282,15,,,,,,0x102f368,107
+1715,428,text,00,15,38,5,0,4,0,0x216c8,107
+1716,428,helper,text_printf_msg|1745,15,,,,,,0x102f5a4,107
+1717,428,text,0-WAY,15,39,38,1,4,0,0x216c8,107
+1718,428,helper,text_printf_msg|1746,15,,,,,,0x102f61c,107
+1719,428,text,COMBO,15,39,44,1,4,0,0x216c8,107
+1720,428,helper,text_printf_msg|1747,15,,,,,,0x102f6c8,107
+1721,428,text,0 COMBOS,15,39,44,1,4,0,0x216c8,107
+1722,428,helper,text_draw_msg_page|1481,15,,,,,,0x1010854,107
+1723,428,text,AUTOBOTS ROLL OUT,15,84,8,1,2,0,0x215f8,107
+1724,428,helper,text_printf_msg|1482,15,,,,,,0x101090c,107
+1725,428,text,"NEXT SHOT = 500,000",15,84,23,1,2,0,0x216c8,107
+1726,428,helper,text_printf_msg|1483,15,,,,,,0x1010934,107
+1727,428,text,SUPER = 00,15,84,29,1,2,0,0x216c8,107
+1728,432,helper,text_printf_msg|1282,17,,,,,,0x102f2e8,108
+1729,432,text,00,17,38,36,0,4,8449936,0x216c8,108
+1730,432,helper,text_printf_msg|1282,17,,,,,,0x102f368,108
+1731,432,text,00,17,38,5,0,4,0,0x216c8,108
+1732,432,helper,text_printf_msg|1745,17,,,,,,0x102f5a4,108
+1733,432,text,0-WAY,17,39,38,1,4,0,0x216c8,108
+1734,432,helper,text_printf_msg|1746,17,,,,,,0x102f61c,108
+1735,432,text,COMBO,17,39,44,1,4,0,0x216c8,108
+1736,432,helper,text_printf_msg|1747,17,,,,,,0x102f6c8,108
+1737,432,text,0 COMBOS,17,39,44,1,4,0,0x216c8,108
+1738,432,helper,text_draw_msg_page|1481,17,,,,,,0x1010854,108
+1739,432,text,AUTOBOTS ROLL OUT,17,84,8,1,2,0,0x215f8,108
+1740,432,helper,text_printf_msg|1482,17,,,,,,0x101090c,108
+1741,432,text,"NEXT SHOT = 500,000",17,84,23,1,2,0,0x216c8,108
+1742,432,helper,text_printf_msg|1483,17,,,,,,0x1010934,108
+1743,432,text,SUPER = 00,17,84,29,1,2,0,0x216c8,108
+1744,436,helper,text_printf_msg|1282,1,,,,,,0x102f2e8,109
+1745,436,text,00,1,38,36,0,4,8449936,0x216c8,109
+1746,436,helper,text_printf_msg|1282,1,,,,,,0x102f368,109
+1747,436,text,00,1,38,5,0,4,0,0x216c8,109
+1748,436,helper,text_printf_msg|1745,1,,,,,,0x102f5a4,109
+1749,436,text,0-WAY,1,39,38,1,4,0,0x216c8,109
+1750,436,helper,text_printf_msg|1746,1,,,,,,0x102f61c,109
+1751,436,text,COMBO,1,39,44,1,4,0,0x216c8,109
+1752,436,helper,text_printf_msg|1747,1,,,,,,0x102f6c8,109
+1753,436,text,0 COMBOS,1,39,44,1,4,0,0x216c8,109
+1754,436,helper,text_draw_msg_page|1481,1,,,,,,0x1010854,109
+1755,436,text,AUTOBOTS ROLL OUT,1,84,8,1,2,0,0x215f8,109
+1756,436,helper,text_printf_msg|1482,1,,,,,,0x101090c,109
+1757,436,text,"NEXT SHOT = 500,000",1,84,23,1,2,0,0x216c8,109
+1758,436,helper,text_printf_msg|1483,1,,,,,,0x1010934,109
+1759,436,text,SUPER = 00,1,84,29,1,2,0,0x216c8,109
+1760,440,helper,text_printf_msg|1282,3,,,,,,0x102f2e8,110
+1761,440,text,00,3,38,36,0,4,8449936,0x216c8,110
+1762,440,helper,text_printf_msg|1282,3,,,,,,0x102f368,110
+1763,440,text,00,3,38,5,0,4,0,0x216c8,110
+1764,440,helper,text_printf_msg|1745,3,,,,,,0x102f5a4,110
+1765,440,text,0-WAY,3,39,38,1,4,0,0x216c8,110
+1766,440,helper,text_printf_msg|1746,3,,,,,,0x102f61c,110
+1767,440,text,COMBO,3,39,44,1,4,0,0x216c8,110
+1768,440,helper,text_printf_msg|1747,3,,,,,,0x102f6c8,110
+1769,440,text,0 COMBOS,3,39,44,1,4,0,0x216c8,110
+1770,440,helper,text_draw_msg_page|1481,3,,,,,,0x1010854,110
+1771,440,text,AUTOBOTS ROLL OUT,3,84,8,1,2,0,0x215f8,110
+1772,440,helper,text_printf_msg|1482,3,,,,,,0x101090c,110
+1773,440,text,"NEXT SHOT = 500,000",3,84,23,1,2,0,0x216c8,110
+1774,440,helper,text_printf_msg|1483,3,,,,,,0x1010934,110
+1775,440,text,SUPER = 00,3,84,29,1,2,0,0x216c8,110
+1776,444,helper,text_printf_msg|1282,5,,,,,,0x102f2e8,111
+1777,444,text,00,5,38,36,0,4,8449936,0x216c8,111
+1778,444,helper,text_printf_msg|1282,5,,,,,,0x102f368,111
+1779,444,text,00,5,38,5,0,4,0,0x216c8,111
+1780,444,helper,text_printf_msg|1745,5,,,,,,0x102f5a4,111
+1781,444,text,0-WAY,5,39,38,1,4,0,0x216c8,111
+1782,444,helper,text_printf_msg|1746,5,,,,,,0x102f61c,111
+1783,444,text,COMBO,5,39,44,1,4,0,0x216c8,111
+1784,444,helper,text_printf_msg|1747,5,,,,,,0x102f6c8,111
+1785,444,text,0 COMBOS,5,39,44,1,4,0,0x216c8,111
+1786,444,helper,text_draw_msg_page|1481,5,,,,,,0x1010854,111
+1787,444,text,AUTOBOTS ROLL OUT,5,84,8,1,2,0,0x215f8,111
+1788,444,helper,text_printf_msg|1482,5,,,,,,0x101090c,111
+1789,444,text,"NEXT SHOT = 500,000",5,84,23,1,2,0,0x216c8,111
+1790,444,helper,text_printf_msg|1483,5,,,,,,0x1010934,111
+1791,444,text,SUPER = 00,5,84,29,1,2,0,0x216c8,111
+1792,448,helper,text_printf_msg|1282,7,,,,,,0x102f2e8,112
+1793,448,text,00,7,38,36,0,4,8449936,0x216c8,112
+1794,448,helper,text_printf_msg|1282,7,,,,,,0x102f368,112
+1795,448,text,00,7,38,5,0,4,0,0x216c8,112
+1796,448,helper,text_printf_msg|1745,7,,,,,,0x102f5a4,112
+1797,448,text,0-WAY,7,39,38,1,4,0,0x216c8,112
+1798,448,helper,text_printf_msg|1746,7,,,,,,0x102f61c,112
+1799,448,text,COMBO,7,39,44,1,4,0,0x216c8,112
+1800,448,helper,text_printf_msg|1747,7,,,,,,0x102f6c8,112
+1801,448,text,0 COMBOS,7,39,44,1,4,0,0x216c8,112
+1802,448,helper,text_draw_msg_page|1481,7,,,,,,0x1010854,112
+1803,448,text,AUTOBOTS ROLL OUT,7,84,8,1,2,0,0x215f8,112
+1804,448,helper,text_printf_msg|1482,7,,,,,,0x101090c,112
+1805,448,text,"NEXT SHOT = 500,000",7,84,23,1,2,0,0x216c8,112
+1806,448,helper,text_printf_msg|1483,7,,,,,,0x1010934,112
+1807,448,text,SUPER = 00,7,84,29,1,2,0,0x216c8,112
+1808,452,helper,text_printf_msg|1282,9,,,,,,0x102f2e8,113
+1809,452,text,00,9,38,36,0,4,8449936,0x216c8,113
+1810,452,helper,text_printf_msg|1282,9,,,,,,0x102f368,113
+1811,452,text,00,9,38,5,0,4,0,0x216c8,113
+1812,452,helper,text_printf_msg|1745,9,,,,,,0x102f5a4,113
+1813,452,text,0-WAY,9,39,38,1,4,0,0x216c8,113
+1814,452,helper,text_printf_msg|1746,9,,,,,,0x102f61c,113
+1815,452,text,COMBO,9,39,44,1,4,0,0x216c8,113
+1816,452,helper,text_printf_msg|1747,9,,,,,,0x102f6c8,113
+1817,452,text,0 COMBOS,9,39,44,1,4,0,0x216c8,113
+1818,452,helper,text_draw_msg_page|1481,9,,,,,,0x1010854,113
+1819,452,text,AUTOBOTS ROLL OUT,9,84,8,1,2,0,0x215f8,113
+1820,452,helper,text_printf_msg|1482,9,,,,,,0x101090c,113
+1821,452,text,"NEXT SHOT = 500,000",9,84,23,1,2,0,0x216c8,113
+1822,452,helper,text_printf_msg|1483,9,,,,,,0x1010934,113
+1823,452,text,SUPER = 00,9,84,29,1,2,0,0x216c8,113
+1824,456,helper,text_printf_msg|1282,11,,,,,,0x102f2e8,114
+1825,456,text,00,11,38,36,0,4,8449936,0x216c8,114
+1826,456,helper,text_printf_msg|1282,11,,,,,,0x102f368,114
+1827,456,text,00,11,38,5,0,4,0,0x216c8,114
+1828,456,helper,text_printf_msg|1745,11,,,,,,0x102f5a4,114
+1829,456,text,0-WAY,11,39,38,1,4,0,0x216c8,114
+1830,456,helper,text_printf_msg|1746,11,,,,,,0x102f61c,114
+1831,456,text,COMBO,11,39,44,1,4,0,0x216c8,114
+1832,456,helper,text_printf_msg|1747,11,,,,,,0x102f6c8,114
+1833,456,text,0 COMBOS,11,39,44,1,4,0,0x216c8,114
+1834,456,helper,text_draw_msg_page|1481,11,,,,,,0x1010854,114
+1835,456,text,AUTOBOTS ROLL OUT,11,84,8,1,2,0,0x215f8,114
+1836,456,helper,text_printf_msg|1482,11,,,,,,0x101090c,114
+1837,456,text,"NEXT SHOT = 500,000",11,84,23,1,2,0,0x216c8,114
+1838,456,helper,text_printf_msg|1483,11,,,,,,0x1010934,114
+1839,456,text,SUPER = 00,11,84,29,1,2,0,0x216c8,114
+1840,460,helper,text_printf_msg|1282,13,,,,,,0x102f2e8,115
+1841,460,text,00,13,38,36,0,4,8449936,0x216c8,115
+1842,460,helper,text_printf_msg|1282,13,,,,,,0x102f368,115
+1843,460,text,00,13,38,5,0,4,0,0x216c8,115
+1844,460,helper,text_printf_msg|1745,13,,,,,,0x102f5a4,115
+1845,460,text,0-WAY,13,39,38,1,4,0,0x216c8,115
+1846,460,helper,text_printf_msg|1746,13,,,,,,0x102f61c,115
+1847,460,text,COMBO,13,39,44,1,4,0,0x216c8,115
+1848,460,helper,text_printf_msg|1747,13,,,,,,0x102f6c8,115
+1849,460,text,0 COMBOS,13,39,44,1,4,0,0x216c8,115
+1850,460,helper,text_draw_msg_page|1481,13,,,,,,0x1010854,115
+1851,460,text,AUTOBOTS ROLL OUT,13,84,8,1,2,0,0x215f8,115
+1852,460,helper,text_printf_msg|1482,13,,,,,,0x101090c,115
+1853,460,text,"NEXT SHOT = 500,000",13,84,23,1,2,0,0x216c8,115
+1854,460,helper,text_printf_msg|1483,13,,,,,,0x1010934,115
+1855,460,text,SUPER = 00,13,84,29,1,2,0,0x216c8,115
+1856,464,helper,text_printf_msg|1282,15,,,,,,0x102f2e8,116
+1857,464,text,00,15,38,36,0,4,8449936,0x216c8,116
+1858,464,helper,text_printf_msg|1282,15,,,,,,0x102f368,116
+1859,464,text,00,15,38,5,0,4,0,0x216c8,116
+1860,464,helper,text_printf_msg|1745,15,,,,,,0x102f5a4,116
+1861,464,text,0-WAY,15,39,38,1,4,0,0x216c8,116
+1862,464,helper,text_printf_msg|1746,15,,,,,,0x102f61c,116
+1863,464,text,COMBO,15,39,44,1,4,0,0x216c8,116
+1864,464,helper,text_printf_msg|1747,15,,,,,,0x102f6c8,116
+1865,464,text,0 COMBOS,15,39,44,1,4,0,0x216c8,116
+1866,464,helper,text_draw_msg_page|1481,15,,,,,,0x1010854,116
+1867,464,text,AUTOBOTS ROLL OUT,15,84,8,1,2,0,0x215f8,116
+1868,464,helper,text_printf_msg|1482,15,,,,,,0x101090c,116
+1869,464,text,"NEXT SHOT = 500,000",15,84,23,1,2,0,0x216c8,116
+1870,464,helper,text_printf_msg|1483,15,,,,,,0x1010934,116
+1871,464,text,SUPER = 00,15,84,29,1,2,0,0x216c8,116
+1872,468,helper,text_printf_msg|1282,17,,,,,,0x102f2e8,117
+1873,468,text,00,17,38,36,0,4,8449936,0x216c8,117
+1874,468,helper,text_printf_msg|1282,17,,,,,,0x102f368,117
+1875,468,text,00,17,38,5,0,4,0,0x216c8,117
+1876,468,helper,text_printf_msg|1745,17,,,,,,0x102f5a4,117
+1877,468,text,0-WAY,17,39,38,1,4,0,0x216c8,117
+1878,468,helper,text_printf_msg|1746,17,,,,,,0x102f61c,117
+1879,468,text,COMBO,17,39,44,1,4,0,0x216c8,117
+1880,468,helper,text_printf_msg|1747,17,,,,,,0x102f6c8,117
+1881,468,text,0 COMBOS,17,39,44,1,4,0,0x216c8,117
+1882,468,helper,text_draw_msg_page|1481,17,,,,,,0x1010854,117
+1883,468,text,AUTOBOTS ROLL OUT,17,84,8,1,2,0,0x215f8,117
+1884,468,helper,text_printf_msg|1482,17,,,,,,0x101090c,117
+1885,468,text,"NEXT SHOT = 500,000",17,84,23,1,2,0,0x216c8,117
+1886,468,helper,text_printf_msg|1483,17,,,,,,0x1010934,117
+1887,468,text,SUPER = 00,17,84,29,1,2,0,0x216c8,117
+1888,472,helper,text_printf_msg|1282,1,,,,,,0x102f2e8,118
+1889,472,text,00,1,38,36,0,4,8449936,0x216c8,118
+1890,472,helper,text_printf_msg|1282,1,,,,,,0x102f368,118
+1891,472,text,00,1,38,5,0,4,0,0x216c8,118
+1892,472,helper,text_printf_msg|1745,1,,,,,,0x102f5a4,118
+1893,472,text,0-WAY,1,39,38,1,4,0,0x216c8,118
+1894,472,helper,text_printf_msg|1746,1,,,,,,0x102f61c,118
+1895,472,text,COMBO,1,39,44,1,4,0,0x216c8,118
+1896,472,helper,text_printf_msg|1747,1,,,,,,0x102f6c8,118
+1897,472,text,0 COMBOS,1,39,44,1,4,0,0x216c8,118
+1898,472,helper,text_draw_msg_page|1481,1,,,,,,0x1010854,118
+1899,472,text,AUTOBOTS ROLL OUT,1,84,8,1,2,0,0x215f8,118
+1900,472,helper,text_printf_msg|1482,1,,,,,,0x101090c,118
+1901,472,text,"NEXT SHOT = 500,000",1,84,23,1,2,0,0x216c8,118
+1902,472,helper,text_printf_msg|1483,1,,,,,,0x1010934,118
+1903,472,text,SUPER = 00,1,84,29,1,2,0,0x216c8,118
+1904,476,helper,text_printf_msg|1282,3,,,,,,0x102f2e8,119
+1905,476,text,00,3,38,36,0,4,8449936,0x216c8,119
+1906,476,helper,text_printf_msg|1282,3,,,,,,0x102f368,119
+1907,476,text,00,3,38,5,0,4,0,0x216c8,119
+1908,476,helper,text_printf_msg|1745,3,,,,,,0x102f5a4,119
+1909,476,text,0-WAY,3,39,38,1,4,0,0x216c8,119
+1910,476,helper,text_printf_msg|1746,3,,,,,,0x102f61c,119
+1911,476,text,COMBO,3,39,44,1,4,0,0x216c8,119
+1912,476,helper,text_printf_msg|1747,3,,,,,,0x102f6c8,119
+1913,476,text,0 COMBOS,3,39,44,1,4,0,0x216c8,119
+1914,476,helper,text_draw_msg_page|1481,3,,,,,,0x1010854,119
+1915,476,text,AUTOBOTS ROLL OUT,3,84,8,1,2,0,0x215f8,119
+1916,476,helper,text_printf_msg|1482,3,,,,,,0x101090c,119
+1917,476,text,"NEXT SHOT = 500,000",3,84,23,1,2,0,0x216c8,119
+1918,476,helper,text_printf_msg|1483,3,,,,,,0x1010934,119
+1919,476,text,SUPER = 00,3,84,29,1,2,0,0x216c8,119
+1920,480,helper,text_printf_msg|1282,5,,,,,,0x102f2e8,120
+1921,480,text,00,5,38,36,0,4,8449936,0x216c8,120
+1922,480,helper,text_printf_msg|1282,5,,,,,,0x102f368,120
+1923,480,text,00,5,38,5,0,4,0,0x216c8,120
+1924,480,helper,text_printf_msg|1745,5,,,,,,0x102f5a4,120
+1925,480,text,0-WAY,5,39,38,1,4,0,0x216c8,120
+1926,480,helper,text_printf_msg|1746,5,,,,,,0x102f61c,120
+1927,480,text,COMBO,5,39,44,1,4,0,0x216c8,120
+1928,480,helper,text_printf_msg|1747,5,,,,,,0x102f6c8,120
+1929,480,text,0 COMBOS,5,39,44,1,4,0,0x216c8,120
+1930,480,helper,text_draw_msg_page|1481,5,,,,,,0x1010854,120
+1931,480,text,AUTOBOTS ROLL OUT,5,84,8,1,2,0,0x215f8,120
+1932,480,helper,text_printf_msg|1482,5,,,,,,0x101090c,120
+1933,480,text,"NEXT SHOT = 500,000",5,84,23,1,2,0,0x216c8,120
+1934,480,helper,text_printf_msg|1483,5,,,,,,0x1010934,120
+1935,480,text,SUPER = 00,5,84,29,1,2,0,0x216c8,120
+1936,484,helper,text_printf_msg|1282,7,,,,,,0x102f2e8,121
+1937,484,text,00,7,38,36,0,4,8449936,0x216c8,121
+1938,484,helper,text_printf_msg|1282,7,,,,,,0x102f368,121
+1939,484,text,00,7,38,5,0,4,0,0x216c8,121
+1940,484,helper,text_printf_msg|1745,7,,,,,,0x102f5a4,121
+1941,484,text,0-WAY,7,39,38,1,4,0,0x216c8,121
+1942,484,helper,text_printf_msg|1746,7,,,,,,0x102f61c,121
+1943,484,text,COMBO,7,39,44,1,4,0,0x216c8,121
+1944,484,helper,text_printf_msg|1747,7,,,,,,0x102f6c8,121
+1945,484,text,0 COMBOS,7,39,44,1,4,0,0x216c8,121
+1946,484,helper,text_draw_msg_page|1481,7,,,,,,0x1010854,121
+1947,484,text,AUTOBOTS ROLL OUT,7,84,8,1,2,0,0x215f8,121
+1948,484,helper,text_printf_msg|1482,7,,,,,,0x101090c,121
+1949,484,text,"NEXT SHOT = 500,000",7,84,23,1,2,0,0x216c8,121
+1950,484,helper,text_printf_msg|1483,7,,,,,,0x1010934,121
+1951,484,text,SUPER = 00,7,84,29,1,2,0,0x216c8,121
+1952,488,helper,text_printf_msg|1282,9,,,,,,0x102f2e8,122
+1953,488,text,00,9,38,36,0,4,8449936,0x216c8,122
+1954,488,helper,text_printf_msg|1282,9,,,,,,0x102f368,122
+1955,488,text,00,9,38,5,0,4,0,0x216c8,122
+1956,488,helper,text_printf_msg|1745,9,,,,,,0x102f5a4,122
+1957,488,text,0-WAY,9,39,38,1,4,0,0x216c8,122
+1958,488,helper,text_printf_msg|1746,9,,,,,,0x102f61c,122
+1959,488,text,COMBO,9,39,44,1,4,0,0x216c8,122
+1960,488,helper,text_printf_msg|1747,9,,,,,,0x102f6c8,122
+1961,488,text,0 COMBOS,9,39,44,1,4,0,0x216c8,122
+1962,488,helper,text_draw_msg_page|1481,9,,,,,,0x1010854,122
+1963,488,text,AUTOBOTS ROLL OUT,9,84,8,1,2,0,0x215f8,122
+1964,488,helper,text_printf_msg|1482,9,,,,,,0x101090c,122
+1965,488,text,"NEXT SHOT = 500,000",9,84,23,1,2,0,0x216c8,122
+1966,488,helper,text_printf_msg|1483,9,,,,,,0x1010934,122
+1967,488,text,SUPER = 00,9,84,29,1,2,0,0x216c8,122
+1968,492,helper,text_printf_msg|1282,11,,,,,,0x102f2e8,123
+1969,492,text,00,11,38,36,0,4,8449936,0x216c8,123
+1970,492,helper,text_printf_msg|1282,11,,,,,,0x102f368,123
+1971,492,text,00,11,38,5,0,4,0,0x216c8,123
+1972,492,helper,text_printf_msg|1745,11,,,,,,0x102f5a4,123
+1973,492,text,0-WAY,11,39,38,1,4,0,0x216c8,123
+1974,492,helper,text_printf_msg|1746,11,,,,,,0x102f61c,123
+1975,492,text,COMBO,11,39,44,1,4,0,0x216c8,123
+1976,492,helper,text_printf_msg|1747,11,,,,,,0x102f6c8,123
+1977,492,text,0 COMBOS,11,39,44,1,4,0,0x216c8,123
+1978,492,helper,text_draw_msg_page|1481,11,,,,,,0x1010854,123
+1979,492,text,AUTOBOTS ROLL OUT,11,84,8,1,2,0,0x215f8,123
+1980,492,helper,text_printf_msg|1482,11,,,,,,0x101090c,123
+1981,492,text,"NEXT SHOT = 500,000",11,84,23,1,2,0,0x216c8,123
+1982,492,helper,text_printf_msg|1483,11,,,,,,0x1010934,123
+1983,492,text,SUPER = 00,11,84,29,1,2,0,0x216c8,123
+1984,496,helper,text_printf_msg|1282,13,,,,,,0x102f2e8,124
+1985,496,text,00,13,38,36,0,4,8449936,0x216c8,124
+1986,496,helper,text_printf_msg|1282,13,,,,,,0x102f368,124
+1987,496,text,00,13,38,5,0,4,0,0x216c8,124
+1988,496,helper,text_printf_msg|1745,13,,,,,,0x102f5a4,124
+1989,496,text,0-WAY,13,39,38,1,4,0,0x216c8,124
+1990,496,helper,text_printf_msg|1746,13,,,,,,0x102f61c,124
+1991,496,text,COMBO,13,39,44,1,4,0,0x216c8,124
+1992,496,helper,text_printf_msg|1747,13,,,,,,0x102f6c8,124
+1993,496,text,0 COMBOS,13,39,44,1,4,0,0x216c8,124
+1994,496,helper,text_draw_msg_page|1481,13,,,,,,0x1010854,124
+1995,496,text,AUTOBOTS ROLL OUT,13,84,8,1,2,0,0x215f8,124
+1996,496,helper,text_printf_msg|1482,13,,,,,,0x101090c,124
+1997,496,text,"NEXT SHOT = 500,000",13,84,23,1,2,0,0x216c8,124
+1998,496,helper,text_printf_msg|1483,13,,,,,,0x1010934,124
+1999,496,text,SUPER = 00,13,84,29,1,2,0,0x216c8,124
+2000,500,helper,text_printf_msg|1282,15,,,,,,0x102f2e8,125
+2001,500,text,00,15,38,36,0,4,8449936,0x216c8,125
+2002,500,helper,text_printf_msg|1282,15,,,,,,0x102f368,125
+2003,500,text,00,15,38,5,0,4,0,0x216c8,125
+2004,500,helper,text_printf_msg|1745,15,,,,,,0x102f5a4,125
+2005,500,text,0-WAY,15,39,38,1,4,0,0x216c8,125
+2006,500,helper,text_printf_msg|1746,15,,,,,,0x102f61c,125
+2007,500,text,COMBO,15,39,44,1,4,0,0x216c8,125
+2008,500,helper,text_printf_msg|1747,15,,,,,,0x102f6c8,125
+2009,500,text,0 COMBOS,15,39,44,1,4,0,0x216c8,125
+2010,500,helper,text_draw_msg_page|1481,15,,,,,,0x1010854,125
+2011,500,text,AUTOBOTS ROLL OUT,15,84,8,1,2,0,0x215f8,125
+2012,500,helper,text_printf_msg|1482,15,,,,,,0x101090c,125
+2013,500,text,"NEXT SHOT = 500,000",15,84,23,1,2,0,0x216c8,125
+2014,500,helper,text_printf_msg|1483,15,,,,,,0x1010934,125
+2015,500,text,SUPER = 00,15,84,29,1,2,0,0x216c8,125
+2016,504,helper,text_printf_msg|1282,17,,,,,,0x102f2e8,126
+2017,504,text,00,17,38,36,0,4,8449936,0x216c8,126
+2018,504,helper,text_printf_msg|1282,17,,,,,,0x102f368,126
+2019,504,text,00,17,38,5,0,4,0,0x216c8,126
+2020,504,helper,text_printf_msg|1745,17,,,,,,0x102f5a4,126
+2021,504,text,0-WAY,17,39,38,1,4,0,0x216c8,126
+2022,504,helper,text_printf_msg|1746,17,,,,,,0x102f61c,126
+2023,504,text,COMBO,17,39,44,1,4,0,0x216c8,126
+2024,504,helper,text_printf_msg|1747,17,,,,,,0x102f6c8,126
+2025,504,text,0 COMBOS,17,39,44,1,4,0,0x216c8,126
+2026,504,helper,text_draw_msg_page|1481,17,,,,,,0x1010854,126
+2027,504,text,AUTOBOTS ROLL OUT,17,84,8,1,2,0,0x215f8,126
+2028,504,helper,text_printf_msg|1482,17,,,,,,0x101090c,126
+2029,504,text,"NEXT SHOT = 500,000",17,84,23,1,2,0,0x216c8,126
+2030,504,helper,text_printf_msg|1483,17,,,,,,0x1010934,126
+2031,504,text,SUPER = 00,17,84,29,1,2,0,0x216c8,126
+2032,508,helper,text_printf_msg|1282,1,,,,,,0x102f2e8,127
+2033,508,text,00,1,38,36,0,4,8449936,0x216c8,127
+2034,508,helper,text_printf_msg|1282,1,,,,,,0x102f368,127
+2035,508,text,00,1,38,5,0,4,0,0x216c8,127
+2036,508,helper,text_printf_msg|1745,1,,,,,,0x102f5a4,127
+2037,508,text,0-WAY,1,39,38,1,4,0,0x216c8,127
+2038,508,helper,text_printf_msg|1746,1,,,,,,0x102f61c,127
+2039,508,text,COMBO,1,39,44,1,4,0,0x216c8,127
+2040,508,helper,text_printf_msg|1747,1,,,,,,0x102f6c8,127
+2041,508,text,0 COMBOS,1,39,44,1,4,0,0x216c8,127
+2042,508,helper,text_draw_msg_page|1481,1,,,,,,0x1010854,127
+2043,508,text,AUTOBOTS ROLL OUT,1,84,8,1,2,0,0x215f8,127
+2044,508,helper,text_printf_msg|1482,1,,,,,,0x101090c,127
+2045,508,text,"NEXT SHOT = 500,000",1,84,23,1,2,0,0x216c8,127
+2046,508,helper,text_printf_msg|1483,1,,,,,,0x1010934,127
+2047,508,text,SUPER = 00,1,84,29,1,2,0,0x216c8,127
+2048,512,helper,text_printf_msg|1282,3,,,,,,0x102f2e8,128
+2049,512,text,00,3,38,36,0,4,8449936,0x216c8,128
+2050,512,helper,text_printf_msg|1282,3,,,,,,0x102f368,128
+2051,512,text,00,3,38,5,0,4,0,0x216c8,128
+2052,512,helper,text_printf_msg|1745,3,,,,,,0x102f5a4,128
+2053,512,text,0-WAY,3,39,38,1,4,0,0x216c8,128
+2054,512,helper,text_printf_msg|1746,3,,,,,,0x102f61c,128
+2055,512,text,COMBO,3,39,44,1,4,0,0x216c8,128
+2056,512,helper,text_printf_msg|1747,3,,,,,,0x102f6c8,128
+2057,512,text,0 COMBOS,3,39,44,1,4,0,0x216c8,128
+2058,512,helper,text_draw_msg_page|1481,3,,,,,,0x1010854,128
+2059,512,text,AUTOBOTS ROLL OUT,3,84,8,1,2,0,0x215f8,128
+2060,512,helper,text_printf_msg|1482,3,,,,,,0x101090c,128
+2061,512,text,"NEXT SHOT = 500,000",3,84,23,1,2,0,0x216c8,128
+2062,512,helper,text_printf_msg|1483,3,,,,,,0x1010934,128
+2063,512,text,SUPER = 00,3,84,29,1,2,0,0x216c8,128
+2064,516,helper,text_printf_msg|1282,5,,,,,,0x102f2e8,129
+2065,516,text,00,5,38,36,0,4,8449936,0x216c8,129
+2066,516,helper,text_printf_msg|1282,5,,,,,,0x102f368,129
+2067,516,text,00,5,38,5,0,4,0,0x216c8,129
+2068,516,helper,text_printf_msg|1745,5,,,,,,0x102f5a4,129
+2069,516,text,0-WAY,5,39,38,1,4,0,0x216c8,129
+2070,516,helper,text_printf_msg|1746,5,,,,,,0x102f61c,129
+2071,516,text,COMBO,5,39,44,1,4,0,0x216c8,129
+2072,516,helper,text_printf_msg|1747,5,,,,,,0x102f6c8,129
+2073,516,text,0 COMBOS,5,39,44,1,4,0,0x216c8,129
+2074,516,helper,text_draw_msg_page|1481,5,,,,,,0x1010854,129
+2075,516,text,AUTOBOTS ROLL OUT,5,84,8,1,2,0,0x215f8,129
+2076,516,helper,text_printf_msg|1482,5,,,,,,0x101090c,129
+2077,516,text,"NEXT SHOT = 500,000",5,84,23,1,2,0,0x216c8,129
+2078,516,helper,text_printf_msg|1483,5,,,,,,0x1010934,129
+2079,516,text,SUPER = 00,5,84,29,1,2,0,0x216c8,129
+2080,520,helper,text_printf_msg|1282,7,,,,,,0x102f2e8,130
+2081,520,text,00,7,38,36,0,4,8449936,0x216c8,130
+2082,520,helper,text_printf_msg|1282,7,,,,,,0x102f368,130
+2083,520,text,00,7,38,5,0,4,0,0x216c8,130
+2084,520,helper,text_printf_msg|1745,7,,,,,,0x102f5a4,130
+2085,520,text,0-WAY,7,39,38,1,4,0,0x216c8,130
+2086,520,helper,text_printf_msg|1746,7,,,,,,0x102f61c,130
+2087,520,text,COMBO,7,39,44,1,4,0,0x216c8,130
+2088,520,helper,text_printf_msg|1747,7,,,,,,0x102f6c8,130
+2089,520,text,0 COMBOS,7,39,44,1,4,0,0x216c8,130
+2090,520,helper,text_draw_msg_page|1481,7,,,,,,0x1010854,130
+2091,520,text,AUTOBOTS ROLL OUT,7,84,8,1,2,0,0x215f8,130
+2092,520,helper,text_printf_msg|1482,7,,,,,,0x101090c,130
+2093,520,text,"NEXT SHOT = 500,000",7,84,23,1,2,0,0x216c8,130
+2094,520,helper,text_printf_msg|1483,7,,,,,,0x1010934,130
+2095,520,text,SUPER = 00,7,84,29,1,2,0,0x216c8,130
+2096,524,helper,text_printf_msg|1282,9,,,,,,0x102f2e8,131
+2097,524,text,00,9,38,36,0,4,8449936,0x216c8,131
+2098,524,helper,text_printf_msg|1282,9,,,,,,0x102f368,131
+2099,524,text,00,9,38,5,0,4,0,0x216c8,131
+2100,524,helper,text_printf_msg|1745,9,,,,,,0x102f5a4,131
+2101,524,text,0-WAY,9,39,38,1,4,0,0x216c8,131
+2102,524,helper,text_printf_msg|1746,9,,,,,,0x102f61c,131
+2103,524,text,COMBO,9,39,44,1,4,0,0x216c8,131
+2104,524,helper,text_printf_msg|1747,9,,,,,,0x102f6c8,131
+2105,524,text,0 COMBOS,9,39,44,1,4,0,0x216c8,131
+2106,524,helper,text_draw_msg_page|1481,9,,,,,,0x1010854,131
+2107,524,text,AUTOBOTS ROLL OUT,9,84,8,1,2,0,0x215f8,131
+2108,524,helper,text_printf_msg|1482,9,,,,,,0x101090c,131
+2109,524,text,"NEXT SHOT = 500,000",9,84,23,1,2,0,0x216c8,131
+2110,524,helper,text_printf_msg|1483,9,,,,,,0x1010934,131
+2111,524,text,SUPER = 00,9,84,29,1,2,0,0x216c8,131
+2112,528,helper,text_printf_msg|1282,11,,,,,,0x102f2e8,132
+2113,528,text,00,11,38,36,0,4,8449936,0x216c8,132
+2114,528,helper,text_printf_msg|1282,11,,,,,,0x102f368,132
+2115,528,text,00,11,38,5,0,4,0,0x216c8,132
+2116,528,helper,text_printf_msg|1745,11,,,,,,0x102f5a4,132
+2117,528,text,0-WAY,11,39,38,1,4,0,0x216c8,132
+2118,528,helper,text_printf_msg|1746,11,,,,,,0x102f61c,132
+2119,528,text,COMBO,11,39,44,1,4,0,0x216c8,132
+2120,528,helper,text_printf_msg|1747,11,,,,,,0x102f6c8,132
+2121,528,text,0 COMBOS,11,39,44,1,4,0,0x216c8,132
+2122,528,helper,text_draw_msg_page|1481,11,,,,,,0x1010854,132
+2123,528,text,AUTOBOTS ROLL OUT,11,84,8,1,2,0,0x215f8,132
+2124,528,helper,text_printf_msg|1482,11,,,,,,0x101090c,132
+2125,528,text,"NEXT SHOT = 500,000",11,84,23,1,2,0,0x216c8,132
+2126,528,helper,text_printf_msg|1483,11,,,,,,0x1010934,132
+2127,528,text,SUPER = 00,11,84,29,1,2,0,0x216c8,132
+2128,532,helper,text_printf_msg|1282,13,,,,,,0x102f2e8,133
+2129,532,text,00,13,38,36,0,4,8449936,0x216c8,133
+2130,532,helper,text_printf_msg|1282,13,,,,,,0x102f368,133
+2131,532,text,00,13,38,5,0,4,0,0x216c8,133
+2132,532,helper,text_printf_msg|1745,13,,,,,,0x102f5a4,133
+2133,532,text,0-WAY,13,39,38,1,4,0,0x216c8,133
+2134,532,helper,text_printf_msg|1746,13,,,,,,0x102f61c,133
+2135,532,text,COMBO,13,39,44,1,4,0,0x216c8,133
+2136,532,helper,text_printf_msg|1747,13,,,,,,0x102f6c8,133
+2137,532,text,0 COMBOS,13,39,44,1,4,0,0x216c8,133
+2138,532,helper,text_draw_msg_page|1481,13,,,,,,0x1010854,133
+2139,532,text,AUTOBOTS ROLL OUT,13,84,8,1,2,0,0x215f8,133
+2140,532,helper,text_printf_msg|1482,13,,,,,,0x101090c,133
+2141,532,text,"NEXT SHOT = 500,000",13,84,23,1,2,0,0x216c8,133
+2142,532,helper,text_printf_msg|1483,13,,,,,,0x1010934,133
+2143,532,text,SUPER = 00,13,84,29,1,2,0,0x216c8,133
+2144,536,helper,text_printf_msg|1282,15,,,,,,0x102f2e8,134
+2145,536,text,00,15,38,36,0,4,8449936,0x216c8,134
+2146,536,helper,text_printf_msg|1282,15,,,,,,0x102f368,134
+2147,536,text,00,15,38,5,0,4,0,0x216c8,134
+2148,536,helper,text_printf_msg|1745,15,,,,,,0x102f5a4,134
+2149,536,text,0-WAY,15,39,38,1,4,0,0x216c8,134
+2150,536,helper,text_printf_msg|1746,15,,,,,,0x102f61c,134
+2151,536,text,COMBO,15,39,44,1,4,0,0x216c8,134
+2152,536,helper,text_printf_msg|1747,15,,,,,,0x102f6c8,134
+2153,536,text,0 COMBOS,15,39,44,1,4,0,0x216c8,134
+2154,536,helper,text_draw_msg_page|1481,15,,,,,,0x1010854,134
+2155,536,text,AUTOBOTS ROLL OUT,15,84,8,1,2,0,0x215f8,134
+2156,536,helper,text_printf_msg|1482,15,,,,,,0x101090c,134
+2157,536,text,"NEXT SHOT = 500,000",15,84,23,1,2,0,0x216c8,134
+2158,536,helper,text_printf_msg|1483,15,,,,,,0x1010934,134
+2159,536,text,SUPER = 00,15,84,29,1,2,0,0x216c8,134
+2160,540,helper,text_printf_msg|1282,17,,,,,,0x102f2e8,135
+2161,540,text,00,17,38,36,0,4,8449936,0x216c8,135
+2162,540,helper,text_printf_msg|1282,17,,,,,,0x102f368,135
+2163,540,text,00,17,38,5,0,4,0,0x216c8,135
+2164,540,helper,text_printf_msg|1745,17,,,,,,0x102f5a4,135
+2165,540,text,0-WAY,17,39,38,1,4,0,0x216c8,135
+2166,540,helper,text_printf_msg|1746,17,,,,,,0x102f61c,135
+2167,540,text,COMBO,17,39,44,1,4,0,0x216c8,135
+2168,540,helper,text_printf_msg|1747,17,,,,,,0x102f6c8,135
+2169,540,text,0 COMBOS,17,39,44,1,4,0,0x216c8,135
+2170,540,helper,text_draw_msg_page|1481,17,,,,,,0x1010854,135
+2171,540,text,AUTOBOTS ROLL OUT,17,84,8,1,2,0,0x215f8,135
+2172,540,helper,text_printf_msg|1482,17,,,,,,0x101090c,135
+2173,540,text,"NEXT SHOT = 500,000",17,84,23,1,2,0,0x216c8,135
+2174,540,helper,text_printf_msg|1483,17,,,,,,0x1010934,135
+2175,540,text,SUPER = 00,17,84,29,1,2,0,0x216c8,135
+2176,544,helper,text_printf_msg|1282,1,,,,,,0x102f2e8,136
+2177,544,text,00,1,38,36,0,4,8449936,0x216c8,136
+2178,544,helper,text_printf_msg|1282,1,,,,,,0x102f368,136
+2179,544,text,00,1,38,5,0,4,0,0x216c8,136
+2180,544,helper,text_printf_msg|1745,1,,,,,,0x102f5a4,136
+2181,544,text,0-WAY,1,39,38,1,4,0,0x216c8,136
+2182,544,helper,text_printf_msg|1746,1,,,,,,0x102f61c,136
+2183,544,text,COMBO,1,39,44,1,4,0,0x216c8,136
+2184,544,helper,text_printf_msg|1747,1,,,,,,0x102f6c8,136
+2185,544,text,0 COMBOS,1,39,44,1,4,0,0x216c8,136
+2186,544,helper,text_draw_msg_page|1481,1,,,,,,0x1010854,136
+2187,544,text,AUTOBOTS ROLL OUT,1,84,8,1,2,0,0x215f8,136
+2188,544,helper,text_printf_msg|1482,1,,,,,,0x101090c,136
+2189,544,text,"NEXT SHOT = 500,000",1,84,23,1,2,0,0x216c8,136
+2190,544,helper,text_printf_msg|1483,1,,,,,,0x1010934,136
+2191,544,text,SUPER = 00,1,84,29,1,2,0,0x216c8,136
+2192,548,helper,text_printf_msg|1282,3,,,,,,0x102f2e8,137
+2193,548,text,00,3,38,36,0,4,8449936,0x216c8,137
+2194,548,helper,text_printf_msg|1282,3,,,,,,0x102f368,137
+2195,548,text,00,3,38,5,0,4,0,0x216c8,137
+2196,548,helper,text_printf_msg|1745,3,,,,,,0x102f5a4,137
+2197,548,text,0-WAY,3,39,38,1,4,0,0x216c8,137
+2198,548,helper,text_printf_msg|1746,3,,,,,,0x102f61c,137
+2199,548,text,COMBO,3,39,44,1,4,0,0x216c8,137
+2200,548,helper,text_printf_msg|1747,3,,,,,,0x102f6c8,137
+2201,548,text,0 COMBOS,3,39,44,1,4,0,0x216c8,137
+2202,548,helper,text_draw_msg_page|1481,3,,,,,,0x1010854,137
+2203,548,text,AUTOBOTS ROLL OUT,3,84,8,1,2,0,0x215f8,137
+2204,548,helper,text_printf_msg|1482,3,,,,,,0x101090c,137
+2205,548,text,"NEXT SHOT = 500,000",3,84,23,1,2,0,0x216c8,137
+2206,548,helper,text_printf_msg|1483,3,,,,,,0x1010934,137
+2207,548,text,SUPER = 00,3,84,29,1,2,0,0x216c8,137
+2208,552,helper,text_printf_msg|1282,5,,,,,,0x102f2e8,138
+2209,552,text,00,5,38,36,0,4,8449936,0x216c8,138
+2210,552,helper,text_printf_msg|1282,5,,,,,,0x102f368,138
+2211,552,text,00,5,38,5,0,4,0,0x216c8,138
+2212,552,helper,text_printf_msg|1745,5,,,,,,0x102f5a4,138
+2213,552,text,0-WAY,5,39,38,1,4,0,0x216c8,138
+2214,552,helper,text_printf_msg|1746,5,,,,,,0x102f61c,138
+2215,552,text,COMBO,5,39,44,1,4,0,0x216c8,138
+2216,552,helper,text_printf_msg|1747,5,,,,,,0x102f6c8,138
+2217,552,text,0 COMBOS,5,39,44,1,4,0,0x216c8,138
+2218,552,helper,text_draw_msg_page|1481,5,,,,,,0x1010854,138
+2219,552,text,AUTOBOTS ROLL OUT,5,84,8,1,2,0,0x215f8,138
+2220,552,helper,text_printf_msg|1482,5,,,,,,0x101090c,138
+2221,552,text,"NEXT SHOT = 500,000",5,84,23,1,2,0,0x216c8,138
+2222,552,helper,text_printf_msg|1483,5,,,,,,0x1010934,138
+2223,552,text,SUPER = 00,5,84,29,1,2,0,0x216c8,138
+2224,556,helper,text_printf_msg|1282,7,,,,,,0x102f2e8,139
+2225,556,text,00,7,38,36,0,4,8449936,0x216c8,139
+2226,556,helper,text_printf_msg|1282,7,,,,,,0x102f368,139
+2227,556,text,00,7,38,5,0,4,0,0x216c8,139
+2228,556,helper,text_printf_msg|1745,7,,,,,,0x102f5a4,139
+2229,556,text,0-WAY,7,39,38,1,4,0,0x216c8,139
+2230,556,helper,text_printf_msg|1746,7,,,,,,0x102f61c,139
+2231,556,text,COMBO,7,39,44,1,4,0,0x216c8,139
+2232,556,helper,text_printf_msg|1747,7,,,,,,0x102f6c8,139
+2233,556,text,0 COMBOS,7,39,44,1,4,0,0x216c8,139
+2234,556,helper,text_draw_msg_page|1481,7,,,,,,0x1010854,139
+2235,556,text,AUTOBOTS ROLL OUT,7,84,8,1,2,0,0x215f8,139
+2236,556,helper,text_printf_msg|1482,7,,,,,,0x101090c,139
+2237,556,text,"NEXT SHOT = 500,000",7,84,23,1,2,0,0x216c8,139
+2238,556,helper,text_printf_msg|1483,7,,,,,,0x1010934,139
+2239,556,text,SUPER = 00,7,84,29,1,2,0,0x216c8,139
+2240,560,helper,text_printf_msg|1282,9,,,,,,0x102f2e8,140
+2241,560,text,00,9,38,36,0,4,8449936,0x216c8,140
+2242,560,helper,text_printf_msg|1282,9,,,,,,0x102f368,140
+2243,560,text,00,9,38,5,0,4,0,0x216c8,140
+2244,560,helper,text_printf_msg|1745,9,,,,,,0x102f5a4,140
+2245,560,text,0-WAY,9,39,38,1,4,0,0x216c8,140
+2246,560,helper,text_printf_msg|1746,9,,,,,,0x102f61c,140
+2247,560,text,COMBO,9,39,44,1,4,0,0x216c8,140
+2248,560,helper,text_printf_msg|1747,9,,,,,,0x102f6c8,140
+2249,560,text,0 COMBOS,9,39,44,1,4,0,0x216c8,140
+2250,560,helper,text_draw_msg_page|1481,9,,,,,,0x1010854,140
+2251,560,text,AUTOBOTS ROLL OUT,9,84,8,1,2,0,0x215f8,140
+2252,560,helper,text_printf_msg|1482,9,,,,,,0x101090c,140
+2253,560,text,"NEXT SHOT = 500,000",9,84,23,1,2,0,0x216c8,140
+2254,560,helper,text_printf_msg|1483,9,,,,,,0x1010934,140
+2255,560,text,SUPER = 00,9,84,29,1,2,0,0x216c8,140
+2256,564,helper,text_printf_msg|1282,11,,,,,,0x102f2e8,141
+2257,564,text,00,11,38,36,0,4,8449936,0x216c8,141
+2258,564,helper,text_printf_msg|1282,11,,,,,,0x102f368,141
+2259,564,text,00,11,38,5,0,4,0,0x216c8,141
+2260,564,helper,text_printf_msg|1745,11,,,,,,0x102f5a4,141
+2261,564,text,0-WAY,11,39,38,1,4,0,0x216c8,141
+2262,564,helper,text_printf_msg|1746,11,,,,,,0x102f61c,141
+2263,564,text,COMBO,11,39,44,1,4,0,0x216c8,141
+2264,564,helper,text_printf_msg|1747,11,,,,,,0x102f6c8,141
+2265,564,text,0 COMBOS,11,39,44,1,4,0,0x216c8,141
+2266,564,helper,text_draw_msg_page|1481,11,,,,,,0x1010854,141
+2267,564,text,AUTOBOTS ROLL OUT,11,84,8,1,2,0,0x215f8,141
+2268,564,helper,text_printf_msg|1482,11,,,,,,0x101090c,141
+2269,564,text,"NEXT SHOT = 500,000",11,84,23,1,2,0,0x216c8,141
+2270,564,helper,text_printf_msg|1483,11,,,,,,0x1010934,141
+2271,564,text,SUPER = 00,11,84,29,1,2,0,0x216c8,141
+2272,568,helper,text_printf_msg|1282,13,,,,,,0x102f2e8,142
+2273,568,text,00,13,38,36,0,4,8449936,0x216c8,142
+2274,568,helper,text_printf_msg|1282,13,,,,,,0x102f368,142
+2275,568,text,00,13,38,5,0,4,0,0x216c8,142
+2276,568,helper,text_printf_msg|1745,13,,,,,,0x102f5a4,142
+2277,568,text,0-WAY,13,39,38,1,4,0,0x216c8,142
+2278,568,helper,text_printf_msg|1746,13,,,,,,0x102f61c,142
+2279,568,text,COMBO,13,39,44,1,4,0,0x216c8,142
+2280,568,helper,text_printf_msg|1747,13,,,,,,0x102f6c8,142
+2281,568,text,0 COMBOS,13,39,44,1,4,0,0x216c8,142
+2282,568,helper,text_draw_msg_page|1481,13,,,,,,0x1010854,142
+2283,568,text,AUTOBOTS ROLL OUT,13,84,8,1,2,0,0x215f8,142
+2284,568,helper,text_printf_msg|1482,13,,,,,,0x101090c,142
+2285,568,text,"NEXT SHOT = 500,000",13,84,23,1,2,0,0x216c8,142
+2286,568,helper,text_printf_msg|1483,13,,,,,,0x1010934,142
+2287,568,text,SUPER = 00,13,84,29,1,2,0,0x216c8,142
+2288,572,helper,text_printf_msg|1282,15,,,,,,0x102f2e8,143
+2289,572,text,00,15,38,36,0,4,8449936,0x216c8,143
+2290,572,helper,text_printf_msg|1282,15,,,,,,0x102f368,143
+2291,572,text,00,15,38,5,0,4,0,0x216c8,143
+2292,572,helper,text_printf_msg|1745,15,,,,,,0x102f5a4,143
+2293,572,text,0-WAY,15,39,38,1,4,0,0x216c8,143
+2294,572,helper,text_printf_msg|1746,15,,,,,,0x102f61c,143
+2295,572,text,COMBO,15,39,44,1,4,0,0x216c8,143
+2296,572,helper,text_printf_msg|1747,15,,,,,,0x102f6c8,143
+2297,572,text,0 COMBOS,15,39,44,1,4,0,0x216c8,143
+2298,572,helper,text_draw_msg_page|1481,15,,,,,,0x1010854,143
+2299,572,text,AUTOBOTS ROLL OUT,15,84,8,1,2,0,0x215f8,143
+2300,572,helper,text_printf_msg|1482,15,,,,,,0x101090c,143
+2301,572,text,"NEXT SHOT = 500,000",15,84,23,1,2,0,0x216c8,143
+2302,572,helper,text_printf_msg|1483,15,,,,,,0x1010934,143
+2303,572,text,SUPER = 00,15,84,29,1,2,0,0x216c8,143
+2304,576,helper,text_printf_msg|1282,17,,,,,,0x102f2e8,144
+2305,576,text,00,17,38,36,0,4,8449936,0x216c8,144
+2306,576,helper,text_printf_msg|1282,17,,,,,,0x102f368,144
+2307,576,text,00,17,38,5,0,4,0,0x216c8,144
+2308,576,helper,text_printf_msg|1745,17,,,,,,0x102f5a4,144
+2309,576,text,0-WAY,17,39,38,1,4,0,0x216c8,144
+2310,576,helper,text_printf_msg|1746,17,,,,,,0x102f61c,144
+2311,576,text,COMBO,17,39,44,1,4,0,0x216c8,144
+2312,576,helper,text_printf_msg|1747,17,,,,,,0x102f6c8,144
+2313,576,text,0 COMBOS,17,39,44,1,4,0,0x216c8,144
+2314,576,helper,text_draw_msg_page|1481,17,,,,,,0x1010854,144
+2315,576,text,AUTOBOTS ROLL OUT,17,84,8,1,2,0,0x215f8,144
+2316,576,helper,text_printf_msg|1482,17,,,,,,0x101090c,144
+2317,576,text,"NEXT SHOT = 500,000",17,84,23,1,2,0,0x216c8,144
+2318,576,helper,text_printf_msg|1483,17,,,,,,0x1010934,144
+2319,576,text,SUPER = 00,17,84,29,1,2,0,0x216c8,144
+2320,580,helper,text_printf_msg|1282,1,,,,,,0x102f2e8,145
+2321,580,text,00,1,38,36,0,4,8449936,0x216c8,145
+2322,580,helper,text_printf_msg|1282,1,,,,,,0x102f368,145
+2323,580,text,00,1,38,5,0,4,0,0x216c8,145
+2324,580,helper,text_printf_msg|1745,1,,,,,,0x102f5a4,145
+2325,580,text,0-WAY,1,39,38,1,4,0,0x216c8,145
+2326,580,helper,text_printf_msg|1746,1,,,,,,0x102f61c,145
+2327,580,text,COMBO,1,39,44,1,4,0,0x216c8,145
+2328,580,helper,text_printf_msg|1747,1,,,,,,0x102f6c8,145
+2329,580,text,0 COMBOS,1,39,44,1,4,0,0x216c8,145
+2330,580,helper,text_draw_msg_page|1481,1,,,,,,0x1010854,145
+2331,580,text,AUTOBOTS ROLL OUT,1,84,8,1,2,0,0x215f8,145
+2332,580,helper,text_printf_msg|1482,1,,,,,,0x101090c,145
+2333,580,text,"NEXT SHOT = 500,000",1,84,23,1,2,0,0x216c8,145
+2334,580,helper,text_printf_msg|1483,1,,,,,,0x1010934,145
+2335,580,text,SUPER = 00,1,84,29,1,2,0,0x216c8,145
+2336,584,helper,text_printf_msg|1282,3,,,,,,0x102f2e8,146
+2337,584,text,00,3,38,36,0,4,8449936,0x216c8,146
+2338,584,helper,text_printf_msg|1282,3,,,,,,0x102f368,146
+2339,584,text,00,3,38,5,0,4,0,0x216c8,146
+2340,584,helper,text_printf_msg|1745,3,,,,,,0x102f5a4,146
+2341,584,text,0-WAY,3,39,38,1,4,0,0x216c8,146
+2342,584,helper,text_printf_msg|1746,3,,,,,,0x102f61c,146
+2343,584,text,COMBO,3,39,44,1,4,0,0x216c8,146
+2344,584,helper,text_printf_msg|1747,3,,,,,,0x102f6c8,146
+2345,584,text,0 COMBOS,3,39,44,1,4,0,0x216c8,146
+2346,584,helper,text_draw_msg_page|1481,3,,,,,,0x1010854,146
+2347,584,text,AUTOBOTS ROLL OUT,3,84,8,1,2,0,0x215f8,146
+2348,584,helper,text_printf_msg|1482,3,,,,,,0x101090c,146
+2349,584,text,"NEXT SHOT = 500,000",3,84,23,1,2,0,0x216c8,146
+2350,584,helper,text_printf_msg|1483,3,,,,,,0x1010934,146
+2351,584,text,SUPER = 00,3,84,29,1,2,0,0x216c8,146
+2352,588,helper,text_printf_msg|1282,5,,,,,,0x102f2e8,147
+2353,588,text,00,5,38,36,0,4,8449936,0x216c8,147
+2354,588,helper,text_printf_msg|1282,5,,,,,,0x102f368,147
+2355,588,text,00,5,38,5,0,4,0,0x216c8,147
+2356,588,helper,text_printf_msg|1745,5,,,,,,0x102f5a4,147
+2357,588,text,0-WAY,5,39,38,1,4,0,0x216c8,147
+2358,588,helper,text_printf_msg|1746,5,,,,,,0x102f61c,147
+2359,588,text,COMBO,5,39,44,1,4,0,0x216c8,147
+2360,588,helper,text_printf_msg|1747,5,,,,,,0x102f6c8,147
+2361,588,text,0 COMBOS,5,39,44,1,4,0,0x216c8,147
+2362,588,helper,text_draw_msg_page|1481,5,,,,,,0x1010854,147
+2363,588,text,AUTOBOTS ROLL OUT,5,84,8,1,2,0,0x215f8,147
+2364,588,helper,text_printf_msg|1482,5,,,,,,0x101090c,147
+2365,588,text,"NEXT SHOT = 500,000",5,84,23,1,2,0,0x216c8,147
+2366,588,helper,text_printf_msg|1483,5,,,,,,0x1010934,147
+2367,588,text,SUPER = 00,5,84,29,1,2,0,0x216c8,147
+2368,592,helper,text_printf_msg|1282,7,,,,,,0x102f2e8,148
+2369,592,text,00,7,38,36,0,4,8449936,0x216c8,148
+2370,592,helper,text_printf_msg|1282,7,,,,,,0x102f368,148
+2371,592,text,00,7,38,5,0,4,0,0x216c8,148
+2372,592,helper,text_printf_msg|1745,7,,,,,,0x102f5a4,148
+2373,592,text,0-WAY,7,39,38,1,4,0,0x216c8,148
+2374,592,helper,text_printf_msg|1746,7,,,,,,0x102f61c,148
+2375,592,text,COMBO,7,39,44,1,4,0,0x216c8,148
+2376,592,helper,text_printf_msg|1747,7,,,,,,0x102f6c8,148
+2377,592,text,0 COMBOS,7,39,44,1,4,0,0x216c8,148
+2378,592,helper,text_draw_msg_page|1481,7,,,,,,0x1010854,148
+2379,592,text,AUTOBOTS ROLL OUT,7,84,8,1,2,0,0x215f8,148
+2380,592,helper,text_printf_msg|1482,7,,,,,,0x101090c,148
+2381,592,text,"NEXT SHOT = 500,000",7,84,23,1,2,0,0x216c8,148
+2382,592,helper,text_printf_msg|1483,7,,,,,,0x1010934,148
+2383,592,text,SUPER = 00,7,84,29,1,2,0,0x216c8,148
+2384,596,helper,text_printf_msg|1282,9,,,,,,0x102f2e8,149
+2385,596,text,00,9,38,36,0,4,8449936,0x216c8,149
+2386,596,helper,text_printf_msg|1282,9,,,,,,0x102f368,149
+2387,596,text,00,9,38,5,0,4,0,0x216c8,149
+2388,596,helper,text_printf_msg|1745,9,,,,,,0x102f5a4,149
+2389,596,text,0-WAY,9,39,38,1,4,0,0x216c8,149
+2390,596,helper,text_printf_msg|1746,9,,,,,,0x102f61c,149
+2391,596,text,COMBO,9,39,44,1,4,0,0x216c8,149
+2392,596,helper,text_printf_msg|1747,9,,,,,,0x102f6c8,149
+2393,596,text,0 COMBOS,9,39,44,1,4,0,0x216c8,149
+2394,596,helper,text_draw_msg_page|1481,9,,,,,,0x1010854,149
+2395,596,text,AUTOBOTS ROLL OUT,9,84,8,1,2,0,0x215f8,149
+2396,596,helper,text_printf_msg|1482,9,,,,,,0x101090c,149
+2397,596,text,"NEXT SHOT = 500,000",9,84,23,1,2,0,0x216c8,149
+2398,596,helper,text_printf_msg|1483,9,,,,,,0x1010934,149
+2399,596,text,SUPER = 00,9,84,29,1,2,0,0x216c8,149
+2400,600,helper,text_printf_msg|1282,11,,,,,,0x102f2e8,150
+2401,600,text,00,11,38,36,0,4,8449936,0x216c8,150
+2402,600,helper,text_printf_msg|1282,11,,,,,,0x102f368,150
+2403,600,text,00,11,38,5,0,4,0,0x216c8,150
+2404,600,helper,text_printf_msg|1745,11,,,,,,0x102f5a4,150
+2405,600,text,0-WAY,11,39,38,1,4,0,0x216c8,150
+2406,600,helper,text_printf_msg|1746,11,,,,,,0x102f61c,150
+2407,600,text,COMBO,11,39,44,1,4,0,0x216c8,150
+2408,600,helper,text_printf_msg|1747,11,,,,,,0x102f6c8,150
+2409,600,text,0 COMBOS,11,39,44,1,4,0,0x216c8,150
+2410,600,helper,text_draw_msg_page|1481,11,,,,,,0x1010854,150
+2411,600,text,AUTOBOTS ROLL OUT,11,84,8,1,2,0,0x215f8,150
+2412,600,helper,text_printf_msg|1482,11,,,,,,0x101090c,150
+2413,600,text,"NEXT SHOT = 500,000",11,84,23,1,2,0,0x216c8,150
+2414,600,helper,text_printf_msg|1483,11,,,,,,0x1010934,150
+2415,600,text,SUPER = 00,11,84,29,1,2,0,0x216c8,150
+2416,604,helper,text_printf_msg|1282,13,,,,,,0x102f2e8,151
+2417,604,text,00,13,38,36,0,4,8449936,0x216c8,151
+2418,604,helper,text_printf_msg|1282,13,,,,,,0x102f368,151
+2419,604,text,00,13,38,5,0,4,0,0x216c8,151
+2420,604,helper,text_printf_msg|1745,13,,,,,,0x102f5a4,151
+2421,604,text,0-WAY,13,39,38,1,4,0,0x216c8,151
+2422,604,helper,text_printf_msg|1746,13,,,,,,0x102f61c,151
+2423,604,text,COMBO,13,39,44,1,4,0,0x216c8,151
+2424,604,helper,text_printf_msg|1747,13,,,,,,0x102f6c8,151
+2425,604,text,0 COMBOS,13,39,44,1,4,0,0x216c8,151
+2426,604,helper,text_draw_msg_page|1481,13,,,,,,0x1010854,151
+2427,604,text,AUTOBOTS ROLL OUT,13,84,8,1,2,0,0x215f8,151
+2428,604,helper,text_printf_msg|1482,13,,,,,,0x101090c,151
+2429,604,text,"NEXT SHOT = 500,000",13,84,23,1,2,0,0x216c8,151
+2430,604,helper,text_printf_msg|1483,13,,,,,,0x1010934,151
+2431,604,text,SUPER = 00,13,84,29,1,2,0,0x216c8,151
+2432,608,helper,text_printf_msg|1282,15,,,,,,0x102f2e8,152
+2433,608,text,00,15,38,36,0,4,8449936,0x216c8,152
+2434,608,helper,text_printf_msg|1282,15,,,,,,0x102f368,152
+2435,608,text,00,15,38,5,0,4,0,0x216c8,152
+2436,608,helper,text_printf_msg|1745,15,,,,,,0x102f5a4,152
+2437,608,text,0-WAY,15,39,38,1,4,0,0x216c8,152
+2438,608,helper,text_printf_msg|1746,15,,,,,,0x102f61c,152
+2439,608,text,COMBO,15,39,44,1,4,0,0x216c8,152
+2440,608,helper,text_printf_msg|1747,15,,,,,,0x102f6c8,152
+2441,608,text,0 COMBOS,15,39,44,1,4,0,0x216c8,152
+2442,608,helper,text_draw_msg_page|1481,15,,,,,,0x1010854,152
+2443,608,text,AUTOBOTS ROLL OUT,15,84,8,1,2,0,0x215f8,152
+2444,608,helper,text_printf_msg|1482,15,,,,,,0x101090c,152
+2445,608,text,"NEXT SHOT = 500,000",15,84,23,1,2,0,0x216c8,152
+2446,608,helper,text_printf_msg|1483,15,,,,,,0x1010934,152
+2447,608,text,SUPER = 00,15,84,29,1,2,0,0x216c8,152
+2448,612,helper,text_printf_msg|1282,17,,,,,,0x102f2e8,153
+2449,612,text,00,17,38,36,0,4,8449936,0x216c8,153
+2450,612,helper,text_printf_msg|1282,17,,,,,,0x102f368,153
+2451,612,text,00,17,38,5,0,4,0,0x216c8,153
+2452,612,helper,text_printf_msg|1745,17,,,,,,0x102f5a4,153
+2453,612,text,0-WAY,17,39,38,1,4,0,0x216c8,153
+2454,612,helper,text_printf_msg|1746,17,,,,,,0x102f61c,153
+2455,612,text,COMBO,17,39,44,1,4,0,0x216c8,153
+2456,612,helper,text_printf_msg|1747,17,,,,,,0x102f6c8,153
+2457,612,text,0 COMBOS,17,39,44,1,4,0,0x216c8,153
+2458,612,helper,text_draw_msg_page|1481,17,,,,,,0x1010854,153
+2459,612,text,AUTOBOTS ROLL OUT,17,84,8,1,2,0,0x215f8,153
+2460,612,helper,text_printf_msg|1482,17,,,,,,0x101090c,153
+2461,612,text,"NEXT SHOT = 500,000",17,84,23,1,2,0,0x216c8,153
+2462,612,helper,text_printf_msg|1483,17,,,,,,0x1010934,153
+2463,612,text,SUPER = 00,17,84,29,1,2,0,0x216c8,153
+2464,616,helper,text_printf_msg|1282,1,,,,,,0x102f2e8,154
+2465,616,text,00,1,38,36,0,4,8449936,0x216c8,154
+2466,616,helper,text_printf_msg|1282,1,,,,,,0x102f368,154
+2467,616,text,00,1,38,5,0,4,0,0x216c8,154
+2468,616,helper,text_printf_msg|1745,1,,,,,,0x102f5a4,154
+2469,616,text,0-WAY,1,39,38,1,4,0,0x216c8,154
+2470,616,helper,text_printf_msg|1746,1,,,,,,0x102f61c,154
+2471,616,text,COMBO,1,39,44,1,4,0,0x216c8,154
+2472,616,helper,text_printf_msg|1747,1,,,,,,0x102f6c8,154
+2473,616,text,0 COMBOS,1,39,44,1,4,0,0x216c8,154
+2474,616,helper,text_draw_msg_page|1481,1,,,,,,0x1010854,154
+2475,616,text,AUTOBOTS ROLL OUT,1,84,8,1,2,0,0x215f8,154
+2476,616,helper,text_printf_msg|1482,1,,,,,,0x101090c,154
+2477,616,text,"NEXT SHOT = 500,000",1,84,23,1,2,0,0x216c8,154
+2478,616,helper,text_printf_msg|1483,1,,,,,,0x1010934,154
+2479,616,text,SUPER = 00,1,84,29,1,2,0,0x216c8,154
+2480,620,helper,text_printf_msg|1282,3,,,,,,0x102f2e8,155
+2481,620,text,00,3,38,36,0,4,8449936,0x216c8,155
+2482,620,helper,text_printf_msg|1282,3,,,,,,0x102f368,155
+2483,620,text,00,3,38,5,0,4,0,0x216c8,155
+2484,620,helper,text_printf_msg|1745,3,,,,,,0x102f5a4,155
+2485,620,text,0-WAY,3,39,38,1,4,0,0x216c8,155
+2486,620,helper,text_printf_msg|1746,3,,,,,,0x102f61c,155
+2487,620,text,COMBO,3,39,44,1,4,0,0x216c8,155
+2488,620,helper,text_printf_msg|1747,3,,,,,,0x102f6c8,155
+2489,620,text,0 COMBOS,3,39,44,1,4,0,0x216c8,155
+2490,620,helper,text_draw_msg_page|1481,3,,,,,,0x1010854,155
+2491,620,text,AUTOBOTS ROLL OUT,3,84,8,1,2,0,0x215f8,155
+2492,620,helper,text_printf_msg|1482,3,,,,,,0x101090c,155
+2493,620,text,"NEXT SHOT = 500,000",3,84,23,1,2,0,0x216c8,155
+2494,620,helper,text_printf_msg|1483,3,,,,,,0x1010934,155
+2495,620,text,SUPER = 00,3,84,29,1,2,0,0x216c8,155
+2496,624,helper,text_printf_msg|1282,5,,,,,,0x102f2e8,156
+2497,624,text,00,5,38,36,0,4,8449936,0x216c8,156
+2498,624,helper,text_printf_msg|1282,5,,,,,,0x102f368,156
+2499,624,text,00,5,38,5,0,4,0,0x216c8,156
+2500,624,helper,text_printf_msg|1745,5,,,,,,0x102f5a4,156
+2501,624,text,0-WAY,5,39,38,1,4,0,0x216c8,156
+2502,624,helper,text_printf_msg|1746,5,,,,,,0x102f61c,156
+2503,624,text,COMBO,5,39,44,1,4,0,0x216c8,156
+2504,624,helper,text_printf_msg|1747,5,,,,,,0x102f6c8,156
+2505,624,text,0 COMBOS,5,39,44,1,4,0,0x216c8,156
+2506,624,helper,text_draw_msg_page|1481,5,,,,,,0x1010854,156
+2507,624,text,AUTOBOTS ROLL OUT,5,84,8,1,2,0,0x215f8,156
+2508,624,helper,text_printf_msg|1482,5,,,,,,0x101090c,156
+2509,624,text,"NEXT SHOT = 500,000",5,84,23,1,2,0,0x216c8,156
+2510,624,helper,text_printf_msg|1483,5,,,,,,0x1010934,156
+2511,624,text,SUPER = 00,5,84,29,1,2,0,0x216c8,156
+2512,628,helper,text_printf_msg|1282,7,,,,,,0x102f2e8,157
+2513,628,text,00,7,38,36,0,4,8449936,0x216c8,157
+2514,628,helper,text_printf_msg|1282,7,,,,,,0x102f368,157
+2515,628,text,00,7,38,5,0,4,0,0x216c8,157
+2516,628,helper,text_printf_msg|1745,7,,,,,,0x102f5a4,157
+2517,628,text,0-WAY,7,39,38,1,4,0,0x216c8,157
+2518,628,helper,text_printf_msg|1746,7,,,,,,0x102f61c,157
+2519,628,text,COMBO,7,39,44,1,4,0,0x216c8,157
+2520,628,helper,text_printf_msg|1747,7,,,,,,0x102f6c8,157
+2521,628,text,0 COMBOS,7,39,44,1,4,0,0x216c8,157
+2522,628,helper,text_draw_msg_page|1481,7,,,,,,0x1010854,157
+2523,628,text,AUTOBOTS ROLL OUT,7,84,8,1,2,0,0x215f8,157
+2524,628,helper,text_printf_msg|1482,7,,,,,,0x101090c,157
+2525,628,text,"NEXT SHOT = 500,000",7,84,23,1,2,0,0x216c8,157
+2526,628,helper,text_printf_msg|1483,7,,,,,,0x1010934,157
+2527,628,text,SUPER = 00,7,84,29,1,2,0,0x216c8,157
+2528,632,helper,text_printf_msg|1282,9,,,,,,0x102f2e8,158
+2529,632,text,00,9,38,36,0,4,8449936,0x216c8,158
+2530,632,helper,text_printf_msg|1282,9,,,,,,0x102f368,158
+2531,632,text,00,9,38,5,0,4,0,0x216c8,158
+2532,632,helper,text_printf_msg|1745,9,,,,,,0x102f5a4,158
+2533,632,text,0-WAY,9,39,38,1,4,0,0x216c8,158
+2534,632,helper,text_printf_msg|1746,9,,,,,,0x102f61c,158
+2535,632,text,COMBO,9,39,44,1,4,0,0x216c8,158
+2536,632,helper,text_printf_msg|1747,9,,,,,,0x102f6c8,158
+2537,632,text,0 COMBOS,9,39,44,1,4,0,0x216c8,158
+2538,632,helper,text_draw_msg_page|1481,9,,,,,,0x1010854,158
+2539,632,text,AUTOBOTS ROLL OUT,9,84,8,1,2,0,0x215f8,158
+2540,632,helper,text_printf_msg|1482,9,,,,,,0x101090c,158
+2541,632,text,"NEXT SHOT = 500,000",9,84,23,1,2,0,0x216c8,158
+2542,632,helper,text_printf_msg|1483,9,,,,,,0x1010934,158
+2543,632,text,SUPER = 00,9,84,29,1,2,0,0x216c8,158
+2544,636,helper,text_printf_msg|1282,11,,,,,,0x102f2e8,159
+2545,636,text,00,11,38,36,0,4,8449936,0x216c8,159
+2546,636,helper,text_printf_msg|1282,11,,,,,,0x102f368,159
+2547,636,text,00,11,38,5,0,4,0,0x216c8,159
+2548,636,helper,text_printf_msg|1745,11,,,,,,0x102f5a4,159
+2549,636,text,0-WAY,11,39,38,1,4,0,0x216c8,159
+2550,636,helper,text_printf_msg|1746,11,,,,,,0x102f61c,159
+2551,636,text,COMBO,11,39,44,1,4,0,0x216c8,159
+2552,636,helper,text_printf_msg|1747,11,,,,,,0x102f6c8,159
+2553,636,text,0 COMBOS,11,39,44,1,4,0,0x216c8,159
+2554,636,helper,text_draw_msg_page|1481,11,,,,,,0x1010854,159
+2555,636,text,AUTOBOTS ROLL OUT,11,84,8,1,2,0,0x215f8,159
+2556,636,helper,text_printf_msg|1482,11,,,,,,0x101090c,159
+2557,636,text,"NEXT SHOT = 500,000",11,84,23,1,2,0,0x216c8,159
+2558,636,helper,text_printf_msg|1483,11,,,,,,0x1010934,159
+2559,636,text,SUPER = 00,11,84,29,1,2,0,0x216c8,159
+2560,640,helper,text_printf_msg|1282,13,,,,,,0x102f2e8,160
+2561,640,text,00,13,38,36,0,4,8449936,0x216c8,160
+2562,640,helper,text_printf_msg|1282,13,,,,,,0x102f368,160
+2563,640,text,00,13,38,5,0,4,0,0x216c8,160
+2564,640,helper,text_printf_msg|1745,13,,,,,,0x102f5a4,160
+2565,640,text,0-WAY,13,39,38,1,4,0,0x216c8,160
+2566,640,helper,text_printf_msg|1746,13,,,,,,0x102f61c,160
+2567,640,text,COMBO,13,39,44,1,4,0,0x216c8,160
+2568,640,helper,text_printf_msg|1747,13,,,,,,0x102f6c8,160
+2569,640,text,0 COMBOS,13,39,44,1,4,0,0x216c8,160
+2570,640,helper,text_draw_msg_page|1481,13,,,,,,0x1010854,160
+2571,640,text,AUTOBOTS ROLL OUT,13,84,8,1,2,0,0x215f8,160
+2572,640,helper,text_printf_msg|1482,13,,,,,,0x101090c,160
+2573,640,text,"NEXT SHOT = 500,000",13,84,23,1,2,0,0x216c8,160
+2574,640,helper,text_printf_msg|1483,13,,,,,,0x1010934,160
+2575,640,text,SUPER = 00,13,84,29,1,2,0,0x216c8,160
+2576,644,helper,text_printf_msg|1282,15,,,,,,0x102f2e8,161
+2577,644,text,00,15,38,36,0,4,8449936,0x216c8,161
+2578,644,helper,text_printf_msg|1282,15,,,,,,0x102f368,161
+2579,644,text,00,15,38,5,0,4,0,0x216c8,161
+2580,644,helper,text_printf_msg|1745,15,,,,,,0x102f5a4,161
+2581,644,text,0-WAY,15,39,38,1,4,0,0x216c8,161
+2582,644,helper,text_printf_msg|1746,15,,,,,,0x102f61c,161
+2583,644,text,COMBO,15,39,44,1,4,0,0x216c8,161
+2584,644,helper,text_printf_msg|1747,15,,,,,,0x102f6c8,161
+2585,644,text,0 COMBOS,15,39,44,1,4,0,0x216c8,161
+2586,644,helper,text_draw_msg_page|1481,15,,,,,,0x1010854,161
+2587,644,text,AUTOBOTS ROLL OUT,15,84,8,1,2,0,0x215f8,161
+2588,644,helper,text_printf_msg|1482,15,,,,,,0x101090c,161
+2589,644,text,"NEXT SHOT = 500,000",15,84,23,1,2,0,0x216c8,161
+2590,644,helper,text_printf_msg|1483,15,,,,,,0x1010934,161
+2591,644,text,SUPER = 00,15,84,29,1,2,0,0x216c8,161
+2592,648,helper,text_printf_msg|1282,17,,,,,,0x102f2e8,162
+2593,648,text,00,17,38,36,0,4,8449936,0x216c8,162
+2594,648,helper,text_printf_msg|1282,17,,,,,,0x102f368,162
+2595,648,text,00,17,38,5,0,4,0,0x216c8,162
+2596,648,helper,text_printf_msg|1745,17,,,,,,0x102f5a4,162
+2597,648,text,0-WAY,17,39,38,1,4,0,0x216c8,162
+2598,648,helper,text_printf_msg|1746,17,,,,,,0x102f61c,162
+2599,648,text,COMBO,17,39,44,1,4,0,0x216c8,162
+2600,648,helper,text_printf_msg|1747,17,,,,,,0x102f6c8,162
+2601,648,text,0 COMBOS,17,39,44,1,4,0,0x216c8,162
+2602,648,helper,text_draw_msg_page|1481,17,,,,,,0x1010854,162
+2603,648,text,AUTOBOTS ROLL OUT,17,84,8,1,2,0,0x215f8,162
+2604,648,helper,text_printf_msg|1482,17,,,,,,0x101090c,162
+2605,648,text,"NEXT SHOT = 500,000",17,84,23,1,2,0,0x216c8,162
+2606,648,helper,text_printf_msg|1483,17,,,,,,0x1010934,162
+2607,648,text,SUPER = 00,17,84,29,1,2,0,0x216c8,162
+2608,652,helper,text_printf_msg|1282,1,,,,,,0x102f2e8,163
+2609,652,text,00,1,38,36,0,4,8449936,0x216c8,163
+2610,652,helper,text_printf_msg|1282,1,,,,,,0x102f368,163
+2611,652,text,00,1,38,5,0,4,0,0x216c8,163
+2612,652,helper,text_printf_msg|1745,1,,,,,,0x102f5a4,163
+2613,652,text,0-WAY,1,39,38,1,4,0,0x216c8,163
+2614,652,helper,text_printf_msg|1746,1,,,,,,0x102f61c,163
+2615,652,text,COMBO,1,39,44,1,4,0,0x216c8,163
+2616,652,helper,text_printf_msg|1747,1,,,,,,0x102f6c8,163
+2617,652,text,0 COMBOS,1,39,44,1,4,0,0x216c8,163
+2618,652,helper,text_draw_msg_page|1481,1,,,,,,0x1010854,163
+2619,652,text,AUTOBOTS ROLL OUT,1,84,8,1,2,0,0x215f8,163
+2620,652,helper,text_printf_msg|1482,1,,,,,,0x101090c,163
+2621,652,text,"NEXT SHOT = 500,000",1,84,23,1,2,0,0x216c8,163
+2622,652,helper,text_printf_msg|1483,1,,,,,,0x1010934,163
+2623,652,text,SUPER = 00,1,84,29,1,2,0,0x216c8,163
+2624,656,helper,text_printf_msg|1282,3,,,,,,0x102f2e8,164
+2625,656,text,00,3,38,36,0,4,8449936,0x216c8,164
+2626,656,helper,text_printf_msg|1282,3,,,,,,0x102f368,164
+2627,656,text,00,3,38,5,0,4,0,0x216c8,164
+2628,656,helper,text_printf_msg|1745,3,,,,,,0x102f5a4,164
+2629,656,text,0-WAY,3,39,38,1,4,0,0x216c8,164
+2630,656,helper,text_printf_msg|1746,3,,,,,,0x102f61c,164
+2631,656,text,COMBO,3,39,44,1,4,0,0x216c8,164
+2632,656,helper,text_printf_msg|1747,3,,,,,,0x102f6c8,164
+2633,656,text,0 COMBOS,3,39,44,1,4,0,0x216c8,164
+2634,656,helper,text_draw_msg_page|1481,3,,,,,,0x1010854,164
+2635,656,text,AUTOBOTS ROLL OUT,3,84,8,1,2,0,0x215f8,164
+2636,656,helper,text_printf_msg|1482,3,,,,,,0x101090c,164
+2637,656,text,"NEXT SHOT = 500,000",3,84,23,1,2,0,0x216c8,164
+2638,656,helper,text_printf_msg|1483,3,,,,,,0x1010934,164
+2639,656,text,SUPER = 00,3,84,29,1,2,0,0x216c8,164
+2640,660,helper,text_printf_msg|1282,5,,,,,,0x102f2e8,165
+2641,660,text,00,5,38,36,0,4,8449936,0x216c8,165
+2642,660,helper,text_printf_msg|1282,5,,,,,,0x102f368,165
+2643,660,text,00,5,38,5,0,4,0,0x216c8,165
+2644,660,helper,text_printf_msg|1745,5,,,,,,0x102f5a4,165
+2645,660,text,0-WAY,5,39,38,1,4,0,0x216c8,165
+2646,660,helper,text_printf_msg|1746,5,,,,,,0x102f61c,165
+2647,660,text,COMBO,5,39,44,1,4,0,0x216c8,165
+2648,660,helper,text_printf_msg|1747,5,,,,,,0x102f6c8,165
+2649,660,text,0 COMBOS,5,39,44,1,4,0,0x216c8,165
+2650,660,helper,text_draw_msg_page|1481,5,,,,,,0x1010854,165
+2651,660,text,AUTOBOTS ROLL OUT,5,84,8,1,2,0,0x215f8,165
+2652,660,helper,text_printf_msg|1482,5,,,,,,0x101090c,165
+2653,660,text,"NEXT SHOT = 500,000",5,84,23,1,2,0,0x216c8,165
+2654,660,helper,text_printf_msg|1483,5,,,,,,0x1010934,165
+2655,660,text,SUPER = 00,5,84,29,1,2,0,0x216c8,165
+2656,664,helper,text_printf_msg|1282,7,,,,,,0x102f2e8,166
+2657,664,text,00,7,38,36,0,4,8449936,0x216c8,166
+2658,664,helper,text_printf_msg|1282,7,,,,,,0x102f368,166
+2659,664,text,00,7,38,5,0,4,0,0x216c8,166
+2660,664,helper,text_printf_msg|1745,7,,,,,,0x102f5a4,166
+2661,664,text,0-WAY,7,39,38,1,4,0,0x216c8,166
+2662,664,helper,text_printf_msg|1746,7,,,,,,0x102f61c,166
+2663,664,text,COMBO,7,39,44,1,4,0,0x216c8,166
+2664,664,helper,text_printf_msg|1747,7,,,,,,0x102f6c8,166
+2665,664,text,0 COMBOS,7,39,44,1,4,0,0x216c8,166
+2666,664,helper,text_draw_msg_page|1481,7,,,,,,0x1010854,166
+2667,664,text,AUTOBOTS ROLL OUT,7,84,8,1,2,0,0x215f8,166
+2668,664,helper,text_printf_msg|1482,7,,,,,,0x101090c,166
+2669,664,text,"NEXT SHOT = 500,000",7,84,23,1,2,0,0x216c8,166
+2670,664,helper,text_printf_msg|1483,7,,,,,,0x1010934,166
+2671,664,text,SUPER = 00,7,84,29,1,2,0,0x216c8,166
+2672,668,helper,text_printf_msg|1282,9,,,,,,0x102f2e8,167
+2673,668,text,00,9,38,36,0,4,8449936,0x216c8,167
+2674,668,helper,text_printf_msg|1282,9,,,,,,0x102f368,167
+2675,668,text,00,9,38,5,0,4,0,0x216c8,167
+2676,668,helper,text_printf_msg|1745,9,,,,,,0x102f5a4,167
+2677,668,text,0-WAY,9,39,38,1,4,0,0x216c8,167
+2678,668,helper,text_printf_msg|1746,9,,,,,,0x102f61c,167
+2679,668,text,COMBO,9,39,44,1,4,0,0x216c8,167
+2680,668,helper,text_printf_msg|1747,9,,,,,,0x102f6c8,167
+2681,668,text,0 COMBOS,9,39,44,1,4,0,0x216c8,167
+2682,668,helper,text_draw_msg_page|1481,9,,,,,,0x1010854,167
+2683,668,text,AUTOBOTS ROLL OUT,9,84,8,1,2,0,0x215f8,167
+2684,668,helper,text_printf_msg|1482,9,,,,,,0x101090c,167
+2685,668,text,"NEXT SHOT = 500,000",9,84,23,1,2,0,0x216c8,167
+2686,668,helper,text_printf_msg|1483,9,,,,,,0x1010934,167
+2687,668,text,SUPER = 00,9,84,29,1,2,0,0x216c8,167
+2688,672,helper,text_printf_msg|1282,11,,,,,,0x102f2e8,168
+2689,672,text,00,11,38,36,0,4,8449936,0x216c8,168
+2690,672,helper,text_printf_msg|1282,11,,,,,,0x102f368,168
+2691,672,text,00,11,38,5,0,4,0,0x216c8,168
+2692,672,helper,text_printf_msg|1745,11,,,,,,0x102f5a4,168
+2693,672,text,0-WAY,11,39,38,1,4,0,0x216c8,168
+2694,672,helper,text_printf_msg|1746,11,,,,,,0x102f61c,168
+2695,672,text,COMBO,11,39,44,1,4,0,0x216c8,168
+2696,672,helper,text_printf_msg|1747,11,,,,,,0x102f6c8,168
+2697,672,text,0 COMBOS,11,39,44,1,4,0,0x216c8,168
+2698,672,helper,text_draw_msg_page|1481,11,,,,,,0x1010854,168
+2699,672,text,AUTOBOTS ROLL OUT,11,84,8,1,2,0,0x215f8,168
+2700,672,helper,text_printf_msg|1482,11,,,,,,0x101090c,168
+2701,672,text,"NEXT SHOT = 500,000",11,84,23,1,2,0,0x216c8,168
+2702,672,helper,text_printf_msg|1483,11,,,,,,0x1010934,168
+2703,672,text,SUPER = 00,11,84,29,1,2,0,0x216c8,168
+2704,676,helper,text_printf_msg|1282,13,,,,,,0x102f2e8,169
+2705,676,text,00,13,38,36,0,4,8449936,0x216c8,169
+2706,676,helper,text_printf_msg|1282,13,,,,,,0x102f368,169
+2707,676,text,00,13,38,5,0,4,0,0x216c8,169
+2708,676,helper,text_printf_msg|1745,13,,,,,,0x102f5a4,169
+2709,676,text,0-WAY,13,39,38,1,4,0,0x216c8,169
+2710,676,helper,text_printf_msg|1746,13,,,,,,0x102f61c,169
+2711,676,text,COMBO,13,39,44,1,4,0,0x216c8,169
+2712,676,helper,text_printf_msg|1747,13,,,,,,0x102f6c8,169
+2713,676,text,0 COMBOS,13,39,44,1,4,0,0x216c8,169
+2714,676,helper,text_draw_msg_page|1481,13,,,,,,0x1010854,169
+2715,676,text,AUTOBOTS ROLL OUT,13,84,8,1,2,0,0x215f8,169
+2716,676,helper,text_printf_msg|1482,13,,,,,,0x101090c,169
+2717,676,text,"NEXT SHOT = 500,000",13,84,23,1,2,0,0x216c8,169
+2718,676,helper,text_printf_msg|1483,13,,,,,,0x1010934,169
+2719,676,text,SUPER = 00,13,84,29,1,2,0,0x216c8,169
+2720,680,helper,text_printf_msg|1282,15,,,,,,0x102f2e8,170
+2721,680,text,00,15,38,36,0,4,8449936,0x216c8,170
+2722,680,helper,text_printf_msg|1282,15,,,,,,0x102f368,170
+2723,680,text,00,15,38,5,0,4,0,0x216c8,170
+2724,680,helper,text_printf_msg|1745,15,,,,,,0x102f5a4,170
+2725,680,text,0-WAY,15,39,38,1,4,0,0x216c8,170
+2726,680,helper,text_printf_msg|1746,15,,,,,,0x102f61c,170
+2727,680,text,COMBO,15,39,44,1,4,0,0x216c8,170
+2728,680,helper,text_printf_msg|1747,15,,,,,,0x102f6c8,170
+2729,680,text,0 COMBOS,15,39,44,1,4,0,0x216c8,170
+2730,680,helper,text_draw_msg_page|1481,15,,,,,,0x1010854,170
+2731,680,text,AUTOBOTS ROLL OUT,15,84,8,1,2,0,0x215f8,170
+2732,680,helper,text_printf_msg|1482,15,,,,,,0x101090c,170
+2733,680,text,"NEXT SHOT = 500,000",15,84,23,1,2,0,0x216c8,170
+2734,680,helper,text_printf_msg|1483,15,,,,,,0x1010934,170
+2735,680,text,SUPER = 00,15,84,29,1,2,0,0x216c8,170
+2736,684,helper,text_printf_msg|1282,17,,,,,,0x102f2e8,171
+2737,684,text,00,17,38,36,0,4,8449936,0x216c8,171
+2738,684,helper,text_printf_msg|1282,17,,,,,,0x102f368,171
+2739,684,text,00,17,38,5,0,4,0,0x216c8,171
+2740,684,helper,text_printf_msg|1745,17,,,,,,0x102f5a4,171
+2741,684,text,0-WAY,17,39,38,1,4,0,0x216c8,171
+2742,684,helper,text_printf_msg|1746,17,,,,,,0x102f61c,171
+2743,684,text,COMBO,17,39,44,1,4,0,0x216c8,171
+2744,684,helper,text_printf_msg|1747,17,,,,,,0x102f6c8,171
+2745,684,text,0 COMBOS,17,39,44,1,4,0,0x216c8,171
+2746,684,helper,text_draw_msg_page|1481,17,,,,,,0x1010854,171
+2747,684,text,AUTOBOTS ROLL OUT,17,84,8,1,2,0,0x215f8,171
+2748,684,helper,text_printf_msg|1482,17,,,,,,0x101090c,171
+2749,684,text,"NEXT SHOT = 500,000",17,84,23,1,2,0,0x216c8,171
+2750,684,helper,text_printf_msg|1483,17,,,,,,0x1010934,171
+2751,684,text,SUPER = 00,17,84,29,1,2,0,0x216c8,171
+2752,688,helper,text_printf_msg|1282,1,,,,,,0x102f2e8,172
+2753,688,text,00,1,38,36,0,4,8449936,0x216c8,172
+2754,688,helper,text_printf_msg|1282,1,,,,,,0x102f368,172
+2755,688,text,00,1,38,5,0,4,0,0x216c8,172
+2756,688,helper,text_printf_msg|1745,1,,,,,,0x102f5a4,172
+2757,688,text,0-WAY,1,39,38,1,4,0,0x216c8,172
+2758,688,helper,text_printf_msg|1746,1,,,,,,0x102f61c,172
+2759,688,text,COMBO,1,39,44,1,4,0,0x216c8,172
+2760,688,helper,text_printf_msg|1747,1,,,,,,0x102f6c8,172
+2761,688,text,0 COMBOS,1,39,44,1,4,0,0x216c8,172
+2762,688,helper,text_draw_msg_page|1481,1,,,,,,0x1010854,172
+2763,688,text,AUTOBOTS ROLL OUT,1,84,8,1,2,0,0x215f8,172
+2764,688,helper,text_printf_msg|1482,1,,,,,,0x101090c,172
+2765,688,text,"NEXT SHOT = 500,000",1,84,23,1,2,0,0x216c8,172
+2766,688,helper,text_printf_msg|1483,1,,,,,,0x1010934,172
+2767,688,text,SUPER = 00,1,84,29,1,2,0,0x216c8,172
+2768,692,helper,text_printf_msg|1282,3,,,,,,0x102f2e8,173
+2769,692,text,00,3,38,36,0,4,8449936,0x216c8,173
+2770,692,helper,text_printf_msg|1282,3,,,,,,0x102f368,173
+2771,692,text,00,3,38,5,0,4,0,0x216c8,173
+2772,692,helper,text_printf_msg|1745,3,,,,,,0x102f5a4,173
+2773,692,text,0-WAY,3,39,38,1,4,0,0x216c8,173
+2774,692,helper,text_printf_msg|1746,3,,,,,,0x102f61c,173
+2775,692,text,COMBO,3,39,44,1,4,0,0x216c8,173
+2776,692,helper,text_printf_msg|1747,3,,,,,,0x102f6c8,173
+2777,692,text,0 COMBOS,3,39,44,1,4,0,0x216c8,173
+2778,692,helper,text_draw_msg_page|1481,3,,,,,,0x1010854,173
+2779,692,text,AUTOBOTS ROLL OUT,3,84,8,1,2,0,0x215f8,173
+2780,692,helper,text_printf_msg|1482,3,,,,,,0x101090c,173
+2781,692,text,"NEXT SHOT = 500,000",3,84,23,1,2,0,0x216c8,173
+2782,692,helper,text_printf_msg|1483,3,,,,,,0x1010934,173
+2783,692,text,SUPER = 00,3,84,29,1,2,0,0x216c8,173
+2784,696,helper,text_printf_msg|1282,5,,,,,,0x102f2e8,174
+2785,696,text,00,5,38,36,0,4,8449936,0x216c8,174
+2786,696,helper,text_printf_msg|1282,5,,,,,,0x102f368,174
+2787,696,text,00,5,38,5,0,4,0,0x216c8,174
+2788,696,helper,text_printf_msg|1745,5,,,,,,0x102f5a4,174
+2789,696,text,0-WAY,5,39,38,1,4,0,0x216c8,174
+2790,696,helper,text_printf_msg|1746,5,,,,,,0x102f61c,174
+2791,696,text,COMBO,5,39,44,1,4,0,0x216c8,174
+2792,696,helper,text_printf_msg|1747,5,,,,,,0x102f6c8,174
+2793,696,text,0 COMBOS,5,39,44,1,4,0,0x216c8,174
+2794,696,helper,text_draw_msg_page|1481,5,,,,,,0x1010854,174
+2795,696,text,AUTOBOTS ROLL OUT,5,84,8,1,2,0,0x215f8,174
+2796,696,helper,text_printf_msg|1482,5,,,,,,0x101090c,174
+2797,696,text,"NEXT SHOT = 500,000",5,84,23,1,2,0,0x216c8,174
+2798,696,helper,text_printf_msg|1483,5,,,,,,0x1010934,174
+2799,696,text,SUPER = 00,5,84,29,1,2,0,0x216c8,174
+2800,700,helper,text_printf_msg|1282,7,,,,,,0x102f2e8,175
+2801,700,text,00,7,38,36,0,4,8449936,0x216c8,175
+2802,700,helper,text_printf_msg|1282,7,,,,,,0x102f368,175
+2803,700,text,00,7,38,5,0,4,0,0x216c8,175
+2804,700,helper,text_printf_msg|1745,7,,,,,,0x102f5a4,175
+2805,700,text,0-WAY,7,39,38,1,4,0,0x216c8,175
+2806,700,helper,text_printf_msg|1746,7,,,,,,0x102f61c,175
+2807,700,text,COMBO,7,39,44,1,4,0,0x216c8,175
+2808,700,helper,text_printf_msg|1747,7,,,,,,0x102f6c8,175
+2809,700,text,0 COMBOS,7,39,44,1,4,0,0x216c8,175
+2810,700,helper,text_draw_msg_page|1481,7,,,,,,0x1010854,175
+2811,700,text,AUTOBOTS ROLL OUT,7,84,8,1,2,0,0x215f8,175
+2812,700,helper,text_printf_msg|1482,7,,,,,,0x101090c,175
+2813,700,text,"NEXT SHOT = 500,000",7,84,23,1,2,0,0x216c8,175
+2814,700,helper,text_printf_msg|1483,7,,,,,,0x1010934,175
+2815,700,text,SUPER = 00,7,84,29,1,2,0,0x216c8,175
+2816,704,helper,text_printf_msg|1282,9,,,,,,0x102f2e8,176
+2817,704,text,00,9,38,36,0,4,8449936,0x216c8,176
+2818,704,helper,text_printf_msg|1282,9,,,,,,0x102f368,176
+2819,704,text,00,9,38,5,0,4,0,0x216c8,176
+2820,704,helper,text_printf_msg|1745,9,,,,,,0x102f5a4,176
+2821,704,text,0-WAY,9,39,38,1,4,0,0x216c8,176
+2822,704,helper,text_printf_msg|1746,9,,,,,,0x102f61c,176
+2823,704,text,COMBO,9,39,44,1,4,0,0x216c8,176
+2824,704,helper,text_printf_msg|1747,9,,,,,,0x102f6c8,176
+2825,704,text,0 COMBOS,9,39,44,1,4,0,0x216c8,176
+2826,704,helper,text_draw_msg_page|1481,9,,,,,,0x1010854,176
+2827,704,text,AUTOBOTS ROLL OUT,9,84,8,1,2,0,0x215f8,176
+2828,704,helper,text_printf_msg|1482,9,,,,,,0x101090c,176
+2829,704,text,"NEXT SHOT = 500,000",9,84,23,1,2,0,0x216c8,176
+2830,704,helper,text_printf_msg|1483,9,,,,,,0x1010934,176
+2831,704,text,SUPER = 00,9,84,29,1,2,0,0x216c8,176
+2832,708,helper,text_printf_msg|1282,11,,,,,,0x102f2e8,177
+2833,708,text,00,11,38,36,0,4,8449936,0x216c8,177
+2834,708,helper,text_printf_msg|1282,11,,,,,,0x102f368,177
+2835,708,text,00,11,38,5,0,4,0,0x216c8,177
+2836,708,helper,text_printf_msg|1745,11,,,,,,0x102f5a4,177
+2837,708,text,0-WAY,11,39,38,1,4,0,0x216c8,177
+2838,708,helper,text_printf_msg|1746,11,,,,,,0x102f61c,177
+2839,708,text,COMBO,11,39,44,1,4,0,0x216c8,177
+2840,708,helper,text_printf_msg|1747,11,,,,,,0x102f6c8,177
+2841,708,text,0 COMBOS,11,39,44,1,4,0,0x216c8,177
+2842,708,helper,text_draw_msg_page|1481,11,,,,,,0x1010854,177
+2843,708,text,AUTOBOTS ROLL OUT,11,84,8,1,2,0,0x215f8,177
+2844,708,helper,text_printf_msg|1482,11,,,,,,0x101090c,177
+2845,708,text,"NEXT SHOT = 500,000",11,84,23,1,2,0,0x216c8,177
+2846,708,helper,text_printf_msg|1483,11,,,,,,0x1010934,177
+2847,708,text,SUPER = 00,11,84,29,1,2,0,0x216c8,177
+2848,712,helper,text_printf_msg|1282,13,,,,,,0x102f2e8,178
+2849,712,text,00,13,38,36,0,4,8449936,0x216c8,178
+2850,712,helper,text_printf_msg|1282,13,,,,,,0x102f368,178
+2851,712,text,00,13,38,5,0,4,0,0x216c8,178
+2852,712,helper,text_printf_msg|1745,13,,,,,,0x102f5a4,178
+2853,712,text,0-WAY,13,39,38,1,4,0,0x216c8,178
+2854,712,helper,text_printf_msg|1746,13,,,,,,0x102f61c,178
+2855,712,text,COMBO,13,39,44,1,4,0,0x216c8,178
+2856,712,helper,text_printf_msg|1747,13,,,,,,0x102f6c8,178
+2857,712,text,0 COMBOS,13,39,44,1,4,0,0x216c8,178
+2858,712,helper,text_draw_msg_page|1481,13,,,,,,0x1010854,178
+2859,712,text,AUTOBOTS ROLL OUT,13,84,8,1,2,0,0x215f8,178
+2860,712,helper,text_printf_msg|1482,13,,,,,,0x101090c,178
+2861,712,text,"NEXT SHOT = 500,000",13,84,23,1,2,0,0x216c8,178
+2862,712,helper,text_printf_msg|1483,13,,,,,,0x1010934,178
+2863,712,text,SUPER = 00,13,84,29,1,2,0,0x216c8,178
+2864,716,helper,text_printf_msg|1282,15,,,,,,0x102f2e8,179
+2865,716,text,00,15,38,36,0,4,8449936,0x216c8,179
+2866,716,helper,text_printf_msg|1282,15,,,,,,0x102f368,179
+2867,716,text,00,15,38,5,0,4,0,0x216c8,179
+2868,716,helper,text_printf_msg|1745,15,,,,,,0x102f5a4,179
+2869,716,text,0-WAY,15,39,38,1,4,0,0x216c8,179
+2870,716,helper,text_printf_msg|1746,15,,,,,,0x102f61c,179
+2871,716,text,COMBO,15,39,44,1,4,0,0x216c8,179
+2872,716,helper,text_printf_msg|1747,15,,,,,,0x102f6c8,179
+2873,716,text,0 COMBOS,15,39,44,1,4,0,0x216c8,179
+2874,716,helper,text_draw_msg_page|1481,15,,,,,,0x1010854,179
+2875,716,text,AUTOBOTS ROLL OUT,15,84,8,1,2,0,0x215f8,179
+2876,716,helper,text_printf_msg|1482,15,,,,,,0x101090c,179
+2877,716,text,"NEXT SHOT = 500,000",15,84,23,1,2,0,0x216c8,179
+2878,716,helper,text_printf_msg|1483,15,,,,,,0x1010934,179
+2879,716,text,SUPER = 00,15,84,29,1,2,0,0x216c8,179
+2880,720,helper,text_printf_msg|1282,17,,,,,,0x102f2e8,180
+2881,720,text,00,17,38,36,0,4,8449936,0x216c8,180
+2882,720,helper,text_printf_msg|1282,17,,,,,,0x102f368,180
+2883,720,text,00,17,38,5,0,4,0,0x216c8,180
+2884,720,helper,text_printf_msg|1745,17,,,,,,0x102f5a4,180
+2885,720,text,0-WAY,17,39,38,1,4,0,0x216c8,180
+2886,720,helper,text_printf_msg|1746,17,,,,,,0x102f61c,180
+2887,720,text,COMBO,17,39,44,1,4,0,0x216c8,180
+2888,720,helper,text_printf_msg|1747,17,,,,,,0x102f6c8,180
+2889,720,text,0 COMBOS,17,39,44,1,4,0,0x216c8,180
+2890,720,helper,text_draw_msg_page|1481,17,,,,,,0x1010854,180
+2891,720,text,AUTOBOTS ROLL OUT,17,84,8,1,2,0,0x215f8,180
+2892,720,helper,text_printf_msg|1482,17,,,,,,0x101090c,180
+2893,720,text,"NEXT SHOT = 500,000",17,84,23,1,2,0,0x216c8,180
+2894,720,helper,text_printf_msg|1483,17,,,,,,0x1010934,180
+2895,720,text,SUPER = 00,17,84,29,1,2,0,0x216c8,180
+2896,724,helper,text_printf_msg|1282,1,,,,,,0x102f2e8,181
+2897,724,text,00,1,38,36,0,4,8449936,0x216c8,181
+2898,724,helper,text_printf_msg|1282,1,,,,,,0x102f368,181
+2899,724,text,00,1,38,5,0,4,0,0x216c8,181
+2900,724,helper,text_printf_msg|1745,1,,,,,,0x102f5a4,181
+2901,724,text,0-WAY,1,39,38,1,4,0,0x216c8,181
+2902,724,helper,text_printf_msg|1746,1,,,,,,0x102f61c,181
+2903,724,text,COMBO,1,39,44,1,4,0,0x216c8,181
+2904,724,helper,text_printf_msg|1747,1,,,,,,0x102f6c8,181
+2905,724,text,0 COMBOS,1,39,44,1,4,0,0x216c8,181
+2906,724,helper,text_draw_msg_page|1481,1,,,,,,0x1010854,181
+2907,724,text,AUTOBOTS ROLL OUT,1,84,8,1,2,0,0x215f8,181
+2908,724,helper,text_printf_msg|1482,1,,,,,,0x101090c,181
+2909,724,text,"NEXT SHOT = 500,000",1,84,23,1,2,0,0x216c8,181
+2910,724,helper,text_printf_msg|1483,1,,,,,,0x1010934,181
+2911,724,text,SUPER = 00,1,84,29,1,2,0,0x216c8,181
+2912,728,helper,text_printf_msg|1282,3,,,,,,0x102f2e8,182
+2913,728,text,00,3,38,36,0,4,8449936,0x216c8,182
+2914,728,helper,text_printf_msg|1282,3,,,,,,0x102f368,182
+2915,728,text,00,3,38,5,0,4,0,0x216c8,182
+2916,728,helper,text_printf_msg|1745,3,,,,,,0x102f5a4,182
+2917,728,text,0-WAY,3,39,38,1,4,0,0x216c8,182
+2918,728,helper,text_printf_msg|1746,3,,,,,,0x102f61c,182
+2919,728,text,COMBO,3,39,44,1,4,0,0x216c8,182
+2920,728,helper,text_printf_msg|1747,3,,,,,,0x102f6c8,182
+2921,728,text,0 COMBOS,3,39,44,1,4,0,0x216c8,182
+2922,728,helper,text_draw_msg_page|1481,3,,,,,,0x1010854,182
+2923,728,text,AUTOBOTS ROLL OUT,3,84,8,1,2,0,0x215f8,182
+2924,728,helper,text_printf_msg|1482,3,,,,,,0x101090c,182
+2925,728,text,"NEXT SHOT = 500,000",3,84,23,1,2,0,0x216c8,182
+2926,728,helper,text_printf_msg|1483,3,,,,,,0x1010934,182
+2927,728,text,SUPER = 00,3,84,29,1,2,0,0x216c8,182
+2928,732,helper,text_printf_msg|1282,5,,,,,,0x102f2e8,183
+2929,732,text,00,5,38,36,0,4,8449936,0x216c8,183
+2930,732,helper,text_printf_msg|1282,5,,,,,,0x102f368,183
+2931,732,text,00,5,38,5,0,4,0,0x216c8,183
+2932,732,helper,text_printf_msg|1745,5,,,,,,0x102f5a4,183
+2933,732,text,0-WAY,5,39,38,1,4,0,0x216c8,183
+2934,732,helper,text_printf_msg|1746,5,,,,,,0x102f61c,183
+2935,732,text,COMBO,5,39,44,1,4,0,0x216c8,183
+2936,732,helper,text_printf_msg|1747,5,,,,,,0x102f6c8,183
+2937,732,text,0 COMBOS,5,39,44,1,4,0,0x216c8,183
+2938,732,helper,text_draw_msg_page|1481,5,,,,,,0x1010854,183
+2939,732,text,AUTOBOTS ROLL OUT,5,84,8,1,2,0,0x215f8,183
+2940,732,helper,text_printf_msg|1482,5,,,,,,0x101090c,183
+2941,732,text,"NEXT SHOT = 500,000",5,84,23,1,2,0,0x216c8,183
+2942,732,helper,text_printf_msg|1483,5,,,,,,0x1010934,183
+2943,732,text,SUPER = 00,5,84,29,1,2,0,0x216c8,183
+2944,736,helper,text_printf_msg|1282,7,,,,,,0x102f2e8,184
+2945,736,text,00,7,38,36,0,4,8449936,0x216c8,184
+2946,736,helper,text_printf_msg|1282,7,,,,,,0x102f368,184
+2947,736,text,00,7,38,5,0,4,0,0x216c8,184
+2948,736,helper,text_printf_msg|1745,7,,,,,,0x102f5a4,184
+2949,736,text,0-WAY,7,39,38,1,4,0,0x216c8,184
+2950,736,helper,text_printf_msg|1746,7,,,,,,0x102f61c,184
+2951,736,text,COMBO,7,39,44,1,4,0,0x216c8,184
+2952,736,helper,text_printf_msg|1747,7,,,,,,0x102f6c8,184
+2953,736,text,0 COMBOS,7,39,44,1,4,0,0x216c8,184
+2954,736,helper,text_draw_msg_page|1481,7,,,,,,0x1010854,184
+2955,736,text,AUTOBOTS ROLL OUT,7,84,8,1,2,0,0x215f8,184
+2956,736,helper,text_printf_msg|1482,7,,,,,,0x101090c,184
+2957,736,text,"NEXT SHOT = 500,000",7,84,23,1,2,0,0x216c8,184
+2958,736,helper,text_printf_msg|1483,7,,,,,,0x1010934,184
+2959,736,text,SUPER = 00,7,84,29,1,2,0,0x216c8,184
+2960,740,helper,text_printf_msg|1282,9,,,,,,0x102f2e8,185
+2961,740,text,00,9,38,36,0,4,8449936,0x216c8,185
+2962,740,helper,text_printf_msg|1282,9,,,,,,0x102f368,185
+2963,740,text,00,9,38,5,0,4,0,0x216c8,185
+2964,740,helper,text_printf_msg|1745,9,,,,,,0x102f5a4,185
+2965,740,text,0-WAY,9,39,38,1,4,0,0x216c8,185
+2966,740,helper,text_printf_msg|1746,9,,,,,,0x102f61c,185
+2967,740,text,COMBO,9,39,44,1,4,0,0x216c8,185
+2968,740,helper,text_printf_msg|1747,9,,,,,,0x102f6c8,185
+2969,740,text,0 COMBOS,9,39,44,1,4,0,0x216c8,185
+2970,740,helper,text_draw_msg_page|1481,9,,,,,,0x1010854,185
+2971,740,text,AUTOBOTS ROLL OUT,9,84,8,1,2,0,0x215f8,185
+2972,740,helper,text_printf_msg|1482,9,,,,,,0x101090c,185
+2973,740,text,"NEXT SHOT = 500,000",9,84,23,1,2,0,0x216c8,185
+2974,740,helper,text_printf_msg|1483,9,,,,,,0x1010934,185
+2975,740,text,SUPER = 00,9,84,29,1,2,0,0x216c8,185
+2976,744,helper,text_printf_msg|1282,11,,,,,,0x102f2e8,186
+2977,744,text,00,11,38,36,0,4,8449936,0x216c8,186
+2978,744,helper,text_printf_msg|1282,11,,,,,,0x102f368,186
+2979,744,text,00,11,38,5,0,4,0,0x216c8,186
+2980,744,helper,text_printf_msg|1745,11,,,,,,0x102f5a4,186
+2981,744,text,0-WAY,11,39,38,1,4,0,0x216c8,186
+2982,744,helper,text_printf_msg|1746,11,,,,,,0x102f61c,186
+2983,744,text,COMBO,11,39,44,1,4,0,0x216c8,186
+2984,744,helper,text_printf_msg|1747,11,,,,,,0x102f6c8,186
+2985,744,text,0 COMBOS,11,39,44,1,4,0,0x216c8,186
+2986,744,helper,text_draw_msg_page|1481,11,,,,,,0x1010854,186
+2987,744,text,AUTOBOTS ROLL OUT,11,84,8,1,2,0,0x215f8,186
+2988,744,helper,text_printf_msg|1482,11,,,,,,0x101090c,186
+2989,744,text,"NEXT SHOT = 500,000",11,84,23,1,2,0,0x216c8,186
+2990,744,helper,text_printf_msg|1483,11,,,,,,0x1010934,186
+2991,744,text,SUPER = 00,11,84,29,1,2,0,0x216c8,186
+2992,748,helper,text_printf_msg|1282,13,,,,,,0x102f2e8,187
+2993,748,text,00,13,38,36,0,4,8449936,0x216c8,187
+2994,748,helper,text_printf_msg|1282,13,,,,,,0x102f368,187
+2995,748,text,00,13,38,5,0,4,0,0x216c8,187
+2996,748,helper,text_printf_msg|1745,13,,,,,,0x102f5a4,187
+2997,748,text,0-WAY,13,39,38,1,4,0,0x216c8,187
+2998,748,helper,text_printf_msg|1746,13,,,,,,0x102f61c,187
+2999,748,text,COMBO,13,39,44,1,4,0,0x216c8,187

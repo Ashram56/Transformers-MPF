@@ -1,7 +1,7 @@
 #show_version=6
-# ROM lamp effect (leff) 59, captured in the emulator (tools/emu/lfx.cpp). ends by itself after 4387 ms.
-# Colors: ffffff = on, 7f7f7f = second plane only (dim / blink phase), 000000 = off.
-- duration: 193ms
+# ROM lamp effect (leff) 59, from the ROM code run in Unicorn (replay, tools/replay/leff_replay.py). ends by itself after 4352 ms.
+# Colors: ffffff = on (both planes), 7f7f7f = one plane only (dim), 000000 = off. 16 ms per tick (inferred). Coils: coil_pulse 0x5e20 / coil_pulse_fn 0x5e70 calls of the effect (ms = 2nd argument).
+- duration: 192ms
   coils:
     c_flash_left_ramp:
       action: pulse
@@ -9,7 +9,7 @@
     c_flash_right_ramp:
       action: pulse
       pulse_ms: 32
-- duration: 193ms
+- duration: 192ms
   coils:
     c_flash_left_ramp:
       action: pulse
@@ -17,7 +17,7 @@
     c_flash_right_ramp:
       action: pulse
       pulse_ms: 32
-- duration: 193ms
+- duration: 192ms
   coils:
     c_flash_left_ramp:
       action: pulse
@@ -25,7 +25,7 @@
     c_flash_right_ramp:
       action: pulse
       pulse_ms: 32
-- duration: 193ms
+- duration: 192ms
   coils:
     c_flash_left_ramp:
       action: pulse
@@ -33,7 +33,7 @@
     c_flash_right_ramp:
       action: pulse
       pulse_ms: 32
-- duration: 113ms
+- duration: 112ms
   coils:
     c_flash_decepticon:
       action: pulse
@@ -57,13 +57,11 @@
     c_flash_right_ramp:
       action: pulse
       pulse_ms: 64
-- duration: 1ms
+- duration: 112ms
   coils:
     c_flash_center_lane_arrow:
       action: pulse
       pulse_ms: 64
-- duration: 112ms
-  coils:
     c_flash_slingshot_left:
       action: pulse
       pulse_ms: 64
@@ -75,7 +73,7 @@
     c_flash_slingshot_right:
       action: pulse
       pulse_ms: 64
-- duration: 114ms
+- duration: 112ms
   coils:
     c_flash_decepticon:
       action: pulse
@@ -99,97 +97,7 @@
     c_flash_pop_bumper:
       action: pulse
       pulse_ms: 64
-- duration: 113ms
-  coils:
-    c_flash_center_lane_arrow:
-      action: pulse
-      pulse_ms: 64
-    c_flash_right_ramp:
-      action: pulse
-      pulse_ms: 64
-- duration: 113ms
-  coils:
-    c_flash_slingshot_left:
-      action: pulse
-      pulse_ms: 64
-    c_flash_slingshot_right:
-      action: pulse
-      pulse_ms: 64
-- duration: 113ms
-  coils:
-    c_flash_megatron:
-      action: pulse
-      pulse_ms: 64
-    c_flash_optimus_prime:
-      action: pulse
-      pulse_ms: 64
 - duration: 112ms
-  coils:
-    c_flash_decepticon:
-      action: pulse
-      pulse_ms: 64
-    c_flash_left_ramp:
-      action: pulse
-      pulse_ms: 64
-- duration: 1ms
-  coils:
-    c_flash_right_side:
-      action: pulse
-      pulse_ms: 64
-- duration: 112ms
-  coils:
-    c_flash_bumblebee:
-      action: pulse
-      pulse_ms: 64
-- duration: 112ms
-  coils:
-    c_flash_pop_bumper:
-      action: pulse
-      pulse_ms: 64
-    c_flash_right_ramp:
-      action: pulse
-      pulse_ms: 64
-- duration: 114ms
-  coils:
-    c_flash_center_lane_arrow:
-      action: pulse
-      pulse_ms: 64
-    c_flash_slingshot_left:
-      action: pulse
-      pulse_ms: 64
-- duration: 112ms
-  coils:
-    c_flash_megatron:
-      action: pulse
-      pulse_ms: 64
-    c_flash_slingshot_right:
-      action: pulse
-      pulse_ms: 64
-- duration: 113ms
-  coils:
-    c_flash_decepticon:
-      action: pulse
-      pulse_ms: 64
-    c_flash_optimus_prime:
-      action: pulse
-      pulse_ms: 64
-- duration: 113ms
-  coils:
-    c_flash_left_ramp:
-      action: pulse
-      pulse_ms: 64
-    c_flash_right_side:
-      action: pulse
-      pulse_ms: 64
-- duration: 112ms
-  coils:
-    c_flash_bumblebee:
-      action: pulse
-      pulse_ms: 64
-    c_flash_pop_bumper:
-      action: pulse
-      pulse_ms: 64
-- duration: 113ms
   coils:
     c_flash_center_lane_arrow:
       action: pulse
@@ -213,7 +121,7 @@
     c_flash_optimus_prime:
       action: pulse
       pulse_ms: 64
-- duration: 114ms
+- duration: 112ms
   coils:
     c_flash_decepticon:
       action: pulse
@@ -221,7 +129,7 @@
     c_flash_left_ramp:
       action: pulse
       pulse_ms: 64
-- duration: 113ms
+- duration: 112ms
   coils:
     c_flash_bumblebee:
       action: pulse
@@ -237,7 +145,7 @@
     c_flash_right_ramp:
       action: pulse
       pulse_ms: 64
-- duration: 113ms
+- duration: 112ms
   coils:
     c_flash_center_lane_arrow:
       action: pulse
@@ -253,7 +161,7 @@
     c_flash_slingshot_right:
       action: pulse
       pulse_ms: 64
-- duration: 113ms
+- duration: 112ms
   coils:
     c_flash_decepticon:
       action: pulse
@@ -261,7 +169,7 @@
     c_flash_optimus_prime:
       action: pulse
       pulse_ms: 64
-- duration: 113ms
+- duration: 112ms
   coils:
     c_flash_left_ramp:
       action: pulse
@@ -285,7 +193,95 @@
     c_flash_right_ramp:
       action: pulse
       pulse_ms: 64
-- duration: 124ms
+- duration: 112ms
+  coils:
+    c_flash_slingshot_left:
+      action: pulse
+      pulse_ms: 64
+    c_flash_slingshot_right:
+      action: pulse
+      pulse_ms: 64
+- duration: 112ms
+  coils:
+    c_flash_megatron:
+      action: pulse
+      pulse_ms: 64
+    c_flash_optimus_prime:
+      action: pulse
+      pulse_ms: 64
+- duration: 112ms
+  coils:
+    c_flash_decepticon:
+      action: pulse
+      pulse_ms: 64
+    c_flash_left_ramp:
+      action: pulse
+      pulse_ms: 64
+- duration: 112ms
+  coils:
+    c_flash_bumblebee:
+      action: pulse
+      pulse_ms: 64
+    c_flash_right_side:
+      action: pulse
+      pulse_ms: 64
+- duration: 112ms
+  coils:
+    c_flash_pop_bumper:
+      action: pulse
+      pulse_ms: 64
+    c_flash_right_ramp:
+      action: pulse
+      pulse_ms: 64
+- duration: 112ms
+  coils:
+    c_flash_center_lane_arrow:
+      action: pulse
+      pulse_ms: 64
+    c_flash_slingshot_left:
+      action: pulse
+      pulse_ms: 64
+- duration: 112ms
+  coils:
+    c_flash_megatron:
+      action: pulse
+      pulse_ms: 64
+    c_flash_slingshot_right:
+      action: pulse
+      pulse_ms: 64
+- duration: 112ms
+  coils:
+    c_flash_decepticon:
+      action: pulse
+      pulse_ms: 64
+    c_flash_optimus_prime:
+      action: pulse
+      pulse_ms: 64
+- duration: 112ms
+  coils:
+    c_flash_left_ramp:
+      action: pulse
+      pulse_ms: 64
+    c_flash_right_side:
+      action: pulse
+      pulse_ms: 64
+- duration: 112ms
+  coils:
+    c_flash_bumblebee:
+      action: pulse
+      pulse_ms: 64
+    c_flash_pop_bumper:
+      action: pulse
+      pulse_ms: 64
+- duration: 112ms
+  coils:
+    c_flash_center_lane_arrow:
+      action: pulse
+      pulse_ms: 64
+    c_flash_right_ramp:
+      action: pulse
+      pulse_ms: 64
+- duration: 112ms
   coils:
     c_flash_slingshot_left:
       action: pulse

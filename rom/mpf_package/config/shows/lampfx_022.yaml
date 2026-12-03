@@ -1,27 +1,12 @@
 #show_version=6
-# ROM lamp effect (leff) 22, captured in the emulator (tools/emu/lfx.cpp). ends by itself after 562 ms.
-# Colors: ffffff = on, 7f7f7f = second plane only (dim / blink phase), 000000 = off.
+# ROM lamp effect (leff) 22, from the ROM code run in Unicorn (replay, tools/replay/leff_replay.py). ends by itself after 544 ms.
+# Colors: ffffff = on (both planes), 7f7f7f = one plane only (dim), 000000 = off. 16 ms per tick (inferred). Coils: coil_pulse 0x5e20 / coil_pulse_fn 0x5e70 calls of the effect (ms = 2nd argument).
 - duration: 32ms
   coils:
     c_flash_allspark:
       action: pulse
       pulse_ms: 100
-- duration: 33ms
-  coils:
-    c_flash_allspark:
-      action: pulse
-      pulse_ms: 100
 - duration: 32ms
-  coils:
-    c_flash_allspark:
-      action: pulse
-      pulse_ms: 100
-- duration: 33ms
-  coils:
-    c_flash_allspark:
-      action: pulse
-      pulse_ms: 100
-- duration: 33ms
   coils:
     c_flash_allspark:
       action: pulse
@@ -36,7 +21,7 @@
     c_flash_allspark:
       action: pulse
       pulse_ms: 100
-- duration: 33ms
+- duration: 32ms
   coils:
     c_flash_allspark:
       action: pulse
@@ -46,7 +31,7 @@
     c_flash_allspark:
       action: pulse
       pulse_ms: 100
-- duration: 33ms
+- duration: 32ms
   coils:
     c_flash_allspark:
       action: pulse
@@ -56,7 +41,7 @@
     c_flash_allspark:
       action: pulse
       pulse_ms: 100
-- duration: 33ms
+- duration: 32ms
   coils:
     c_flash_allspark:
       action: pulse
@@ -66,12 +51,7 @@
     c_flash_allspark:
       action: pulse
       pulse_ms: 100
-- duration: 33ms
-  coils:
-    c_flash_allspark:
-      action: pulse
-      pulse_ms: 100
-- duration: 33ms
+- duration: 32ms
   coils:
     c_flash_allspark:
       action: pulse
@@ -81,7 +61,27 @@
     c_flash_allspark:
       action: pulse
       pulse_ms: 100
-- duration: 42ms
+- duration: 32ms
+  coils:
+    c_flash_allspark:
+      action: pulse
+      pulse_ms: 100
+- duration: 32ms
+  coils:
+    c_flash_allspark:
+      action: pulse
+      pulse_ms: 100
+- duration: 32ms
+  coils:
+    c_flash_allspark:
+      action: pulse
+      pulse_ms: 100
+- duration: 32ms
+  coils:
+    c_flash_allspark:
+      action: pulse
+      pulse_ms: 100
+- duration: 32ms
   coils:
     c_flash_allspark:
       action: pulse

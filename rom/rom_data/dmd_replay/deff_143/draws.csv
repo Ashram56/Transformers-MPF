@@ -1,0 +1,3001 @@
+seq,tick,kind,arg,page,x,y,p5,p6,p7,caller,flips_before
+0,0,helper,text_draw_msg_page|1737,1,,,,,,0x1026f04,0
+1,0,text,OPTIMUS BATTLE!,1,84,6,1,2,0,0x215f8,0
+2,0,helper,text_draw_msg_page|1738,1,,,,,,0x1026f28,0
+3,0,text,SHOOT OPTIMUS,1,84,31,1,2,0,0x215f8,0
+4,0,helper,text_printf_msg|1282,2,,,,,,0x102f2e8,0
+5,0,text,00,2,38,36,0,4,8449932,0x216c8,0
+6,0,helper,text_printf_msg|1282,2,,,,,,0x102f368,0
+7,0,text,00,2,38,5,0,4,0,0x216c8,0
+8,0,helper,text_printf_msg|1745,2,,,,,,0x102f5a4,0
+9,0,text,0-WAY,2,39,38,1,4,0,0x216c8,0
+10,0,helper,text_printf_msg|1746,2,,,,,,0x102f61c,0
+11,0,text,COMBO,2,39,44,1,4,0,0x216c8,0
+12,0,helper,text_printf_msg|1747,2,,,,,,0x102f6c8,0
+13,0,text,0 COMBOS,2,39,44,1,4,0,0x216c8,0
+14,1,helper,text_draw_msg_page|1737,3,,,,,,0x1026f04,1
+15,1,text,OPTIMUS BATTLE!,3,84,6,1,2,0,0x215f8,1
+16,1,helper,text_draw_msg_page|1738,3,,,,,,0x1026f28,1
+17,1,text,SHOOT OPTIMUS,3,84,31,1,2,0,0x215f8,1
+18,1,helper,text_printf_msg|1282,4,,,,,,0x102f2e8,1
+19,1,text,00,4,38,36,0,4,8449932,0x216c8,1
+20,1,helper,text_printf_msg|1282,4,,,,,,0x102f368,1
+21,1,text,00,4,38,5,0,4,0,0x216c8,1
+22,1,helper,text_printf_msg|1745,4,,,,,,0x102f5a4,1
+23,1,text,0-WAY,4,39,38,1,4,0,0x216c8,1
+24,1,helper,text_printf_msg|1746,4,,,,,,0x102f61c,1
+25,1,text,COMBO,4,39,44,1,4,0,0x216c8,1
+26,1,helper,text_printf_msg|1747,4,,,,,,0x102f6c8,1
+27,1,text,0 COMBOS,4,39,44,1,4,0,0x216c8,1
+28,2,helper,text_draw_msg_page|1737,5,,,,,,0x1026f04,2
+29,2,text,OPTIMUS BATTLE!,5,84,6,1,2,0,0x215f8,2
+30,2,helper,text_draw_msg_page|1738,5,,,,,,0x1026f28,2
+31,2,text,SHOOT OPTIMUS,5,84,31,1,2,0,0x215f8,2
+32,2,helper,text_printf_msg|1282,6,,,,,,0x102f2e8,2
+33,2,text,00,6,38,36,0,4,8449932,0x216c8,2
+34,2,helper,text_printf_msg|1282,6,,,,,,0x102f368,2
+35,2,text,00,6,38,5,0,4,0,0x216c8,2
+36,2,helper,text_printf_msg|1745,6,,,,,,0x102f5a4,2
+37,2,text,0-WAY,6,39,38,1,4,0,0x216c8,2
+38,2,helper,text_printf_msg|1746,6,,,,,,0x102f61c,2
+39,2,text,COMBO,6,39,44,1,4,0,0x216c8,2
+40,2,helper,text_printf_msg|1747,6,,,,,,0x102f6c8,2
+41,2,text,0 COMBOS,6,39,44,1,4,0,0x216c8,2
+42,3,helper,text_draw_msg_page|1737,7,,,,,,0x1026f04,3
+43,3,text,OPTIMUS BATTLE!,7,84,6,1,2,0,0x215f8,3
+44,3,helper,text_draw_msg_page|1738,7,,,,,,0x1026f28,3
+45,3,text,SHOOT OPTIMUS,7,84,31,1,2,0,0x215f8,3
+46,3,helper,text_printf_msg|1282,8,,,,,,0x102f2e8,3
+47,3,text,00,8,38,36,0,4,8449932,0x216c8,3
+48,3,helper,text_printf_msg|1282,8,,,,,,0x102f368,3
+49,3,text,00,8,38,5,0,4,0,0x216c8,3
+50,3,helper,text_printf_msg|1745,8,,,,,,0x102f5a4,3
+51,3,text,0-WAY,8,39,38,1,4,0,0x216c8,3
+52,3,helper,text_printf_msg|1746,8,,,,,,0x102f61c,3
+53,3,text,COMBO,8,39,44,1,4,0,0x216c8,3
+54,3,helper,text_printf_msg|1747,8,,,,,,0x102f6c8,3
+55,3,text,0 COMBOS,8,39,44,1,4,0,0x216c8,3
+56,4,helper,text_draw_msg_page|1737,9,,,,,,0x1026f04,4
+57,4,text,OPTIMUS BATTLE!,9,84,6,1,2,0,0x215f8,4
+58,4,helper,text_draw_msg_page|1738,9,,,,,,0x1026f28,4
+59,4,text,SHOOT OPTIMUS,9,84,31,1,2,0,0x215f8,4
+60,4,helper,text_printf_msg|1282,10,,,,,,0x102f2e8,4
+61,4,text,00,10,38,36,0,4,8449932,0x216c8,4
+62,4,helper,text_printf_msg|1282,10,,,,,,0x102f368,4
+63,4,text,00,10,38,5,0,4,0,0x216c8,4
+64,4,helper,text_printf_msg|1745,10,,,,,,0x102f5a4,4
+65,4,text,0-WAY,10,39,38,1,4,0,0x216c8,4
+66,4,helper,text_printf_msg|1746,10,,,,,,0x102f61c,4
+67,4,text,COMBO,10,39,44,1,4,0,0x216c8,4
+68,4,helper,text_printf_msg|1747,10,,,,,,0x102f6c8,4
+69,4,text,0 COMBOS,10,39,44,1,4,0,0x216c8,4
+70,5,helper,text_draw_msg_page|1737,11,,,,,,0x1026f04,5
+71,5,text,OPTIMUS BATTLE!,11,84,6,1,2,0,0x215f8,5
+72,5,helper,text_draw_msg_page|1738,11,,,,,,0x1026f28,5
+73,5,text,SHOOT OPTIMUS,11,84,31,1,2,0,0x215f8,5
+74,5,helper,text_printf_msg|1282,12,,,,,,0x102f2e8,5
+75,5,text,00,12,38,36,0,4,8449932,0x216c8,5
+76,5,helper,text_printf_msg|1282,12,,,,,,0x102f368,5
+77,5,text,00,12,38,5,0,4,0,0x216c8,5
+78,5,helper,text_printf_msg|1745,12,,,,,,0x102f5a4,5
+79,5,text,0-WAY,12,39,38,1,4,0,0x216c8,5
+80,5,helper,text_printf_msg|1746,12,,,,,,0x102f61c,5
+81,5,text,COMBO,12,39,44,1,4,0,0x216c8,5
+82,5,helper,text_printf_msg|1747,12,,,,,,0x102f6c8,5
+83,5,text,0 COMBOS,12,39,44,1,4,0,0x216c8,5
+84,6,helper,text_draw_msg_page|1737,13,,,,,,0x1026f04,6
+85,6,text,OPTIMUS BATTLE!,13,84,6,1,2,0,0x215f8,6
+86,6,helper,text_draw_msg_page|1738,13,,,,,,0x1026f28,6
+87,6,text,SHOOT OPTIMUS,13,84,31,1,2,0,0x215f8,6
+88,6,helper,text_printf_msg|1282,14,,,,,,0x102f2e8,6
+89,6,text,00,14,38,36,0,4,8449932,0x216c8,6
+90,6,helper,text_printf_msg|1282,14,,,,,,0x102f368,6
+91,6,text,00,14,38,5,0,4,0,0x216c8,6
+92,6,helper,text_printf_msg|1745,14,,,,,,0x102f5a4,6
+93,6,text,0-WAY,14,39,38,1,4,0,0x216c8,6
+94,6,helper,text_printf_msg|1746,14,,,,,,0x102f61c,6
+95,6,text,COMBO,14,39,44,1,4,0,0x216c8,6
+96,6,helper,text_printf_msg|1747,14,,,,,,0x102f6c8,6
+97,6,text,0 COMBOS,14,39,44,1,4,0,0x216c8,6
+98,7,helper,text_draw_msg_page|1737,15,,,,,,0x1026f04,7
+99,7,text,OPTIMUS BATTLE!,15,84,6,1,2,0,0x215f8,7
+100,7,helper,text_draw_msg_page|1738,15,,,,,,0x1026f28,7
+101,7,text,SHOOT OPTIMUS,15,84,31,1,2,0,0x215f8,7
+102,7,helper,text_printf_msg|1282,16,,,,,,0x102f2e8,7
+103,7,text,00,16,38,36,0,4,8449932,0x216c8,7
+104,7,helper,text_printf_msg|1282,16,,,,,,0x102f368,7
+105,7,text,00,16,38,5,0,4,0,0x216c8,7
+106,7,helper,text_printf_msg|1745,16,,,,,,0x102f5a4,7
+107,7,text,0-WAY,16,39,38,1,4,0,0x216c8,7
+108,7,helper,text_printf_msg|1746,16,,,,,,0x102f61c,7
+109,7,text,COMBO,16,39,44,1,4,0,0x216c8,7
+110,7,helper,text_printf_msg|1747,16,,,,,,0x102f6c8,7
+111,7,text,0 COMBOS,16,39,44,1,4,0,0x216c8,7
+112,8,helper,text_draw_msg_page|1737,17,,,,,,0x1026f04,8
+113,8,text,OPTIMUS BATTLE!,17,84,6,1,2,0,0x215f8,8
+114,8,helper,text_draw_msg_page|1738,17,,,,,,0x1026f28,8
+115,8,text,SHOOT OPTIMUS,17,84,31,1,2,0,0x215f8,8
+116,8,helper,text_printf_msg|1282,0,,,,,,0x102f2e8,8
+117,8,text,00,0,38,36,0,4,8449932,0x216c8,8
+118,8,helper,text_printf_msg|1282,0,,,,,,0x102f368,8
+119,8,text,00,0,38,5,0,4,0,0x216c8,8
+120,8,helper,text_printf_msg|1745,0,,,,,,0x102f5a4,8
+121,8,text,0-WAY,0,39,38,1,4,0,0x216c8,8
+122,8,helper,text_printf_msg|1746,0,,,,,,0x102f61c,8
+123,8,text,COMBO,0,39,44,1,4,0,0x216c8,8
+124,8,helper,text_printf_msg|1747,0,,,,,,0x102f6c8,8
+125,8,text,0 COMBOS,0,39,44,1,4,0,0x216c8,8
+126,9,helper,text_draw_msg_page|1737,1,,,,,,0x1026f04,9
+127,9,text,OPTIMUS BATTLE!,1,84,6,1,2,0,0x215f8,9
+128,9,helper,text_draw_msg_page|1738,1,,,,,,0x1026f28,9
+129,9,text,SHOOT OPTIMUS,1,84,31,1,2,0,0x215f8,9
+130,9,helper,text_printf_msg|1282,2,,,,,,0x102f2e8,9
+131,9,text,00,2,38,36,0,4,8449932,0x216c8,9
+132,9,helper,text_printf_msg|1282,2,,,,,,0x102f368,9
+133,9,text,00,2,38,5,0,4,0,0x216c8,9
+134,9,helper,text_printf_msg|1745,2,,,,,,0x102f5a4,9
+135,9,text,0-WAY,2,39,38,1,4,0,0x216c8,9
+136,9,helper,text_printf_msg|1746,2,,,,,,0x102f61c,9
+137,9,text,COMBO,2,39,44,1,4,0,0x216c8,9
+138,9,helper,text_printf_msg|1747,2,,,,,,0x102f6c8,9
+139,9,text,0 COMBOS,2,39,44,1,4,0,0x216c8,9
+140,10,helper,text_draw_msg_page|1737,3,,,,,,0x1026f04,10
+141,10,text,OPTIMUS BATTLE!,3,84,6,1,2,0,0x215f8,10
+142,10,helper,text_draw_msg_page|1738,3,,,,,,0x1026f28,10
+143,10,text,SHOOT OPTIMUS,3,84,31,1,2,0,0x215f8,10
+144,10,helper,text_printf_msg|1282,4,,,,,,0x102f2e8,10
+145,10,text,00,4,38,36,0,4,8449932,0x216c8,10
+146,10,helper,text_printf_msg|1282,4,,,,,,0x102f368,10
+147,10,text,00,4,38,5,0,4,0,0x216c8,10
+148,10,helper,text_printf_msg|1745,4,,,,,,0x102f5a4,10
+149,10,text,0-WAY,4,39,38,1,4,0,0x216c8,10
+150,10,helper,text_printf_msg|1746,4,,,,,,0x102f61c,10
+151,10,text,COMBO,4,39,44,1,4,0,0x216c8,10
+152,10,helper,text_printf_msg|1747,4,,,,,,0x102f6c8,10
+153,10,text,0 COMBOS,4,39,44,1,4,0,0x216c8,10
+154,11,helper,text_draw_msg_page|1737,5,,,,,,0x1026f04,11
+155,11,text,OPTIMUS BATTLE!,5,84,6,1,2,0,0x215f8,11
+156,11,helper,text_draw_msg_page|1738,5,,,,,,0x1026f28,11
+157,11,text,SHOOT OPTIMUS,5,84,31,1,2,0,0x215f8,11
+158,11,helper,text_printf_msg|1282,6,,,,,,0x102f2e8,11
+159,11,text,00,6,38,36,0,4,8449932,0x216c8,11
+160,11,helper,text_printf_msg|1282,6,,,,,,0x102f368,11
+161,11,text,00,6,38,5,0,4,0,0x216c8,11
+162,11,helper,text_printf_msg|1745,6,,,,,,0x102f5a4,11
+163,11,text,0-WAY,6,39,38,1,4,0,0x216c8,11
+164,11,helper,text_printf_msg|1746,6,,,,,,0x102f61c,11
+165,11,text,COMBO,6,39,44,1,4,0,0x216c8,11
+166,11,helper,text_printf_msg|1747,6,,,,,,0x102f6c8,11
+167,11,text,0 COMBOS,6,39,44,1,4,0,0x216c8,11
+168,12,helper,text_draw_msg_page|1737,7,,,,,,0x1026f04,12
+169,12,text,OPTIMUS BATTLE!,7,84,6,1,2,0,0x215f8,12
+170,12,helper,text_draw_msg_page|1738,7,,,,,,0x1026f28,12
+171,12,text,SHOOT OPTIMUS,7,84,31,1,2,0,0x215f8,12
+172,12,helper,text_printf_msg|1282,8,,,,,,0x102f2e8,12
+173,12,text,00,8,38,36,0,4,8449932,0x216c8,12
+174,12,helper,text_printf_msg|1282,8,,,,,,0x102f368,12
+175,12,text,00,8,38,5,0,4,0,0x216c8,12
+176,12,helper,text_printf_msg|1745,8,,,,,,0x102f5a4,12
+177,12,text,0-WAY,8,39,38,1,4,0,0x216c8,12
+178,12,helper,text_printf_msg|1746,8,,,,,,0x102f61c,12
+179,12,text,COMBO,8,39,44,1,4,0,0x216c8,12
+180,12,helper,text_printf_msg|1747,8,,,,,,0x102f6c8,12
+181,12,text,0 COMBOS,8,39,44,1,4,0,0x216c8,12
+182,13,helper,text_draw_msg_page|1737,9,,,,,,0x1026f04,13
+183,13,text,OPTIMUS BATTLE!,9,84,6,1,2,0,0x215f8,13
+184,13,helper,text_draw_msg_page|1738,9,,,,,,0x1026f28,13
+185,13,text,SHOOT OPTIMUS,9,84,31,1,2,0,0x215f8,13
+186,13,helper,text_printf_msg|1282,10,,,,,,0x102f2e8,13
+187,13,text,00,10,38,36,0,4,8449932,0x216c8,13
+188,13,helper,text_printf_msg|1282,10,,,,,,0x102f368,13
+189,13,text,00,10,38,5,0,4,0,0x216c8,13
+190,13,helper,text_printf_msg|1745,10,,,,,,0x102f5a4,13
+191,13,text,0-WAY,10,39,38,1,4,0,0x216c8,13
+192,13,helper,text_printf_msg|1746,10,,,,,,0x102f61c,13
+193,13,text,COMBO,10,39,44,1,4,0,0x216c8,13
+194,13,helper,text_printf_msg|1747,10,,,,,,0x102f6c8,13
+195,13,text,0 COMBOS,10,39,44,1,4,0,0x216c8,13
+196,14,helper,text_draw_msg_page|1737,11,,,,,,0x1026f04,14
+197,14,text,OPTIMUS BATTLE!,11,84,6,1,2,0,0x215f8,14
+198,14,helper,text_draw_msg_page|1738,11,,,,,,0x1026f28,14
+199,14,text,SHOOT OPTIMUS,11,84,31,1,2,0,0x215f8,14
+200,14,helper,text_printf_msg|1282,12,,,,,,0x102f2e8,14
+201,14,text,00,12,38,36,0,4,8449932,0x216c8,14
+202,14,helper,text_printf_msg|1282,12,,,,,,0x102f368,14
+203,14,text,00,12,38,5,0,4,0,0x216c8,14
+204,14,helper,text_printf_msg|1745,12,,,,,,0x102f5a4,14
+205,14,text,0-WAY,12,39,38,1,4,0,0x216c8,14
+206,14,helper,text_printf_msg|1746,12,,,,,,0x102f61c,14
+207,14,text,COMBO,12,39,44,1,4,0,0x216c8,14
+208,14,helper,text_printf_msg|1747,12,,,,,,0x102f6c8,14
+209,14,text,0 COMBOS,12,39,44,1,4,0,0x216c8,14
+210,15,helper,text_draw_msg_page|1737,13,,,,,,0x1026f04,15
+211,15,text,OPTIMUS BATTLE!,13,84,6,1,2,0,0x215f8,15
+212,15,helper,text_draw_msg_page|1738,13,,,,,,0x1026f28,15
+213,15,text,SHOOT OPTIMUS,13,84,31,1,2,0,0x215f8,15
+214,15,helper,text_printf_msg|1282,14,,,,,,0x102f2e8,15
+215,15,text,00,14,38,36,0,4,8449932,0x216c8,15
+216,15,helper,text_printf_msg|1282,14,,,,,,0x102f368,15
+217,15,text,00,14,38,5,0,4,0,0x216c8,15
+218,15,helper,text_printf_msg|1745,14,,,,,,0x102f5a4,15
+219,15,text,0-WAY,14,39,38,1,4,0,0x216c8,15
+220,15,helper,text_printf_msg|1746,14,,,,,,0x102f61c,15
+221,15,text,COMBO,14,39,44,1,4,0,0x216c8,15
+222,15,helper,text_printf_msg|1747,14,,,,,,0x102f6c8,15
+223,15,text,0 COMBOS,14,39,44,1,4,0,0x216c8,15
+224,16,helper,text_draw_msg_page|1737,15,,,,,,0x1026f04,16
+225,16,text,OPTIMUS BATTLE!,15,84,6,1,2,0,0x215f8,16
+226,16,helper,text_draw_msg_page|1738,15,,,,,,0x1026f28,16
+227,16,text,SHOOT OPTIMUS,15,84,31,1,2,0,0x215f8,16
+228,16,helper,text_printf_msg|1282,16,,,,,,0x102f2e8,16
+229,16,text,00,16,38,36,0,4,8449932,0x216c8,16
+230,16,helper,text_printf_msg|1282,16,,,,,,0x102f368,16
+231,16,text,00,16,38,5,0,4,0,0x216c8,16
+232,16,helper,text_printf_msg|1745,16,,,,,,0x102f5a4,16
+233,16,text,0-WAY,16,39,38,1,4,0,0x216c8,16
+234,16,helper,text_printf_msg|1746,16,,,,,,0x102f61c,16
+235,16,text,COMBO,16,39,44,1,4,0,0x216c8,16
+236,16,helper,text_printf_msg|1747,16,,,,,,0x102f6c8,16
+237,16,text,0 COMBOS,16,39,44,1,4,0,0x216c8,16
+238,17,helper,text_draw_msg_page|1737,17,,,,,,0x1026f04,17
+239,17,text,OPTIMUS BATTLE!,17,84,6,1,2,0,0x215f8,17
+240,17,helper,text_draw_msg_page|1738,17,,,,,,0x1026f28,17
+241,17,text,SHOOT OPTIMUS,17,84,31,1,2,0,0x215f8,17
+242,17,helper,text_printf_msg|1282,0,,,,,,0x102f2e8,17
+243,17,text,00,0,38,36,0,4,8449932,0x216c8,17
+244,17,helper,text_printf_msg|1282,0,,,,,,0x102f368,17
+245,17,text,00,0,38,5,0,4,0,0x216c8,17
+246,17,helper,text_printf_msg|1745,0,,,,,,0x102f5a4,17
+247,17,text,0-WAY,0,39,38,1,4,0,0x216c8,17
+248,17,helper,text_printf_msg|1746,0,,,,,,0x102f61c,17
+249,17,text,COMBO,0,39,44,1,4,0,0x216c8,17
+250,17,helper,text_printf_msg|1747,0,,,,,,0x102f6c8,17
+251,17,text,0 COMBOS,0,39,44,1,4,0,0x216c8,17
+252,18,helper,text_draw_msg_page|1737,1,,,,,,0x1026f04,18
+253,18,text,OPTIMUS BATTLE!,1,84,6,1,2,0,0x215f8,18
+254,18,helper,text_draw_msg_page|1738,1,,,,,,0x1026f28,18
+255,18,text,SHOOT OPTIMUS,1,84,31,1,2,0,0x215f8,18
+256,18,helper,text_printf_msg|1282,2,,,,,,0x102f2e8,18
+257,18,text,00,2,38,36,0,4,8449932,0x216c8,18
+258,18,helper,text_printf_msg|1282,2,,,,,,0x102f368,18
+259,18,text,00,2,38,5,0,4,0,0x216c8,18
+260,18,helper,text_printf_msg|1745,2,,,,,,0x102f5a4,18
+261,18,text,0-WAY,2,39,38,1,4,0,0x216c8,18
+262,18,helper,text_printf_msg|1746,2,,,,,,0x102f61c,18
+263,18,text,COMBO,2,39,44,1,4,0,0x216c8,18
+264,18,helper,text_printf_msg|1747,2,,,,,,0x102f6c8,18
+265,18,text,0 COMBOS,2,39,44,1,4,0,0x216c8,18
+266,19,helper,text_draw_msg_page|1737,3,,,,,,0x1026f04,19
+267,19,text,OPTIMUS BATTLE!,3,84,6,1,2,0,0x215f8,19
+268,19,helper,text_draw_msg_page|1738,3,,,,,,0x1026f28,19
+269,19,text,SHOOT OPTIMUS,3,84,31,1,2,0,0x215f8,19
+270,19,helper,text_printf_msg|1282,4,,,,,,0x102f2e8,19
+271,19,text,00,4,38,36,0,4,8449932,0x216c8,19
+272,19,helper,text_printf_msg|1282,4,,,,,,0x102f368,19
+273,19,text,00,4,38,5,0,4,0,0x216c8,19
+274,19,helper,text_printf_msg|1745,4,,,,,,0x102f5a4,19
+275,19,text,0-WAY,4,39,38,1,4,0,0x216c8,19
+276,19,helper,text_printf_msg|1746,4,,,,,,0x102f61c,19
+277,19,text,COMBO,4,39,44,1,4,0,0x216c8,19
+278,19,helper,text_printf_msg|1747,4,,,,,,0x102f6c8,19
+279,19,text,0 COMBOS,4,39,44,1,4,0,0x216c8,19
+280,20,helper,text_draw_msg_page|1737,5,,,,,,0x1026f04,20
+281,20,text,OPTIMUS BATTLE!,5,84,6,1,2,0,0x215f8,20
+282,20,helper,text_draw_msg_page|1738,5,,,,,,0x1026f28,20
+283,20,text,SHOOT OPTIMUS,5,84,31,1,2,0,0x215f8,20
+284,20,helper,text_printf_msg|1282,6,,,,,,0x102f2e8,20
+285,20,text,00,6,38,36,0,4,8449932,0x216c8,20
+286,20,helper,text_printf_msg|1282,6,,,,,,0x102f368,20
+287,20,text,00,6,38,5,0,4,0,0x216c8,20
+288,20,helper,text_printf_msg|1745,6,,,,,,0x102f5a4,20
+289,20,text,0-WAY,6,39,38,1,4,0,0x216c8,20
+290,20,helper,text_printf_msg|1746,6,,,,,,0x102f61c,20
+291,20,text,COMBO,6,39,44,1,4,0,0x216c8,20
+292,20,helper,text_printf_msg|1747,6,,,,,,0x102f6c8,20
+293,20,text,0 COMBOS,6,39,44,1,4,0,0x216c8,20
+294,21,helper,text_draw_msg_page|1737,7,,,,,,0x1026f04,21
+295,21,text,OPTIMUS BATTLE!,7,84,6,1,2,0,0x215f8,21
+296,21,helper,text_draw_msg_page|1738,7,,,,,,0x1026f28,21
+297,21,text,SHOOT OPTIMUS,7,84,31,1,2,0,0x215f8,21
+298,21,helper,text_printf_msg|1282,8,,,,,,0x102f2e8,21
+299,21,text,00,8,38,36,0,4,8449932,0x216c8,21
+300,21,helper,text_printf_msg|1282,8,,,,,,0x102f368,21
+301,21,text,00,8,38,5,0,4,0,0x216c8,21
+302,21,helper,text_printf_msg|1745,8,,,,,,0x102f5a4,21
+303,21,text,0-WAY,8,39,38,1,4,0,0x216c8,21
+304,21,helper,text_printf_msg|1746,8,,,,,,0x102f61c,21
+305,21,text,COMBO,8,39,44,1,4,0,0x216c8,21
+306,21,helper,text_printf_msg|1747,8,,,,,,0x102f6c8,21
+307,21,text,0 COMBOS,8,39,44,1,4,0,0x216c8,21
+308,22,helper,text_draw_msg_page|1737,9,,,,,,0x1026f04,22
+309,22,text,OPTIMUS BATTLE!,9,84,6,1,2,0,0x215f8,22
+310,22,helper,text_draw_msg_page|1738,9,,,,,,0x1026f28,22
+311,22,text,SHOOT OPTIMUS,9,84,31,1,2,0,0x215f8,22
+312,22,helper,text_printf_msg|1282,10,,,,,,0x102f2e8,22
+313,22,text,00,10,38,36,0,4,8449932,0x216c8,22
+314,22,helper,text_printf_msg|1282,10,,,,,,0x102f368,22
+315,22,text,00,10,38,5,0,4,0,0x216c8,22
+316,22,helper,text_printf_msg|1745,10,,,,,,0x102f5a4,22
+317,22,text,0-WAY,10,39,38,1,4,0,0x216c8,22
+318,22,helper,text_printf_msg|1746,10,,,,,,0x102f61c,22
+319,22,text,COMBO,10,39,44,1,4,0,0x216c8,22
+320,22,helper,text_printf_msg|1747,10,,,,,,0x102f6c8,22
+321,22,text,0 COMBOS,10,39,44,1,4,0,0x216c8,22
+322,23,helper,text_draw_msg_page|1737,11,,,,,,0x1026f04,23
+323,23,text,OPTIMUS BATTLE!,11,84,6,1,2,0,0x215f8,23
+324,23,helper,text_draw_msg_page|1738,11,,,,,,0x1026f28,23
+325,23,text,SHOOT OPTIMUS,11,84,31,1,2,0,0x215f8,23
+326,23,helper,text_printf_msg|1282,12,,,,,,0x102f2e8,23
+327,23,text,00,12,38,36,0,4,8449932,0x216c8,23
+328,23,helper,text_printf_msg|1282,12,,,,,,0x102f368,23
+329,23,text,00,12,38,5,0,4,0,0x216c8,23
+330,23,helper,text_printf_msg|1745,12,,,,,,0x102f5a4,23
+331,23,text,0-WAY,12,39,38,1,4,0,0x216c8,23
+332,23,helper,text_printf_msg|1746,12,,,,,,0x102f61c,23
+333,23,text,COMBO,12,39,44,1,4,0,0x216c8,23
+334,23,helper,text_printf_msg|1747,12,,,,,,0x102f6c8,23
+335,23,text,0 COMBOS,12,39,44,1,4,0,0x216c8,23
+336,24,helper,text_draw_msg_page|1737,13,,,,,,0x1026f04,24
+337,24,text,OPTIMUS BATTLE!,13,84,6,1,2,0,0x215f8,24
+338,24,helper,text_draw_msg_page|1738,13,,,,,,0x1026f28,24
+339,24,text,SHOOT OPTIMUS,13,84,31,1,2,0,0x215f8,24
+340,24,helper,text_printf_msg|1282,14,,,,,,0x102f2e8,24
+341,24,text,00,14,38,36,0,4,8449932,0x216c8,24
+342,24,helper,text_printf_msg|1282,14,,,,,,0x102f368,24
+343,24,text,00,14,38,5,0,4,0,0x216c8,24
+344,24,helper,text_printf_msg|1745,14,,,,,,0x102f5a4,24
+345,24,text,0-WAY,14,39,38,1,4,0,0x216c8,24
+346,24,helper,text_printf_msg|1746,14,,,,,,0x102f61c,24
+347,24,text,COMBO,14,39,44,1,4,0,0x216c8,24
+348,24,helper,text_printf_msg|1747,14,,,,,,0x102f6c8,24
+349,24,text,0 COMBOS,14,39,44,1,4,0,0x216c8,24
+350,25,helper,text_draw_msg_page|1737,15,,,,,,0x1026f04,25
+351,25,text,OPTIMUS BATTLE!,15,84,6,1,2,0,0x215f8,25
+352,25,helper,text_draw_msg_page|1738,15,,,,,,0x1026f28,25
+353,25,text,SHOOT OPTIMUS,15,84,31,1,2,0,0x215f8,25
+354,25,helper,text_printf_msg|1282,16,,,,,,0x102f2e8,25
+355,25,text,00,16,38,36,0,4,8449932,0x216c8,25
+356,25,helper,text_printf_msg|1282,16,,,,,,0x102f368,25
+357,25,text,00,16,38,5,0,4,0,0x216c8,25
+358,25,helper,text_printf_msg|1745,16,,,,,,0x102f5a4,25
+359,25,text,0-WAY,16,39,38,1,4,0,0x216c8,25
+360,25,helper,text_printf_msg|1746,16,,,,,,0x102f61c,25
+361,25,text,COMBO,16,39,44,1,4,0,0x216c8,25
+362,25,helper,text_printf_msg|1747,16,,,,,,0x102f6c8,25
+363,25,text,0 COMBOS,16,39,44,1,4,0,0x216c8,25
+364,26,helper,text_draw_msg_page|1737,17,,,,,,0x1026f04,26
+365,26,text,OPTIMUS BATTLE!,17,84,6,1,2,0,0x215f8,26
+366,26,helper,text_draw_msg_page|1738,17,,,,,,0x1026f28,26
+367,26,text,SHOOT OPTIMUS,17,84,31,1,2,0,0x215f8,26
+368,26,helper,text_printf_msg|1282,0,,,,,,0x102f2e8,26
+369,26,text,00,0,38,36,0,4,8449932,0x216c8,26
+370,26,helper,text_printf_msg|1282,0,,,,,,0x102f368,26
+371,26,text,00,0,38,5,0,4,0,0x216c8,26
+372,26,helper,text_printf_msg|1745,0,,,,,,0x102f5a4,26
+373,26,text,0-WAY,0,39,38,1,4,0,0x216c8,26
+374,26,helper,text_printf_msg|1746,0,,,,,,0x102f61c,26
+375,26,text,COMBO,0,39,44,1,4,0,0x216c8,26
+376,26,helper,text_printf_msg|1747,0,,,,,,0x102f6c8,26
+377,26,text,0 COMBOS,0,39,44,1,4,0,0x216c8,26
+378,27,helper,text_draw_msg_page|1737,1,,,,,,0x1026f04,27
+379,27,text,OPTIMUS BATTLE!,1,84,6,1,2,0,0x215f8,27
+380,27,helper,text_draw_msg_page|1738,1,,,,,,0x1026f28,27
+381,27,text,SHOOT OPTIMUS,1,84,31,1,2,0,0x215f8,27
+382,27,helper,text_printf_msg|1282,2,,,,,,0x102f2e8,27
+383,27,text,00,2,38,36,0,4,8449932,0x216c8,27
+384,27,helper,text_printf_msg|1282,2,,,,,,0x102f368,27
+385,27,text,00,2,38,5,0,4,0,0x216c8,27
+386,27,helper,text_printf_msg|1745,2,,,,,,0x102f5a4,27
+387,27,text,0-WAY,2,39,38,1,4,0,0x216c8,27
+388,27,helper,text_printf_msg|1746,2,,,,,,0x102f61c,27
+389,27,text,COMBO,2,39,44,1,4,0,0x216c8,27
+390,27,helper,text_printf_msg|1747,2,,,,,,0x102f6c8,27
+391,27,text,0 COMBOS,2,39,44,1,4,0,0x216c8,27
+392,28,helper,text_draw_msg_page|1737,3,,,,,,0x1026f04,28
+393,28,text,OPTIMUS BATTLE!,3,84,6,1,2,0,0x215f8,28
+394,28,helper,text_draw_msg_page|1738,3,,,,,,0x1026f28,28
+395,28,text,SHOOT OPTIMUS,3,84,31,1,2,0,0x215f8,28
+396,28,helper,text_printf_msg|1282,4,,,,,,0x102f2e8,28
+397,28,text,00,4,38,36,0,4,8449932,0x216c8,28
+398,28,helper,text_printf_msg|1282,4,,,,,,0x102f368,28
+399,28,text,00,4,38,5,0,4,0,0x216c8,28
+400,28,helper,text_printf_msg|1745,4,,,,,,0x102f5a4,28
+401,28,text,0-WAY,4,39,38,1,4,0,0x216c8,28
+402,28,helper,text_printf_msg|1746,4,,,,,,0x102f61c,28
+403,28,text,COMBO,4,39,44,1,4,0,0x216c8,28
+404,28,helper,text_printf_msg|1747,4,,,,,,0x102f6c8,28
+405,28,text,0 COMBOS,4,39,44,1,4,0,0x216c8,28
+406,29,helper,text_draw_msg_page|1737,5,,,,,,0x1026f04,29
+407,29,text,OPTIMUS BATTLE!,5,84,6,1,2,0,0x215f8,29
+408,29,helper,text_draw_msg_page|1738,5,,,,,,0x1026f28,29
+409,29,text,SHOOT OPTIMUS,5,84,31,1,2,0,0x215f8,29
+410,29,helper,text_printf_msg|1282,6,,,,,,0x102f2e8,29
+411,29,text,00,6,38,36,0,4,8449932,0x216c8,29
+412,29,helper,text_printf_msg|1282,6,,,,,,0x102f368,29
+413,29,text,00,6,38,5,0,4,0,0x216c8,29
+414,29,helper,text_printf_msg|1745,6,,,,,,0x102f5a4,29
+415,29,text,0-WAY,6,39,38,1,4,0,0x216c8,29
+416,29,helper,text_printf_msg|1746,6,,,,,,0x102f61c,29
+417,29,text,COMBO,6,39,44,1,4,0,0x216c8,29
+418,29,helper,text_printf_msg|1747,6,,,,,,0x102f6c8,29
+419,29,text,0 COMBOS,6,39,44,1,4,0,0x216c8,29
+420,30,helper,text_draw_msg_page|1737,7,,,,,,0x1026f04,30
+421,30,text,OPTIMUS BATTLE!,7,84,6,1,2,0,0x215f8,30
+422,30,helper,text_draw_msg_page|1738,7,,,,,,0x1026f28,30
+423,30,text,SHOOT OPTIMUS,7,84,31,1,2,0,0x215f8,30
+424,30,helper,text_printf_msg|1282,8,,,,,,0x102f2e8,30
+425,30,text,00,8,38,36,0,4,8449932,0x216c8,30
+426,30,helper,text_printf_msg|1282,8,,,,,,0x102f368,30
+427,30,text,00,8,38,5,0,4,0,0x216c8,30
+428,30,helper,text_printf_msg|1745,8,,,,,,0x102f5a4,30
+429,30,text,0-WAY,8,39,38,1,4,0,0x216c8,30
+430,30,helper,text_printf_msg|1746,8,,,,,,0x102f61c,30
+431,30,text,COMBO,8,39,44,1,4,0,0x216c8,30
+432,30,helper,text_printf_msg|1747,8,,,,,,0x102f6c8,30
+433,30,text,0 COMBOS,8,39,44,1,4,0,0x216c8,30
+434,31,helper,text_draw_msg_page|1737,9,,,,,,0x1026f04,31
+435,31,text,OPTIMUS BATTLE!,9,84,6,1,2,0,0x215f8,31
+436,31,helper,text_draw_msg_page|1738,9,,,,,,0x1026f28,31
+437,31,text,SHOOT OPTIMUS,9,84,31,1,2,0,0x215f8,31
+438,31,helper,text_printf_msg|1282,10,,,,,,0x102f2e8,31
+439,31,text,00,10,38,36,0,4,8449932,0x216c8,31
+440,31,helper,text_printf_msg|1282,10,,,,,,0x102f368,31
+441,31,text,00,10,38,5,0,4,0,0x216c8,31
+442,31,helper,text_printf_msg|1745,10,,,,,,0x102f5a4,31
+443,31,text,0-WAY,10,39,38,1,4,0,0x216c8,31
+444,31,helper,text_printf_msg|1746,10,,,,,,0x102f61c,31
+445,31,text,COMBO,10,39,44,1,4,0,0x216c8,31
+446,31,helper,text_printf_msg|1747,10,,,,,,0x102f6c8,31
+447,31,text,0 COMBOS,10,39,44,1,4,0,0x216c8,31
+448,32,helper,text_draw_msg_page|1737,11,,,,,,0x1026f04,32
+449,32,text,OPTIMUS BATTLE!,11,84,6,1,2,0,0x215f8,32
+450,32,helper,text_draw_msg_page|1738,11,,,,,,0x1026f28,32
+451,32,text,SHOOT OPTIMUS,11,84,31,1,2,0,0x215f8,32
+452,32,helper,text_printf_msg|1282,12,,,,,,0x102f2e8,32
+453,32,text,00,12,38,36,0,4,8449932,0x216c8,32
+454,32,helper,text_printf_msg|1282,12,,,,,,0x102f368,32
+455,32,text,00,12,38,5,0,4,0,0x216c8,32
+456,32,helper,text_printf_msg|1745,12,,,,,,0x102f5a4,32
+457,32,text,0-WAY,12,39,38,1,4,0,0x216c8,32
+458,32,helper,text_printf_msg|1746,12,,,,,,0x102f61c,32
+459,32,text,COMBO,12,39,44,1,4,0,0x216c8,32
+460,32,helper,text_printf_msg|1747,12,,,,,,0x102f6c8,32
+461,32,text,0 COMBOS,12,39,44,1,4,0,0x216c8,32
+462,33,helper,text_draw_msg_page|1737,13,,,,,,0x1026f04,33
+463,33,text,OPTIMUS BATTLE!,13,84,6,1,2,0,0x215f8,33
+464,33,helper,text_draw_msg_page|1738,13,,,,,,0x1026f28,33
+465,33,text,SHOOT OPTIMUS,13,84,31,1,2,0,0x215f8,33
+466,33,helper,text_printf_msg|1282,14,,,,,,0x102f2e8,33
+467,33,text,00,14,38,36,0,4,8449932,0x216c8,33
+468,33,helper,text_printf_msg|1282,14,,,,,,0x102f368,33
+469,33,text,00,14,38,5,0,4,0,0x216c8,33
+470,33,helper,text_printf_msg|1745,14,,,,,,0x102f5a4,33
+471,33,text,0-WAY,14,39,38,1,4,0,0x216c8,33
+472,33,helper,text_printf_msg|1746,14,,,,,,0x102f61c,33
+473,33,text,COMBO,14,39,44,1,4,0,0x216c8,33
+474,33,helper,text_printf_msg|1747,14,,,,,,0x102f6c8,33
+475,33,text,0 COMBOS,14,39,44,1,4,0,0x216c8,33
+476,34,helper,text_draw_msg_page|1737,15,,,,,,0x1026f04,34
+477,34,text,OPTIMUS BATTLE!,15,84,6,1,2,0,0x215f8,34
+478,34,helper,text_draw_msg_page|1738,15,,,,,,0x1026f28,34
+479,34,text,SHOOT OPTIMUS,15,84,31,1,2,0,0x215f8,34
+480,34,helper,text_printf_msg|1282,16,,,,,,0x102f2e8,34
+481,34,text,00,16,38,36,0,4,8449932,0x216c8,34
+482,34,helper,text_printf_msg|1282,16,,,,,,0x102f368,34
+483,34,text,00,16,38,5,0,4,0,0x216c8,34
+484,34,helper,text_printf_msg|1745,16,,,,,,0x102f5a4,34
+485,34,text,0-WAY,16,39,38,1,4,0,0x216c8,34
+486,34,helper,text_printf_msg|1746,16,,,,,,0x102f61c,34
+487,34,text,COMBO,16,39,44,1,4,0,0x216c8,34
+488,34,helper,text_printf_msg|1747,16,,,,,,0x102f6c8,34
+489,34,text,0 COMBOS,16,39,44,1,4,0,0x216c8,34
+490,35,helper,text_draw_msg_page|1737,17,,,,,,0x1026f04,35
+491,35,text,OPTIMUS BATTLE!,17,84,6,1,2,0,0x215f8,35
+492,35,helper,text_draw_msg_page|1738,17,,,,,,0x1026f28,35
+493,35,text,SHOOT OPTIMUS,17,84,31,1,2,0,0x215f8,35
+494,35,helper,text_printf_msg|1282,0,,,,,,0x102f2e8,35
+495,35,text,00,0,38,36,0,4,8449932,0x216c8,35
+496,35,helper,text_printf_msg|1282,0,,,,,,0x102f368,35
+497,35,text,00,0,38,5,0,4,0,0x216c8,35
+498,35,helper,text_printf_msg|1745,0,,,,,,0x102f5a4,35
+499,35,text,0-WAY,0,39,38,1,4,0,0x216c8,35
+500,35,helper,text_printf_msg|1746,0,,,,,,0x102f61c,35
+501,35,text,COMBO,0,39,44,1,4,0,0x216c8,35
+502,35,helper,text_printf_msg|1747,0,,,,,,0x102f6c8,35
+503,35,text,0 COMBOS,0,39,44,1,4,0,0x216c8,35
+504,36,helper,text_draw_msg_page|1737,1,,,,,,0x1026f04,36
+505,36,text,OPTIMUS BATTLE!,1,84,6,1,2,0,0x215f8,36
+506,36,helper,text_draw_msg_page|1738,1,,,,,,0x1026f28,36
+507,36,text,SHOOT OPTIMUS,1,84,31,1,2,0,0x215f8,36
+508,36,helper,text_printf_msg|1282,2,,,,,,0x102f2e8,36
+509,36,text,00,2,38,36,0,4,8449932,0x216c8,36
+510,36,helper,text_printf_msg|1282,2,,,,,,0x102f368,36
+511,36,text,00,2,38,5,0,4,0,0x216c8,36
+512,36,helper,text_printf_msg|1745,2,,,,,,0x102f5a4,36
+513,36,text,0-WAY,2,39,38,1,4,0,0x216c8,36
+514,36,helper,text_printf_msg|1746,2,,,,,,0x102f61c,36
+515,36,text,COMBO,2,39,44,1,4,0,0x216c8,36
+516,36,helper,text_printf_msg|1747,2,,,,,,0x102f6c8,36
+517,36,text,0 COMBOS,2,39,44,1,4,0,0x216c8,36
+518,37,helper,text_draw_msg_page|1737,3,,,,,,0x1026f04,37
+519,37,text,OPTIMUS BATTLE!,3,84,6,1,2,0,0x215f8,37
+520,37,helper,text_draw_msg_page|1738,3,,,,,,0x1026f28,37
+521,37,text,SHOOT OPTIMUS,3,84,31,1,2,0,0x215f8,37
+522,37,helper,text_printf_msg|1282,4,,,,,,0x102f2e8,37
+523,37,text,00,4,38,36,0,4,8449932,0x216c8,37
+524,37,helper,text_printf_msg|1282,4,,,,,,0x102f368,37
+525,37,text,00,4,38,5,0,4,0,0x216c8,37
+526,37,helper,text_printf_msg|1745,4,,,,,,0x102f5a4,37
+527,37,text,0-WAY,4,39,38,1,4,0,0x216c8,37
+528,37,helper,text_printf_msg|1746,4,,,,,,0x102f61c,37
+529,37,text,COMBO,4,39,44,1,4,0,0x216c8,37
+530,37,helper,text_printf_msg|1747,4,,,,,,0x102f6c8,37
+531,37,text,0 COMBOS,4,39,44,1,4,0,0x216c8,37
+532,38,helper,text_draw_msg_page|1737,5,,,,,,0x1026f04,38
+533,38,text,OPTIMUS BATTLE!,5,84,6,1,2,0,0x215f8,38
+534,38,helper,text_draw_msg_page|1738,5,,,,,,0x1026f28,38
+535,38,text,SHOOT OPTIMUS,5,84,31,1,2,0,0x215f8,38
+536,38,helper,text_printf_msg|1282,6,,,,,,0x102f2e8,38
+537,38,text,00,6,38,36,0,4,8449932,0x216c8,38
+538,38,helper,text_printf_msg|1282,6,,,,,,0x102f368,38
+539,38,text,00,6,38,5,0,4,0,0x216c8,38
+540,38,helper,text_printf_msg|1745,6,,,,,,0x102f5a4,38
+541,38,text,0-WAY,6,39,38,1,4,0,0x216c8,38
+542,38,helper,text_printf_msg|1746,6,,,,,,0x102f61c,38
+543,38,text,COMBO,6,39,44,1,4,0,0x216c8,38
+544,38,helper,text_printf_msg|1747,6,,,,,,0x102f6c8,38
+545,38,text,0 COMBOS,6,39,44,1,4,0,0x216c8,38
+546,39,helper,text_draw_msg_page|1737,7,,,,,,0x1026f04,39
+547,39,text,OPTIMUS BATTLE!,7,84,6,1,2,0,0x215f8,39
+548,39,helper,text_draw_msg_page|1738,7,,,,,,0x1026f28,39
+549,39,text,SHOOT OPTIMUS,7,84,31,1,2,0,0x215f8,39
+550,39,helper,text_printf_msg|1282,8,,,,,,0x102f2e8,39
+551,39,text,00,8,38,36,0,4,8449932,0x216c8,39
+552,39,helper,text_printf_msg|1282,8,,,,,,0x102f368,39
+553,39,text,00,8,38,5,0,4,0,0x216c8,39
+554,39,helper,text_printf_msg|1745,8,,,,,,0x102f5a4,39
+555,39,text,0-WAY,8,39,38,1,4,0,0x216c8,39
+556,39,helper,text_printf_msg|1746,8,,,,,,0x102f61c,39
+557,39,text,COMBO,8,39,44,1,4,0,0x216c8,39
+558,39,helper,text_printf_msg|1747,8,,,,,,0x102f6c8,39
+559,39,text,0 COMBOS,8,39,44,1,4,0,0x216c8,39
+560,40,helper,text_draw_msg_page|1737,9,,,,,,0x1026f04,40
+561,40,text,OPTIMUS BATTLE!,9,84,6,1,2,0,0x215f8,40
+562,40,helper,text_draw_msg_page|1738,9,,,,,,0x1026f28,40
+563,40,text,SHOOT OPTIMUS,9,84,31,1,2,0,0x215f8,40
+564,40,helper,text_printf_msg|1282,10,,,,,,0x102f2e8,40
+565,40,text,00,10,38,36,0,4,8449932,0x216c8,40
+566,40,helper,text_printf_msg|1282,10,,,,,,0x102f368,40
+567,40,text,00,10,38,5,0,4,0,0x216c8,40
+568,40,helper,text_printf_msg|1745,10,,,,,,0x102f5a4,40
+569,40,text,0-WAY,10,39,38,1,4,0,0x216c8,40
+570,40,helper,text_printf_msg|1746,10,,,,,,0x102f61c,40
+571,40,text,COMBO,10,39,44,1,4,0,0x216c8,40
+572,40,helper,text_printf_msg|1747,10,,,,,,0x102f6c8,40
+573,40,text,0 COMBOS,10,39,44,1,4,0,0x216c8,40
+574,41,helper,text_draw_msg_page|1737,11,,,,,,0x1026f04,41
+575,41,text,OPTIMUS BATTLE!,11,84,6,1,2,0,0x215f8,41
+576,41,helper,text_draw_msg_page|1738,11,,,,,,0x1026f28,41
+577,41,text,SHOOT OPTIMUS,11,84,31,1,2,0,0x215f8,41
+578,41,helper,text_printf_msg|1282,12,,,,,,0x102f2e8,41
+579,41,text,00,12,38,36,0,4,8449932,0x216c8,41
+580,41,helper,text_printf_msg|1282,12,,,,,,0x102f368,41
+581,41,text,00,12,38,5,0,4,0,0x216c8,41
+582,41,helper,text_printf_msg|1745,12,,,,,,0x102f5a4,41
+583,41,text,0-WAY,12,39,38,1,4,0,0x216c8,41
+584,41,helper,text_printf_msg|1746,12,,,,,,0x102f61c,41
+585,41,text,COMBO,12,39,44,1,4,0,0x216c8,41
+586,41,helper,text_printf_msg|1747,12,,,,,,0x102f6c8,41
+587,41,text,0 COMBOS,12,39,44,1,4,0,0x216c8,41
+588,42,helper,text_draw_msg_page|1737,13,,,,,,0x1026f04,42
+589,42,text,OPTIMUS BATTLE!,13,84,6,1,2,0,0x215f8,42
+590,42,helper,text_draw_msg_page|1738,13,,,,,,0x1026f28,42
+591,42,text,SHOOT OPTIMUS,13,84,31,1,2,0,0x215f8,42
+592,42,helper,text_printf_msg|1282,14,,,,,,0x102f2e8,42
+593,42,text,00,14,38,36,0,4,8449932,0x216c8,42
+594,42,helper,text_printf_msg|1282,14,,,,,,0x102f368,42
+595,42,text,00,14,38,5,0,4,0,0x216c8,42
+596,42,helper,text_printf_msg|1745,14,,,,,,0x102f5a4,42
+597,42,text,0-WAY,14,39,38,1,4,0,0x216c8,42
+598,42,helper,text_printf_msg|1746,14,,,,,,0x102f61c,42
+599,42,text,COMBO,14,39,44,1,4,0,0x216c8,42
+600,42,helper,text_printf_msg|1747,14,,,,,,0x102f6c8,42
+601,42,text,0 COMBOS,14,39,44,1,4,0,0x216c8,42
+602,43,helper,text_draw_msg_page|1737,15,,,,,,0x1026f04,43
+603,43,text,OPTIMUS BATTLE!,15,84,6,1,2,0,0x215f8,43
+604,43,helper,text_draw_msg_page|1738,15,,,,,,0x1026f28,43
+605,43,text,SHOOT OPTIMUS,15,84,31,1,2,0,0x215f8,43
+606,43,helper,text_printf_msg|1282,16,,,,,,0x102f2e8,43
+607,43,text,00,16,38,36,0,4,8449932,0x216c8,43
+608,43,helper,text_printf_msg|1282,16,,,,,,0x102f368,43
+609,43,text,00,16,38,5,0,4,0,0x216c8,43
+610,43,helper,text_printf_msg|1745,16,,,,,,0x102f5a4,43
+611,43,text,0-WAY,16,39,38,1,4,0,0x216c8,43
+612,43,helper,text_printf_msg|1746,16,,,,,,0x102f61c,43
+613,43,text,COMBO,16,39,44,1,4,0,0x216c8,43
+614,43,helper,text_printf_msg|1747,16,,,,,,0x102f6c8,43
+615,43,text,0 COMBOS,16,39,44,1,4,0,0x216c8,43
+616,44,helper,text_draw_msg_page|1737,17,,,,,,0x1026f04,44
+617,44,text,OPTIMUS BATTLE!,17,84,6,1,2,0,0x215f8,44
+618,44,helper,text_draw_msg_page|1738,17,,,,,,0x1026f28,44
+619,44,text,SHOOT OPTIMUS,17,84,31,1,2,0,0x215f8,44
+620,44,helper,text_printf_msg|1282,0,,,,,,0x102f2e8,44
+621,44,text,00,0,38,36,0,4,8449932,0x216c8,44
+622,44,helper,text_printf_msg|1282,0,,,,,,0x102f368,44
+623,44,text,00,0,38,5,0,4,0,0x216c8,44
+624,44,helper,text_printf_msg|1745,0,,,,,,0x102f5a4,44
+625,44,text,0-WAY,0,39,38,1,4,0,0x216c8,44
+626,44,helper,text_printf_msg|1746,0,,,,,,0x102f61c,44
+627,44,text,COMBO,0,39,44,1,4,0,0x216c8,44
+628,44,helper,text_printf_msg|1747,0,,,,,,0x102f6c8,44
+629,44,text,0 COMBOS,0,39,44,1,4,0,0x216c8,44
+630,45,helper,text_draw_msg_page|1737,1,,,,,,0x1026f04,45
+631,45,text,OPTIMUS BATTLE!,1,84,6,1,2,0,0x215f8,45
+632,45,helper,text_draw_msg_page|1738,1,,,,,,0x1026f28,45
+633,45,text,SHOOT OPTIMUS,1,84,31,1,2,0,0x215f8,45
+634,45,helper,text_printf_msg|1282,2,,,,,,0x102f2e8,45
+635,45,text,00,2,38,36,0,4,8449932,0x216c8,45
+636,45,helper,text_printf_msg|1282,2,,,,,,0x102f368,45
+637,45,text,00,2,38,5,0,4,0,0x216c8,45
+638,45,helper,text_printf_msg|1745,2,,,,,,0x102f5a4,45
+639,45,text,0-WAY,2,39,38,1,4,0,0x216c8,45
+640,45,helper,text_printf_msg|1746,2,,,,,,0x102f61c,45
+641,45,text,COMBO,2,39,44,1,4,0,0x216c8,45
+642,45,helper,text_printf_msg|1747,2,,,,,,0x102f6c8,45
+643,45,text,0 COMBOS,2,39,44,1,4,0,0x216c8,45
+644,46,helper,text_draw_msg_page|1737,3,,,,,,0x1026f04,46
+645,46,text,OPTIMUS BATTLE!,3,84,6,1,2,0,0x215f8,46
+646,46,helper,text_draw_msg_page|1738,3,,,,,,0x1026f28,46
+647,46,text,SHOOT OPTIMUS,3,84,31,1,2,0,0x215f8,46
+648,46,helper,text_printf_msg|1282,4,,,,,,0x102f2e8,46
+649,46,text,00,4,38,36,0,4,8449932,0x216c8,46
+650,46,helper,text_printf_msg|1282,4,,,,,,0x102f368,46
+651,46,text,00,4,38,5,0,4,0,0x216c8,46
+652,46,helper,text_printf_msg|1745,4,,,,,,0x102f5a4,46
+653,46,text,0-WAY,4,39,38,1,4,0,0x216c8,46
+654,46,helper,text_printf_msg|1746,4,,,,,,0x102f61c,46
+655,46,text,COMBO,4,39,44,1,4,0,0x216c8,46
+656,46,helper,text_printf_msg|1747,4,,,,,,0x102f6c8,46
+657,46,text,0 COMBOS,4,39,44,1,4,0,0x216c8,46
+658,47,helper,text_draw_msg_page|1737,5,,,,,,0x1026f04,47
+659,47,text,OPTIMUS BATTLE!,5,84,6,1,2,0,0x215f8,47
+660,47,helper,text_draw_msg_page|1738,5,,,,,,0x1026f28,47
+661,47,text,SHOOT OPTIMUS,5,84,31,1,2,0,0x215f8,47
+662,47,helper,text_printf_msg|1282,6,,,,,,0x102f2e8,47
+663,47,text,00,6,38,36,0,4,8449932,0x216c8,47
+664,47,helper,text_printf_msg|1282,6,,,,,,0x102f368,47
+665,47,text,00,6,38,5,0,4,0,0x216c8,47
+666,47,helper,text_printf_msg|1745,6,,,,,,0x102f5a4,47
+667,47,text,0-WAY,6,39,38,1,4,0,0x216c8,47
+668,47,helper,text_printf_msg|1746,6,,,,,,0x102f61c,47
+669,47,text,COMBO,6,39,44,1,4,0,0x216c8,47
+670,47,helper,text_printf_msg|1747,6,,,,,,0x102f6c8,47
+671,47,text,0 COMBOS,6,39,44,1,4,0,0x216c8,47
+672,48,helper,text_draw_msg_page|1737,7,,,,,,0x1026f04,48
+673,48,text,OPTIMUS BATTLE!,7,84,6,1,2,0,0x215f8,48
+674,48,helper,text_draw_msg_page|1738,7,,,,,,0x1026f28,48
+675,48,text,SHOOT OPTIMUS,7,84,31,1,2,0,0x215f8,48
+676,48,helper,text_printf_msg|1282,8,,,,,,0x102f2e8,48
+677,48,text,00,8,38,36,0,4,8449932,0x216c8,48
+678,48,helper,text_printf_msg|1282,8,,,,,,0x102f368,48
+679,48,text,00,8,38,5,0,4,0,0x216c8,48
+680,48,helper,text_printf_msg|1745,8,,,,,,0x102f5a4,48
+681,48,text,0-WAY,8,39,38,1,4,0,0x216c8,48
+682,48,helper,text_printf_msg|1746,8,,,,,,0x102f61c,48
+683,48,text,COMBO,8,39,44,1,4,0,0x216c8,48
+684,48,helper,text_printf_msg|1747,8,,,,,,0x102f6c8,48
+685,48,text,0 COMBOS,8,39,44,1,4,0,0x216c8,48
+686,49,helper,text_draw_msg_page|1737,9,,,,,,0x1026f04,49
+687,49,text,OPTIMUS BATTLE!,9,84,6,1,2,0,0x215f8,49
+688,49,helper,text_draw_msg_page|1738,9,,,,,,0x1026f28,49
+689,49,text,SHOOT OPTIMUS,9,84,31,1,2,0,0x215f8,49
+690,49,helper,text_printf_msg|1282,10,,,,,,0x102f2e8,49
+691,49,text,00,10,38,36,0,4,8449932,0x216c8,49
+692,49,helper,text_printf_msg|1282,10,,,,,,0x102f368,49
+693,49,text,00,10,38,5,0,4,0,0x216c8,49
+694,49,helper,text_printf_msg|1745,10,,,,,,0x102f5a4,49
+695,49,text,0-WAY,10,39,38,1,4,0,0x216c8,49
+696,49,helper,text_printf_msg|1746,10,,,,,,0x102f61c,49
+697,49,text,COMBO,10,39,44,1,4,0,0x216c8,49
+698,49,helper,text_printf_msg|1747,10,,,,,,0x102f6c8,49
+699,49,text,0 COMBOS,10,39,44,1,4,0,0x216c8,49
+700,50,helper,text_draw_msg_page|1737,11,,,,,,0x1026f04,50
+701,50,text,OPTIMUS BATTLE!,11,84,6,1,2,0,0x215f8,50
+702,50,helper,text_draw_msg_page|1738,11,,,,,,0x1026f28,50
+703,50,text,SHOOT OPTIMUS,11,84,31,1,2,0,0x215f8,50
+704,50,helper,text_printf_msg|1282,12,,,,,,0x102f2e8,50
+705,50,text,00,12,38,36,0,4,8449932,0x216c8,50
+706,50,helper,text_printf_msg|1282,12,,,,,,0x102f368,50
+707,50,text,00,12,38,5,0,4,0,0x216c8,50
+708,50,helper,text_printf_msg|1745,12,,,,,,0x102f5a4,50
+709,50,text,0-WAY,12,39,38,1,4,0,0x216c8,50
+710,50,helper,text_printf_msg|1746,12,,,,,,0x102f61c,50
+711,50,text,COMBO,12,39,44,1,4,0,0x216c8,50
+712,50,helper,text_printf_msg|1747,12,,,,,,0x102f6c8,50
+713,50,text,0 COMBOS,12,39,44,1,4,0,0x216c8,50
+714,51,helper,text_draw_msg_page|1737,13,,,,,,0x1026f04,51
+715,51,text,OPTIMUS BATTLE!,13,84,6,1,2,0,0x215f8,51
+716,51,helper,text_draw_msg_page|1738,13,,,,,,0x1026f28,51
+717,51,text,SHOOT OPTIMUS,13,84,31,1,2,0,0x215f8,51
+718,51,helper,text_printf_msg|1282,14,,,,,,0x102f2e8,51
+719,51,text,00,14,38,36,0,4,8449932,0x216c8,51
+720,51,helper,text_printf_msg|1282,14,,,,,,0x102f368,51
+721,51,text,00,14,38,5,0,4,0,0x216c8,51
+722,51,helper,text_printf_msg|1745,14,,,,,,0x102f5a4,51
+723,51,text,0-WAY,14,39,38,1,4,0,0x216c8,51
+724,51,helper,text_printf_msg|1746,14,,,,,,0x102f61c,51
+725,51,text,COMBO,14,39,44,1,4,0,0x216c8,51
+726,51,helper,text_printf_msg|1747,14,,,,,,0x102f6c8,51
+727,51,text,0 COMBOS,14,39,44,1,4,0,0x216c8,51
+728,52,helper,text_draw_msg_page|1737,15,,,,,,0x1026f04,52
+729,52,text,OPTIMUS BATTLE!,15,84,6,1,2,0,0x215f8,52
+730,52,helper,text_draw_msg_page|1738,15,,,,,,0x1026f28,52
+731,52,text,SHOOT OPTIMUS,15,84,31,1,2,0,0x215f8,52
+732,52,helper,text_printf_msg|1282,16,,,,,,0x102f2e8,52
+733,52,text,00,16,38,36,0,4,8449932,0x216c8,52
+734,52,helper,text_printf_msg|1282,16,,,,,,0x102f368,52
+735,52,text,00,16,38,5,0,4,0,0x216c8,52
+736,52,helper,text_printf_msg|1745,16,,,,,,0x102f5a4,52
+737,52,text,0-WAY,16,39,38,1,4,0,0x216c8,52
+738,52,helper,text_printf_msg|1746,16,,,,,,0x102f61c,52
+739,52,text,COMBO,16,39,44,1,4,0,0x216c8,52
+740,52,helper,text_printf_msg|1747,16,,,,,,0x102f6c8,52
+741,52,text,0 COMBOS,16,39,44,1,4,0,0x216c8,52
+742,53,helper,text_draw_msg_page|1737,17,,,,,,0x1026f04,53
+743,53,text,OPTIMUS BATTLE!,17,84,6,1,2,0,0x215f8,53
+744,53,helper,text_draw_msg_page|1738,17,,,,,,0x1026f28,53
+745,53,text,SHOOT OPTIMUS,17,84,31,1,2,0,0x215f8,53
+746,53,helper,text_printf_msg|1282,0,,,,,,0x102f2e8,53
+747,53,text,00,0,38,36,0,4,8449932,0x216c8,53
+748,53,helper,text_printf_msg|1282,0,,,,,,0x102f368,53
+749,53,text,00,0,38,5,0,4,0,0x216c8,53
+750,53,helper,text_printf_msg|1745,0,,,,,,0x102f5a4,53
+751,53,text,0-WAY,0,39,38,1,4,0,0x216c8,53
+752,53,helper,text_printf_msg|1746,0,,,,,,0x102f61c,53
+753,53,text,COMBO,0,39,44,1,4,0,0x216c8,53
+754,53,helper,text_printf_msg|1747,0,,,,,,0x102f6c8,53
+755,53,text,0 COMBOS,0,39,44,1,4,0,0x216c8,53
+756,54,helper,text_draw_msg_page|1737,1,,,,,,0x1026f04,54
+757,54,text,OPTIMUS BATTLE!,1,84,6,1,2,0,0x215f8,54
+758,54,helper,text_draw_msg_page|1738,1,,,,,,0x1026f28,54
+759,54,text,SHOOT OPTIMUS,1,84,31,1,2,0,0x215f8,54
+760,54,helper,text_printf_msg|1282,2,,,,,,0x102f2e8,54
+761,54,text,00,2,38,36,0,4,8449932,0x216c8,54
+762,54,helper,text_printf_msg|1282,2,,,,,,0x102f368,54
+763,54,text,00,2,38,5,0,4,0,0x216c8,54
+764,54,helper,text_printf_msg|1745,2,,,,,,0x102f5a4,54
+765,54,text,0-WAY,2,39,38,1,4,0,0x216c8,54
+766,54,helper,text_printf_msg|1746,2,,,,,,0x102f61c,54
+767,54,text,COMBO,2,39,44,1,4,0,0x216c8,54
+768,54,helper,text_printf_msg|1747,2,,,,,,0x102f6c8,54
+769,54,text,0 COMBOS,2,39,44,1,4,0,0x216c8,54
+770,55,helper,text_draw_msg_page|1737,3,,,,,,0x1026f04,55
+771,55,text,OPTIMUS BATTLE!,3,84,6,1,2,0,0x215f8,55
+772,55,helper,text_draw_msg_page|1738,3,,,,,,0x1026f28,55
+773,55,text,SHOOT OPTIMUS,3,84,31,1,2,0,0x215f8,55
+774,55,helper,text_printf_msg|1282,4,,,,,,0x102f2e8,55
+775,55,text,00,4,38,36,0,4,8449932,0x216c8,55
+776,55,helper,text_printf_msg|1282,4,,,,,,0x102f368,55
+777,55,text,00,4,38,5,0,4,0,0x216c8,55
+778,55,helper,text_printf_msg|1745,4,,,,,,0x102f5a4,55
+779,55,text,0-WAY,4,39,38,1,4,0,0x216c8,55
+780,55,helper,text_printf_msg|1746,4,,,,,,0x102f61c,55
+781,55,text,COMBO,4,39,44,1,4,0,0x216c8,55
+782,55,helper,text_printf_msg|1747,4,,,,,,0x102f6c8,55
+783,55,text,0 COMBOS,4,39,44,1,4,0,0x216c8,55
+784,56,helper,text_draw_msg_page|1737,5,,,,,,0x1026f04,56
+785,56,text,OPTIMUS BATTLE!,5,84,6,1,2,0,0x215f8,56
+786,56,helper,text_draw_msg_page|1738,5,,,,,,0x1026f28,56
+787,56,text,SHOOT OPTIMUS,5,84,31,1,2,0,0x215f8,56
+788,56,helper,text_printf_msg|1282,6,,,,,,0x102f2e8,56
+789,56,text,00,6,38,36,0,4,8449932,0x216c8,56
+790,56,helper,text_printf_msg|1282,6,,,,,,0x102f368,56
+791,56,text,00,6,38,5,0,4,0,0x216c8,56
+792,56,helper,text_printf_msg|1745,6,,,,,,0x102f5a4,56
+793,56,text,0-WAY,6,39,38,1,4,0,0x216c8,56
+794,56,helper,text_printf_msg|1746,6,,,,,,0x102f61c,56
+795,56,text,COMBO,6,39,44,1,4,0,0x216c8,56
+796,56,helper,text_printf_msg|1747,6,,,,,,0x102f6c8,56
+797,56,text,0 COMBOS,6,39,44,1,4,0,0x216c8,56
+798,57,helper,text_draw_msg_page|1737,7,,,,,,0x1026f04,57
+799,57,text,OPTIMUS BATTLE!,7,84,6,1,2,0,0x215f8,57
+800,57,helper,text_draw_msg_page|1738,7,,,,,,0x1026f28,57
+801,57,text,SHOOT OPTIMUS,7,84,31,1,2,0,0x215f8,57
+802,57,helper,text_printf_msg|1282,8,,,,,,0x102f2e8,57
+803,57,text,00,8,38,36,0,4,8449932,0x216c8,57
+804,57,helper,text_printf_msg|1282,8,,,,,,0x102f368,57
+805,57,text,00,8,38,5,0,4,0,0x216c8,57
+806,57,helper,text_printf_msg|1745,8,,,,,,0x102f5a4,57
+807,57,text,0-WAY,8,39,38,1,4,0,0x216c8,57
+808,57,helper,text_printf_msg|1746,8,,,,,,0x102f61c,57
+809,57,text,COMBO,8,39,44,1,4,0,0x216c8,57
+810,57,helper,text_printf_msg|1747,8,,,,,,0x102f6c8,57
+811,57,text,0 COMBOS,8,39,44,1,4,0,0x216c8,57
+812,58,helper,text_draw_msg_page|1737,9,,,,,,0x1026f04,58
+813,58,text,OPTIMUS BATTLE!,9,84,6,1,2,0,0x215f8,58
+814,58,helper,text_draw_msg_page|1738,9,,,,,,0x1026f28,58
+815,58,text,SHOOT OPTIMUS,9,84,31,1,2,0,0x215f8,58
+816,58,helper,text_printf_msg|1282,10,,,,,,0x102f2e8,58
+817,58,text,00,10,38,36,0,4,8449932,0x216c8,58
+818,58,helper,text_printf_msg|1282,10,,,,,,0x102f368,58
+819,58,text,00,10,38,5,0,4,0,0x216c8,58
+820,58,helper,text_printf_msg|1745,10,,,,,,0x102f5a4,58
+821,58,text,0-WAY,10,39,38,1,4,0,0x216c8,58
+822,58,helper,text_printf_msg|1746,10,,,,,,0x102f61c,58
+823,58,text,COMBO,10,39,44,1,4,0,0x216c8,58
+824,58,helper,text_printf_msg|1747,10,,,,,,0x102f6c8,58
+825,58,text,0 COMBOS,10,39,44,1,4,0,0x216c8,58
+826,59,helper,text_draw_msg_page|1737,11,,,,,,0x1026f04,59
+827,59,text,OPTIMUS BATTLE!,11,84,6,1,2,0,0x215f8,59
+828,59,helper,text_draw_msg_page|1738,11,,,,,,0x1026f28,59
+829,59,text,SHOOT OPTIMUS,11,84,31,1,2,0,0x215f8,59
+830,59,helper,text_printf_msg|1282,12,,,,,,0x102f2e8,59
+831,59,text,00,12,38,36,0,4,8449932,0x216c8,59
+832,59,helper,text_printf_msg|1282,12,,,,,,0x102f368,59
+833,59,text,00,12,38,5,0,4,0,0x216c8,59
+834,59,helper,text_printf_msg|1745,12,,,,,,0x102f5a4,59
+835,59,text,0-WAY,12,39,38,1,4,0,0x216c8,59
+836,59,helper,text_printf_msg|1746,12,,,,,,0x102f61c,59
+837,59,text,COMBO,12,39,44,1,4,0,0x216c8,59
+838,59,helper,text_printf_msg|1747,12,,,,,,0x102f6c8,59
+839,59,text,0 COMBOS,12,39,44,1,4,0,0x216c8,59
+840,60,helper,text_draw_msg_page|1737,13,,,,,,0x1026f04,60
+841,60,text,OPTIMUS BATTLE!,13,84,6,1,2,0,0x215f8,60
+842,60,helper,text_draw_msg_page|1738,13,,,,,,0x1026f28,60
+843,60,text,SHOOT OPTIMUS,13,84,31,1,2,0,0x215f8,60
+844,60,helper,text_printf_msg|1282,14,,,,,,0x102f2e8,60
+845,60,text,00,14,38,36,0,4,8449932,0x216c8,60
+846,60,helper,text_printf_msg|1282,14,,,,,,0x102f368,60
+847,60,text,00,14,38,5,0,4,0,0x216c8,60
+848,60,helper,text_printf_msg|1745,14,,,,,,0x102f5a4,60
+849,60,text,0-WAY,14,39,38,1,4,0,0x216c8,60
+850,60,helper,text_printf_msg|1746,14,,,,,,0x102f61c,60
+851,60,text,COMBO,14,39,44,1,4,0,0x216c8,60
+852,60,helper,text_printf_msg|1747,14,,,,,,0x102f6c8,60
+853,60,text,0 COMBOS,14,39,44,1,4,0,0x216c8,60
+854,61,helper,text_draw_msg_page|1737,15,,,,,,0x1026f04,61
+855,61,text,OPTIMUS BATTLE!,15,84,6,1,2,0,0x215f8,61
+856,61,helper,text_draw_msg_page|1738,15,,,,,,0x1026f28,61
+857,61,text,SHOOT OPTIMUS,15,84,31,1,2,0,0x215f8,61
+858,61,helper,text_printf_msg|1282,16,,,,,,0x102f2e8,61
+859,61,text,00,16,38,36,0,4,8449932,0x216c8,61
+860,61,helper,text_printf_msg|1282,16,,,,,,0x102f368,61
+861,61,text,00,16,38,5,0,4,0,0x216c8,61
+862,61,helper,text_printf_msg|1745,16,,,,,,0x102f5a4,61
+863,61,text,0-WAY,16,39,38,1,4,0,0x216c8,61
+864,61,helper,text_printf_msg|1746,16,,,,,,0x102f61c,61
+865,61,text,COMBO,16,39,44,1,4,0,0x216c8,61
+866,61,helper,text_printf_msg|1747,16,,,,,,0x102f6c8,61
+867,61,text,0 COMBOS,16,39,44,1,4,0,0x216c8,61
+868,62,helper,text_draw_msg_page|1737,17,,,,,,0x1026f04,62
+869,62,text,OPTIMUS BATTLE!,17,84,6,1,2,0,0x215f8,62
+870,62,helper,text_draw_msg_page|1738,17,,,,,,0x1026f28,62
+871,62,text,SHOOT OPTIMUS,17,84,31,1,2,0,0x215f8,62
+872,62,helper,text_printf_msg|1282,0,,,,,,0x102f2e8,62
+873,62,text,00,0,38,36,0,4,8449932,0x216c8,62
+874,62,helper,text_printf_msg|1282,0,,,,,,0x102f368,62
+875,62,text,00,0,38,5,0,4,0,0x216c8,62
+876,62,helper,text_printf_msg|1745,0,,,,,,0x102f5a4,62
+877,62,text,0-WAY,0,39,38,1,4,0,0x216c8,62
+878,62,helper,text_printf_msg|1746,0,,,,,,0x102f61c,62
+879,62,text,COMBO,0,39,44,1,4,0,0x216c8,62
+880,62,helper,text_printf_msg|1747,0,,,,,,0x102f6c8,62
+881,62,text,0 COMBOS,0,39,44,1,4,0,0x216c8,62
+882,63,helper,text_draw_msg_page|1737,1,,,,,,0x1026f04,63
+883,63,text,OPTIMUS BATTLE!,1,84,6,1,2,0,0x215f8,63
+884,63,helper,text_draw_msg_page|1738,1,,,,,,0x1026f28,63
+885,63,text,SHOOT OPTIMUS,1,84,31,1,2,0,0x215f8,63
+886,63,helper,text_printf_msg|1282,2,,,,,,0x102f2e8,63
+887,63,text,00,2,38,36,0,4,8449932,0x216c8,63
+888,63,helper,text_printf_msg|1282,2,,,,,,0x102f368,63
+889,63,text,00,2,38,5,0,4,0,0x216c8,63
+890,63,helper,text_printf_msg|1745,2,,,,,,0x102f5a4,63
+891,63,text,0-WAY,2,39,38,1,4,0,0x216c8,63
+892,63,helper,text_printf_msg|1746,2,,,,,,0x102f61c,63
+893,63,text,COMBO,2,39,44,1,4,0,0x216c8,63
+894,63,helper,text_printf_msg|1747,2,,,,,,0x102f6c8,63
+895,63,text,0 COMBOS,2,39,44,1,4,0,0x216c8,63
+896,64,helper,text_draw_msg_page|1737,3,,,,,,0x1026f04,64
+897,64,text,OPTIMUS BATTLE!,3,84,6,1,2,0,0x215f8,64
+898,64,helper,text_draw_msg_page|1738,3,,,,,,0x1026f28,64
+899,64,text,SHOOT OPTIMUS,3,84,31,1,2,0,0x215f8,64
+900,64,helper,text_printf_msg|1282,4,,,,,,0x102f2e8,64
+901,64,text,00,4,38,36,0,4,8449932,0x216c8,64
+902,64,helper,text_printf_msg|1282,4,,,,,,0x102f368,64
+903,64,text,00,4,38,5,0,4,0,0x216c8,64
+904,64,helper,text_printf_msg|1745,4,,,,,,0x102f5a4,64
+905,64,text,0-WAY,4,39,38,1,4,0,0x216c8,64
+906,64,helper,text_printf_msg|1746,4,,,,,,0x102f61c,64
+907,64,text,COMBO,4,39,44,1,4,0,0x216c8,64
+908,64,helper,text_printf_msg|1747,4,,,,,,0x102f6c8,64
+909,64,text,0 COMBOS,4,39,44,1,4,0,0x216c8,64
+910,65,helper,text_draw_msg_page|1737,5,,,,,,0x1026f04,65
+911,65,text,OPTIMUS BATTLE!,5,84,6,1,2,0,0x215f8,65
+912,65,helper,text_draw_msg_page|1738,5,,,,,,0x1026f28,65
+913,65,text,SHOOT OPTIMUS,5,84,31,1,2,0,0x215f8,65
+914,65,helper,text_printf_msg|1282,6,,,,,,0x102f2e8,65
+915,65,text,00,6,38,36,0,4,8449932,0x216c8,65
+916,65,helper,text_printf_msg|1282,6,,,,,,0x102f368,65
+917,65,text,00,6,38,5,0,4,0,0x216c8,65
+918,65,helper,text_printf_msg|1745,6,,,,,,0x102f5a4,65
+919,65,text,0-WAY,6,39,38,1,4,0,0x216c8,65
+920,65,helper,text_printf_msg|1746,6,,,,,,0x102f61c,65
+921,65,text,COMBO,6,39,44,1,4,0,0x216c8,65
+922,65,helper,text_printf_msg|1747,6,,,,,,0x102f6c8,65
+923,65,text,0 COMBOS,6,39,44,1,4,0,0x216c8,65
+924,66,helper,text_draw_msg_page|1737,7,,,,,,0x1026f04,66
+925,66,text,OPTIMUS BATTLE!,7,84,6,1,2,0,0x215f8,66
+926,66,helper,text_draw_msg_page|1738,7,,,,,,0x1026f28,66
+927,66,text,SHOOT OPTIMUS,7,84,31,1,2,0,0x215f8,66
+928,66,helper,text_printf_msg|1282,8,,,,,,0x102f2e8,66
+929,66,text,00,8,38,36,0,4,8449932,0x216c8,66
+930,66,helper,text_printf_msg|1282,8,,,,,,0x102f368,66
+931,66,text,00,8,38,5,0,4,0,0x216c8,66
+932,66,helper,text_printf_msg|1745,8,,,,,,0x102f5a4,66
+933,66,text,0-WAY,8,39,38,1,4,0,0x216c8,66
+934,66,helper,text_printf_msg|1746,8,,,,,,0x102f61c,66
+935,66,text,COMBO,8,39,44,1,4,0,0x216c8,66
+936,66,helper,text_printf_msg|1747,8,,,,,,0x102f6c8,66
+937,66,text,0 COMBOS,8,39,44,1,4,0,0x216c8,66
+938,67,helper,text_draw_msg_page|1737,9,,,,,,0x1026f04,67
+939,67,text,OPTIMUS BATTLE!,9,84,6,1,2,0,0x215f8,67
+940,67,helper,text_draw_msg_page|1738,9,,,,,,0x1026f28,67
+941,67,text,SHOOT OPTIMUS,9,84,31,1,2,0,0x215f8,67
+942,67,helper,text_printf_msg|1282,10,,,,,,0x102f2e8,67
+943,67,text,00,10,38,36,0,4,8449932,0x216c8,67
+944,67,helper,text_printf_msg|1282,10,,,,,,0x102f368,67
+945,67,text,00,10,38,5,0,4,0,0x216c8,67
+946,67,helper,text_printf_msg|1745,10,,,,,,0x102f5a4,67
+947,67,text,0-WAY,10,39,38,1,4,0,0x216c8,67
+948,67,helper,text_printf_msg|1746,10,,,,,,0x102f61c,67
+949,67,text,COMBO,10,39,44,1,4,0,0x216c8,67
+950,67,helper,text_printf_msg|1747,10,,,,,,0x102f6c8,67
+951,67,text,0 COMBOS,10,39,44,1,4,0,0x216c8,67
+952,68,helper,text_draw_msg_page|1737,11,,,,,,0x1026f04,68
+953,68,text,OPTIMUS BATTLE!,11,84,6,1,2,0,0x215f8,68
+954,68,helper,text_draw_msg_page|1738,11,,,,,,0x1026f28,68
+955,68,text,SHOOT OPTIMUS,11,84,31,1,2,0,0x215f8,68
+956,68,helper,text_printf_msg|1282,12,,,,,,0x102f2e8,68
+957,68,text,00,12,38,36,0,4,8449932,0x216c8,68
+958,68,helper,text_printf_msg|1282,12,,,,,,0x102f368,68
+959,68,text,00,12,38,5,0,4,0,0x216c8,68
+960,68,helper,text_printf_msg|1745,12,,,,,,0x102f5a4,68
+961,68,text,0-WAY,12,39,38,1,4,0,0x216c8,68
+962,68,helper,text_printf_msg|1746,12,,,,,,0x102f61c,68
+963,68,text,COMBO,12,39,44,1,4,0,0x216c8,68
+964,68,helper,text_printf_msg|1747,12,,,,,,0x102f6c8,68
+965,68,text,0 COMBOS,12,39,44,1,4,0,0x216c8,68
+966,69,helper,text_draw_msg_page|1737,13,,,,,,0x1026f04,69
+967,69,text,OPTIMUS BATTLE!,13,84,6,1,2,0,0x215f8,69
+968,69,helper,text_draw_msg_page|1738,13,,,,,,0x1026f28,69
+969,69,text,SHOOT OPTIMUS,13,84,31,1,2,0,0x215f8,69
+970,69,helper,text_printf_msg|1282,14,,,,,,0x102f2e8,69
+971,69,text,00,14,38,36,0,4,8449932,0x216c8,69
+972,69,helper,text_printf_msg|1282,14,,,,,,0x102f368,69
+973,69,text,00,14,38,5,0,4,0,0x216c8,69
+974,69,helper,text_printf_msg|1745,14,,,,,,0x102f5a4,69
+975,69,text,0-WAY,14,39,38,1,4,0,0x216c8,69
+976,69,helper,text_printf_msg|1746,14,,,,,,0x102f61c,69
+977,69,text,COMBO,14,39,44,1,4,0,0x216c8,69
+978,69,helper,text_printf_msg|1747,14,,,,,,0x102f6c8,69
+979,69,text,0 COMBOS,14,39,44,1,4,0,0x216c8,69
+980,70,helper,text_draw_msg_page|1737,15,,,,,,0x1026f04,70
+981,70,text,OPTIMUS BATTLE!,15,84,6,1,2,0,0x215f8,70
+982,70,helper,text_draw_msg_page|1738,15,,,,,,0x1026f28,70
+983,70,text,SHOOT OPTIMUS,15,84,31,1,2,0,0x215f8,70
+984,70,helper,text_printf_msg|1282,16,,,,,,0x102f2e8,70
+985,70,text,00,16,38,36,0,4,8449932,0x216c8,70
+986,70,helper,text_printf_msg|1282,16,,,,,,0x102f368,70
+987,70,text,00,16,38,5,0,4,0,0x216c8,70
+988,70,helper,text_printf_msg|1745,16,,,,,,0x102f5a4,70
+989,70,text,0-WAY,16,39,38,1,4,0,0x216c8,70
+990,70,helper,text_printf_msg|1746,16,,,,,,0x102f61c,70
+991,70,text,COMBO,16,39,44,1,4,0,0x216c8,70
+992,70,helper,text_printf_msg|1747,16,,,,,,0x102f6c8,70
+993,70,text,0 COMBOS,16,39,44,1,4,0,0x216c8,70
+994,71,helper,text_draw_msg_page|1737,17,,,,,,0x1026f04,71
+995,71,text,OPTIMUS BATTLE!,17,84,6,1,2,0,0x215f8,71
+996,71,helper,text_draw_msg_page|1738,17,,,,,,0x1026f28,71
+997,71,text,SHOOT OPTIMUS,17,84,31,1,2,0,0x215f8,71
+998,71,helper,text_printf_msg|1282,0,,,,,,0x102f2e8,71
+999,71,text,00,0,38,36,0,4,8449932,0x216c8,71
+1000,71,helper,text_printf_msg|1282,0,,,,,,0x102f368,71
+1001,71,text,00,0,38,5,0,4,0,0x216c8,71
+1002,71,helper,text_printf_msg|1745,0,,,,,,0x102f5a4,71
+1003,71,text,0-WAY,0,39,38,1,4,0,0x216c8,71
+1004,71,helper,text_printf_msg|1746,0,,,,,,0x102f61c,71
+1005,71,text,COMBO,0,39,44,1,4,0,0x216c8,71
+1006,71,helper,text_printf_msg|1747,0,,,,,,0x102f6c8,71
+1007,71,text,0 COMBOS,0,39,44,1,4,0,0x216c8,71
+1008,72,helper,text_draw_msg_page|1737,1,,,,,,0x1026f04,72
+1009,72,text,OPTIMUS BATTLE!,1,84,6,1,2,0,0x215f8,72
+1010,72,helper,text_draw_msg_page|1738,1,,,,,,0x1026f28,72
+1011,72,text,SHOOT OPTIMUS,1,84,31,1,2,0,0x215f8,72
+1012,72,helper,text_printf_msg|1282,2,,,,,,0x102f2e8,72
+1013,72,text,00,2,38,36,0,4,8449932,0x216c8,72
+1014,72,helper,text_printf_msg|1282,2,,,,,,0x102f368,72
+1015,72,text,00,2,38,5,0,4,0,0x216c8,72
+1016,72,helper,text_printf_msg|1745,2,,,,,,0x102f5a4,72
+1017,72,text,0-WAY,2,39,38,1,4,0,0x216c8,72
+1018,72,helper,text_printf_msg|1746,2,,,,,,0x102f61c,72
+1019,72,text,COMBO,2,39,44,1,4,0,0x216c8,72
+1020,72,helper,text_printf_msg|1747,2,,,,,,0x102f6c8,72
+1021,72,text,0 COMBOS,2,39,44,1,4,0,0x216c8,72
+1022,73,helper,text_draw_msg_page|1737,3,,,,,,0x1026f04,73
+1023,73,text,OPTIMUS BATTLE!,3,84,6,1,2,0,0x215f8,73
+1024,73,helper,text_draw_msg_page|1738,3,,,,,,0x1026f28,73
+1025,73,text,SHOOT OPTIMUS,3,84,31,1,2,0,0x215f8,73
+1026,73,helper,text_printf_msg|1282,4,,,,,,0x102f2e8,73
+1027,73,text,00,4,38,36,0,4,8449932,0x216c8,73
+1028,73,helper,text_printf_msg|1282,4,,,,,,0x102f368,73
+1029,73,text,00,4,38,5,0,4,0,0x216c8,73
+1030,73,helper,text_printf_msg|1745,4,,,,,,0x102f5a4,73
+1031,73,text,0-WAY,4,39,38,1,4,0,0x216c8,73
+1032,73,helper,text_printf_msg|1746,4,,,,,,0x102f61c,73
+1033,73,text,COMBO,4,39,44,1,4,0,0x216c8,73
+1034,73,helper,text_printf_msg|1747,4,,,,,,0x102f6c8,73
+1035,73,text,0 COMBOS,4,39,44,1,4,0,0x216c8,73
+1036,74,helper,text_draw_msg_page|1737,5,,,,,,0x1026f04,74
+1037,74,text,OPTIMUS BATTLE!,5,84,6,1,2,0,0x215f8,74
+1038,74,helper,text_draw_msg_page|1738,5,,,,,,0x1026f28,74
+1039,74,text,SHOOT OPTIMUS,5,84,31,1,2,0,0x215f8,74
+1040,74,helper,text_printf_msg|1282,6,,,,,,0x102f2e8,74
+1041,74,text,00,6,38,36,0,4,8449932,0x216c8,74
+1042,74,helper,text_printf_msg|1282,6,,,,,,0x102f368,74
+1043,74,text,00,6,38,5,0,4,0,0x216c8,74
+1044,74,helper,text_printf_msg|1745,6,,,,,,0x102f5a4,74
+1045,74,text,0-WAY,6,39,38,1,4,0,0x216c8,74
+1046,74,helper,text_printf_msg|1746,6,,,,,,0x102f61c,74
+1047,74,text,COMBO,6,39,44,1,4,0,0x216c8,74
+1048,74,helper,text_printf_msg|1747,6,,,,,,0x102f6c8,74
+1049,74,text,0 COMBOS,6,39,44,1,4,0,0x216c8,74
+1050,75,helper,text_draw_msg_page|1737,7,,,,,,0x1026f04,75
+1051,75,text,OPTIMUS BATTLE!,7,84,6,1,2,0,0x215f8,75
+1052,75,helper,text_draw_msg_page|1738,7,,,,,,0x1026f28,75
+1053,75,text,SHOOT OPTIMUS,7,84,31,1,2,0,0x215f8,75
+1054,75,helper,text_printf_msg|1282,8,,,,,,0x102f2e8,75
+1055,75,text,00,8,38,36,0,4,8449932,0x216c8,75
+1056,75,helper,text_printf_msg|1282,8,,,,,,0x102f368,75
+1057,75,text,00,8,38,5,0,4,0,0x216c8,75
+1058,75,helper,text_printf_msg|1745,8,,,,,,0x102f5a4,75
+1059,75,text,0-WAY,8,39,38,1,4,0,0x216c8,75
+1060,75,helper,text_printf_msg|1746,8,,,,,,0x102f61c,75
+1061,75,text,COMBO,8,39,44,1,4,0,0x216c8,75
+1062,75,helper,text_printf_msg|1747,8,,,,,,0x102f6c8,75
+1063,75,text,0 COMBOS,8,39,44,1,4,0,0x216c8,75
+1064,76,helper,text_draw_msg_page|1737,9,,,,,,0x1026f04,76
+1065,76,text,OPTIMUS BATTLE!,9,84,6,1,2,0,0x215f8,76
+1066,76,helper,text_draw_msg_page|1738,9,,,,,,0x1026f28,76
+1067,76,text,SHOOT OPTIMUS,9,84,31,1,2,0,0x215f8,76
+1068,76,helper,text_printf_msg|1282,10,,,,,,0x102f2e8,76
+1069,76,text,00,10,38,36,0,4,8449932,0x216c8,76
+1070,76,helper,text_printf_msg|1282,10,,,,,,0x102f368,76
+1071,76,text,00,10,38,5,0,4,0,0x216c8,76
+1072,76,helper,text_printf_msg|1745,10,,,,,,0x102f5a4,76
+1073,76,text,0-WAY,10,39,38,1,4,0,0x216c8,76
+1074,76,helper,text_printf_msg|1746,10,,,,,,0x102f61c,76
+1075,76,text,COMBO,10,39,44,1,4,0,0x216c8,76
+1076,76,helper,text_printf_msg|1747,10,,,,,,0x102f6c8,76
+1077,76,text,0 COMBOS,10,39,44,1,4,0,0x216c8,76
+1078,77,helper,text_draw_msg_page|1737,11,,,,,,0x1026f04,77
+1079,77,text,OPTIMUS BATTLE!,11,84,6,1,2,0,0x215f8,77
+1080,77,helper,text_draw_msg_page|1738,11,,,,,,0x1026f28,77
+1081,77,text,SHOOT OPTIMUS,11,84,31,1,2,0,0x215f8,77
+1082,77,helper,text_printf_msg|1282,12,,,,,,0x102f2e8,77
+1083,77,text,00,12,38,36,0,4,8449932,0x216c8,77
+1084,77,helper,text_printf_msg|1282,12,,,,,,0x102f368,77
+1085,77,text,00,12,38,5,0,4,0,0x216c8,77
+1086,77,helper,text_printf_msg|1745,12,,,,,,0x102f5a4,77
+1087,77,text,0-WAY,12,39,38,1,4,0,0x216c8,77
+1088,77,helper,text_printf_msg|1746,12,,,,,,0x102f61c,77
+1089,77,text,COMBO,12,39,44,1,4,0,0x216c8,77
+1090,77,helper,text_printf_msg|1747,12,,,,,,0x102f6c8,77
+1091,77,text,0 COMBOS,12,39,44,1,4,0,0x216c8,77
+1092,78,helper,text_draw_msg_page|1737,13,,,,,,0x1026f04,78
+1093,78,text,OPTIMUS BATTLE!,13,84,6,1,2,0,0x215f8,78
+1094,78,helper,text_draw_msg_page|1738,13,,,,,,0x1026f28,78
+1095,78,text,SHOOT OPTIMUS,13,84,31,1,2,0,0x215f8,78
+1096,78,helper,text_printf_msg|1282,14,,,,,,0x102f2e8,78
+1097,78,text,00,14,38,36,0,4,8449932,0x216c8,78
+1098,78,helper,text_printf_msg|1282,14,,,,,,0x102f368,78
+1099,78,text,00,14,38,5,0,4,0,0x216c8,78
+1100,78,helper,text_printf_msg|1745,14,,,,,,0x102f5a4,78
+1101,78,text,0-WAY,14,39,38,1,4,0,0x216c8,78
+1102,78,helper,text_printf_msg|1746,14,,,,,,0x102f61c,78
+1103,78,text,COMBO,14,39,44,1,4,0,0x216c8,78
+1104,78,helper,text_printf_msg|1747,14,,,,,,0x102f6c8,78
+1105,78,text,0 COMBOS,14,39,44,1,4,0,0x216c8,78
+1106,79,helper,text_draw_msg_page|1737,15,,,,,,0x1026f04,79
+1107,79,text,OPTIMUS BATTLE!,15,84,6,1,2,0,0x215f8,79
+1108,79,helper,text_draw_msg_page|1738,15,,,,,,0x1026f28,79
+1109,79,text,SHOOT OPTIMUS,15,84,31,1,2,0,0x215f8,79
+1110,79,helper,text_printf_msg|1282,16,,,,,,0x102f2e8,79
+1111,79,text,00,16,38,36,0,4,8449932,0x216c8,79
+1112,79,helper,text_printf_msg|1282,16,,,,,,0x102f368,79
+1113,79,text,00,16,38,5,0,4,0,0x216c8,79
+1114,79,helper,text_printf_msg|1745,16,,,,,,0x102f5a4,79
+1115,79,text,0-WAY,16,39,38,1,4,0,0x216c8,79
+1116,79,helper,text_printf_msg|1746,16,,,,,,0x102f61c,79
+1117,79,text,COMBO,16,39,44,1,4,0,0x216c8,79
+1118,79,helper,text_printf_msg|1747,16,,,,,,0x102f6c8,79
+1119,79,text,0 COMBOS,16,39,44,1,4,0,0x216c8,79
+1120,80,helper,text_draw_msg_page|1737,17,,,,,,0x1026f04,80
+1121,80,text,OPTIMUS BATTLE!,17,84,6,1,2,0,0x215f8,80
+1122,80,helper,text_draw_msg_page|1738,17,,,,,,0x1026f28,80
+1123,80,text,SHOOT OPTIMUS,17,84,31,1,2,0,0x215f8,80
+1124,80,helper,text_printf_msg|1282,0,,,,,,0x102f2e8,80
+1125,80,text,00,0,38,36,0,4,8449932,0x216c8,80
+1126,80,helper,text_printf_msg|1282,0,,,,,,0x102f368,80
+1127,80,text,00,0,38,5,0,4,0,0x216c8,80
+1128,80,helper,text_printf_msg|1745,0,,,,,,0x102f5a4,80
+1129,80,text,0-WAY,0,39,38,1,4,0,0x216c8,80
+1130,80,helper,text_printf_msg|1746,0,,,,,,0x102f61c,80
+1131,80,text,COMBO,0,39,44,1,4,0,0x216c8,80
+1132,80,helper,text_printf_msg|1747,0,,,,,,0x102f6c8,80
+1133,80,text,0 COMBOS,0,39,44,1,4,0,0x216c8,80
+1134,81,helper,text_draw_msg_page|1737,1,,,,,,0x1026f04,81
+1135,81,text,OPTIMUS BATTLE!,1,84,6,1,2,0,0x215f8,81
+1136,81,helper,text_draw_msg_page|1738,1,,,,,,0x1026f28,81
+1137,81,text,SHOOT OPTIMUS,1,84,31,1,2,0,0x215f8,81
+1138,81,helper,text_printf_msg|1282,2,,,,,,0x102f2e8,81
+1139,81,text,00,2,38,36,0,4,8449932,0x216c8,81
+1140,81,helper,text_printf_msg|1282,2,,,,,,0x102f368,81
+1141,81,text,00,2,38,5,0,4,0,0x216c8,81
+1142,81,helper,text_printf_msg|1745,2,,,,,,0x102f5a4,81
+1143,81,text,0-WAY,2,39,38,1,4,0,0x216c8,81
+1144,81,helper,text_printf_msg|1746,2,,,,,,0x102f61c,81
+1145,81,text,COMBO,2,39,44,1,4,0,0x216c8,81
+1146,81,helper,text_printf_msg|1747,2,,,,,,0x102f6c8,81
+1147,81,text,0 COMBOS,2,39,44,1,4,0,0x216c8,81
+1148,82,helper,text_draw_msg_page|1737,3,,,,,,0x1026f04,82
+1149,82,text,OPTIMUS BATTLE!,3,84,6,1,2,0,0x215f8,82
+1150,82,helper,text_draw_msg_page|1738,3,,,,,,0x1026f28,82
+1151,82,text,SHOOT OPTIMUS,3,84,31,1,2,0,0x215f8,82
+1152,82,helper,text_printf_msg|1282,4,,,,,,0x102f2e8,82
+1153,82,text,00,4,38,36,0,4,8449932,0x216c8,82
+1154,82,helper,text_printf_msg|1282,4,,,,,,0x102f368,82
+1155,82,text,00,4,38,5,0,4,0,0x216c8,82
+1156,82,helper,text_printf_msg|1745,4,,,,,,0x102f5a4,82
+1157,82,text,0-WAY,4,39,38,1,4,0,0x216c8,82
+1158,82,helper,text_printf_msg|1746,4,,,,,,0x102f61c,82
+1159,82,text,COMBO,4,39,44,1,4,0,0x216c8,82
+1160,82,helper,text_printf_msg|1747,4,,,,,,0x102f6c8,82
+1161,82,text,0 COMBOS,4,39,44,1,4,0,0x216c8,82
+1162,83,helper,text_draw_msg_page|1737,5,,,,,,0x1026f04,83
+1163,83,text,OPTIMUS BATTLE!,5,84,6,1,2,0,0x215f8,83
+1164,83,helper,text_draw_msg_page|1738,5,,,,,,0x1026f28,83
+1165,83,text,SHOOT OPTIMUS,5,84,31,1,2,0,0x215f8,83
+1166,83,helper,text_printf_msg|1282,6,,,,,,0x102f2e8,83
+1167,83,text,00,6,38,36,0,4,8449932,0x216c8,83
+1168,83,helper,text_printf_msg|1282,6,,,,,,0x102f368,83
+1169,83,text,00,6,38,5,0,4,0,0x216c8,83
+1170,83,helper,text_printf_msg|1745,6,,,,,,0x102f5a4,83
+1171,83,text,0-WAY,6,39,38,1,4,0,0x216c8,83
+1172,83,helper,text_printf_msg|1746,6,,,,,,0x102f61c,83
+1173,83,text,COMBO,6,39,44,1,4,0,0x216c8,83
+1174,83,helper,text_printf_msg|1747,6,,,,,,0x102f6c8,83
+1175,83,text,0 COMBOS,6,39,44,1,4,0,0x216c8,83
+1176,84,helper,text_draw_msg_page|1737,7,,,,,,0x1026f04,84
+1177,84,text,OPTIMUS BATTLE!,7,84,6,1,2,0,0x215f8,84
+1178,84,helper,text_draw_msg_page|1738,7,,,,,,0x1026f28,84
+1179,84,text,SHOOT OPTIMUS,7,84,31,1,2,0,0x215f8,84
+1180,84,helper,text_printf_msg|1282,8,,,,,,0x102f2e8,84
+1181,84,text,00,8,38,36,0,4,8449932,0x216c8,84
+1182,84,helper,text_printf_msg|1282,8,,,,,,0x102f368,84
+1183,84,text,00,8,38,5,0,4,0,0x216c8,84
+1184,84,helper,text_printf_msg|1745,8,,,,,,0x102f5a4,84
+1185,84,text,0-WAY,8,39,38,1,4,0,0x216c8,84
+1186,84,helper,text_printf_msg|1746,8,,,,,,0x102f61c,84
+1187,84,text,COMBO,8,39,44,1,4,0,0x216c8,84
+1188,84,helper,text_printf_msg|1747,8,,,,,,0x102f6c8,84
+1189,84,text,0 COMBOS,8,39,44,1,4,0,0x216c8,84
+1190,85,helper,text_draw_msg_page|1737,9,,,,,,0x1026f04,85
+1191,85,text,OPTIMUS BATTLE!,9,84,6,1,2,0,0x215f8,85
+1192,85,helper,text_draw_msg_page|1738,9,,,,,,0x1026f28,85
+1193,85,text,SHOOT OPTIMUS,9,84,31,1,2,0,0x215f8,85
+1194,85,helper,text_printf_msg|1282,10,,,,,,0x102f2e8,85
+1195,85,text,00,10,38,36,0,4,8449932,0x216c8,85
+1196,85,helper,text_printf_msg|1282,10,,,,,,0x102f368,85
+1197,85,text,00,10,38,5,0,4,0,0x216c8,85
+1198,85,helper,text_printf_msg|1745,10,,,,,,0x102f5a4,85
+1199,85,text,0-WAY,10,39,38,1,4,0,0x216c8,85
+1200,85,helper,text_printf_msg|1746,10,,,,,,0x102f61c,85
+1201,85,text,COMBO,10,39,44,1,4,0,0x216c8,85
+1202,85,helper,text_printf_msg|1747,10,,,,,,0x102f6c8,85
+1203,85,text,0 COMBOS,10,39,44,1,4,0,0x216c8,85
+1204,86,helper,text_draw_msg_page|1737,11,,,,,,0x1026f04,86
+1205,86,text,OPTIMUS BATTLE!,11,84,6,1,2,0,0x215f8,86
+1206,86,helper,text_draw_msg_page|1738,11,,,,,,0x1026f28,86
+1207,86,text,SHOOT OPTIMUS,11,84,31,1,2,0,0x215f8,86
+1208,86,helper,text_printf_msg|1282,12,,,,,,0x102f2e8,86
+1209,86,text,00,12,38,36,0,4,8449932,0x216c8,86
+1210,86,helper,text_printf_msg|1282,12,,,,,,0x102f368,86
+1211,86,text,00,12,38,5,0,4,0,0x216c8,86
+1212,86,helper,text_printf_msg|1745,12,,,,,,0x102f5a4,86
+1213,86,text,0-WAY,12,39,38,1,4,0,0x216c8,86
+1214,86,helper,text_printf_msg|1746,12,,,,,,0x102f61c,86
+1215,86,text,COMBO,12,39,44,1,4,0,0x216c8,86
+1216,86,helper,text_printf_msg|1747,12,,,,,,0x102f6c8,86
+1217,86,text,0 COMBOS,12,39,44,1,4,0,0x216c8,86
+1218,87,helper,text_draw_msg_page|1737,13,,,,,,0x1026f04,87
+1219,87,text,OPTIMUS BATTLE!,13,84,6,1,2,0,0x215f8,87
+1220,87,helper,text_draw_msg_page|1738,13,,,,,,0x1026f28,87
+1221,87,text,SHOOT OPTIMUS,13,84,31,1,2,0,0x215f8,87
+1222,87,helper,text_printf_msg|1282,14,,,,,,0x102f2e8,87
+1223,87,text,00,14,38,36,0,4,8449932,0x216c8,87
+1224,87,helper,text_printf_msg|1282,14,,,,,,0x102f368,87
+1225,87,text,00,14,38,5,0,4,0,0x216c8,87
+1226,87,helper,text_printf_msg|1745,14,,,,,,0x102f5a4,87
+1227,87,text,0-WAY,14,39,38,1,4,0,0x216c8,87
+1228,87,helper,text_printf_msg|1746,14,,,,,,0x102f61c,87
+1229,87,text,COMBO,14,39,44,1,4,0,0x216c8,87
+1230,87,helper,text_printf_msg|1747,14,,,,,,0x102f6c8,87
+1231,87,text,0 COMBOS,14,39,44,1,4,0,0x216c8,87
+1232,88,helper,text_draw_msg_page|1737,15,,,,,,0x1026f04,88
+1233,88,text,OPTIMUS BATTLE!,15,84,6,1,2,0,0x215f8,88
+1234,88,helper,text_draw_msg_page|1738,15,,,,,,0x1026f28,88
+1235,88,text,SHOOT OPTIMUS,15,84,31,1,2,0,0x215f8,88
+1236,88,helper,text_printf_msg|1282,16,,,,,,0x102f2e8,88
+1237,88,text,00,16,38,36,0,4,8449932,0x216c8,88
+1238,88,helper,text_printf_msg|1282,16,,,,,,0x102f368,88
+1239,88,text,00,16,38,5,0,4,0,0x216c8,88
+1240,88,helper,text_printf_msg|1745,16,,,,,,0x102f5a4,88
+1241,88,text,0-WAY,16,39,38,1,4,0,0x216c8,88
+1242,88,helper,text_printf_msg|1746,16,,,,,,0x102f61c,88
+1243,88,text,COMBO,16,39,44,1,4,0,0x216c8,88
+1244,88,helper,text_printf_msg|1747,16,,,,,,0x102f6c8,88
+1245,88,text,0 COMBOS,16,39,44,1,4,0,0x216c8,88
+1246,89,helper,text_draw_msg_page|1737,17,,,,,,0x1026f04,89
+1247,89,text,OPTIMUS BATTLE!,17,84,6,1,2,0,0x215f8,89
+1248,89,helper,text_draw_msg_page|1738,17,,,,,,0x1026f28,89
+1249,89,text,SHOOT OPTIMUS,17,84,31,1,2,0,0x215f8,89
+1250,89,helper,text_printf_msg|1282,0,,,,,,0x102f2e8,89
+1251,89,text,00,0,38,36,0,4,8449932,0x216c8,89
+1252,89,helper,text_printf_msg|1282,0,,,,,,0x102f368,89
+1253,89,text,00,0,38,5,0,4,0,0x216c8,89
+1254,89,helper,text_printf_msg|1745,0,,,,,,0x102f5a4,89
+1255,89,text,0-WAY,0,39,38,1,4,0,0x216c8,89
+1256,89,helper,text_printf_msg|1746,0,,,,,,0x102f61c,89
+1257,89,text,COMBO,0,39,44,1,4,0,0x216c8,89
+1258,89,helper,text_printf_msg|1747,0,,,,,,0x102f6c8,89
+1259,89,text,0 COMBOS,0,39,44,1,4,0,0x216c8,89
+1260,90,helper,text_draw_msg_page|1737,1,,,,,,0x1026f04,90
+1261,90,text,OPTIMUS BATTLE!,1,84,6,1,2,0,0x215f8,90
+1262,90,helper,text_draw_msg_page|1738,1,,,,,,0x1026f28,90
+1263,90,text,SHOOT OPTIMUS,1,84,31,1,2,0,0x215f8,90
+1264,90,helper,text_printf_msg|1282,2,,,,,,0x102f2e8,90
+1265,90,text,00,2,38,36,0,4,8449932,0x216c8,90
+1266,90,helper,text_printf_msg|1282,2,,,,,,0x102f368,90
+1267,90,text,00,2,38,5,0,4,0,0x216c8,90
+1268,90,helper,text_printf_msg|1745,2,,,,,,0x102f5a4,90
+1269,90,text,0-WAY,2,39,38,1,4,0,0x216c8,90
+1270,90,helper,text_printf_msg|1746,2,,,,,,0x102f61c,90
+1271,90,text,COMBO,2,39,44,1,4,0,0x216c8,90
+1272,90,helper,text_printf_msg|1747,2,,,,,,0x102f6c8,90
+1273,90,text,0 COMBOS,2,39,44,1,4,0,0x216c8,90
+1274,91,helper,text_draw_msg_page|1737,3,,,,,,0x1026f04,91
+1275,91,text,OPTIMUS BATTLE!,3,84,6,1,2,0,0x215f8,91
+1276,91,helper,text_draw_msg_page|1738,3,,,,,,0x1026f28,91
+1277,91,text,SHOOT OPTIMUS,3,84,31,1,2,0,0x215f8,91
+1278,91,helper,text_printf_msg|1282,4,,,,,,0x102f2e8,91
+1279,91,text,00,4,38,36,0,4,8449932,0x216c8,91
+1280,91,helper,text_printf_msg|1282,4,,,,,,0x102f368,91
+1281,91,text,00,4,38,5,0,4,0,0x216c8,91
+1282,91,helper,text_printf_msg|1745,4,,,,,,0x102f5a4,91
+1283,91,text,0-WAY,4,39,38,1,4,0,0x216c8,91
+1284,91,helper,text_printf_msg|1746,4,,,,,,0x102f61c,91
+1285,91,text,COMBO,4,39,44,1,4,0,0x216c8,91
+1286,91,helper,text_printf_msg|1747,4,,,,,,0x102f6c8,91
+1287,91,text,0 COMBOS,4,39,44,1,4,0,0x216c8,91
+1288,92,helper,text_draw_msg_page|1737,5,,,,,,0x1026f04,92
+1289,92,text,OPTIMUS BATTLE!,5,84,6,1,2,0,0x215f8,92
+1290,92,helper,text_draw_msg_page|1738,5,,,,,,0x1026f28,92
+1291,92,text,SHOOT OPTIMUS,5,84,31,1,2,0,0x215f8,92
+1292,92,helper,text_printf_msg|1282,6,,,,,,0x102f2e8,92
+1293,92,text,00,6,38,36,0,4,8449932,0x216c8,92
+1294,92,helper,text_printf_msg|1282,6,,,,,,0x102f368,92
+1295,92,text,00,6,38,5,0,4,0,0x216c8,92
+1296,92,helper,text_printf_msg|1745,6,,,,,,0x102f5a4,92
+1297,92,text,0-WAY,6,39,38,1,4,0,0x216c8,92
+1298,92,helper,text_printf_msg|1746,6,,,,,,0x102f61c,92
+1299,92,text,COMBO,6,39,44,1,4,0,0x216c8,92
+1300,92,helper,text_printf_msg|1747,6,,,,,,0x102f6c8,92
+1301,92,text,0 COMBOS,6,39,44,1,4,0,0x216c8,92
+1302,93,helper,text_draw_msg_page|1737,7,,,,,,0x1026f04,93
+1303,93,text,OPTIMUS BATTLE!,7,84,6,1,2,0,0x215f8,93
+1304,93,helper,text_draw_msg_page|1738,7,,,,,,0x1026f28,93
+1305,93,text,SHOOT OPTIMUS,7,84,31,1,2,0,0x215f8,93
+1306,93,helper,text_printf_msg|1282,8,,,,,,0x102f2e8,93
+1307,93,text,00,8,38,36,0,4,8449932,0x216c8,93
+1308,93,helper,text_printf_msg|1282,8,,,,,,0x102f368,93
+1309,93,text,00,8,38,5,0,4,0,0x216c8,93
+1310,93,helper,text_printf_msg|1745,8,,,,,,0x102f5a4,93
+1311,93,text,0-WAY,8,39,38,1,4,0,0x216c8,93
+1312,93,helper,text_printf_msg|1746,8,,,,,,0x102f61c,93
+1313,93,text,COMBO,8,39,44,1,4,0,0x216c8,93
+1314,93,helper,text_printf_msg|1747,8,,,,,,0x102f6c8,93
+1315,93,text,0 COMBOS,8,39,44,1,4,0,0x216c8,93
+1316,94,helper,text_draw_msg_page|1737,9,,,,,,0x1026f04,94
+1317,94,text,OPTIMUS BATTLE!,9,84,6,1,2,0,0x215f8,94
+1318,94,helper,text_draw_msg_page|1738,9,,,,,,0x1026f28,94
+1319,94,text,SHOOT OPTIMUS,9,84,31,1,2,0,0x215f8,94
+1320,94,helper,text_printf_msg|1282,10,,,,,,0x102f2e8,94
+1321,94,text,00,10,38,36,0,4,8449932,0x216c8,94
+1322,94,helper,text_printf_msg|1282,10,,,,,,0x102f368,94
+1323,94,text,00,10,38,5,0,4,0,0x216c8,94
+1324,94,helper,text_printf_msg|1745,10,,,,,,0x102f5a4,94
+1325,94,text,0-WAY,10,39,38,1,4,0,0x216c8,94
+1326,94,helper,text_printf_msg|1746,10,,,,,,0x102f61c,94
+1327,94,text,COMBO,10,39,44,1,4,0,0x216c8,94
+1328,94,helper,text_printf_msg|1747,10,,,,,,0x102f6c8,94
+1329,94,text,0 COMBOS,10,39,44,1,4,0,0x216c8,94
+1330,95,helper,text_draw_msg_page|1737,11,,,,,,0x1026f04,95
+1331,95,text,OPTIMUS BATTLE!,11,84,6,1,2,0,0x215f8,95
+1332,95,helper,text_draw_msg_page|1738,11,,,,,,0x1026f28,95
+1333,95,text,SHOOT OPTIMUS,11,84,31,1,2,0,0x215f8,95
+1334,95,helper,text_printf_msg|1282,12,,,,,,0x102f2e8,95
+1335,95,text,00,12,38,36,0,4,8449932,0x216c8,95
+1336,95,helper,text_printf_msg|1282,12,,,,,,0x102f368,95
+1337,95,text,00,12,38,5,0,4,0,0x216c8,95
+1338,95,helper,text_printf_msg|1745,12,,,,,,0x102f5a4,95
+1339,95,text,0-WAY,12,39,38,1,4,0,0x216c8,95
+1340,95,helper,text_printf_msg|1746,12,,,,,,0x102f61c,95
+1341,95,text,COMBO,12,39,44,1,4,0,0x216c8,95
+1342,95,helper,text_printf_msg|1747,12,,,,,,0x102f6c8,95
+1343,95,text,0 COMBOS,12,39,44,1,4,0,0x216c8,95
+1344,96,helper,text_draw_msg_page|1737,13,,,,,,0x1026f04,96
+1345,96,text,OPTIMUS BATTLE!,13,84,6,1,2,0,0x215f8,96
+1346,96,helper,text_draw_msg_page|1738,13,,,,,,0x1026f28,96
+1347,96,text,SHOOT OPTIMUS,13,84,31,1,2,0,0x215f8,96
+1348,96,helper,text_printf_msg|1282,14,,,,,,0x102f2e8,96
+1349,96,text,00,14,38,36,0,4,8449932,0x216c8,96
+1350,96,helper,text_printf_msg|1282,14,,,,,,0x102f368,96
+1351,96,text,00,14,38,5,0,4,0,0x216c8,96
+1352,96,helper,text_printf_msg|1745,14,,,,,,0x102f5a4,96
+1353,96,text,0-WAY,14,39,38,1,4,0,0x216c8,96
+1354,96,helper,text_printf_msg|1746,14,,,,,,0x102f61c,96
+1355,96,text,COMBO,14,39,44,1,4,0,0x216c8,96
+1356,96,helper,text_printf_msg|1747,14,,,,,,0x102f6c8,96
+1357,96,text,0 COMBOS,14,39,44,1,4,0,0x216c8,96
+1358,97,helper,text_draw_msg_page|1737,15,,,,,,0x1026f04,97
+1359,97,text,OPTIMUS BATTLE!,15,84,6,1,2,0,0x215f8,97
+1360,97,helper,text_draw_msg_page|1738,15,,,,,,0x1026f28,97
+1361,97,text,SHOOT OPTIMUS,15,84,31,1,2,0,0x215f8,97
+1362,97,helper,text_printf_msg|1282,16,,,,,,0x102f2e8,97
+1363,97,text,00,16,38,36,0,4,8449932,0x216c8,97
+1364,97,helper,text_printf_msg|1282,16,,,,,,0x102f368,97
+1365,97,text,00,16,38,5,0,4,0,0x216c8,97
+1366,97,helper,text_printf_msg|1745,16,,,,,,0x102f5a4,97
+1367,97,text,0-WAY,16,39,38,1,4,0,0x216c8,97
+1368,97,helper,text_printf_msg|1746,16,,,,,,0x102f61c,97
+1369,97,text,COMBO,16,39,44,1,4,0,0x216c8,97
+1370,97,helper,text_printf_msg|1747,16,,,,,,0x102f6c8,97
+1371,97,text,0 COMBOS,16,39,44,1,4,0,0x216c8,97
+1372,98,helper,text_draw_msg_page|1737,17,,,,,,0x1026f04,98
+1373,98,text,OPTIMUS BATTLE!,17,84,6,1,2,0,0x215f8,98
+1374,98,helper,text_draw_msg_page|1738,17,,,,,,0x1026f28,98
+1375,98,text,SHOOT OPTIMUS,17,84,31,1,2,0,0x215f8,98
+1376,98,helper,text_printf_msg|1282,0,,,,,,0x102f2e8,98
+1377,98,text,00,0,38,36,0,4,8449932,0x216c8,98
+1378,98,helper,text_printf_msg|1282,0,,,,,,0x102f368,98
+1379,98,text,00,0,38,5,0,4,0,0x216c8,98
+1380,98,helper,text_printf_msg|1745,0,,,,,,0x102f5a4,98
+1381,98,text,0-WAY,0,39,38,1,4,0,0x216c8,98
+1382,98,helper,text_printf_msg|1746,0,,,,,,0x102f61c,98
+1383,98,text,COMBO,0,39,44,1,4,0,0x216c8,98
+1384,98,helper,text_printf_msg|1747,0,,,,,,0x102f6c8,98
+1385,98,text,0 COMBOS,0,39,44,1,4,0,0x216c8,98
+1386,99,helper,text_draw_msg_page|1737,1,,,,,,0x1026f04,99
+1387,99,text,OPTIMUS BATTLE!,1,84,6,1,2,0,0x215f8,99
+1388,99,helper,text_draw_msg_page|1738,1,,,,,,0x1026f28,99
+1389,99,text,SHOOT OPTIMUS,1,84,31,1,2,0,0x215f8,99
+1390,99,helper,text_printf_msg|1282,2,,,,,,0x102f2e8,99
+1391,99,text,00,2,38,36,0,4,8449932,0x216c8,99
+1392,99,helper,text_printf_msg|1282,2,,,,,,0x102f368,99
+1393,99,text,00,2,38,5,0,4,0,0x216c8,99
+1394,99,helper,text_printf_msg|1745,2,,,,,,0x102f5a4,99
+1395,99,text,0-WAY,2,39,38,1,4,0,0x216c8,99
+1396,99,helper,text_printf_msg|1746,2,,,,,,0x102f61c,99
+1397,99,text,COMBO,2,39,44,1,4,0,0x216c8,99
+1398,99,helper,text_printf_msg|1747,2,,,,,,0x102f6c8,99
+1399,99,text,0 COMBOS,2,39,44,1,4,0,0x216c8,99
+1400,100,helper,text_draw_msg_page|1737,3,,,,,,0x1026f04,100
+1401,100,text,OPTIMUS BATTLE!,3,84,6,1,2,0,0x215f8,100
+1402,100,helper,text_draw_msg_page|1738,3,,,,,,0x1026f28,100
+1403,100,text,SHOOT OPTIMUS,3,84,31,1,2,0,0x215f8,100
+1404,100,helper,text_printf_msg|1282,4,,,,,,0x102f2e8,100
+1405,100,text,00,4,38,36,0,4,8449932,0x216c8,100
+1406,100,helper,text_printf_msg|1282,4,,,,,,0x102f368,100
+1407,100,text,00,4,38,5,0,4,0,0x216c8,100
+1408,100,helper,text_printf_msg|1745,4,,,,,,0x102f5a4,100
+1409,100,text,0-WAY,4,39,38,1,4,0,0x216c8,100
+1410,100,helper,text_printf_msg|1746,4,,,,,,0x102f61c,100
+1411,100,text,COMBO,4,39,44,1,4,0,0x216c8,100
+1412,100,helper,text_printf_msg|1747,4,,,,,,0x102f6c8,100
+1413,100,text,0 COMBOS,4,39,44,1,4,0,0x216c8,100
+1414,101,helper,text_draw_msg_page|1737,5,,,,,,0x1026f04,101
+1415,101,text,OPTIMUS BATTLE!,5,84,6,1,2,0,0x215f8,101
+1416,101,helper,text_draw_msg_page|1738,5,,,,,,0x1026f28,101
+1417,101,text,SHOOT OPTIMUS,5,84,31,1,2,0,0x215f8,101
+1418,101,helper,text_printf_msg|1282,6,,,,,,0x102f2e8,101
+1419,101,text,00,6,38,36,0,4,8449932,0x216c8,101
+1420,101,helper,text_printf_msg|1282,6,,,,,,0x102f368,101
+1421,101,text,00,6,38,5,0,4,0,0x216c8,101
+1422,101,helper,text_printf_msg|1745,6,,,,,,0x102f5a4,101
+1423,101,text,0-WAY,6,39,38,1,4,0,0x216c8,101
+1424,101,helper,text_printf_msg|1746,6,,,,,,0x102f61c,101
+1425,101,text,COMBO,6,39,44,1,4,0,0x216c8,101
+1426,101,helper,text_printf_msg|1747,6,,,,,,0x102f6c8,101
+1427,101,text,0 COMBOS,6,39,44,1,4,0,0x216c8,101
+1428,102,helper,text_draw_msg_page|1737,7,,,,,,0x1026f04,102
+1429,102,text,OPTIMUS BATTLE!,7,84,6,1,2,0,0x215f8,102
+1430,102,helper,text_draw_msg_page|1738,7,,,,,,0x1026f28,102
+1431,102,text,SHOOT OPTIMUS,7,84,31,1,2,0,0x215f8,102
+1432,102,helper,text_printf_msg|1282,8,,,,,,0x102f2e8,102
+1433,102,text,00,8,38,36,0,4,8449932,0x216c8,102
+1434,102,helper,text_printf_msg|1282,8,,,,,,0x102f368,102
+1435,102,text,00,8,38,5,0,4,0,0x216c8,102
+1436,102,helper,text_printf_msg|1745,8,,,,,,0x102f5a4,102
+1437,102,text,0-WAY,8,39,38,1,4,0,0x216c8,102
+1438,102,helper,text_printf_msg|1746,8,,,,,,0x102f61c,102
+1439,102,text,COMBO,8,39,44,1,4,0,0x216c8,102
+1440,102,helper,text_printf_msg|1747,8,,,,,,0x102f6c8,102
+1441,102,text,0 COMBOS,8,39,44,1,4,0,0x216c8,102
+1442,103,helper,text_draw_msg_page|1737,9,,,,,,0x1026f04,103
+1443,103,text,OPTIMUS BATTLE!,9,84,6,1,2,0,0x215f8,103
+1444,103,helper,text_draw_msg_page|1738,9,,,,,,0x1026f28,103
+1445,103,text,SHOOT OPTIMUS,9,84,31,1,2,0,0x215f8,103
+1446,103,helper,text_printf_msg|1282,10,,,,,,0x102f2e8,103
+1447,103,text,00,10,38,36,0,4,8449932,0x216c8,103
+1448,103,helper,text_printf_msg|1282,10,,,,,,0x102f368,103
+1449,103,text,00,10,38,5,0,4,0,0x216c8,103
+1450,103,helper,text_printf_msg|1745,10,,,,,,0x102f5a4,103
+1451,103,text,0-WAY,10,39,38,1,4,0,0x216c8,103
+1452,103,helper,text_printf_msg|1746,10,,,,,,0x102f61c,103
+1453,103,text,COMBO,10,39,44,1,4,0,0x216c8,103
+1454,103,helper,text_printf_msg|1747,10,,,,,,0x102f6c8,103
+1455,103,text,0 COMBOS,10,39,44,1,4,0,0x216c8,103
+1456,104,helper,text_draw_msg_page|1737,11,,,,,,0x1026f04,104
+1457,104,text,OPTIMUS BATTLE!,11,84,6,1,2,0,0x215f8,104
+1458,104,helper,text_draw_msg_page|1738,11,,,,,,0x1026f28,104
+1459,104,text,SHOOT OPTIMUS,11,84,31,1,2,0,0x215f8,104
+1460,104,helper,text_printf_msg|1282,12,,,,,,0x102f2e8,104
+1461,104,text,00,12,38,36,0,4,8449932,0x216c8,104
+1462,104,helper,text_printf_msg|1282,12,,,,,,0x102f368,104
+1463,104,text,00,12,38,5,0,4,0,0x216c8,104
+1464,104,helper,text_printf_msg|1745,12,,,,,,0x102f5a4,104
+1465,104,text,0-WAY,12,39,38,1,4,0,0x216c8,104
+1466,104,helper,text_printf_msg|1746,12,,,,,,0x102f61c,104
+1467,104,text,COMBO,12,39,44,1,4,0,0x216c8,104
+1468,104,helper,text_printf_msg|1747,12,,,,,,0x102f6c8,104
+1469,104,text,0 COMBOS,12,39,44,1,4,0,0x216c8,104
+1470,105,helper,text_draw_msg_page|1737,13,,,,,,0x1026f04,105
+1471,105,text,OPTIMUS BATTLE!,13,84,6,1,2,0,0x215f8,105
+1472,105,helper,text_draw_msg_page|1738,13,,,,,,0x1026f28,105
+1473,105,text,SHOOT OPTIMUS,13,84,31,1,2,0,0x215f8,105
+1474,105,helper,text_printf_msg|1282,14,,,,,,0x102f2e8,105
+1475,105,text,00,14,38,36,0,4,8449932,0x216c8,105
+1476,105,helper,text_printf_msg|1282,14,,,,,,0x102f368,105
+1477,105,text,00,14,38,5,0,4,0,0x216c8,105
+1478,105,helper,text_printf_msg|1745,14,,,,,,0x102f5a4,105
+1479,105,text,0-WAY,14,39,38,1,4,0,0x216c8,105
+1480,105,helper,text_printf_msg|1746,14,,,,,,0x102f61c,105
+1481,105,text,COMBO,14,39,44,1,4,0,0x216c8,105
+1482,105,helper,text_printf_msg|1747,14,,,,,,0x102f6c8,105
+1483,105,text,0 COMBOS,14,39,44,1,4,0,0x216c8,105
+1484,106,helper,text_draw_msg_page|1737,15,,,,,,0x1026f04,106
+1485,106,text,OPTIMUS BATTLE!,15,84,6,1,2,0,0x215f8,106
+1486,106,helper,text_draw_msg_page|1738,15,,,,,,0x1026f28,106
+1487,106,text,SHOOT OPTIMUS,15,84,31,1,2,0,0x215f8,106
+1488,106,helper,text_printf_msg|1282,16,,,,,,0x102f2e8,106
+1489,106,text,00,16,38,36,0,4,8449932,0x216c8,106
+1490,106,helper,text_printf_msg|1282,16,,,,,,0x102f368,106
+1491,106,text,00,16,38,5,0,4,0,0x216c8,106
+1492,106,helper,text_printf_msg|1745,16,,,,,,0x102f5a4,106
+1493,106,text,0-WAY,16,39,38,1,4,0,0x216c8,106
+1494,106,helper,text_printf_msg|1746,16,,,,,,0x102f61c,106
+1495,106,text,COMBO,16,39,44,1,4,0,0x216c8,106
+1496,106,helper,text_printf_msg|1747,16,,,,,,0x102f6c8,106
+1497,106,text,0 COMBOS,16,39,44,1,4,0,0x216c8,106
+1498,107,helper,text_draw_msg_page|1737,17,,,,,,0x1026f04,107
+1499,107,text,OPTIMUS BATTLE!,17,84,6,1,2,0,0x215f8,107
+1500,107,helper,text_draw_msg_page|1738,17,,,,,,0x1026f28,107
+1501,107,text,SHOOT OPTIMUS,17,84,31,1,2,0,0x215f8,107
+1502,107,helper,text_printf_msg|1282,0,,,,,,0x102f2e8,107
+1503,107,text,00,0,38,36,0,4,8449932,0x216c8,107
+1504,107,helper,text_printf_msg|1282,0,,,,,,0x102f368,107
+1505,107,text,00,0,38,5,0,4,0,0x216c8,107
+1506,107,helper,text_printf_msg|1745,0,,,,,,0x102f5a4,107
+1507,107,text,0-WAY,0,39,38,1,4,0,0x216c8,107
+1508,107,helper,text_printf_msg|1746,0,,,,,,0x102f61c,107
+1509,107,text,COMBO,0,39,44,1,4,0,0x216c8,107
+1510,107,helper,text_printf_msg|1747,0,,,,,,0x102f6c8,107
+1511,107,text,0 COMBOS,0,39,44,1,4,0,0x216c8,107
+1512,108,helper,text_draw_msg_page|1737,1,,,,,,0x1026f04,108
+1513,108,text,OPTIMUS BATTLE!,1,84,6,1,2,0,0x215f8,108
+1514,108,helper,text_draw_msg_page|1738,1,,,,,,0x1026f28,108
+1515,108,text,SHOOT OPTIMUS,1,84,31,1,2,0,0x215f8,108
+1516,108,helper,text_printf_msg|1282,2,,,,,,0x102f2e8,108
+1517,108,text,00,2,38,36,0,4,8449932,0x216c8,108
+1518,108,helper,text_printf_msg|1282,2,,,,,,0x102f368,108
+1519,108,text,00,2,38,5,0,4,0,0x216c8,108
+1520,108,helper,text_printf_msg|1745,2,,,,,,0x102f5a4,108
+1521,108,text,0-WAY,2,39,38,1,4,0,0x216c8,108
+1522,108,helper,text_printf_msg|1746,2,,,,,,0x102f61c,108
+1523,108,text,COMBO,2,39,44,1,4,0,0x216c8,108
+1524,108,helper,text_printf_msg|1747,2,,,,,,0x102f6c8,108
+1525,108,text,0 COMBOS,2,39,44,1,4,0,0x216c8,108
+1526,109,helper,text_draw_msg_page|1737,3,,,,,,0x1026f04,109
+1527,109,text,OPTIMUS BATTLE!,3,84,6,1,2,0,0x215f8,109
+1528,109,helper,text_draw_msg_page|1738,3,,,,,,0x1026f28,109
+1529,109,text,SHOOT OPTIMUS,3,84,31,1,2,0,0x215f8,109
+1530,109,helper,text_printf_msg|1282,4,,,,,,0x102f2e8,109
+1531,109,text,00,4,38,36,0,4,8449932,0x216c8,109
+1532,109,helper,text_printf_msg|1282,4,,,,,,0x102f368,109
+1533,109,text,00,4,38,5,0,4,0,0x216c8,109
+1534,109,helper,text_printf_msg|1745,4,,,,,,0x102f5a4,109
+1535,109,text,0-WAY,4,39,38,1,4,0,0x216c8,109
+1536,109,helper,text_printf_msg|1746,4,,,,,,0x102f61c,109
+1537,109,text,COMBO,4,39,44,1,4,0,0x216c8,109
+1538,109,helper,text_printf_msg|1747,4,,,,,,0x102f6c8,109
+1539,109,text,0 COMBOS,4,39,44,1,4,0,0x216c8,109
+1540,110,helper,text_draw_msg_page|1737,5,,,,,,0x1026f04,110
+1541,110,text,OPTIMUS BATTLE!,5,84,6,1,2,0,0x215f8,110
+1542,110,helper,text_draw_msg_page|1738,5,,,,,,0x1026f28,110
+1543,110,text,SHOOT OPTIMUS,5,84,31,1,2,0,0x215f8,110
+1544,110,helper,text_printf_msg|1282,6,,,,,,0x102f2e8,110
+1545,110,text,00,6,38,36,0,4,8449932,0x216c8,110
+1546,110,helper,text_printf_msg|1282,6,,,,,,0x102f368,110
+1547,110,text,00,6,38,5,0,4,0,0x216c8,110
+1548,110,helper,text_printf_msg|1745,6,,,,,,0x102f5a4,110
+1549,110,text,0-WAY,6,39,38,1,4,0,0x216c8,110
+1550,110,helper,text_printf_msg|1746,6,,,,,,0x102f61c,110
+1551,110,text,COMBO,6,39,44,1,4,0,0x216c8,110
+1552,110,helper,text_printf_msg|1747,6,,,,,,0x102f6c8,110
+1553,110,text,0 COMBOS,6,39,44,1,4,0,0x216c8,110
+1554,111,helper,text_draw_msg_page|1737,7,,,,,,0x1026f04,111
+1555,111,text,OPTIMUS BATTLE!,7,84,6,1,2,0,0x215f8,111
+1556,111,helper,text_draw_msg_page|1738,7,,,,,,0x1026f28,111
+1557,111,text,SHOOT OPTIMUS,7,84,31,1,2,0,0x215f8,111
+1558,111,helper,text_printf_msg|1282,8,,,,,,0x102f2e8,111
+1559,111,text,00,8,38,36,0,4,8449932,0x216c8,111
+1560,111,helper,text_printf_msg|1282,8,,,,,,0x102f368,111
+1561,111,text,00,8,38,5,0,4,0,0x216c8,111
+1562,111,helper,text_printf_msg|1745,8,,,,,,0x102f5a4,111
+1563,111,text,0-WAY,8,39,38,1,4,0,0x216c8,111
+1564,111,helper,text_printf_msg|1746,8,,,,,,0x102f61c,111
+1565,111,text,COMBO,8,39,44,1,4,0,0x216c8,111
+1566,111,helper,text_printf_msg|1747,8,,,,,,0x102f6c8,111
+1567,111,text,0 COMBOS,8,39,44,1,4,0,0x216c8,111
+1568,112,helper,text_draw_msg_page|1737,9,,,,,,0x1026f04,112
+1569,112,text,OPTIMUS BATTLE!,9,84,6,1,2,0,0x215f8,112
+1570,112,helper,text_draw_msg_page|1738,9,,,,,,0x1026f28,112
+1571,112,text,SHOOT OPTIMUS,9,84,31,1,2,0,0x215f8,112
+1572,112,helper,text_printf_msg|1282,10,,,,,,0x102f2e8,112
+1573,112,text,00,10,38,36,0,4,8449932,0x216c8,112
+1574,112,helper,text_printf_msg|1282,10,,,,,,0x102f368,112
+1575,112,text,00,10,38,5,0,4,0,0x216c8,112
+1576,112,helper,text_printf_msg|1745,10,,,,,,0x102f5a4,112
+1577,112,text,0-WAY,10,39,38,1,4,0,0x216c8,112
+1578,112,helper,text_printf_msg|1746,10,,,,,,0x102f61c,112
+1579,112,text,COMBO,10,39,44,1,4,0,0x216c8,112
+1580,112,helper,text_printf_msg|1747,10,,,,,,0x102f6c8,112
+1581,112,text,0 COMBOS,10,39,44,1,4,0,0x216c8,112
+1582,113,helper,text_draw_msg_page|1737,11,,,,,,0x1026f04,113
+1583,113,text,OPTIMUS BATTLE!,11,84,6,1,2,0,0x215f8,113
+1584,113,helper,text_draw_msg_page|1738,11,,,,,,0x1026f28,113
+1585,113,text,SHOOT OPTIMUS,11,84,31,1,2,0,0x215f8,113
+1586,113,helper,text_printf_msg|1282,12,,,,,,0x102f2e8,113
+1587,113,text,00,12,38,36,0,4,8449932,0x216c8,113
+1588,113,helper,text_printf_msg|1282,12,,,,,,0x102f368,113
+1589,113,text,00,12,38,5,0,4,0,0x216c8,113
+1590,113,helper,text_printf_msg|1745,12,,,,,,0x102f5a4,113
+1591,113,text,0-WAY,12,39,38,1,4,0,0x216c8,113
+1592,113,helper,text_printf_msg|1746,12,,,,,,0x102f61c,113
+1593,113,text,COMBO,12,39,44,1,4,0,0x216c8,113
+1594,113,helper,text_printf_msg|1747,12,,,,,,0x102f6c8,113
+1595,113,text,0 COMBOS,12,39,44,1,4,0,0x216c8,113
+1596,114,helper,text_draw_msg_page|1737,13,,,,,,0x1026f04,114
+1597,114,text,OPTIMUS BATTLE!,13,84,6,1,2,0,0x215f8,114
+1598,114,helper,text_draw_msg_page|1738,13,,,,,,0x1026f28,114
+1599,114,text,SHOOT OPTIMUS,13,84,31,1,2,0,0x215f8,114
+1600,114,helper,text_printf_msg|1282,14,,,,,,0x102f2e8,114
+1601,114,text,00,14,38,36,0,4,8449932,0x216c8,114
+1602,114,helper,text_printf_msg|1282,14,,,,,,0x102f368,114
+1603,114,text,00,14,38,5,0,4,0,0x216c8,114
+1604,114,helper,text_printf_msg|1745,14,,,,,,0x102f5a4,114
+1605,114,text,0-WAY,14,39,38,1,4,0,0x216c8,114
+1606,114,helper,text_printf_msg|1746,14,,,,,,0x102f61c,114
+1607,114,text,COMBO,14,39,44,1,4,0,0x216c8,114
+1608,114,helper,text_printf_msg|1747,14,,,,,,0x102f6c8,114
+1609,114,text,0 COMBOS,14,39,44,1,4,0,0x216c8,114
+1610,115,helper,text_draw_msg_page|1737,15,,,,,,0x1026f04,115
+1611,115,text,OPTIMUS BATTLE!,15,84,6,1,2,0,0x215f8,115
+1612,115,helper,text_draw_msg_page|1738,15,,,,,,0x1026f28,115
+1613,115,text,SHOOT OPTIMUS,15,84,31,1,2,0,0x215f8,115
+1614,115,helper,text_printf_msg|1282,16,,,,,,0x102f2e8,115
+1615,115,text,00,16,38,36,0,4,8449932,0x216c8,115
+1616,115,helper,text_printf_msg|1282,16,,,,,,0x102f368,115
+1617,115,text,00,16,38,5,0,4,0,0x216c8,115
+1618,115,helper,text_printf_msg|1745,16,,,,,,0x102f5a4,115
+1619,115,text,0-WAY,16,39,38,1,4,0,0x216c8,115
+1620,115,helper,text_printf_msg|1746,16,,,,,,0x102f61c,115
+1621,115,text,COMBO,16,39,44,1,4,0,0x216c8,115
+1622,115,helper,text_printf_msg|1747,16,,,,,,0x102f6c8,115
+1623,115,text,0 COMBOS,16,39,44,1,4,0,0x216c8,115
+1624,116,helper,text_draw_msg_page|1737,17,,,,,,0x1026f04,116
+1625,116,text,OPTIMUS BATTLE!,17,84,6,1,2,0,0x215f8,116
+1626,116,helper,text_draw_msg_page|1738,17,,,,,,0x1026f28,116
+1627,116,text,SHOOT OPTIMUS,17,84,31,1,2,0,0x215f8,116
+1628,116,helper,text_printf_msg|1282,0,,,,,,0x102f2e8,116
+1629,116,text,00,0,38,36,0,4,8449932,0x216c8,116
+1630,116,helper,text_printf_msg|1282,0,,,,,,0x102f368,116
+1631,116,text,00,0,38,5,0,4,0,0x216c8,116
+1632,116,helper,text_printf_msg|1745,0,,,,,,0x102f5a4,116
+1633,116,text,0-WAY,0,39,38,1,4,0,0x216c8,116
+1634,116,helper,text_printf_msg|1746,0,,,,,,0x102f61c,116
+1635,116,text,COMBO,0,39,44,1,4,0,0x216c8,116
+1636,116,helper,text_printf_msg|1747,0,,,,,,0x102f6c8,116
+1637,116,text,0 COMBOS,0,39,44,1,4,0,0x216c8,116
+1638,117,helper,text_draw_msg_page|1737,1,,,,,,0x1026f04,117
+1639,117,text,OPTIMUS BATTLE!,1,84,6,1,2,0,0x215f8,117
+1640,117,helper,text_draw_msg_page|1738,1,,,,,,0x1026f28,117
+1641,117,text,SHOOT OPTIMUS,1,84,31,1,2,0,0x215f8,117
+1642,117,helper,text_printf_msg|1282,2,,,,,,0x102f2e8,117
+1643,117,text,00,2,38,36,0,4,8449932,0x216c8,117
+1644,117,helper,text_printf_msg|1282,2,,,,,,0x102f368,117
+1645,117,text,00,2,38,5,0,4,0,0x216c8,117
+1646,117,helper,text_printf_msg|1745,2,,,,,,0x102f5a4,117
+1647,117,text,0-WAY,2,39,38,1,4,0,0x216c8,117
+1648,117,helper,text_printf_msg|1746,2,,,,,,0x102f61c,117
+1649,117,text,COMBO,2,39,44,1,4,0,0x216c8,117
+1650,117,helper,text_printf_msg|1747,2,,,,,,0x102f6c8,117
+1651,117,text,0 COMBOS,2,39,44,1,4,0,0x216c8,117
+1652,118,helper,text_draw_msg_page|1737,3,,,,,,0x1026f04,118
+1653,118,text,OPTIMUS BATTLE!,3,84,6,1,2,0,0x215f8,118
+1654,118,helper,text_draw_msg_page|1738,3,,,,,,0x1026f28,118
+1655,118,text,SHOOT OPTIMUS,3,84,31,1,2,0,0x215f8,118
+1656,118,helper,text_printf_msg|1282,4,,,,,,0x102f2e8,118
+1657,118,text,00,4,38,36,0,4,8449932,0x216c8,118
+1658,118,helper,text_printf_msg|1282,4,,,,,,0x102f368,118
+1659,118,text,00,4,38,5,0,4,0,0x216c8,118
+1660,118,helper,text_printf_msg|1745,4,,,,,,0x102f5a4,118
+1661,118,text,0-WAY,4,39,38,1,4,0,0x216c8,118
+1662,118,helper,text_printf_msg|1746,4,,,,,,0x102f61c,118
+1663,118,text,COMBO,4,39,44,1,4,0,0x216c8,118
+1664,118,helper,text_printf_msg|1747,4,,,,,,0x102f6c8,118
+1665,118,text,0 COMBOS,4,39,44,1,4,0,0x216c8,118
+1666,119,helper,text_draw_msg_page|1737,5,,,,,,0x1026f04,119
+1667,119,text,OPTIMUS BATTLE!,5,84,6,1,2,0,0x215f8,119
+1668,119,helper,text_draw_msg_page|1738,5,,,,,,0x1026f28,119
+1669,119,text,SHOOT OPTIMUS,5,84,31,1,2,0,0x215f8,119
+1670,119,helper,text_printf_msg|1282,6,,,,,,0x102f2e8,119
+1671,119,text,00,6,38,36,0,4,8449932,0x216c8,119
+1672,119,helper,text_printf_msg|1282,6,,,,,,0x102f368,119
+1673,119,text,00,6,38,5,0,4,0,0x216c8,119
+1674,119,helper,text_printf_msg|1745,6,,,,,,0x102f5a4,119
+1675,119,text,0-WAY,6,39,38,1,4,0,0x216c8,119
+1676,119,helper,text_printf_msg|1746,6,,,,,,0x102f61c,119
+1677,119,text,COMBO,6,39,44,1,4,0,0x216c8,119
+1678,119,helper,text_printf_msg|1747,6,,,,,,0x102f6c8,119
+1679,119,text,0 COMBOS,6,39,44,1,4,0,0x216c8,119
+1680,120,helper,text_draw_msg_page|1737,7,,,,,,0x1026f04,120
+1681,120,text,OPTIMUS BATTLE!,7,84,6,1,2,0,0x215f8,120
+1682,120,helper,text_draw_msg_page|1738,7,,,,,,0x1026f28,120
+1683,120,text,SHOOT OPTIMUS,7,84,31,1,2,0,0x215f8,120
+1684,120,helper,text_printf_msg|1282,8,,,,,,0x102f2e8,120
+1685,120,text,00,8,38,36,0,4,8449932,0x216c8,120
+1686,120,helper,text_printf_msg|1282,8,,,,,,0x102f368,120
+1687,120,text,00,8,38,5,0,4,0,0x216c8,120
+1688,120,helper,text_printf_msg|1745,8,,,,,,0x102f5a4,120
+1689,120,text,0-WAY,8,39,38,1,4,0,0x216c8,120
+1690,120,helper,text_printf_msg|1746,8,,,,,,0x102f61c,120
+1691,120,text,COMBO,8,39,44,1,4,0,0x216c8,120
+1692,120,helper,text_printf_msg|1747,8,,,,,,0x102f6c8,120
+1693,120,text,0 COMBOS,8,39,44,1,4,0,0x216c8,120
+1694,121,helper,text_draw_msg_page|1737,9,,,,,,0x1026f04,121
+1695,121,text,OPTIMUS BATTLE!,9,84,6,1,2,0,0x215f8,121
+1696,121,helper,text_draw_msg_page|1738,9,,,,,,0x1026f28,121
+1697,121,text,SHOOT OPTIMUS,9,84,31,1,2,0,0x215f8,121
+1698,121,helper,text_printf_msg|1282,10,,,,,,0x102f2e8,121
+1699,121,text,00,10,38,36,0,4,8449932,0x216c8,121
+1700,121,helper,text_printf_msg|1282,10,,,,,,0x102f368,121
+1701,121,text,00,10,38,5,0,4,0,0x216c8,121
+1702,121,helper,text_printf_msg|1745,10,,,,,,0x102f5a4,121
+1703,121,text,0-WAY,10,39,38,1,4,0,0x216c8,121
+1704,121,helper,text_printf_msg|1746,10,,,,,,0x102f61c,121
+1705,121,text,COMBO,10,39,44,1,4,0,0x216c8,121
+1706,121,helper,text_printf_msg|1747,10,,,,,,0x102f6c8,121
+1707,121,text,0 COMBOS,10,39,44,1,4,0,0x216c8,121
+1708,122,helper,text_draw_msg_page|1737,11,,,,,,0x1026f04,122
+1709,122,text,OPTIMUS BATTLE!,11,84,6,1,2,0,0x215f8,122
+1710,122,helper,text_draw_msg_page|1738,11,,,,,,0x1026f28,122
+1711,122,text,SHOOT OPTIMUS,11,84,31,1,2,0,0x215f8,122
+1712,122,helper,text_printf_msg|1282,12,,,,,,0x102f2e8,122
+1713,122,text,00,12,38,36,0,4,8449932,0x216c8,122
+1714,122,helper,text_printf_msg|1282,12,,,,,,0x102f368,122
+1715,122,text,00,12,38,5,0,4,0,0x216c8,122
+1716,122,helper,text_printf_msg|1745,12,,,,,,0x102f5a4,122
+1717,122,text,0-WAY,12,39,38,1,4,0,0x216c8,122
+1718,122,helper,text_printf_msg|1746,12,,,,,,0x102f61c,122
+1719,122,text,COMBO,12,39,44,1,4,0,0x216c8,122
+1720,122,helper,text_printf_msg|1747,12,,,,,,0x102f6c8,122
+1721,122,text,0 COMBOS,12,39,44,1,4,0,0x216c8,122
+1722,123,helper,text_draw_msg_page|1737,13,,,,,,0x1026f04,123
+1723,123,text,OPTIMUS BATTLE!,13,84,6,1,2,0,0x215f8,123
+1724,123,helper,text_draw_msg_page|1738,13,,,,,,0x1026f28,123
+1725,123,text,SHOOT OPTIMUS,13,84,31,1,2,0,0x215f8,123
+1726,123,helper,text_printf_msg|1282,14,,,,,,0x102f2e8,123
+1727,123,text,00,14,38,36,0,4,8449932,0x216c8,123
+1728,123,helper,text_printf_msg|1282,14,,,,,,0x102f368,123
+1729,123,text,00,14,38,5,0,4,0,0x216c8,123
+1730,123,helper,text_printf_msg|1745,14,,,,,,0x102f5a4,123
+1731,123,text,0-WAY,14,39,38,1,4,0,0x216c8,123
+1732,123,helper,text_printf_msg|1746,14,,,,,,0x102f61c,123
+1733,123,text,COMBO,14,39,44,1,4,0,0x216c8,123
+1734,123,helper,text_printf_msg|1747,14,,,,,,0x102f6c8,123
+1735,123,text,0 COMBOS,14,39,44,1,4,0,0x216c8,123
+1736,124,helper,text_draw_msg_page|1737,15,,,,,,0x1026f04,124
+1737,124,text,OPTIMUS BATTLE!,15,84,6,1,2,0,0x215f8,124
+1738,124,helper,text_draw_msg_page|1738,15,,,,,,0x1026f28,124
+1739,124,text,SHOOT OPTIMUS,15,84,31,1,2,0,0x215f8,124
+1740,124,helper,text_printf_msg|1282,16,,,,,,0x102f2e8,124
+1741,124,text,00,16,38,36,0,4,8449932,0x216c8,124
+1742,124,helper,text_printf_msg|1282,16,,,,,,0x102f368,124
+1743,124,text,00,16,38,5,0,4,0,0x216c8,124
+1744,124,helper,text_printf_msg|1745,16,,,,,,0x102f5a4,124
+1745,124,text,0-WAY,16,39,38,1,4,0,0x216c8,124
+1746,124,helper,text_printf_msg|1746,16,,,,,,0x102f61c,124
+1747,124,text,COMBO,16,39,44,1,4,0,0x216c8,124
+1748,124,helper,text_printf_msg|1747,16,,,,,,0x102f6c8,124
+1749,124,text,0 COMBOS,16,39,44,1,4,0,0x216c8,124
+1750,125,helper,text_draw_msg_page|1737,17,,,,,,0x1026f04,125
+1751,125,text,OPTIMUS BATTLE!,17,84,6,1,2,0,0x215f8,125
+1752,125,helper,text_draw_msg_page|1738,17,,,,,,0x1026f28,125
+1753,125,text,SHOOT OPTIMUS,17,84,31,1,2,0,0x215f8,125
+1754,125,helper,text_printf_msg|1282,0,,,,,,0x102f2e8,125
+1755,125,text,00,0,38,36,0,4,8449932,0x216c8,125
+1756,125,helper,text_printf_msg|1282,0,,,,,,0x102f368,125
+1757,125,text,00,0,38,5,0,4,0,0x216c8,125
+1758,125,helper,text_printf_msg|1745,0,,,,,,0x102f5a4,125
+1759,125,text,0-WAY,0,39,38,1,4,0,0x216c8,125
+1760,125,helper,text_printf_msg|1746,0,,,,,,0x102f61c,125
+1761,125,text,COMBO,0,39,44,1,4,0,0x216c8,125
+1762,125,helper,text_printf_msg|1747,0,,,,,,0x102f6c8,125
+1763,125,text,0 COMBOS,0,39,44,1,4,0,0x216c8,125
+1764,126,helper,text_draw_msg_page|1737,1,,,,,,0x1026f04,126
+1765,126,text,OPTIMUS BATTLE!,1,84,6,1,2,0,0x215f8,126
+1766,126,helper,text_draw_msg_page|1738,1,,,,,,0x1026f28,126
+1767,126,text,SHOOT OPTIMUS,1,84,31,1,2,0,0x215f8,126
+1768,126,helper,text_printf_msg|1282,2,,,,,,0x102f2e8,126
+1769,126,text,00,2,38,36,0,4,8449932,0x216c8,126
+1770,126,helper,text_printf_msg|1282,2,,,,,,0x102f368,126
+1771,126,text,00,2,38,5,0,4,0,0x216c8,126
+1772,126,helper,text_printf_msg|1745,2,,,,,,0x102f5a4,126
+1773,126,text,0-WAY,2,39,38,1,4,0,0x216c8,126
+1774,126,helper,text_printf_msg|1746,2,,,,,,0x102f61c,126
+1775,126,text,COMBO,2,39,44,1,4,0,0x216c8,126
+1776,126,helper,text_printf_msg|1747,2,,,,,,0x102f6c8,126
+1777,126,text,0 COMBOS,2,39,44,1,4,0,0x216c8,126
+1778,127,helper,text_draw_msg_page|1737,3,,,,,,0x1026f04,127
+1779,127,text,OPTIMUS BATTLE!,3,84,6,1,2,0,0x215f8,127
+1780,127,helper,text_draw_msg_page|1738,3,,,,,,0x1026f28,127
+1781,127,text,SHOOT OPTIMUS,3,84,31,1,2,0,0x215f8,127
+1782,127,helper,text_printf_msg|1282,4,,,,,,0x102f2e8,127
+1783,127,text,00,4,38,36,0,4,8449932,0x216c8,127
+1784,127,helper,text_printf_msg|1282,4,,,,,,0x102f368,127
+1785,127,text,00,4,38,5,0,4,0,0x216c8,127
+1786,127,helper,text_printf_msg|1745,4,,,,,,0x102f5a4,127
+1787,127,text,0-WAY,4,39,38,1,4,0,0x216c8,127
+1788,127,helper,text_printf_msg|1746,4,,,,,,0x102f61c,127
+1789,127,text,COMBO,4,39,44,1,4,0,0x216c8,127
+1790,127,helper,text_printf_msg|1747,4,,,,,,0x102f6c8,127
+1791,127,text,0 COMBOS,4,39,44,1,4,0,0x216c8,127
+1792,128,helper,text_draw_msg_page|1737,5,,,,,,0x1026f04,128
+1793,128,text,OPTIMUS BATTLE!,5,84,6,1,2,0,0x215f8,128
+1794,128,helper,text_draw_msg_page|1738,5,,,,,,0x1026f28,128
+1795,128,text,SHOOT OPTIMUS,5,84,31,1,2,0,0x215f8,128
+1796,128,helper,text_printf_msg|1282,6,,,,,,0x102f2e8,128
+1797,128,text,00,6,38,36,0,4,8449932,0x216c8,128
+1798,128,helper,text_printf_msg|1282,6,,,,,,0x102f368,128
+1799,128,text,00,6,38,5,0,4,0,0x216c8,128
+1800,128,helper,text_printf_msg|1745,6,,,,,,0x102f5a4,128
+1801,128,text,0-WAY,6,39,38,1,4,0,0x216c8,128
+1802,128,helper,text_printf_msg|1746,6,,,,,,0x102f61c,128
+1803,128,text,COMBO,6,39,44,1,4,0,0x216c8,128
+1804,128,helper,text_printf_msg|1747,6,,,,,,0x102f6c8,128
+1805,128,text,0 COMBOS,6,39,44,1,4,0,0x216c8,128
+1806,129,helper,text_draw_msg_page|1737,7,,,,,,0x1026f04,129
+1807,129,text,OPTIMUS BATTLE!,7,84,6,1,2,0,0x215f8,129
+1808,129,helper,text_draw_msg_page|1738,7,,,,,,0x1026f28,129
+1809,129,text,SHOOT OPTIMUS,7,84,31,1,2,0,0x215f8,129
+1810,129,helper,text_printf_msg|1282,8,,,,,,0x102f2e8,129
+1811,129,text,00,8,38,36,0,4,8449932,0x216c8,129
+1812,129,helper,text_printf_msg|1282,8,,,,,,0x102f368,129
+1813,129,text,00,8,38,5,0,4,0,0x216c8,129
+1814,129,helper,text_printf_msg|1745,8,,,,,,0x102f5a4,129
+1815,129,text,0-WAY,8,39,38,1,4,0,0x216c8,129
+1816,129,helper,text_printf_msg|1746,8,,,,,,0x102f61c,129
+1817,129,text,COMBO,8,39,44,1,4,0,0x216c8,129
+1818,129,helper,text_printf_msg|1747,8,,,,,,0x102f6c8,129
+1819,129,text,0 COMBOS,8,39,44,1,4,0,0x216c8,129
+1820,130,helper,text_draw_msg_page|1737,9,,,,,,0x1026f04,130
+1821,130,text,OPTIMUS BATTLE!,9,84,6,1,2,0,0x215f8,130
+1822,130,helper,text_draw_msg_page|1738,9,,,,,,0x1026f28,130
+1823,130,text,SHOOT OPTIMUS,9,84,31,1,2,0,0x215f8,130
+1824,130,helper,text_printf_msg|1282,10,,,,,,0x102f2e8,130
+1825,130,text,00,10,38,36,0,4,8449932,0x216c8,130
+1826,130,helper,text_printf_msg|1282,10,,,,,,0x102f368,130
+1827,130,text,00,10,38,5,0,4,0,0x216c8,130
+1828,130,helper,text_printf_msg|1745,10,,,,,,0x102f5a4,130
+1829,130,text,0-WAY,10,39,38,1,4,0,0x216c8,130
+1830,130,helper,text_printf_msg|1746,10,,,,,,0x102f61c,130
+1831,130,text,COMBO,10,39,44,1,4,0,0x216c8,130
+1832,130,helper,text_printf_msg|1747,10,,,,,,0x102f6c8,130
+1833,130,text,0 COMBOS,10,39,44,1,4,0,0x216c8,130
+1834,131,helper,text_draw_msg_page|1737,11,,,,,,0x1026f04,131
+1835,131,text,OPTIMUS BATTLE!,11,84,6,1,2,0,0x215f8,131
+1836,131,helper,text_draw_msg_page|1738,11,,,,,,0x1026f28,131
+1837,131,text,SHOOT OPTIMUS,11,84,31,1,2,0,0x215f8,131
+1838,131,helper,text_printf_msg|1282,12,,,,,,0x102f2e8,131
+1839,131,text,00,12,38,36,0,4,8449932,0x216c8,131
+1840,131,helper,text_printf_msg|1282,12,,,,,,0x102f368,131
+1841,131,text,00,12,38,5,0,4,0,0x216c8,131
+1842,131,helper,text_printf_msg|1745,12,,,,,,0x102f5a4,131
+1843,131,text,0-WAY,12,39,38,1,4,0,0x216c8,131
+1844,131,helper,text_printf_msg|1746,12,,,,,,0x102f61c,131
+1845,131,text,COMBO,12,39,44,1,4,0,0x216c8,131
+1846,131,helper,text_printf_msg|1747,12,,,,,,0x102f6c8,131
+1847,131,text,0 COMBOS,12,39,44,1,4,0,0x216c8,131
+1848,132,helper,text_draw_msg_page|1737,13,,,,,,0x1026f04,132
+1849,132,text,OPTIMUS BATTLE!,13,84,6,1,2,0,0x215f8,132
+1850,132,helper,text_draw_msg_page|1738,13,,,,,,0x1026f28,132
+1851,132,text,SHOOT OPTIMUS,13,84,31,1,2,0,0x215f8,132
+1852,132,helper,text_printf_msg|1282,14,,,,,,0x102f2e8,132
+1853,132,text,00,14,38,36,0,4,8449932,0x216c8,132
+1854,132,helper,text_printf_msg|1282,14,,,,,,0x102f368,132
+1855,132,text,00,14,38,5,0,4,0,0x216c8,132
+1856,132,helper,text_printf_msg|1745,14,,,,,,0x102f5a4,132
+1857,132,text,0-WAY,14,39,38,1,4,0,0x216c8,132
+1858,132,helper,text_printf_msg|1746,14,,,,,,0x102f61c,132
+1859,132,text,COMBO,14,39,44,1,4,0,0x216c8,132
+1860,132,helper,text_printf_msg|1747,14,,,,,,0x102f6c8,132
+1861,132,text,0 COMBOS,14,39,44,1,4,0,0x216c8,132
+1862,133,helper,text_draw_msg_page|1737,15,,,,,,0x1026f04,133
+1863,133,text,OPTIMUS BATTLE!,15,84,6,1,2,0,0x215f8,133
+1864,133,helper,text_draw_msg_page|1738,15,,,,,,0x1026f28,133
+1865,133,text,SHOOT OPTIMUS,15,84,31,1,2,0,0x215f8,133
+1866,133,helper,text_printf_msg|1282,16,,,,,,0x102f2e8,133
+1867,133,text,00,16,38,36,0,4,8449932,0x216c8,133
+1868,133,helper,text_printf_msg|1282,16,,,,,,0x102f368,133
+1869,133,text,00,16,38,5,0,4,0,0x216c8,133
+1870,133,helper,text_printf_msg|1745,16,,,,,,0x102f5a4,133
+1871,133,text,0-WAY,16,39,38,1,4,0,0x216c8,133
+1872,133,helper,text_printf_msg|1746,16,,,,,,0x102f61c,133
+1873,133,text,COMBO,16,39,44,1,4,0,0x216c8,133
+1874,133,helper,text_printf_msg|1747,16,,,,,,0x102f6c8,133
+1875,133,text,0 COMBOS,16,39,44,1,4,0,0x216c8,133
+1876,134,helper,text_draw_msg_page|1737,17,,,,,,0x1026f04,134
+1877,134,text,OPTIMUS BATTLE!,17,84,6,1,2,0,0x215f8,134
+1878,134,helper,text_draw_msg_page|1738,17,,,,,,0x1026f28,134
+1879,134,text,SHOOT OPTIMUS,17,84,31,1,2,0,0x215f8,134
+1880,134,helper,text_printf_msg|1282,0,,,,,,0x102f2e8,134
+1881,134,text,00,0,38,36,0,4,8449932,0x216c8,134
+1882,134,helper,text_printf_msg|1282,0,,,,,,0x102f368,134
+1883,134,text,00,0,38,5,0,4,0,0x216c8,134
+1884,134,helper,text_printf_msg|1745,0,,,,,,0x102f5a4,134
+1885,134,text,0-WAY,0,39,38,1,4,0,0x216c8,134
+1886,134,helper,text_printf_msg|1746,0,,,,,,0x102f61c,134
+1887,134,text,COMBO,0,39,44,1,4,0,0x216c8,134
+1888,134,helper,text_printf_msg|1747,0,,,,,,0x102f6c8,134
+1889,134,text,0 COMBOS,0,39,44,1,4,0,0x216c8,134
+1890,135,helper,text_draw_msg_page|1737,1,,,,,,0x1026f04,135
+1891,135,text,OPTIMUS BATTLE!,1,84,6,1,2,0,0x215f8,135
+1892,135,helper,text_draw_msg_page|1738,1,,,,,,0x1026f28,135
+1893,135,text,SHOOT OPTIMUS,1,84,31,1,2,0,0x215f8,135
+1894,135,helper,text_printf_msg|1282,2,,,,,,0x102f2e8,135
+1895,135,text,00,2,38,36,0,4,8449932,0x216c8,135
+1896,135,helper,text_printf_msg|1282,2,,,,,,0x102f368,135
+1897,135,text,00,2,38,5,0,4,0,0x216c8,135
+1898,135,helper,text_printf_msg|1745,2,,,,,,0x102f5a4,135
+1899,135,text,0-WAY,2,39,38,1,4,0,0x216c8,135
+1900,135,helper,text_printf_msg|1746,2,,,,,,0x102f61c,135
+1901,135,text,COMBO,2,39,44,1,4,0,0x216c8,135
+1902,135,helper,text_printf_msg|1747,2,,,,,,0x102f6c8,135
+1903,135,text,0 COMBOS,2,39,44,1,4,0,0x216c8,135
+1904,136,helper,text_draw_msg_page|1737,3,,,,,,0x1026f04,136
+1905,136,text,OPTIMUS BATTLE!,3,84,6,1,2,0,0x215f8,136
+1906,136,helper,text_draw_msg_page|1738,3,,,,,,0x1026f28,136
+1907,136,text,SHOOT OPTIMUS,3,84,31,1,2,0,0x215f8,136
+1908,136,helper,text_printf_msg|1282,4,,,,,,0x102f2e8,136
+1909,136,text,00,4,38,36,0,4,8449932,0x216c8,136
+1910,136,helper,text_printf_msg|1282,4,,,,,,0x102f368,136
+1911,136,text,00,4,38,5,0,4,0,0x216c8,136
+1912,136,helper,text_printf_msg|1745,4,,,,,,0x102f5a4,136
+1913,136,text,0-WAY,4,39,38,1,4,0,0x216c8,136
+1914,136,helper,text_printf_msg|1746,4,,,,,,0x102f61c,136
+1915,136,text,COMBO,4,39,44,1,4,0,0x216c8,136
+1916,136,helper,text_printf_msg|1747,4,,,,,,0x102f6c8,136
+1917,136,text,0 COMBOS,4,39,44,1,4,0,0x216c8,136
+1918,137,helper,text_draw_msg_page|1737,5,,,,,,0x1026f04,137
+1919,137,text,OPTIMUS BATTLE!,5,84,6,1,2,0,0x215f8,137
+1920,137,helper,text_draw_msg_page|1738,5,,,,,,0x1026f28,137
+1921,137,text,SHOOT OPTIMUS,5,84,31,1,2,0,0x215f8,137
+1922,137,helper,text_printf_msg|1282,6,,,,,,0x102f2e8,137
+1923,137,text,00,6,38,36,0,4,8449932,0x216c8,137
+1924,137,helper,text_printf_msg|1282,6,,,,,,0x102f368,137
+1925,137,text,00,6,38,5,0,4,0,0x216c8,137
+1926,137,helper,text_printf_msg|1745,6,,,,,,0x102f5a4,137
+1927,137,text,0-WAY,6,39,38,1,4,0,0x216c8,137
+1928,137,helper,text_printf_msg|1746,6,,,,,,0x102f61c,137
+1929,137,text,COMBO,6,39,44,1,4,0,0x216c8,137
+1930,137,helper,text_printf_msg|1747,6,,,,,,0x102f6c8,137
+1931,137,text,0 COMBOS,6,39,44,1,4,0,0x216c8,137
+1932,138,helper,text_draw_msg_page|1737,7,,,,,,0x1026f04,138
+1933,138,text,OPTIMUS BATTLE!,7,84,6,1,2,0,0x215f8,138
+1934,138,helper,text_draw_msg_page|1738,7,,,,,,0x1026f28,138
+1935,138,text,SHOOT OPTIMUS,7,84,31,1,2,0,0x215f8,138
+1936,138,helper,text_printf_msg|1282,8,,,,,,0x102f2e8,138
+1937,138,text,00,8,38,36,0,4,8449932,0x216c8,138
+1938,138,helper,text_printf_msg|1282,8,,,,,,0x102f368,138
+1939,138,text,00,8,38,5,0,4,0,0x216c8,138
+1940,138,helper,text_printf_msg|1745,8,,,,,,0x102f5a4,138
+1941,138,text,0-WAY,8,39,38,1,4,0,0x216c8,138
+1942,138,helper,text_printf_msg|1746,8,,,,,,0x102f61c,138
+1943,138,text,COMBO,8,39,44,1,4,0,0x216c8,138
+1944,138,helper,text_printf_msg|1747,8,,,,,,0x102f6c8,138
+1945,138,text,0 COMBOS,8,39,44,1,4,0,0x216c8,138
+1946,139,helper,text_draw_msg_page|1737,9,,,,,,0x1026f04,139
+1947,139,text,OPTIMUS BATTLE!,9,84,6,1,2,0,0x215f8,139
+1948,139,helper,text_draw_msg_page|1738,9,,,,,,0x1026f28,139
+1949,139,text,SHOOT OPTIMUS,9,84,31,1,2,0,0x215f8,139
+1950,139,helper,text_printf_msg|1282,10,,,,,,0x102f2e8,139
+1951,139,text,00,10,38,36,0,4,8449932,0x216c8,139
+1952,139,helper,text_printf_msg|1282,10,,,,,,0x102f368,139
+1953,139,text,00,10,38,5,0,4,0,0x216c8,139
+1954,139,helper,text_printf_msg|1745,10,,,,,,0x102f5a4,139
+1955,139,text,0-WAY,10,39,38,1,4,0,0x216c8,139
+1956,139,helper,text_printf_msg|1746,10,,,,,,0x102f61c,139
+1957,139,text,COMBO,10,39,44,1,4,0,0x216c8,139
+1958,139,helper,text_printf_msg|1747,10,,,,,,0x102f6c8,139
+1959,139,text,0 COMBOS,10,39,44,1,4,0,0x216c8,139
+1960,140,helper,text_draw_msg_page|1737,11,,,,,,0x1026f04,140
+1961,140,text,OPTIMUS BATTLE!,11,84,6,1,2,0,0x215f8,140
+1962,140,helper,text_draw_msg_page|1738,11,,,,,,0x1026f28,140
+1963,140,text,SHOOT OPTIMUS,11,84,31,1,2,0,0x215f8,140
+1964,140,helper,text_printf_msg|1282,12,,,,,,0x102f2e8,140
+1965,140,text,00,12,38,36,0,4,8449932,0x216c8,140
+1966,140,helper,text_printf_msg|1282,12,,,,,,0x102f368,140
+1967,140,text,00,12,38,5,0,4,0,0x216c8,140
+1968,140,helper,text_printf_msg|1745,12,,,,,,0x102f5a4,140
+1969,140,text,0-WAY,12,39,38,1,4,0,0x216c8,140
+1970,140,helper,text_printf_msg|1746,12,,,,,,0x102f61c,140
+1971,140,text,COMBO,12,39,44,1,4,0,0x216c8,140
+1972,140,helper,text_printf_msg|1747,12,,,,,,0x102f6c8,140
+1973,140,text,0 COMBOS,12,39,44,1,4,0,0x216c8,140
+1974,141,helper,text_draw_msg_page|1737,13,,,,,,0x1026f04,141
+1975,141,text,OPTIMUS BATTLE!,13,84,6,1,2,0,0x215f8,141
+1976,141,helper,text_draw_msg_page|1738,13,,,,,,0x1026f28,141
+1977,141,text,SHOOT OPTIMUS,13,84,31,1,2,0,0x215f8,141
+1978,141,helper,text_printf_msg|1282,14,,,,,,0x102f2e8,141
+1979,141,text,00,14,38,36,0,4,8449932,0x216c8,141
+1980,141,helper,text_printf_msg|1282,14,,,,,,0x102f368,141
+1981,141,text,00,14,38,5,0,4,0,0x216c8,141
+1982,141,helper,text_printf_msg|1745,14,,,,,,0x102f5a4,141
+1983,141,text,0-WAY,14,39,38,1,4,0,0x216c8,141
+1984,141,helper,text_printf_msg|1746,14,,,,,,0x102f61c,141
+1985,141,text,COMBO,14,39,44,1,4,0,0x216c8,141
+1986,141,helper,text_printf_msg|1747,14,,,,,,0x102f6c8,141
+1987,141,text,0 COMBOS,14,39,44,1,4,0,0x216c8,141
+1988,142,helper,text_draw_msg_page|1737,15,,,,,,0x1026f04,142
+1989,142,text,OPTIMUS BATTLE!,15,84,6,1,2,0,0x215f8,142
+1990,142,helper,text_draw_msg_page|1738,15,,,,,,0x1026f28,142
+1991,142,text,SHOOT OPTIMUS,15,84,31,1,2,0,0x215f8,142
+1992,142,helper,text_printf_msg|1282,16,,,,,,0x102f2e8,142
+1993,142,text,00,16,38,36,0,4,8449932,0x216c8,142
+1994,142,helper,text_printf_msg|1282,16,,,,,,0x102f368,142
+1995,142,text,00,16,38,5,0,4,0,0x216c8,142
+1996,142,helper,text_printf_msg|1745,16,,,,,,0x102f5a4,142
+1997,142,text,0-WAY,16,39,38,1,4,0,0x216c8,142
+1998,142,helper,text_printf_msg|1746,16,,,,,,0x102f61c,142
+1999,142,text,COMBO,16,39,44,1,4,0,0x216c8,142
+2000,142,helper,text_printf_msg|1747,16,,,,,,0x102f6c8,142
+2001,142,text,0 COMBOS,16,39,44,1,4,0,0x216c8,142
+2002,143,helper,text_draw_msg_page|1737,17,,,,,,0x1026f04,143
+2003,143,text,OPTIMUS BATTLE!,17,84,6,1,2,0,0x215f8,143
+2004,143,helper,text_draw_msg_page|1738,17,,,,,,0x1026f28,143
+2005,143,text,SHOOT OPTIMUS,17,84,31,1,2,0,0x215f8,143
+2006,143,helper,text_printf_msg|1282,0,,,,,,0x102f2e8,143
+2007,143,text,00,0,38,36,0,4,8449932,0x216c8,143
+2008,143,helper,text_printf_msg|1282,0,,,,,,0x102f368,143
+2009,143,text,00,0,38,5,0,4,0,0x216c8,143
+2010,143,helper,text_printf_msg|1745,0,,,,,,0x102f5a4,143
+2011,143,text,0-WAY,0,39,38,1,4,0,0x216c8,143
+2012,143,helper,text_printf_msg|1746,0,,,,,,0x102f61c,143
+2013,143,text,COMBO,0,39,44,1,4,0,0x216c8,143
+2014,143,helper,text_printf_msg|1747,0,,,,,,0x102f6c8,143
+2015,143,text,0 COMBOS,0,39,44,1,4,0,0x216c8,143
+2016,144,helper,text_draw_msg_page|1737,1,,,,,,0x1026f04,144
+2017,144,text,OPTIMUS BATTLE!,1,84,6,1,2,0,0x215f8,144
+2018,144,helper,text_draw_msg_page|1738,1,,,,,,0x1026f28,144
+2019,144,text,SHOOT OPTIMUS,1,84,31,1,2,0,0x215f8,144
+2020,144,helper,text_printf_msg|1282,2,,,,,,0x102f2e8,144
+2021,144,text,00,2,38,36,0,4,8449932,0x216c8,144
+2022,144,helper,text_printf_msg|1282,2,,,,,,0x102f368,144
+2023,144,text,00,2,38,5,0,4,0,0x216c8,144
+2024,144,helper,text_printf_msg|1745,2,,,,,,0x102f5a4,144
+2025,144,text,0-WAY,2,39,38,1,4,0,0x216c8,144
+2026,144,helper,text_printf_msg|1746,2,,,,,,0x102f61c,144
+2027,144,text,COMBO,2,39,44,1,4,0,0x216c8,144
+2028,144,helper,text_printf_msg|1747,2,,,,,,0x102f6c8,144
+2029,144,text,0 COMBOS,2,39,44,1,4,0,0x216c8,144
+2030,145,helper,text_draw_msg_page|1737,3,,,,,,0x1026f04,145
+2031,145,text,OPTIMUS BATTLE!,3,84,6,1,2,0,0x215f8,145
+2032,145,helper,text_draw_msg_page|1738,3,,,,,,0x1026f28,145
+2033,145,text,SHOOT OPTIMUS,3,84,31,1,2,0,0x215f8,145
+2034,145,helper,text_printf_msg|1282,4,,,,,,0x102f2e8,145
+2035,145,text,00,4,38,36,0,4,8449932,0x216c8,145
+2036,145,helper,text_printf_msg|1282,4,,,,,,0x102f368,145
+2037,145,text,00,4,38,5,0,4,0,0x216c8,145
+2038,145,helper,text_printf_msg|1745,4,,,,,,0x102f5a4,145
+2039,145,text,0-WAY,4,39,38,1,4,0,0x216c8,145
+2040,145,helper,text_printf_msg|1746,4,,,,,,0x102f61c,145
+2041,145,text,COMBO,4,39,44,1,4,0,0x216c8,145
+2042,145,helper,text_printf_msg|1747,4,,,,,,0x102f6c8,145
+2043,145,text,0 COMBOS,4,39,44,1,4,0,0x216c8,145
+2044,146,helper,text_draw_msg_page|1737,5,,,,,,0x1026f04,146
+2045,146,text,OPTIMUS BATTLE!,5,84,6,1,2,0,0x215f8,146
+2046,146,helper,text_draw_msg_page|1738,5,,,,,,0x1026f28,146
+2047,146,text,SHOOT OPTIMUS,5,84,31,1,2,0,0x215f8,146
+2048,146,helper,text_printf_msg|1282,6,,,,,,0x102f2e8,146
+2049,146,text,00,6,38,36,0,4,8449932,0x216c8,146
+2050,146,helper,text_printf_msg|1282,6,,,,,,0x102f368,146
+2051,146,text,00,6,38,5,0,4,0,0x216c8,146
+2052,146,helper,text_printf_msg|1745,6,,,,,,0x102f5a4,146
+2053,146,text,0-WAY,6,39,38,1,4,0,0x216c8,146
+2054,146,helper,text_printf_msg|1746,6,,,,,,0x102f61c,146
+2055,146,text,COMBO,6,39,44,1,4,0,0x216c8,146
+2056,146,helper,text_printf_msg|1747,6,,,,,,0x102f6c8,146
+2057,146,text,0 COMBOS,6,39,44,1,4,0,0x216c8,146
+2058,147,helper,text_draw_msg_page|1737,7,,,,,,0x1026f04,147
+2059,147,text,OPTIMUS BATTLE!,7,84,6,1,2,0,0x215f8,147
+2060,147,helper,text_draw_msg_page|1738,7,,,,,,0x1026f28,147
+2061,147,text,SHOOT OPTIMUS,7,84,31,1,2,0,0x215f8,147
+2062,147,helper,text_printf_msg|1282,8,,,,,,0x102f2e8,147
+2063,147,text,00,8,38,36,0,4,8449932,0x216c8,147
+2064,147,helper,text_printf_msg|1282,8,,,,,,0x102f368,147
+2065,147,text,00,8,38,5,0,4,0,0x216c8,147
+2066,147,helper,text_printf_msg|1745,8,,,,,,0x102f5a4,147
+2067,147,text,0-WAY,8,39,38,1,4,0,0x216c8,147
+2068,147,helper,text_printf_msg|1746,8,,,,,,0x102f61c,147
+2069,147,text,COMBO,8,39,44,1,4,0,0x216c8,147
+2070,147,helper,text_printf_msg|1747,8,,,,,,0x102f6c8,147
+2071,147,text,0 COMBOS,8,39,44,1,4,0,0x216c8,147
+2072,148,helper,text_draw_msg_page|1737,9,,,,,,0x1026f04,148
+2073,148,text,OPTIMUS BATTLE!,9,84,6,1,2,0,0x215f8,148
+2074,148,helper,text_draw_msg_page|1738,9,,,,,,0x1026f28,148
+2075,148,text,SHOOT OPTIMUS,9,84,31,1,2,0,0x215f8,148
+2076,148,helper,text_printf_msg|1282,10,,,,,,0x102f2e8,148
+2077,148,text,00,10,38,36,0,4,8449932,0x216c8,148
+2078,148,helper,text_printf_msg|1282,10,,,,,,0x102f368,148
+2079,148,text,00,10,38,5,0,4,0,0x216c8,148
+2080,148,helper,text_printf_msg|1745,10,,,,,,0x102f5a4,148
+2081,148,text,0-WAY,10,39,38,1,4,0,0x216c8,148
+2082,148,helper,text_printf_msg|1746,10,,,,,,0x102f61c,148
+2083,148,text,COMBO,10,39,44,1,4,0,0x216c8,148
+2084,148,helper,text_printf_msg|1747,10,,,,,,0x102f6c8,148
+2085,148,text,0 COMBOS,10,39,44,1,4,0,0x216c8,148
+2086,149,helper,text_draw_msg_page|1737,11,,,,,,0x1026f04,149
+2087,149,text,OPTIMUS BATTLE!,11,84,6,1,2,0,0x215f8,149
+2088,149,helper,text_draw_msg_page|1738,11,,,,,,0x1026f28,149
+2089,149,text,SHOOT OPTIMUS,11,84,31,1,2,0,0x215f8,149
+2090,149,helper,text_printf_msg|1282,12,,,,,,0x102f2e8,149
+2091,149,text,00,12,38,36,0,4,8449932,0x216c8,149
+2092,149,helper,text_printf_msg|1282,12,,,,,,0x102f368,149
+2093,149,text,00,12,38,5,0,4,0,0x216c8,149
+2094,149,helper,text_printf_msg|1745,12,,,,,,0x102f5a4,149
+2095,149,text,0-WAY,12,39,38,1,4,0,0x216c8,149
+2096,149,helper,text_printf_msg|1746,12,,,,,,0x102f61c,149
+2097,149,text,COMBO,12,39,44,1,4,0,0x216c8,149
+2098,149,helper,text_printf_msg|1747,12,,,,,,0x102f6c8,149
+2099,149,text,0 COMBOS,12,39,44,1,4,0,0x216c8,149
+2100,150,helper,text_draw_msg_page|1737,13,,,,,,0x1026f04,150
+2101,150,text,OPTIMUS BATTLE!,13,84,6,1,2,0,0x215f8,150
+2102,150,helper,text_draw_msg_page|1738,13,,,,,,0x1026f28,150
+2103,150,text,SHOOT OPTIMUS,13,84,31,1,2,0,0x215f8,150
+2104,150,helper,text_printf_msg|1282,14,,,,,,0x102f2e8,150
+2105,150,text,00,14,38,36,0,4,8449932,0x216c8,150
+2106,150,helper,text_printf_msg|1282,14,,,,,,0x102f368,150
+2107,150,text,00,14,38,5,0,4,0,0x216c8,150
+2108,150,helper,text_printf_msg|1745,14,,,,,,0x102f5a4,150
+2109,150,text,0-WAY,14,39,38,1,4,0,0x216c8,150
+2110,150,helper,text_printf_msg|1746,14,,,,,,0x102f61c,150
+2111,150,text,COMBO,14,39,44,1,4,0,0x216c8,150
+2112,150,helper,text_printf_msg|1747,14,,,,,,0x102f6c8,150
+2113,150,text,0 COMBOS,14,39,44,1,4,0,0x216c8,150
+2114,151,helper,text_draw_msg_page|1737,15,,,,,,0x1026f04,151
+2115,151,text,OPTIMUS BATTLE!,15,84,6,1,2,0,0x215f8,151
+2116,151,helper,text_draw_msg_page|1738,15,,,,,,0x1026f28,151
+2117,151,text,SHOOT OPTIMUS,15,84,31,1,2,0,0x215f8,151
+2118,151,helper,text_printf_msg|1282,16,,,,,,0x102f2e8,151
+2119,151,text,00,16,38,36,0,4,8449932,0x216c8,151
+2120,151,helper,text_printf_msg|1282,16,,,,,,0x102f368,151
+2121,151,text,00,16,38,5,0,4,0,0x216c8,151
+2122,151,helper,text_printf_msg|1745,16,,,,,,0x102f5a4,151
+2123,151,text,0-WAY,16,39,38,1,4,0,0x216c8,151
+2124,151,helper,text_printf_msg|1746,16,,,,,,0x102f61c,151
+2125,151,text,COMBO,16,39,44,1,4,0,0x216c8,151
+2126,151,helper,text_printf_msg|1747,16,,,,,,0x102f6c8,151
+2127,151,text,0 COMBOS,16,39,44,1,4,0,0x216c8,151
+2128,152,helper,text_draw_msg_page|1737,17,,,,,,0x1026f04,152
+2129,152,text,OPTIMUS BATTLE!,17,84,6,1,2,0,0x215f8,152
+2130,152,helper,text_draw_msg_page|1738,17,,,,,,0x1026f28,152
+2131,152,text,SHOOT OPTIMUS,17,84,31,1,2,0,0x215f8,152
+2132,152,helper,text_printf_msg|1282,0,,,,,,0x102f2e8,152
+2133,152,text,00,0,38,36,0,4,8449932,0x216c8,152
+2134,152,helper,text_printf_msg|1282,0,,,,,,0x102f368,152
+2135,152,text,00,0,38,5,0,4,0,0x216c8,152
+2136,152,helper,text_printf_msg|1745,0,,,,,,0x102f5a4,152
+2137,152,text,0-WAY,0,39,38,1,4,0,0x216c8,152
+2138,152,helper,text_printf_msg|1746,0,,,,,,0x102f61c,152
+2139,152,text,COMBO,0,39,44,1,4,0,0x216c8,152
+2140,152,helper,text_printf_msg|1747,0,,,,,,0x102f6c8,152
+2141,152,text,0 COMBOS,0,39,44,1,4,0,0x216c8,152
+2142,153,helper,text_draw_msg_page|1737,1,,,,,,0x1026f04,153
+2143,153,text,OPTIMUS BATTLE!,1,84,6,1,2,0,0x215f8,153
+2144,153,helper,text_draw_msg_page|1738,1,,,,,,0x1026f28,153
+2145,153,text,SHOOT OPTIMUS,1,84,31,1,2,0,0x215f8,153
+2146,153,helper,text_printf_msg|1282,2,,,,,,0x102f2e8,153
+2147,153,text,00,2,38,36,0,4,8449932,0x216c8,153
+2148,153,helper,text_printf_msg|1282,2,,,,,,0x102f368,153
+2149,153,text,00,2,38,5,0,4,0,0x216c8,153
+2150,153,helper,text_printf_msg|1745,2,,,,,,0x102f5a4,153
+2151,153,text,0-WAY,2,39,38,1,4,0,0x216c8,153
+2152,153,helper,text_printf_msg|1746,2,,,,,,0x102f61c,153
+2153,153,text,COMBO,2,39,44,1,4,0,0x216c8,153
+2154,153,helper,text_printf_msg|1747,2,,,,,,0x102f6c8,153
+2155,153,text,0 COMBOS,2,39,44,1,4,0,0x216c8,153
+2156,154,helper,text_draw_msg_page|1737,3,,,,,,0x1026f04,154
+2157,154,text,OPTIMUS BATTLE!,3,84,6,1,2,0,0x215f8,154
+2158,154,helper,text_draw_msg_page|1738,3,,,,,,0x1026f28,154
+2159,154,text,SHOOT OPTIMUS,3,84,31,1,2,0,0x215f8,154
+2160,154,helper,text_printf_msg|1282,4,,,,,,0x102f2e8,154
+2161,154,text,00,4,38,36,0,4,8449932,0x216c8,154
+2162,154,helper,text_printf_msg|1282,4,,,,,,0x102f368,154
+2163,154,text,00,4,38,5,0,4,0,0x216c8,154
+2164,154,helper,text_printf_msg|1745,4,,,,,,0x102f5a4,154
+2165,154,text,0-WAY,4,39,38,1,4,0,0x216c8,154
+2166,154,helper,text_printf_msg|1746,4,,,,,,0x102f61c,154
+2167,154,text,COMBO,4,39,44,1,4,0,0x216c8,154
+2168,154,helper,text_printf_msg|1747,4,,,,,,0x102f6c8,154
+2169,154,text,0 COMBOS,4,39,44,1,4,0,0x216c8,154
+2170,155,helper,text_draw_msg_page|1737,5,,,,,,0x1026f04,155
+2171,155,text,OPTIMUS BATTLE!,5,84,6,1,2,0,0x215f8,155
+2172,155,helper,text_draw_msg_page|1738,5,,,,,,0x1026f28,155
+2173,155,text,SHOOT OPTIMUS,5,84,31,1,2,0,0x215f8,155
+2174,155,helper,text_printf_msg|1282,6,,,,,,0x102f2e8,155
+2175,155,text,00,6,38,36,0,4,8449932,0x216c8,155
+2176,155,helper,text_printf_msg|1282,6,,,,,,0x102f368,155
+2177,155,text,00,6,38,5,0,4,0,0x216c8,155
+2178,155,helper,text_printf_msg|1745,6,,,,,,0x102f5a4,155
+2179,155,text,0-WAY,6,39,38,1,4,0,0x216c8,155
+2180,155,helper,text_printf_msg|1746,6,,,,,,0x102f61c,155
+2181,155,text,COMBO,6,39,44,1,4,0,0x216c8,155
+2182,155,helper,text_printf_msg|1747,6,,,,,,0x102f6c8,155
+2183,155,text,0 COMBOS,6,39,44,1,4,0,0x216c8,155
+2184,156,helper,text_draw_msg_page|1737,7,,,,,,0x1026f04,156
+2185,156,text,OPTIMUS BATTLE!,7,84,6,1,2,0,0x215f8,156
+2186,156,helper,text_draw_msg_page|1738,7,,,,,,0x1026f28,156
+2187,156,text,SHOOT OPTIMUS,7,84,31,1,2,0,0x215f8,156
+2188,156,helper,text_printf_msg|1282,8,,,,,,0x102f2e8,156
+2189,156,text,00,8,38,36,0,4,8449932,0x216c8,156
+2190,156,helper,text_printf_msg|1282,8,,,,,,0x102f368,156
+2191,156,text,00,8,38,5,0,4,0,0x216c8,156
+2192,156,helper,text_printf_msg|1745,8,,,,,,0x102f5a4,156
+2193,156,text,0-WAY,8,39,38,1,4,0,0x216c8,156
+2194,156,helper,text_printf_msg|1746,8,,,,,,0x102f61c,156
+2195,156,text,COMBO,8,39,44,1,4,0,0x216c8,156
+2196,156,helper,text_printf_msg|1747,8,,,,,,0x102f6c8,156
+2197,156,text,0 COMBOS,8,39,44,1,4,0,0x216c8,156
+2198,157,helper,text_draw_msg_page|1737,9,,,,,,0x1026f04,157
+2199,157,text,OPTIMUS BATTLE!,9,84,6,1,2,0,0x215f8,157
+2200,157,helper,text_draw_msg_page|1738,9,,,,,,0x1026f28,157
+2201,157,text,SHOOT OPTIMUS,9,84,31,1,2,0,0x215f8,157
+2202,157,helper,text_printf_msg|1282,10,,,,,,0x102f2e8,157
+2203,157,text,00,10,38,36,0,4,8449932,0x216c8,157
+2204,157,helper,text_printf_msg|1282,10,,,,,,0x102f368,157
+2205,157,text,00,10,38,5,0,4,0,0x216c8,157
+2206,157,helper,text_printf_msg|1745,10,,,,,,0x102f5a4,157
+2207,157,text,0-WAY,10,39,38,1,4,0,0x216c8,157
+2208,157,helper,text_printf_msg|1746,10,,,,,,0x102f61c,157
+2209,157,text,COMBO,10,39,44,1,4,0,0x216c8,157
+2210,157,helper,text_printf_msg|1747,10,,,,,,0x102f6c8,157
+2211,157,text,0 COMBOS,10,39,44,1,4,0,0x216c8,157
+2212,158,helper,text_draw_msg_page|1737,11,,,,,,0x1026f04,158
+2213,158,text,OPTIMUS BATTLE!,11,84,6,1,2,0,0x215f8,158
+2214,158,helper,text_draw_msg_page|1738,11,,,,,,0x1026f28,158
+2215,158,text,SHOOT OPTIMUS,11,84,31,1,2,0,0x215f8,158
+2216,158,helper,text_printf_msg|1282,12,,,,,,0x102f2e8,158
+2217,158,text,00,12,38,36,0,4,8449932,0x216c8,158
+2218,158,helper,text_printf_msg|1282,12,,,,,,0x102f368,158
+2219,158,text,00,12,38,5,0,4,0,0x216c8,158
+2220,158,helper,text_printf_msg|1745,12,,,,,,0x102f5a4,158
+2221,158,text,0-WAY,12,39,38,1,4,0,0x216c8,158
+2222,158,helper,text_printf_msg|1746,12,,,,,,0x102f61c,158
+2223,158,text,COMBO,12,39,44,1,4,0,0x216c8,158
+2224,158,helper,text_printf_msg|1747,12,,,,,,0x102f6c8,158
+2225,158,text,0 COMBOS,12,39,44,1,4,0,0x216c8,158
+2226,159,helper,text_draw_msg_page|1737,13,,,,,,0x1026f04,159
+2227,159,text,OPTIMUS BATTLE!,13,84,6,1,2,0,0x215f8,159
+2228,159,helper,text_draw_msg_page|1738,13,,,,,,0x1026f28,159
+2229,159,text,SHOOT OPTIMUS,13,84,31,1,2,0,0x215f8,159
+2230,159,helper,text_printf_msg|1282,14,,,,,,0x102f2e8,159
+2231,159,text,00,14,38,36,0,4,8449932,0x216c8,159
+2232,159,helper,text_printf_msg|1282,14,,,,,,0x102f368,159
+2233,159,text,00,14,38,5,0,4,0,0x216c8,159
+2234,159,helper,text_printf_msg|1745,14,,,,,,0x102f5a4,159
+2235,159,text,0-WAY,14,39,38,1,4,0,0x216c8,159
+2236,159,helper,text_printf_msg|1746,14,,,,,,0x102f61c,159
+2237,159,text,COMBO,14,39,44,1,4,0,0x216c8,159
+2238,159,helper,text_printf_msg|1747,14,,,,,,0x102f6c8,159
+2239,159,text,0 COMBOS,14,39,44,1,4,0,0x216c8,159
+2240,160,helper,text_draw_msg_page|1737,15,,,,,,0x1026f04,160
+2241,160,text,OPTIMUS BATTLE!,15,84,6,1,2,0,0x215f8,160
+2242,160,helper,text_draw_msg_page|1738,15,,,,,,0x1026f28,160
+2243,160,text,SHOOT OPTIMUS,15,84,31,1,2,0,0x215f8,160
+2244,160,helper,text_printf_msg|1282,16,,,,,,0x102f2e8,160
+2245,160,text,00,16,38,36,0,4,8449932,0x216c8,160
+2246,160,helper,text_printf_msg|1282,16,,,,,,0x102f368,160
+2247,160,text,00,16,38,5,0,4,0,0x216c8,160
+2248,160,helper,text_printf_msg|1745,16,,,,,,0x102f5a4,160
+2249,160,text,0-WAY,16,39,38,1,4,0,0x216c8,160
+2250,160,helper,text_printf_msg|1746,16,,,,,,0x102f61c,160
+2251,160,text,COMBO,16,39,44,1,4,0,0x216c8,160
+2252,160,helper,text_printf_msg|1747,16,,,,,,0x102f6c8,160
+2253,160,text,0 COMBOS,16,39,44,1,4,0,0x216c8,160
+2254,161,helper,text_draw_msg_page|1737,17,,,,,,0x1026f04,161
+2255,161,text,OPTIMUS BATTLE!,17,84,6,1,2,0,0x215f8,161
+2256,161,helper,text_draw_msg_page|1738,17,,,,,,0x1026f28,161
+2257,161,text,SHOOT OPTIMUS,17,84,31,1,2,0,0x215f8,161
+2258,161,helper,text_printf_msg|1282,0,,,,,,0x102f2e8,161
+2259,161,text,00,0,38,36,0,4,8449932,0x216c8,161
+2260,161,helper,text_printf_msg|1282,0,,,,,,0x102f368,161
+2261,161,text,00,0,38,5,0,4,0,0x216c8,161
+2262,161,helper,text_printf_msg|1745,0,,,,,,0x102f5a4,161
+2263,161,text,0-WAY,0,39,38,1,4,0,0x216c8,161
+2264,161,helper,text_printf_msg|1746,0,,,,,,0x102f61c,161
+2265,161,text,COMBO,0,39,44,1,4,0,0x216c8,161
+2266,161,helper,text_printf_msg|1747,0,,,,,,0x102f6c8,161
+2267,161,text,0 COMBOS,0,39,44,1,4,0,0x216c8,161
+2268,162,helper,text_draw_msg_page|1737,1,,,,,,0x1026f04,162
+2269,162,text,OPTIMUS BATTLE!,1,84,6,1,2,0,0x215f8,162
+2270,162,helper,text_draw_msg_page|1738,1,,,,,,0x1026f28,162
+2271,162,text,SHOOT OPTIMUS,1,84,31,1,2,0,0x215f8,162
+2272,162,helper,text_printf_msg|1282,2,,,,,,0x102f2e8,162
+2273,162,text,00,2,38,36,0,4,8449932,0x216c8,162
+2274,162,helper,text_printf_msg|1282,2,,,,,,0x102f368,162
+2275,162,text,00,2,38,5,0,4,0,0x216c8,162
+2276,162,helper,text_printf_msg|1745,2,,,,,,0x102f5a4,162
+2277,162,text,0-WAY,2,39,38,1,4,0,0x216c8,162
+2278,162,helper,text_printf_msg|1746,2,,,,,,0x102f61c,162
+2279,162,text,COMBO,2,39,44,1,4,0,0x216c8,162
+2280,162,helper,text_printf_msg|1747,2,,,,,,0x102f6c8,162
+2281,162,text,0 COMBOS,2,39,44,1,4,0,0x216c8,162
+2282,163,helper,text_draw_msg_page|1737,3,,,,,,0x1026f04,163
+2283,163,text,OPTIMUS BATTLE!,3,84,6,1,2,0,0x215f8,163
+2284,163,helper,text_draw_msg_page|1738,3,,,,,,0x1026f28,163
+2285,163,text,SHOOT OPTIMUS,3,84,31,1,2,0,0x215f8,163
+2286,163,helper,text_printf_msg|1282,4,,,,,,0x102f2e8,163
+2287,163,text,00,4,38,36,0,4,8449932,0x216c8,163
+2288,163,helper,text_printf_msg|1282,4,,,,,,0x102f368,163
+2289,163,text,00,4,38,5,0,4,0,0x216c8,163
+2290,163,helper,text_printf_msg|1745,4,,,,,,0x102f5a4,163
+2291,163,text,0-WAY,4,39,38,1,4,0,0x216c8,163
+2292,163,helper,text_printf_msg|1746,4,,,,,,0x102f61c,163
+2293,163,text,COMBO,4,39,44,1,4,0,0x216c8,163
+2294,163,helper,text_printf_msg|1747,4,,,,,,0x102f6c8,163
+2295,163,text,0 COMBOS,4,39,44,1,4,0,0x216c8,163
+2296,164,helper,text_draw_msg_page|1737,5,,,,,,0x1026f04,164
+2297,164,text,OPTIMUS BATTLE!,5,84,6,1,2,0,0x215f8,164
+2298,164,helper,text_draw_msg_page|1738,5,,,,,,0x1026f28,164
+2299,164,text,SHOOT OPTIMUS,5,84,31,1,2,0,0x215f8,164
+2300,164,helper,text_printf_msg|1282,6,,,,,,0x102f2e8,164
+2301,164,text,00,6,38,36,0,4,8449932,0x216c8,164
+2302,164,helper,text_printf_msg|1282,6,,,,,,0x102f368,164
+2303,164,text,00,6,38,5,0,4,0,0x216c8,164
+2304,164,helper,text_printf_msg|1745,6,,,,,,0x102f5a4,164
+2305,164,text,0-WAY,6,39,38,1,4,0,0x216c8,164
+2306,164,helper,text_printf_msg|1746,6,,,,,,0x102f61c,164
+2307,164,text,COMBO,6,39,44,1,4,0,0x216c8,164
+2308,164,helper,text_printf_msg|1747,6,,,,,,0x102f6c8,164
+2309,164,text,0 COMBOS,6,39,44,1,4,0,0x216c8,164
+2310,165,helper,text_draw_msg_page|1737,7,,,,,,0x1026f04,165
+2311,165,text,OPTIMUS BATTLE!,7,84,6,1,2,0,0x215f8,165
+2312,165,helper,text_draw_msg_page|1738,7,,,,,,0x1026f28,165
+2313,165,text,SHOOT OPTIMUS,7,84,31,1,2,0,0x215f8,165
+2314,165,helper,text_printf_msg|1282,8,,,,,,0x102f2e8,165
+2315,165,text,00,8,38,36,0,4,8449932,0x216c8,165
+2316,165,helper,text_printf_msg|1282,8,,,,,,0x102f368,165
+2317,165,text,00,8,38,5,0,4,0,0x216c8,165
+2318,165,helper,text_printf_msg|1745,8,,,,,,0x102f5a4,165
+2319,165,text,0-WAY,8,39,38,1,4,0,0x216c8,165
+2320,165,helper,text_printf_msg|1746,8,,,,,,0x102f61c,165
+2321,165,text,COMBO,8,39,44,1,4,0,0x216c8,165
+2322,165,helper,text_printf_msg|1747,8,,,,,,0x102f6c8,165
+2323,165,text,0 COMBOS,8,39,44,1,4,0,0x216c8,165
+2324,166,helper,text_draw_msg_page|1737,9,,,,,,0x1026f04,166
+2325,166,text,OPTIMUS BATTLE!,9,84,6,1,2,0,0x215f8,166
+2326,166,helper,text_draw_msg_page|1738,9,,,,,,0x1026f28,166
+2327,166,text,SHOOT OPTIMUS,9,84,31,1,2,0,0x215f8,166
+2328,166,helper,text_printf_msg|1282,10,,,,,,0x102f2e8,166
+2329,166,text,00,10,38,36,0,4,8449932,0x216c8,166
+2330,166,helper,text_printf_msg|1282,10,,,,,,0x102f368,166
+2331,166,text,00,10,38,5,0,4,0,0x216c8,166
+2332,166,helper,text_printf_msg|1745,10,,,,,,0x102f5a4,166
+2333,166,text,0-WAY,10,39,38,1,4,0,0x216c8,166
+2334,166,helper,text_printf_msg|1746,10,,,,,,0x102f61c,166
+2335,166,text,COMBO,10,39,44,1,4,0,0x216c8,166
+2336,166,helper,text_printf_msg|1747,10,,,,,,0x102f6c8,166
+2337,166,text,0 COMBOS,10,39,44,1,4,0,0x216c8,166
+2338,167,helper,text_draw_msg_page|1737,11,,,,,,0x1026f04,167
+2339,167,text,OPTIMUS BATTLE!,11,84,6,1,2,0,0x215f8,167
+2340,167,helper,text_draw_msg_page|1738,11,,,,,,0x1026f28,167
+2341,167,text,SHOOT OPTIMUS,11,84,31,1,2,0,0x215f8,167
+2342,167,helper,text_printf_msg|1282,12,,,,,,0x102f2e8,167
+2343,167,text,00,12,38,36,0,4,8449932,0x216c8,167
+2344,167,helper,text_printf_msg|1282,12,,,,,,0x102f368,167
+2345,167,text,00,12,38,5,0,4,0,0x216c8,167
+2346,167,helper,text_printf_msg|1745,12,,,,,,0x102f5a4,167
+2347,167,text,0-WAY,12,39,38,1,4,0,0x216c8,167
+2348,167,helper,text_printf_msg|1746,12,,,,,,0x102f61c,167
+2349,167,text,COMBO,12,39,44,1,4,0,0x216c8,167
+2350,167,helper,text_printf_msg|1747,12,,,,,,0x102f6c8,167
+2351,167,text,0 COMBOS,12,39,44,1,4,0,0x216c8,167
+2352,168,helper,text_draw_msg_page|1737,13,,,,,,0x1026f04,168
+2353,168,text,OPTIMUS BATTLE!,13,84,6,1,2,0,0x215f8,168
+2354,168,helper,text_draw_msg_page|1738,13,,,,,,0x1026f28,168
+2355,168,text,SHOOT OPTIMUS,13,84,31,1,2,0,0x215f8,168
+2356,168,helper,text_printf_msg|1282,14,,,,,,0x102f2e8,168
+2357,168,text,00,14,38,36,0,4,8449932,0x216c8,168
+2358,168,helper,text_printf_msg|1282,14,,,,,,0x102f368,168
+2359,168,text,00,14,38,5,0,4,0,0x216c8,168
+2360,168,helper,text_printf_msg|1745,14,,,,,,0x102f5a4,168
+2361,168,text,0-WAY,14,39,38,1,4,0,0x216c8,168
+2362,168,helper,text_printf_msg|1746,14,,,,,,0x102f61c,168
+2363,168,text,COMBO,14,39,44,1,4,0,0x216c8,168
+2364,168,helper,text_printf_msg|1747,14,,,,,,0x102f6c8,168
+2365,168,text,0 COMBOS,14,39,44,1,4,0,0x216c8,168
+2366,169,helper,text_draw_msg_page|1737,15,,,,,,0x1026f04,169
+2367,169,text,OPTIMUS BATTLE!,15,84,6,1,2,0,0x215f8,169
+2368,169,helper,text_draw_msg_page|1738,15,,,,,,0x1026f28,169
+2369,169,text,SHOOT OPTIMUS,15,84,31,1,2,0,0x215f8,169
+2370,169,helper,text_printf_msg|1282,16,,,,,,0x102f2e8,169
+2371,169,text,00,16,38,36,0,4,8449932,0x216c8,169
+2372,169,helper,text_printf_msg|1282,16,,,,,,0x102f368,169
+2373,169,text,00,16,38,5,0,4,0,0x216c8,169
+2374,169,helper,text_printf_msg|1745,16,,,,,,0x102f5a4,169
+2375,169,text,0-WAY,16,39,38,1,4,0,0x216c8,169
+2376,169,helper,text_printf_msg|1746,16,,,,,,0x102f61c,169
+2377,169,text,COMBO,16,39,44,1,4,0,0x216c8,169
+2378,169,helper,text_printf_msg|1747,16,,,,,,0x102f6c8,169
+2379,169,text,0 COMBOS,16,39,44,1,4,0,0x216c8,169
+2380,170,helper,text_draw_msg_page|1737,17,,,,,,0x1026f04,170
+2381,170,text,OPTIMUS BATTLE!,17,84,6,1,2,0,0x215f8,170
+2382,170,helper,text_draw_msg_page|1738,17,,,,,,0x1026f28,170
+2383,170,text,SHOOT OPTIMUS,17,84,31,1,2,0,0x215f8,170
+2384,170,helper,text_printf_msg|1282,0,,,,,,0x102f2e8,170
+2385,170,text,00,0,38,36,0,4,8449932,0x216c8,170
+2386,170,helper,text_printf_msg|1282,0,,,,,,0x102f368,170
+2387,170,text,00,0,38,5,0,4,0,0x216c8,170
+2388,170,helper,text_printf_msg|1745,0,,,,,,0x102f5a4,170
+2389,170,text,0-WAY,0,39,38,1,4,0,0x216c8,170
+2390,170,helper,text_printf_msg|1746,0,,,,,,0x102f61c,170
+2391,170,text,COMBO,0,39,44,1,4,0,0x216c8,170
+2392,170,helper,text_printf_msg|1747,0,,,,,,0x102f6c8,170
+2393,170,text,0 COMBOS,0,39,44,1,4,0,0x216c8,170
+2394,171,helper,text_draw_msg_page|1737,1,,,,,,0x1026f04,171
+2395,171,text,OPTIMUS BATTLE!,1,84,6,1,2,0,0x215f8,171
+2396,171,helper,text_draw_msg_page|1738,1,,,,,,0x1026f28,171
+2397,171,text,SHOOT OPTIMUS,1,84,31,1,2,0,0x215f8,171
+2398,171,helper,text_printf_msg|1282,2,,,,,,0x102f2e8,171
+2399,171,text,00,2,38,36,0,4,8449932,0x216c8,171
+2400,171,helper,text_printf_msg|1282,2,,,,,,0x102f368,171
+2401,171,text,00,2,38,5,0,4,0,0x216c8,171
+2402,171,helper,text_printf_msg|1745,2,,,,,,0x102f5a4,171
+2403,171,text,0-WAY,2,39,38,1,4,0,0x216c8,171
+2404,171,helper,text_printf_msg|1746,2,,,,,,0x102f61c,171
+2405,171,text,COMBO,2,39,44,1,4,0,0x216c8,171
+2406,171,helper,text_printf_msg|1747,2,,,,,,0x102f6c8,171
+2407,171,text,0 COMBOS,2,39,44,1,4,0,0x216c8,171
+2408,172,helper,text_draw_msg_page|1737,3,,,,,,0x1026f04,172
+2409,172,text,OPTIMUS BATTLE!,3,84,6,1,2,0,0x215f8,172
+2410,172,helper,text_draw_msg_page|1738,3,,,,,,0x1026f28,172
+2411,172,text,SHOOT OPTIMUS,3,84,31,1,2,0,0x215f8,172
+2412,172,helper,text_printf_msg|1282,4,,,,,,0x102f2e8,172
+2413,172,text,00,4,38,36,0,4,8449932,0x216c8,172
+2414,172,helper,text_printf_msg|1282,4,,,,,,0x102f368,172
+2415,172,text,00,4,38,5,0,4,0,0x216c8,172
+2416,172,helper,text_printf_msg|1745,4,,,,,,0x102f5a4,172
+2417,172,text,0-WAY,4,39,38,1,4,0,0x216c8,172
+2418,172,helper,text_printf_msg|1746,4,,,,,,0x102f61c,172
+2419,172,text,COMBO,4,39,44,1,4,0,0x216c8,172
+2420,172,helper,text_printf_msg|1747,4,,,,,,0x102f6c8,172
+2421,172,text,0 COMBOS,4,39,44,1,4,0,0x216c8,172
+2422,173,helper,text_draw_msg_page|1737,5,,,,,,0x1026f04,173
+2423,173,text,OPTIMUS BATTLE!,5,84,6,1,2,0,0x215f8,173
+2424,173,helper,text_draw_msg_page|1738,5,,,,,,0x1026f28,173
+2425,173,text,SHOOT OPTIMUS,5,84,31,1,2,0,0x215f8,173
+2426,173,helper,text_printf_msg|1282,6,,,,,,0x102f2e8,173
+2427,173,text,00,6,38,36,0,4,8449932,0x216c8,173
+2428,173,helper,text_printf_msg|1282,6,,,,,,0x102f368,173
+2429,173,text,00,6,38,5,0,4,0,0x216c8,173
+2430,173,helper,text_printf_msg|1745,6,,,,,,0x102f5a4,173
+2431,173,text,0-WAY,6,39,38,1,4,0,0x216c8,173
+2432,173,helper,text_printf_msg|1746,6,,,,,,0x102f61c,173
+2433,173,text,COMBO,6,39,44,1,4,0,0x216c8,173
+2434,173,helper,text_printf_msg|1747,6,,,,,,0x102f6c8,173
+2435,173,text,0 COMBOS,6,39,44,1,4,0,0x216c8,173
+2436,174,helper,text_draw_msg_page|1737,7,,,,,,0x1026f04,174
+2437,174,text,OPTIMUS BATTLE!,7,84,6,1,2,0,0x215f8,174
+2438,174,helper,text_draw_msg_page|1738,7,,,,,,0x1026f28,174
+2439,174,text,SHOOT OPTIMUS,7,84,31,1,2,0,0x215f8,174
+2440,174,helper,text_printf_msg|1282,8,,,,,,0x102f2e8,174
+2441,174,text,00,8,38,36,0,4,8449932,0x216c8,174
+2442,174,helper,text_printf_msg|1282,8,,,,,,0x102f368,174
+2443,174,text,00,8,38,5,0,4,0,0x216c8,174
+2444,174,helper,text_printf_msg|1745,8,,,,,,0x102f5a4,174
+2445,174,text,0-WAY,8,39,38,1,4,0,0x216c8,174
+2446,174,helper,text_printf_msg|1746,8,,,,,,0x102f61c,174
+2447,174,text,COMBO,8,39,44,1,4,0,0x216c8,174
+2448,174,helper,text_printf_msg|1747,8,,,,,,0x102f6c8,174
+2449,174,text,0 COMBOS,8,39,44,1,4,0,0x216c8,174
+2450,175,helper,text_draw_msg_page|1737,9,,,,,,0x1026f04,175
+2451,175,text,OPTIMUS BATTLE!,9,84,6,1,2,0,0x215f8,175
+2452,175,helper,text_draw_msg_page|1738,9,,,,,,0x1026f28,175
+2453,175,text,SHOOT OPTIMUS,9,84,31,1,2,0,0x215f8,175
+2454,175,helper,text_printf_msg|1282,10,,,,,,0x102f2e8,175
+2455,175,text,00,10,38,36,0,4,8449932,0x216c8,175
+2456,175,helper,text_printf_msg|1282,10,,,,,,0x102f368,175
+2457,175,text,00,10,38,5,0,4,0,0x216c8,175
+2458,175,helper,text_printf_msg|1745,10,,,,,,0x102f5a4,175
+2459,175,text,0-WAY,10,39,38,1,4,0,0x216c8,175
+2460,175,helper,text_printf_msg|1746,10,,,,,,0x102f61c,175
+2461,175,text,COMBO,10,39,44,1,4,0,0x216c8,175
+2462,175,helper,text_printf_msg|1747,10,,,,,,0x102f6c8,175
+2463,175,text,0 COMBOS,10,39,44,1,4,0,0x216c8,175
+2464,176,helper,text_draw_msg_page|1737,11,,,,,,0x1026f04,176
+2465,176,text,OPTIMUS BATTLE!,11,84,6,1,2,0,0x215f8,176
+2466,176,helper,text_draw_msg_page|1738,11,,,,,,0x1026f28,176
+2467,176,text,SHOOT OPTIMUS,11,84,31,1,2,0,0x215f8,176
+2468,176,helper,text_printf_msg|1282,12,,,,,,0x102f2e8,176
+2469,176,text,00,12,38,36,0,4,8449932,0x216c8,176
+2470,176,helper,text_printf_msg|1282,12,,,,,,0x102f368,176
+2471,176,text,00,12,38,5,0,4,0,0x216c8,176
+2472,176,helper,text_printf_msg|1745,12,,,,,,0x102f5a4,176
+2473,176,text,0-WAY,12,39,38,1,4,0,0x216c8,176
+2474,176,helper,text_printf_msg|1746,12,,,,,,0x102f61c,176
+2475,176,text,COMBO,12,39,44,1,4,0,0x216c8,176
+2476,176,helper,text_printf_msg|1747,12,,,,,,0x102f6c8,176
+2477,176,text,0 COMBOS,12,39,44,1,4,0,0x216c8,176
+2478,177,helper,text_draw_msg_page|1737,13,,,,,,0x1026f04,177
+2479,177,text,OPTIMUS BATTLE!,13,84,6,1,2,0,0x215f8,177
+2480,177,helper,text_draw_msg_page|1738,13,,,,,,0x1026f28,177
+2481,177,text,SHOOT OPTIMUS,13,84,31,1,2,0,0x215f8,177
+2482,177,helper,text_printf_msg|1282,14,,,,,,0x102f2e8,177
+2483,177,text,00,14,38,36,0,4,8449932,0x216c8,177
+2484,177,helper,text_printf_msg|1282,14,,,,,,0x102f368,177
+2485,177,text,00,14,38,5,0,4,0,0x216c8,177
+2486,177,helper,text_printf_msg|1745,14,,,,,,0x102f5a4,177
+2487,177,text,0-WAY,14,39,38,1,4,0,0x216c8,177
+2488,177,helper,text_printf_msg|1746,14,,,,,,0x102f61c,177
+2489,177,text,COMBO,14,39,44,1,4,0,0x216c8,177
+2490,177,helper,text_printf_msg|1747,14,,,,,,0x102f6c8,177
+2491,177,text,0 COMBOS,14,39,44,1,4,0,0x216c8,177
+2492,178,helper,text_draw_msg_page|1737,15,,,,,,0x1026f04,178
+2493,178,text,OPTIMUS BATTLE!,15,84,6,1,2,0,0x215f8,178
+2494,178,helper,text_draw_msg_page|1738,15,,,,,,0x1026f28,178
+2495,178,text,SHOOT OPTIMUS,15,84,31,1,2,0,0x215f8,178
+2496,178,helper,text_printf_msg|1282,16,,,,,,0x102f2e8,178
+2497,178,text,00,16,38,36,0,4,8449932,0x216c8,178
+2498,178,helper,text_printf_msg|1282,16,,,,,,0x102f368,178
+2499,178,text,00,16,38,5,0,4,0,0x216c8,178
+2500,178,helper,text_printf_msg|1745,16,,,,,,0x102f5a4,178
+2501,178,text,0-WAY,16,39,38,1,4,0,0x216c8,178
+2502,178,helper,text_printf_msg|1746,16,,,,,,0x102f61c,178
+2503,178,text,COMBO,16,39,44,1,4,0,0x216c8,178
+2504,178,helper,text_printf_msg|1747,16,,,,,,0x102f6c8,178
+2505,178,text,0 COMBOS,16,39,44,1,4,0,0x216c8,178
+2506,179,helper,text_draw_msg_page|1737,17,,,,,,0x1026f04,179
+2507,179,text,OPTIMUS BATTLE!,17,84,6,1,2,0,0x215f8,179
+2508,179,helper,text_draw_msg_page|1738,17,,,,,,0x1026f28,179
+2509,179,text,SHOOT OPTIMUS,17,84,31,1,2,0,0x215f8,179
+2510,179,helper,text_printf_msg|1282,0,,,,,,0x102f2e8,179
+2511,179,text,00,0,38,36,0,4,8449932,0x216c8,179
+2512,179,helper,text_printf_msg|1282,0,,,,,,0x102f368,179
+2513,179,text,00,0,38,5,0,4,0,0x216c8,179
+2514,179,helper,text_printf_msg|1745,0,,,,,,0x102f5a4,179
+2515,179,text,0-WAY,0,39,38,1,4,0,0x216c8,179
+2516,179,helper,text_printf_msg|1746,0,,,,,,0x102f61c,179
+2517,179,text,COMBO,0,39,44,1,4,0,0x216c8,179
+2518,179,helper,text_printf_msg|1747,0,,,,,,0x102f6c8,179
+2519,179,text,0 COMBOS,0,39,44,1,4,0,0x216c8,179
+2520,180,helper,text_draw_msg_page|1737,1,,,,,,0x1026f04,180
+2521,180,text,OPTIMUS BATTLE!,1,84,6,1,2,0,0x215f8,180
+2522,180,helper,text_draw_msg_page|1738,1,,,,,,0x1026f28,180
+2523,180,text,SHOOT OPTIMUS,1,84,31,1,2,0,0x215f8,180
+2524,180,helper,text_printf_msg|1282,2,,,,,,0x102f2e8,180
+2525,180,text,00,2,38,36,0,4,8449932,0x216c8,180
+2526,180,helper,text_printf_msg|1282,2,,,,,,0x102f368,180
+2527,180,text,00,2,38,5,0,4,0,0x216c8,180
+2528,180,helper,text_printf_msg|1745,2,,,,,,0x102f5a4,180
+2529,180,text,0-WAY,2,39,38,1,4,0,0x216c8,180
+2530,180,helper,text_printf_msg|1746,2,,,,,,0x102f61c,180
+2531,180,text,COMBO,2,39,44,1,4,0,0x216c8,180
+2532,180,helper,text_printf_msg|1747,2,,,,,,0x102f6c8,180
+2533,180,text,0 COMBOS,2,39,44,1,4,0,0x216c8,180
+2534,181,helper,text_draw_msg_page|1737,3,,,,,,0x1026f04,181
+2535,181,text,OPTIMUS BATTLE!,3,84,6,1,2,0,0x215f8,181
+2536,181,helper,text_draw_msg_page|1738,3,,,,,,0x1026f28,181
+2537,181,text,SHOOT OPTIMUS,3,84,31,1,2,0,0x215f8,181
+2538,181,helper,text_printf_msg|1282,4,,,,,,0x102f2e8,181
+2539,181,text,00,4,38,36,0,4,8449932,0x216c8,181
+2540,181,helper,text_printf_msg|1282,4,,,,,,0x102f368,181
+2541,181,text,00,4,38,5,0,4,0,0x216c8,181
+2542,181,helper,text_printf_msg|1745,4,,,,,,0x102f5a4,181
+2543,181,text,0-WAY,4,39,38,1,4,0,0x216c8,181
+2544,181,helper,text_printf_msg|1746,4,,,,,,0x102f61c,181
+2545,181,text,COMBO,4,39,44,1,4,0,0x216c8,181
+2546,181,helper,text_printf_msg|1747,4,,,,,,0x102f6c8,181
+2547,181,text,0 COMBOS,4,39,44,1,4,0,0x216c8,181
+2548,182,helper,text_draw_msg_page|1737,5,,,,,,0x1026f04,182
+2549,182,text,OPTIMUS BATTLE!,5,84,6,1,2,0,0x215f8,182
+2550,182,helper,text_draw_msg_page|1738,5,,,,,,0x1026f28,182
+2551,182,text,SHOOT OPTIMUS,5,84,31,1,2,0,0x215f8,182
+2552,182,helper,text_printf_msg|1282,6,,,,,,0x102f2e8,182
+2553,182,text,00,6,38,36,0,4,8449932,0x216c8,182
+2554,182,helper,text_printf_msg|1282,6,,,,,,0x102f368,182
+2555,182,text,00,6,38,5,0,4,0,0x216c8,182
+2556,182,helper,text_printf_msg|1745,6,,,,,,0x102f5a4,182
+2557,182,text,0-WAY,6,39,38,1,4,0,0x216c8,182
+2558,182,helper,text_printf_msg|1746,6,,,,,,0x102f61c,182
+2559,182,text,COMBO,6,39,44,1,4,0,0x216c8,182
+2560,182,helper,text_printf_msg|1747,6,,,,,,0x102f6c8,182
+2561,182,text,0 COMBOS,6,39,44,1,4,0,0x216c8,182
+2562,183,helper,text_draw_msg_page|1737,7,,,,,,0x1026f04,183
+2563,183,text,OPTIMUS BATTLE!,7,84,6,1,2,0,0x215f8,183
+2564,183,helper,text_draw_msg_page|1738,7,,,,,,0x1026f28,183
+2565,183,text,SHOOT OPTIMUS,7,84,31,1,2,0,0x215f8,183
+2566,183,helper,text_printf_msg|1282,8,,,,,,0x102f2e8,183
+2567,183,text,00,8,38,36,0,4,8449932,0x216c8,183
+2568,183,helper,text_printf_msg|1282,8,,,,,,0x102f368,183
+2569,183,text,00,8,38,5,0,4,0,0x216c8,183
+2570,183,helper,text_printf_msg|1745,8,,,,,,0x102f5a4,183
+2571,183,text,0-WAY,8,39,38,1,4,0,0x216c8,183
+2572,183,helper,text_printf_msg|1746,8,,,,,,0x102f61c,183
+2573,183,text,COMBO,8,39,44,1,4,0,0x216c8,183
+2574,183,helper,text_printf_msg|1747,8,,,,,,0x102f6c8,183
+2575,183,text,0 COMBOS,8,39,44,1,4,0,0x216c8,183
+2576,184,helper,text_draw_msg_page|1737,9,,,,,,0x1026f04,184
+2577,184,text,OPTIMUS BATTLE!,9,84,6,1,2,0,0x215f8,184
+2578,184,helper,text_draw_msg_page|1738,9,,,,,,0x1026f28,184
+2579,184,text,SHOOT OPTIMUS,9,84,31,1,2,0,0x215f8,184
+2580,184,helper,text_printf_msg|1282,10,,,,,,0x102f2e8,184
+2581,184,text,00,10,38,36,0,4,8449932,0x216c8,184
+2582,184,helper,text_printf_msg|1282,10,,,,,,0x102f368,184
+2583,184,text,00,10,38,5,0,4,0,0x216c8,184
+2584,184,helper,text_printf_msg|1745,10,,,,,,0x102f5a4,184
+2585,184,text,0-WAY,10,39,38,1,4,0,0x216c8,184
+2586,184,helper,text_printf_msg|1746,10,,,,,,0x102f61c,184
+2587,184,text,COMBO,10,39,44,1,4,0,0x216c8,184
+2588,184,helper,text_printf_msg|1747,10,,,,,,0x102f6c8,184
+2589,184,text,0 COMBOS,10,39,44,1,4,0,0x216c8,184
+2590,185,helper,text_draw_msg_page|1737,11,,,,,,0x1026f04,185
+2591,185,text,OPTIMUS BATTLE!,11,84,6,1,2,0,0x215f8,185
+2592,185,helper,text_draw_msg_page|1738,11,,,,,,0x1026f28,185
+2593,185,text,SHOOT OPTIMUS,11,84,31,1,2,0,0x215f8,185
+2594,185,helper,text_printf_msg|1282,12,,,,,,0x102f2e8,185
+2595,185,text,00,12,38,36,0,4,8449932,0x216c8,185
+2596,185,helper,text_printf_msg|1282,12,,,,,,0x102f368,185
+2597,185,text,00,12,38,5,0,4,0,0x216c8,185
+2598,185,helper,text_printf_msg|1745,12,,,,,,0x102f5a4,185
+2599,185,text,0-WAY,12,39,38,1,4,0,0x216c8,185
+2600,185,helper,text_printf_msg|1746,12,,,,,,0x102f61c,185
+2601,185,text,COMBO,12,39,44,1,4,0,0x216c8,185
+2602,185,helper,text_printf_msg|1747,12,,,,,,0x102f6c8,185
+2603,185,text,0 COMBOS,12,39,44,1,4,0,0x216c8,185
+2604,186,helper,text_draw_msg_page|1737,13,,,,,,0x1026f04,186
+2605,186,text,OPTIMUS BATTLE!,13,84,6,1,2,0,0x215f8,186
+2606,186,helper,text_draw_msg_page|1738,13,,,,,,0x1026f28,186
+2607,186,text,SHOOT OPTIMUS,13,84,31,1,2,0,0x215f8,186
+2608,186,helper,text_printf_msg|1282,14,,,,,,0x102f2e8,186
+2609,186,text,00,14,38,36,0,4,8449932,0x216c8,186
+2610,186,helper,text_printf_msg|1282,14,,,,,,0x102f368,186
+2611,186,text,00,14,38,5,0,4,0,0x216c8,186
+2612,186,helper,text_printf_msg|1745,14,,,,,,0x102f5a4,186
+2613,186,text,0-WAY,14,39,38,1,4,0,0x216c8,186
+2614,186,helper,text_printf_msg|1746,14,,,,,,0x102f61c,186
+2615,186,text,COMBO,14,39,44,1,4,0,0x216c8,186
+2616,186,helper,text_printf_msg|1747,14,,,,,,0x102f6c8,186
+2617,186,text,0 COMBOS,14,39,44,1,4,0,0x216c8,186
+2618,187,helper,text_draw_msg_page|1737,15,,,,,,0x1026f04,187
+2619,187,text,OPTIMUS BATTLE!,15,84,6,1,2,0,0x215f8,187
+2620,187,helper,text_draw_msg_page|1738,15,,,,,,0x1026f28,187
+2621,187,text,SHOOT OPTIMUS,15,84,31,1,2,0,0x215f8,187
+2622,187,helper,text_printf_msg|1282,16,,,,,,0x102f2e8,187
+2623,187,text,00,16,38,36,0,4,8449932,0x216c8,187
+2624,187,helper,text_printf_msg|1282,16,,,,,,0x102f368,187
+2625,187,text,00,16,38,5,0,4,0,0x216c8,187
+2626,187,helper,text_printf_msg|1745,16,,,,,,0x102f5a4,187
+2627,187,text,0-WAY,16,39,38,1,4,0,0x216c8,187
+2628,187,helper,text_printf_msg|1746,16,,,,,,0x102f61c,187
+2629,187,text,COMBO,16,39,44,1,4,0,0x216c8,187
+2630,187,helper,text_printf_msg|1747,16,,,,,,0x102f6c8,187
+2631,187,text,0 COMBOS,16,39,44,1,4,0,0x216c8,187
+2632,188,helper,text_draw_msg_page|1737,17,,,,,,0x1026f04,188
+2633,188,text,OPTIMUS BATTLE!,17,84,6,1,2,0,0x215f8,188
+2634,188,helper,text_draw_msg_page|1738,17,,,,,,0x1026f28,188
+2635,188,text,SHOOT OPTIMUS,17,84,31,1,2,0,0x215f8,188
+2636,188,helper,text_printf_msg|1282,0,,,,,,0x102f2e8,188
+2637,188,text,00,0,38,36,0,4,8449932,0x216c8,188
+2638,188,helper,text_printf_msg|1282,0,,,,,,0x102f368,188
+2639,188,text,00,0,38,5,0,4,0,0x216c8,188
+2640,188,helper,text_printf_msg|1745,0,,,,,,0x102f5a4,188
+2641,188,text,0-WAY,0,39,38,1,4,0,0x216c8,188
+2642,188,helper,text_printf_msg|1746,0,,,,,,0x102f61c,188
+2643,188,text,COMBO,0,39,44,1,4,0,0x216c8,188
+2644,188,helper,text_printf_msg|1747,0,,,,,,0x102f6c8,188
+2645,188,text,0 COMBOS,0,39,44,1,4,0,0x216c8,188
+2646,189,helper,text_draw_msg_page|1737,1,,,,,,0x1026f04,189
+2647,189,text,OPTIMUS BATTLE!,1,84,6,1,2,0,0x215f8,189
+2648,189,helper,text_draw_msg_page|1738,1,,,,,,0x1026f28,189
+2649,189,text,SHOOT OPTIMUS,1,84,31,1,2,0,0x215f8,189
+2650,189,helper,text_printf_msg|1282,2,,,,,,0x102f2e8,189
+2651,189,text,00,2,38,36,0,4,8449932,0x216c8,189
+2652,189,helper,text_printf_msg|1282,2,,,,,,0x102f368,189
+2653,189,text,00,2,38,5,0,4,0,0x216c8,189
+2654,189,helper,text_printf_msg|1745,2,,,,,,0x102f5a4,189
+2655,189,text,0-WAY,2,39,38,1,4,0,0x216c8,189
+2656,189,helper,text_printf_msg|1746,2,,,,,,0x102f61c,189
+2657,189,text,COMBO,2,39,44,1,4,0,0x216c8,189
+2658,189,helper,text_printf_msg|1747,2,,,,,,0x102f6c8,189
+2659,189,text,0 COMBOS,2,39,44,1,4,0,0x216c8,189
+2660,190,helper,text_draw_msg_page|1737,3,,,,,,0x1026f04,190
+2661,190,text,OPTIMUS BATTLE!,3,84,6,1,2,0,0x215f8,190
+2662,190,helper,text_draw_msg_page|1738,3,,,,,,0x1026f28,190
+2663,190,text,SHOOT OPTIMUS,3,84,31,1,2,0,0x215f8,190
+2664,190,helper,text_printf_msg|1282,4,,,,,,0x102f2e8,190
+2665,190,text,00,4,38,36,0,4,8449932,0x216c8,190
+2666,190,helper,text_printf_msg|1282,4,,,,,,0x102f368,190
+2667,190,text,00,4,38,5,0,4,0,0x216c8,190
+2668,190,helper,text_printf_msg|1745,4,,,,,,0x102f5a4,190
+2669,190,text,0-WAY,4,39,38,1,4,0,0x216c8,190
+2670,190,helper,text_printf_msg|1746,4,,,,,,0x102f61c,190
+2671,190,text,COMBO,4,39,44,1,4,0,0x216c8,190
+2672,190,helper,text_printf_msg|1747,4,,,,,,0x102f6c8,190
+2673,190,text,0 COMBOS,4,39,44,1,4,0,0x216c8,190
+2674,191,helper,text_draw_msg_page|1737,5,,,,,,0x1026f04,191
+2675,191,text,OPTIMUS BATTLE!,5,84,6,1,2,0,0x215f8,191
+2676,191,helper,text_draw_msg_page|1738,5,,,,,,0x1026f28,191
+2677,191,text,SHOOT OPTIMUS,5,84,31,1,2,0,0x215f8,191
+2678,191,helper,text_printf_msg|1282,6,,,,,,0x102f2e8,191
+2679,191,text,00,6,38,36,0,4,8449932,0x216c8,191
+2680,191,helper,text_printf_msg|1282,6,,,,,,0x102f368,191
+2681,191,text,00,6,38,5,0,4,0,0x216c8,191
+2682,191,helper,text_printf_msg|1745,6,,,,,,0x102f5a4,191
+2683,191,text,0-WAY,6,39,38,1,4,0,0x216c8,191
+2684,191,helper,text_printf_msg|1746,6,,,,,,0x102f61c,191
+2685,191,text,COMBO,6,39,44,1,4,0,0x216c8,191
+2686,191,helper,text_printf_msg|1747,6,,,,,,0x102f6c8,191
+2687,191,text,0 COMBOS,6,39,44,1,4,0,0x216c8,191
+2688,192,helper,text_draw_msg_page|1737,7,,,,,,0x1026f04,192
+2689,192,text,OPTIMUS BATTLE!,7,84,6,1,2,0,0x215f8,192
+2690,192,helper,text_draw_msg_page|1738,7,,,,,,0x1026f28,192
+2691,192,text,SHOOT OPTIMUS,7,84,31,1,2,0,0x215f8,192
+2692,192,helper,text_printf_msg|1282,8,,,,,,0x102f2e8,192
+2693,192,text,00,8,38,36,0,4,8449932,0x216c8,192
+2694,192,helper,text_printf_msg|1282,8,,,,,,0x102f368,192
+2695,192,text,00,8,38,5,0,4,0,0x216c8,192
+2696,192,helper,text_printf_msg|1745,8,,,,,,0x102f5a4,192
+2697,192,text,0-WAY,8,39,38,1,4,0,0x216c8,192
+2698,192,helper,text_printf_msg|1746,8,,,,,,0x102f61c,192
+2699,192,text,COMBO,8,39,44,1,4,0,0x216c8,192
+2700,192,helper,text_printf_msg|1747,8,,,,,,0x102f6c8,192
+2701,192,text,0 COMBOS,8,39,44,1,4,0,0x216c8,192
+2702,193,helper,text_draw_msg_page|1737,9,,,,,,0x1026f04,193
+2703,193,text,OPTIMUS BATTLE!,9,84,6,1,2,0,0x215f8,193
+2704,193,helper,text_draw_msg_page|1738,9,,,,,,0x1026f28,193
+2705,193,text,SHOOT OPTIMUS,9,84,31,1,2,0,0x215f8,193
+2706,193,helper,text_printf_msg|1282,10,,,,,,0x102f2e8,193
+2707,193,text,00,10,38,36,0,4,8449932,0x216c8,193
+2708,193,helper,text_printf_msg|1282,10,,,,,,0x102f368,193
+2709,193,text,00,10,38,5,0,4,0,0x216c8,193
+2710,193,helper,text_printf_msg|1745,10,,,,,,0x102f5a4,193
+2711,193,text,0-WAY,10,39,38,1,4,0,0x216c8,193
+2712,193,helper,text_printf_msg|1746,10,,,,,,0x102f61c,193
+2713,193,text,COMBO,10,39,44,1,4,0,0x216c8,193
+2714,193,helper,text_printf_msg|1747,10,,,,,,0x102f6c8,193
+2715,193,text,0 COMBOS,10,39,44,1,4,0,0x216c8,193
+2716,194,helper,text_draw_msg_page|1737,11,,,,,,0x1026f04,194
+2717,194,text,OPTIMUS BATTLE!,11,84,6,1,2,0,0x215f8,194
+2718,194,helper,text_draw_msg_page|1738,11,,,,,,0x1026f28,194
+2719,194,text,SHOOT OPTIMUS,11,84,31,1,2,0,0x215f8,194
+2720,194,helper,text_printf_msg|1282,12,,,,,,0x102f2e8,194
+2721,194,text,00,12,38,36,0,4,8449932,0x216c8,194
+2722,194,helper,text_printf_msg|1282,12,,,,,,0x102f368,194
+2723,194,text,00,12,38,5,0,4,0,0x216c8,194
+2724,194,helper,text_printf_msg|1745,12,,,,,,0x102f5a4,194
+2725,194,text,0-WAY,12,39,38,1,4,0,0x216c8,194
+2726,194,helper,text_printf_msg|1746,12,,,,,,0x102f61c,194
+2727,194,text,COMBO,12,39,44,1,4,0,0x216c8,194
+2728,194,helper,text_printf_msg|1747,12,,,,,,0x102f6c8,194
+2729,194,text,0 COMBOS,12,39,44,1,4,0,0x216c8,194
+2730,195,helper,text_draw_msg_page|1737,13,,,,,,0x1026f04,195
+2731,195,text,OPTIMUS BATTLE!,13,84,6,1,2,0,0x215f8,195
+2732,195,helper,text_draw_msg_page|1738,13,,,,,,0x1026f28,195
+2733,195,text,SHOOT OPTIMUS,13,84,31,1,2,0,0x215f8,195
+2734,195,helper,text_printf_msg|1282,14,,,,,,0x102f2e8,195
+2735,195,text,00,14,38,36,0,4,8449932,0x216c8,195
+2736,195,helper,text_printf_msg|1282,14,,,,,,0x102f368,195
+2737,195,text,00,14,38,5,0,4,0,0x216c8,195
+2738,195,helper,text_printf_msg|1745,14,,,,,,0x102f5a4,195
+2739,195,text,0-WAY,14,39,38,1,4,0,0x216c8,195
+2740,195,helper,text_printf_msg|1746,14,,,,,,0x102f61c,195
+2741,195,text,COMBO,14,39,44,1,4,0,0x216c8,195
+2742,195,helper,text_printf_msg|1747,14,,,,,,0x102f6c8,195
+2743,195,text,0 COMBOS,14,39,44,1,4,0,0x216c8,195
+2744,196,helper,text_draw_msg_page|1737,15,,,,,,0x1026f04,196
+2745,196,text,OPTIMUS BATTLE!,15,84,6,1,2,0,0x215f8,196
+2746,196,helper,text_draw_msg_page|1738,15,,,,,,0x1026f28,196
+2747,196,text,SHOOT OPTIMUS,15,84,31,1,2,0,0x215f8,196
+2748,196,helper,text_printf_msg|1282,16,,,,,,0x102f2e8,196
+2749,196,text,00,16,38,36,0,4,8449932,0x216c8,196
+2750,196,helper,text_printf_msg|1282,16,,,,,,0x102f368,196
+2751,196,text,00,16,38,5,0,4,0,0x216c8,196
+2752,196,helper,text_printf_msg|1745,16,,,,,,0x102f5a4,196
+2753,196,text,0-WAY,16,39,38,1,4,0,0x216c8,196
+2754,196,helper,text_printf_msg|1746,16,,,,,,0x102f61c,196
+2755,196,text,COMBO,16,39,44,1,4,0,0x216c8,196
+2756,196,helper,text_printf_msg|1747,16,,,,,,0x102f6c8,196
+2757,196,text,0 COMBOS,16,39,44,1,4,0,0x216c8,196
+2758,197,helper,text_draw_msg_page|1737,17,,,,,,0x1026f04,197
+2759,197,text,OPTIMUS BATTLE!,17,84,6,1,2,0,0x215f8,197
+2760,197,helper,text_draw_msg_page|1738,17,,,,,,0x1026f28,197
+2761,197,text,SHOOT OPTIMUS,17,84,31,1,2,0,0x215f8,197
+2762,197,helper,text_printf_msg|1282,0,,,,,,0x102f2e8,197
+2763,197,text,00,0,38,36,0,4,8449932,0x216c8,197
+2764,197,helper,text_printf_msg|1282,0,,,,,,0x102f368,197
+2765,197,text,00,0,38,5,0,4,0,0x216c8,197
+2766,197,helper,text_printf_msg|1745,0,,,,,,0x102f5a4,197
+2767,197,text,0-WAY,0,39,38,1,4,0,0x216c8,197
+2768,197,helper,text_printf_msg|1746,0,,,,,,0x102f61c,197
+2769,197,text,COMBO,0,39,44,1,4,0,0x216c8,197
+2770,197,helper,text_printf_msg|1747,0,,,,,,0x102f6c8,197
+2771,197,text,0 COMBOS,0,39,44,1,4,0,0x216c8,197
+2772,198,helper,text_draw_msg_page|1737,1,,,,,,0x1026f04,198
+2773,198,text,OPTIMUS BATTLE!,1,84,6,1,2,0,0x215f8,198
+2774,198,helper,text_draw_msg_page|1738,1,,,,,,0x1026f28,198
+2775,198,text,SHOOT OPTIMUS,1,84,31,1,2,0,0x215f8,198
+2776,198,helper,text_printf_msg|1282,2,,,,,,0x102f2e8,198
+2777,198,text,00,2,38,36,0,4,8449932,0x216c8,198
+2778,198,helper,text_printf_msg|1282,2,,,,,,0x102f368,198
+2779,198,text,00,2,38,5,0,4,0,0x216c8,198
+2780,198,helper,text_printf_msg|1745,2,,,,,,0x102f5a4,198
+2781,198,text,0-WAY,2,39,38,1,4,0,0x216c8,198
+2782,198,helper,text_printf_msg|1746,2,,,,,,0x102f61c,198
+2783,198,text,COMBO,2,39,44,1,4,0,0x216c8,198
+2784,198,helper,text_printf_msg|1747,2,,,,,,0x102f6c8,198
+2785,198,text,0 COMBOS,2,39,44,1,4,0,0x216c8,198
+2786,199,helper,text_draw_msg_page|1737,3,,,,,,0x1026f04,199
+2787,199,text,OPTIMUS BATTLE!,3,84,6,1,2,0,0x215f8,199
+2788,199,helper,text_draw_msg_page|1738,3,,,,,,0x1026f28,199
+2789,199,text,SHOOT OPTIMUS,3,84,31,1,2,0,0x215f8,199
+2790,199,helper,text_printf_msg|1282,4,,,,,,0x102f2e8,199
+2791,199,text,00,4,38,36,0,4,8449932,0x216c8,199
+2792,199,helper,text_printf_msg|1282,4,,,,,,0x102f368,199
+2793,199,text,00,4,38,5,0,4,0,0x216c8,199
+2794,199,helper,text_printf_msg|1745,4,,,,,,0x102f5a4,199
+2795,199,text,0-WAY,4,39,38,1,4,0,0x216c8,199
+2796,199,helper,text_printf_msg|1746,4,,,,,,0x102f61c,199
+2797,199,text,COMBO,4,39,44,1,4,0,0x216c8,199
+2798,199,helper,text_printf_msg|1747,4,,,,,,0x102f6c8,199
+2799,199,text,0 COMBOS,4,39,44,1,4,0,0x216c8,199
+2800,200,helper,text_draw_msg_page|1737,5,,,,,,0x1026f04,200
+2801,200,text,OPTIMUS BATTLE!,5,84,6,1,2,0,0x215f8,200
+2802,200,helper,text_draw_msg_page|1738,5,,,,,,0x1026f28,200
+2803,200,text,SHOOT OPTIMUS,5,84,31,1,2,0,0x215f8,200
+2804,200,helper,text_printf_msg|1282,6,,,,,,0x102f2e8,200
+2805,200,text,00,6,38,36,0,4,8449932,0x216c8,200
+2806,200,helper,text_printf_msg|1282,6,,,,,,0x102f368,200
+2807,200,text,00,6,38,5,0,4,0,0x216c8,200
+2808,200,helper,text_printf_msg|1745,6,,,,,,0x102f5a4,200
+2809,200,text,0-WAY,6,39,38,1,4,0,0x216c8,200
+2810,200,helper,text_printf_msg|1746,6,,,,,,0x102f61c,200
+2811,200,text,COMBO,6,39,44,1,4,0,0x216c8,200
+2812,200,helper,text_printf_msg|1747,6,,,,,,0x102f6c8,200
+2813,200,text,0 COMBOS,6,39,44,1,4,0,0x216c8,200
+2814,201,helper,text_draw_msg_page|1737,7,,,,,,0x1026f04,201
+2815,201,text,OPTIMUS BATTLE!,7,84,6,1,2,0,0x215f8,201
+2816,201,helper,text_draw_msg_page|1738,7,,,,,,0x1026f28,201
+2817,201,text,SHOOT OPTIMUS,7,84,31,1,2,0,0x215f8,201
+2818,201,helper,text_printf_msg|1282,8,,,,,,0x102f2e8,201
+2819,201,text,00,8,38,36,0,4,8449932,0x216c8,201
+2820,201,helper,text_printf_msg|1282,8,,,,,,0x102f368,201
+2821,201,text,00,8,38,5,0,4,0,0x216c8,201
+2822,201,helper,text_printf_msg|1745,8,,,,,,0x102f5a4,201
+2823,201,text,0-WAY,8,39,38,1,4,0,0x216c8,201
+2824,201,helper,text_printf_msg|1746,8,,,,,,0x102f61c,201
+2825,201,text,COMBO,8,39,44,1,4,0,0x216c8,201
+2826,201,helper,text_printf_msg|1747,8,,,,,,0x102f6c8,201
+2827,201,text,0 COMBOS,8,39,44,1,4,0,0x216c8,201
+2828,202,helper,text_draw_msg_page|1737,9,,,,,,0x1026f04,202
+2829,202,text,OPTIMUS BATTLE!,9,84,6,1,2,0,0x215f8,202
+2830,202,helper,text_draw_msg_page|1738,9,,,,,,0x1026f28,202
+2831,202,text,SHOOT OPTIMUS,9,84,31,1,2,0,0x215f8,202
+2832,202,helper,text_printf_msg|1282,10,,,,,,0x102f2e8,202
+2833,202,text,00,10,38,36,0,4,8449932,0x216c8,202
+2834,202,helper,text_printf_msg|1282,10,,,,,,0x102f368,202
+2835,202,text,00,10,38,5,0,4,0,0x216c8,202
+2836,202,helper,text_printf_msg|1745,10,,,,,,0x102f5a4,202
+2837,202,text,0-WAY,10,39,38,1,4,0,0x216c8,202
+2838,202,helper,text_printf_msg|1746,10,,,,,,0x102f61c,202
+2839,202,text,COMBO,10,39,44,1,4,0,0x216c8,202
+2840,202,helper,text_printf_msg|1747,10,,,,,,0x102f6c8,202
+2841,202,text,0 COMBOS,10,39,44,1,4,0,0x216c8,202
+2842,203,helper,text_draw_msg_page|1737,11,,,,,,0x1026f04,203
+2843,203,text,OPTIMUS BATTLE!,11,84,6,1,2,0,0x215f8,203
+2844,203,helper,text_draw_msg_page|1738,11,,,,,,0x1026f28,203
+2845,203,text,SHOOT OPTIMUS,11,84,31,1,2,0,0x215f8,203
+2846,203,helper,text_printf_msg|1282,12,,,,,,0x102f2e8,203
+2847,203,text,00,12,38,36,0,4,8449932,0x216c8,203
+2848,203,helper,text_printf_msg|1282,12,,,,,,0x102f368,203
+2849,203,text,00,12,38,5,0,4,0,0x216c8,203
+2850,203,helper,text_printf_msg|1745,12,,,,,,0x102f5a4,203
+2851,203,text,0-WAY,12,39,38,1,4,0,0x216c8,203
+2852,203,helper,text_printf_msg|1746,12,,,,,,0x102f61c,203
+2853,203,text,COMBO,12,39,44,1,4,0,0x216c8,203
+2854,203,helper,text_printf_msg|1747,12,,,,,,0x102f6c8,203
+2855,203,text,0 COMBOS,12,39,44,1,4,0,0x216c8,203
+2856,204,helper,text_draw_msg_page|1737,13,,,,,,0x1026f04,204
+2857,204,text,OPTIMUS BATTLE!,13,84,6,1,2,0,0x215f8,204
+2858,204,helper,text_draw_msg_page|1738,13,,,,,,0x1026f28,204
+2859,204,text,SHOOT OPTIMUS,13,84,31,1,2,0,0x215f8,204
+2860,204,helper,text_printf_msg|1282,14,,,,,,0x102f2e8,204
+2861,204,text,00,14,38,36,0,4,8449932,0x216c8,204
+2862,204,helper,text_printf_msg|1282,14,,,,,,0x102f368,204
+2863,204,text,00,14,38,5,0,4,0,0x216c8,204
+2864,204,helper,text_printf_msg|1745,14,,,,,,0x102f5a4,204
+2865,204,text,0-WAY,14,39,38,1,4,0,0x216c8,204
+2866,204,helper,text_printf_msg|1746,14,,,,,,0x102f61c,204
+2867,204,text,COMBO,14,39,44,1,4,0,0x216c8,204
+2868,204,helper,text_printf_msg|1747,14,,,,,,0x102f6c8,204
+2869,204,text,0 COMBOS,14,39,44,1,4,0,0x216c8,204
+2870,205,helper,text_draw_msg_page|1737,15,,,,,,0x1026f04,205
+2871,205,text,OPTIMUS BATTLE!,15,84,6,1,2,0,0x215f8,205
+2872,205,helper,text_draw_msg_page|1738,15,,,,,,0x1026f28,205
+2873,205,text,SHOOT OPTIMUS,15,84,31,1,2,0,0x215f8,205
+2874,205,helper,text_printf_msg|1282,16,,,,,,0x102f2e8,205
+2875,205,text,00,16,38,36,0,4,8449932,0x216c8,205
+2876,205,helper,text_printf_msg|1282,16,,,,,,0x102f368,205
+2877,205,text,00,16,38,5,0,4,0,0x216c8,205
+2878,205,helper,text_printf_msg|1745,16,,,,,,0x102f5a4,205
+2879,205,text,0-WAY,16,39,38,1,4,0,0x216c8,205
+2880,205,helper,text_printf_msg|1746,16,,,,,,0x102f61c,205
+2881,205,text,COMBO,16,39,44,1,4,0,0x216c8,205
+2882,205,helper,text_printf_msg|1747,16,,,,,,0x102f6c8,205
+2883,205,text,0 COMBOS,16,39,44,1,4,0,0x216c8,205
+2884,206,helper,text_draw_msg_page|1737,17,,,,,,0x1026f04,206
+2885,206,text,OPTIMUS BATTLE!,17,84,6,1,2,0,0x215f8,206
+2886,206,helper,text_draw_msg_page|1738,17,,,,,,0x1026f28,206
+2887,206,text,SHOOT OPTIMUS,17,84,31,1,2,0,0x215f8,206
+2888,206,helper,text_printf_msg|1282,0,,,,,,0x102f2e8,206
+2889,206,text,00,0,38,36,0,4,8449932,0x216c8,206
+2890,206,helper,text_printf_msg|1282,0,,,,,,0x102f368,206
+2891,206,text,00,0,38,5,0,4,0,0x216c8,206
+2892,206,helper,text_printf_msg|1745,0,,,,,,0x102f5a4,206
+2893,206,text,0-WAY,0,39,38,1,4,0,0x216c8,206
+2894,206,helper,text_printf_msg|1746,0,,,,,,0x102f61c,206
+2895,206,text,COMBO,0,39,44,1,4,0,0x216c8,206
+2896,206,helper,text_printf_msg|1747,0,,,,,,0x102f6c8,206
+2897,206,text,0 COMBOS,0,39,44,1,4,0,0x216c8,206
+2898,207,helper,text_draw_msg_page|1737,1,,,,,,0x1026f04,207
+2899,207,text,OPTIMUS BATTLE!,1,84,6,1,2,0,0x215f8,207
+2900,207,helper,text_draw_msg_page|1738,1,,,,,,0x1026f28,207
+2901,207,text,SHOOT OPTIMUS,1,84,31,1,2,0,0x215f8,207
+2902,207,helper,text_printf_msg|1282,2,,,,,,0x102f2e8,207
+2903,207,text,00,2,38,36,0,4,8449932,0x216c8,207
+2904,207,helper,text_printf_msg|1282,2,,,,,,0x102f368,207
+2905,207,text,00,2,38,5,0,4,0,0x216c8,207
+2906,207,helper,text_printf_msg|1745,2,,,,,,0x102f5a4,207
+2907,207,text,0-WAY,2,39,38,1,4,0,0x216c8,207
+2908,207,helper,text_printf_msg|1746,2,,,,,,0x102f61c,207
+2909,207,text,COMBO,2,39,44,1,4,0,0x216c8,207
+2910,207,helper,text_printf_msg|1747,2,,,,,,0x102f6c8,207
+2911,207,text,0 COMBOS,2,39,44,1,4,0,0x216c8,207
+2912,208,helper,text_draw_msg_page|1737,3,,,,,,0x1026f04,208
+2913,208,text,OPTIMUS BATTLE!,3,84,6,1,2,0,0x215f8,208
+2914,208,helper,text_draw_msg_page|1738,3,,,,,,0x1026f28,208
+2915,208,text,SHOOT OPTIMUS,3,84,31,1,2,0,0x215f8,208
+2916,208,helper,text_printf_msg|1282,4,,,,,,0x102f2e8,208
+2917,208,text,00,4,38,36,0,4,8449932,0x216c8,208
+2918,208,helper,text_printf_msg|1282,4,,,,,,0x102f368,208
+2919,208,text,00,4,38,5,0,4,0,0x216c8,208
+2920,208,helper,text_printf_msg|1745,4,,,,,,0x102f5a4,208
+2921,208,text,0-WAY,4,39,38,1,4,0,0x216c8,208
+2922,208,helper,text_printf_msg|1746,4,,,,,,0x102f61c,208
+2923,208,text,COMBO,4,39,44,1,4,0,0x216c8,208
+2924,208,helper,text_printf_msg|1747,4,,,,,,0x102f6c8,208
+2925,208,text,0 COMBOS,4,39,44,1,4,0,0x216c8,208
+2926,209,helper,text_draw_msg_page|1737,5,,,,,,0x1026f04,209
+2927,209,text,OPTIMUS BATTLE!,5,84,6,1,2,0,0x215f8,209
+2928,209,helper,text_draw_msg_page|1738,5,,,,,,0x1026f28,209
+2929,209,text,SHOOT OPTIMUS,5,84,31,1,2,0,0x215f8,209
+2930,209,helper,text_printf_msg|1282,6,,,,,,0x102f2e8,209
+2931,209,text,00,6,38,36,0,4,8449932,0x216c8,209
+2932,209,helper,text_printf_msg|1282,6,,,,,,0x102f368,209
+2933,209,text,00,6,38,5,0,4,0,0x216c8,209
+2934,209,helper,text_printf_msg|1745,6,,,,,,0x102f5a4,209
+2935,209,text,0-WAY,6,39,38,1,4,0,0x216c8,209
+2936,209,helper,text_printf_msg|1746,6,,,,,,0x102f61c,209
+2937,209,text,COMBO,6,39,44,1,4,0,0x216c8,209
+2938,209,helper,text_printf_msg|1747,6,,,,,,0x102f6c8,209
+2939,209,text,0 COMBOS,6,39,44,1,4,0,0x216c8,209
+2940,210,helper,text_draw_msg_page|1737,7,,,,,,0x1026f04,210
+2941,210,text,OPTIMUS BATTLE!,7,84,6,1,2,0,0x215f8,210
+2942,210,helper,text_draw_msg_page|1738,7,,,,,,0x1026f28,210
+2943,210,text,SHOOT OPTIMUS,7,84,31,1,2,0,0x215f8,210
+2944,210,helper,text_printf_msg|1282,8,,,,,,0x102f2e8,210
+2945,210,text,00,8,38,36,0,4,8449932,0x216c8,210
+2946,210,helper,text_printf_msg|1282,8,,,,,,0x102f368,210
+2947,210,text,00,8,38,5,0,4,0,0x216c8,210
+2948,210,helper,text_printf_msg|1745,8,,,,,,0x102f5a4,210
+2949,210,text,0-WAY,8,39,38,1,4,0,0x216c8,210
+2950,210,helper,text_printf_msg|1746,8,,,,,,0x102f61c,210
+2951,210,text,COMBO,8,39,44,1,4,0,0x216c8,210
+2952,210,helper,text_printf_msg|1747,8,,,,,,0x102f6c8,210
+2953,210,text,0 COMBOS,8,39,44,1,4,0,0x216c8,210
+2954,211,helper,text_draw_msg_page|1737,9,,,,,,0x1026f04,211
+2955,211,text,OPTIMUS BATTLE!,9,84,6,1,2,0,0x215f8,211
+2956,211,helper,text_draw_msg_page|1738,9,,,,,,0x1026f28,211
+2957,211,text,SHOOT OPTIMUS,9,84,31,1,2,0,0x215f8,211
+2958,211,helper,text_printf_msg|1282,10,,,,,,0x102f2e8,211
+2959,211,text,00,10,38,36,0,4,8449932,0x216c8,211
+2960,211,helper,text_printf_msg|1282,10,,,,,,0x102f368,211
+2961,211,text,00,10,38,5,0,4,0,0x216c8,211
+2962,211,helper,text_printf_msg|1745,10,,,,,,0x102f5a4,211
+2963,211,text,0-WAY,10,39,38,1,4,0,0x216c8,211
+2964,211,helper,text_printf_msg|1746,10,,,,,,0x102f61c,211
+2965,211,text,COMBO,10,39,44,1,4,0,0x216c8,211
+2966,211,helper,text_printf_msg|1747,10,,,,,,0x102f6c8,211
+2967,211,text,0 COMBOS,10,39,44,1,4,0,0x216c8,211
+2968,212,helper,text_draw_msg_page|1737,11,,,,,,0x1026f04,212
+2969,212,text,OPTIMUS BATTLE!,11,84,6,1,2,0,0x215f8,212
+2970,212,helper,text_draw_msg_page|1738,11,,,,,,0x1026f28,212
+2971,212,text,SHOOT OPTIMUS,11,84,31,1,2,0,0x215f8,212
+2972,212,helper,text_printf_msg|1282,12,,,,,,0x102f2e8,212
+2973,212,text,00,12,38,36,0,4,8449932,0x216c8,212
+2974,212,helper,text_printf_msg|1282,12,,,,,,0x102f368,212
+2975,212,text,00,12,38,5,0,4,0,0x216c8,212
+2976,212,helper,text_printf_msg|1745,12,,,,,,0x102f5a4,212
+2977,212,text,0-WAY,12,39,38,1,4,0,0x216c8,212
+2978,212,helper,text_printf_msg|1746,12,,,,,,0x102f61c,212
+2979,212,text,COMBO,12,39,44,1,4,0,0x216c8,212
+2980,212,helper,text_printf_msg|1747,12,,,,,,0x102f6c8,212
+2981,212,text,0 COMBOS,12,39,44,1,4,0,0x216c8,212
+2982,213,helper,text_draw_msg_page|1737,13,,,,,,0x1026f04,213
+2983,213,text,OPTIMUS BATTLE!,13,84,6,1,2,0,0x215f8,213
+2984,213,helper,text_draw_msg_page|1738,13,,,,,,0x1026f28,213
+2985,213,text,SHOOT OPTIMUS,13,84,31,1,2,0,0x215f8,213
+2986,213,helper,text_printf_msg|1282,14,,,,,,0x102f2e8,213
+2987,213,text,00,14,38,36,0,4,8449932,0x216c8,213
+2988,213,helper,text_printf_msg|1282,14,,,,,,0x102f368,213
+2989,213,text,00,14,38,5,0,4,0,0x216c8,213
+2990,213,helper,text_printf_msg|1745,14,,,,,,0x102f5a4,213
+2991,213,text,0-WAY,14,39,38,1,4,0,0x216c8,213
+2992,213,helper,text_printf_msg|1746,14,,,,,,0x102f61c,213
+2993,213,text,COMBO,14,39,44,1,4,0,0x216c8,213
+2994,213,helper,text_printf_msg|1747,14,,,,,,0x102f6c8,213
+2995,213,text,0 COMBOS,14,39,44,1,4,0,0x216c8,213
+2996,214,helper,text_draw_msg_page|1737,15,,,,,,0x1026f04,214
+2997,214,text,OPTIMUS BATTLE!,15,84,6,1,2,0,0x215f8,214
+2998,214,helper,text_draw_msg_page|1738,15,,,,,,0x1026f28,214
+2999,214,text,SHOOT OPTIMUS,15,84,31,1,2,0,0x215f8,214

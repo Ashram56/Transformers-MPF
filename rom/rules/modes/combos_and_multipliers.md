@@ -75,7 +75,7 @@ On a major shot:
    but never during Mudflap & Skids (traces/battle_mudflap.jsonl, flag 30 27.34-48.99; next window 54.60) or
    Optimus A (traces/optimus_autobot.jsonl, flag 31 34.93-81.53).
 - Window: task 0x92 counts combo_ticks down by 7 every 7 ticks (312 ticks = 5.07 s), not counting while
-  0x0103a4f0(3) reports the ball held; then task 0x93 keeps the window open **124 more ticks (2.0 s)**.
+  0x0103a4f0(3) reports the ball held; then the same task re-tags itself 0x93 and keeps the window open **125 more ticks (2.0 s)** (`task_sleep(0x7d)`, read in the Ghidra decompile of 0x01002b5c).
   Observed: countdown 312 → 0 in 5.1 s (t 30.83 → 35.94); shots 5.7 s and 6.9 s after the previous one still
   combined (t 49.37, 56.30); 8.2 s later the chain restarted at 1 (t 67.91).
 - leff 34 lights the arrows of the allowed shots and blinks faster as the window runs out (sleep =

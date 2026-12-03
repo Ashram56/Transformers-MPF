@@ -1,0 +1,91 @@
+seq,tick,kind,arg,page,x,y,p5,p6,p7,caller,flips_before
+0,0,helper,text_draw_msg_fit|806,0,,,,,,0x28144,0
+1,0,text,INSTANT INFO,0,64,20,15,2,0,0x21c78,0
+2,187,helper,text_draw_str_page|BALL 1,1,,,,,,0x27f70,1
+3,187,text,BALL 1,1,64,13,12,2,0,0x21864,1
+4,187,helper,text_draw_str_page|CREDITS 0,1,,,,,,0x27fa8,1
+5,187,text,CREDITS 0,1,64,25,12,2,0,0x21864,1
+6,374,helper,text_draw_msg_page|804,3,,,,,,0x10017b0,2
+7,374,text,TOTAL BONUS,3,64,13,12,2,0,0x215f8,2
+8,374,helper,text_printf_msg|1282,3,,,,,,0x10017dc,2
+9,374,text,00,3,64,25,12,2,0,0x216c8,2
+10,561,helper,text_draw_msg_page|1792,5,,,,,,0x1009c20,3
+11,561,text,AUTOBOT,5,64,6,4,2,0,0x215f8,3
+12,561,helper,text_draw_str_page|GRAND CHAMPION,5,,,,,,0x1009c4c,3
+13,561,text,GRAND CHAMPION,5,64,12,4,2,0,0x21864,3
+14,561,helper,text_draw_str_page|OPT,5,,,,,,0x1009c78,3
+15,561,text,OPT,5,64,21,12,2,0,0x21864,3
+16,561,helper,text_printf_msg|1282,5,,,,,,0x1009d04,3
+17,561,text,"75,000,000",5,64,28,4,2,0,0x216c8,3
+18,748,helper,text_draw_msg_page|1792,7,,,,,,0x1009c20,4
+19,748,text,AUTOBOT,7,64,6,4,2,0,0x215f8,4
+20,748,helper,text_draw_str_page|HIGH SCORE #1,7,,,,,,0x1009c4c,4
+21,748,text,HIGH SCORE #1,7,64,12,4,2,0,0x21864,4
+22,748,helper,text_draw_str_page|JAZ,7,,,,,,0x1009c78,4
+23,748,text,JAZ,7,64,21,12,2,0,0x21864,4
+24,748,helper,text_printf_msg|1282,7,,,,,,0x1009d04,4
+25,748,text,"55,000,000",7,64,28,4,2,0,0x216c8,4
+26,935,helper,text_draw_msg_page|1792,9,,,,,,0x1009c20,5
+27,935,text,AUTOBOT,9,64,6,4,2,0,0x215f8,5
+28,935,helper,text_draw_str_page|HIGH SCORE #2,9,,,,,,0x1009c4c,5
+29,935,text,HIGH SCORE #2,9,64,12,4,2,0,0x21864,5
+30,935,helper,text_draw_str_page|PWL,9,,,,,,0x1009c78,5
+31,935,text,PWL,9,64,21,12,2,0,0x21864,5
+32,935,helper,text_printf_msg|1282,9,,,,,,0x1009d04,5
+33,935,text,"40,000,000",9,64,28,4,2,0,0x216c8,5
+34,1122,helper,text_draw_msg_page|1792,11,,,,,,0x1009c20,6
+35,1122,text,AUTOBOT,11,64,6,4,2,0,0x215f8,6
+36,1122,helper,text_draw_str_page|HIGH SCORE #3,11,,,,,,0x1009c4c,6
+37,1122,text,HIGH SCORE #3,11,64,12,4,2,0,0x21864,6
+38,1122,helper,text_draw_str_page|IRN,11,,,,,,0x1009c78,6
+39,1122,text,IRN,11,64,21,12,2,0,0x21864,6
+40,1122,helper,text_printf_msg|1282,11,,,,,,0x1009d04,6
+41,1122,text,"30,000,000",11,64,28,4,2,0,0x216c8,6
+42,1309,helper,text_draw_msg_page|1792,13,,,,,,0x1009c20,7
+43,1309,text,AUTOBOT,13,64,6,4,2,0,0x215f8,7
+44,1309,helper,text_draw_str_page|HIGH SCORE #4,13,,,,,,0x1009c4c,7
+45,1309,text,HIGH SCORE #4,13,64,12,4,2,0,0x21864,7
+46,1309,helper,text_draw_str_page|BEE,13,,,,,,0x1009c78,7
+47,1309,text,BEE,13,64,21,12,2,0,0x21864,7
+48,1309,helper,text_printf_msg|1282,13,,,,,,0x1009d04,7
+49,1309,text,"25,000,000",13,64,28,4,2,0,0x216c8,7
+50,1496,helper,text_draw_msg_page|1793,15,,,,,,0x1009c20,8
+51,1496,text,DECEPTICON,15,64,6,4,2,0,0x215f8,8
+52,1496,helper,text_draw_str_page|GRAND CHAMPION,15,,,,,,0x1009c4c,8
+53,1496,text,GRAND CHAMPION,15,64,12,4,2,0,0x21864,8
+54,1496,helper,text_draw_str_page|MEG,15,,,,,,0x1009c78,8
+55,1496,text,MEG,15,64,21,12,2,0,0x21864,8
+56,1496,helper,text_printf_msg|1282,15,,,,,,0x1009d04,8
+57,1496,text,"75,000,000",15,64,28,4,2,0,0x216c8,8
+58,1683,helper,text_draw_msg_page|1793,17,,,,,,0x1009c20,9
+59,1683,text,DECEPTICON,17,64,6,4,2,0,0x215f8,9
+60,1683,helper,text_draw_str_page|HIGH SCORE #1,17,,,,,,0x1009c4c,9
+61,1683,text,HIGH SCORE #1,17,64,12,4,2,0,0x21864,9
+62,1683,helper,text_draw_str_page|STR,17,,,,,,0x1009c78,9
+63,1683,text,STR,17,64,21,12,2,0,0x21864,9
+64,1683,helper,text_printf_msg|1282,17,,,,,,0x1009d04,9
+65,1683,text,"55,000,000",17,64,28,4,2,0,0x216c8,9
+66,1870,helper,text_draw_msg_page|1793,1,,,,,,0x1009c20,10
+67,1870,text,DECEPTICON,1,64,6,4,2,0,0x215f8,10
+68,1870,helper,text_draw_str_page|HIGH SCORE #2,1,,,,,,0x1009c4c,10
+69,1870,text,HIGH SCORE #2,1,64,12,4,2,0,0x21864,10
+70,1870,helper,text_draw_str_page|SND,1,,,,,,0x1009c78,10
+71,1870,text,SND,1,64,21,12,2,0,0x21864,10
+72,1870,helper,text_printf_msg|1282,1,,,,,,0x1009d04,10
+73,1870,text,"40,000,000",1,64,28,4,2,0,0x216c8,10
+74,2057,helper,text_draw_msg_page|1793,3,,,,,,0x1009c20,11
+75,2057,text,DECEPTICON,3,64,6,4,2,0,0x215f8,11
+76,2057,helper,text_draw_str_page|HIGH SCORE #3,3,,,,,,0x1009c4c,11
+77,2057,text,HIGH SCORE #3,3,64,12,4,2,0,0x21864,11
+78,2057,helper,text_draw_str_page|SHK,3,,,,,,0x1009c78,11
+79,2057,text,SHK,3,64,21,12,2,0,0x21864,11
+80,2057,helper,text_printf_msg|1282,3,,,,,,0x1009d04,11
+81,2057,text,"30,000,000",3,64,28,4,2,0,0x216c8,11
+82,2244,helper,text_draw_msg_page|1793,5,,,,,,0x1009c20,12
+83,2244,text,DECEPTICON,5,64,6,4,2,0,0x215f8,12
+84,2244,helper,text_draw_str_page|HIGH SCORE #4,5,,,,,,0x1009c4c,12
+85,2244,text,HIGH SCORE #4,5,64,12,4,2,0,0x21864,12
+86,2244,helper,text_draw_str_page|BLK,5,,,,,,0x1009c78,12
+87,2244,text,BLK,5,64,21,12,2,0,0x21864,12
+88,2244,helper,text_printf_msg|1282,5,,,,,,0x1009d04,12
+89,2244,text,"25,000,000",5,64,28,4,2,0,0x216c8,12

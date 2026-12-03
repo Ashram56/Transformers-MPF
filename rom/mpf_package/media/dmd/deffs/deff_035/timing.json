@@ -4,267 +4,68 @@
  "flags": 2,
  "priority": 244,
  "background": false,
- "capture": "fg1",
- "forced_at_s": 54.9803,
- "ended_ms": 0.0,
- "window_ms": 301.0,
- "note": "frames are emulator DMD output (only changed frames recorded); the left 41 columns may show the status panel drawn by deff 40 (background) rather than this effect",
- "frames": [],
- "pages": [],
+ "source": "replay: the ROM code run in Unicorn (tools/replay/deff_replay.py), end returned",
+ "ended_ms": 1824,
+ "window_ms": 1824,
+ "note": "frames are the two display pages mixed as the hardware does (rule inferred); ticks are the code's sleeps, 16 ms each (inferred)",
+ "frames": [
+  {
+   "i": 0,
+   "t_ms": 0,
+   "dur_ms": 16
+  }
+ ],
+ "pages": [
+  {
+   "t_ms": 0,
+   "fg": 0,
+   "bg": 0,
+   "images": [
+    {
+     "t_ms": 0,
+     "img": 210,
+     "page": 0,
+     "x": 0,
+     "y": 0,
+     "fn": null,
+     "lr": "103e22c"
+    }
+   ],
+   "texts": [
+    {
+     "t_ms": 0,
+     "str": "YOU QUALIFIED!",
+     "font": 12,
+     "flags": 2,
+     "x": 64,
+     "y": 24,
+     "color": 0,
+     "width": -1,
+     "page": 0,
+     "call_site": "103e264",
+     "helper": "text_draw_msg_fit",
+     "msg_id": 1220,
+     "source": "YOU QUALIFIED!"
+    },
+    {
+     "t_ms": 0,
+     "str": "PLAYER 0",
+     "font": 12,
+     "flags": 2,
+     "x": 64,
+     "y": 14,
+     "color": 0,
+     "width": -1,
+     "page": 0,
+     "call_site": "103e29c",
+     "helper": "text_printf_msg_page",
+     "msg_id": 1219,
+     "source": "PLAYER %d"
+    }
+   ]
+  }
+ ],
  "sounds": [],
  "leffs": [],
- "events": [
-  {
-   "t_ms": 0.0,
-   "event": 74
-  },
-  {
-   "t_ms": 10.1,
-   "event": 32
-  },
-  {
-   "t_ms": 10.6,
-   "event": 33
-  },
-  {
-   "t_ms": 10.6,
-   "event": 10
-  },
-  {
-   "t_ms": 10.6,
-   "event": 11
-  },
-  {
-   "t_ms": 16.3,
-   "event": 74
-  },
-  {
-   "t_ms": 26.0,
-   "event": 32
-  },
-  {
-   "t_ms": 26.5,
-   "event": 33
-  },
-  {
-   "t_ms": 32.3,
-   "event": 74
-  },
-  {
-   "t_ms": 42.0,
-   "event": 32
-  },
-  {
-   "t_ms": 42.5,
-   "event": 33
-  },
-  {
-   "t_ms": 48.2,
-   "event": 74
-  },
-  {
-   "t_ms": 58.0,
-   "event": 32
-  },
-  {
-   "t_ms": 58.5,
-   "event": 33
-  },
-  {
-   "t_ms": 64.1,
-   "event": 74
-  },
-  {
-   "t_ms": 74.3,
-   "event": 32
-  },
-  {
-   "t_ms": 74.8,
-   "event": 33
-  },
-  {
-   "t_ms": 80.4,
-   "event": 74
-  },
-  {
-   "t_ms": 90.3,
-   "event": 32
-  },
-  {
-   "t_ms": 90.8,
-   "event": 33
-  },
-  {
-   "t_ms": 96.4,
-   "event": 74
-  },
-  {
-   "t_ms": 106.5,
-   "event": 32
-  },
-  {
-   "t_ms": 107.1,
-   "event": 33
-  },
-  {
-   "t_ms": 107.1,
-   "event": 10
-  },
-  {
-   "t_ms": 107.1,
-   "event": 11
-  },
-  {
-   "t_ms": 112.8,
-   "event": 74
-  },
-  {
-   "t_ms": 123.1,
-   "event": 32
-  },
-  {
-   "t_ms": 123.6,
-   "event": 33
-  },
-  {
-   "t_ms": 129.2,
-   "event": 74
-  },
-  {
-   "t_ms": 139.3,
-   "event": 32
-  },
-  {
-   "t_ms": 139.8,
-   "event": 33
-  },
-  {
-   "t_ms": 145.4,
-   "event": 74
-  },
-  {
-   "t_ms": 155.3,
-   "event": 32
-  },
-  {
-   "t_ms": 155.8,
-   "event": 33
-  },
-  {
-   "t_ms": 161.4,
-   "event": 74
-  },
-  {
-   "t_ms": 171.5,
-   "event": 32
-  },
-  {
-   "t_ms": 172.0,
-   "event": 33
-  },
-  {
-   "t_ms": 177.8,
-   "event": 74
-  },
-  {
-   "t_ms": 187.5,
-   "event": 32
-  },
-  {
-   "t_ms": 188.0,
-   "event": 33
-  },
-  {
-   "t_ms": 193.8,
-   "event": 74
-  },
-  {
-   "t_ms": 203.5,
-   "event": 32
-  },
-  {
-   "t_ms": 204.0,
-   "event": 33
-  },
-  {
-   "t_ms": 204.0,
-   "event": 10
-  },
-  {
-   "t_ms": 204.0,
-   "event": 11
-  },
-  {
-   "t_ms": 209.8,
-   "event": 74
-  },
-  {
-   "t_ms": 219.5,
-   "event": 32
-  },
-  {
-   "t_ms": 220.0,
-   "event": 33
-  },
-  {
-   "t_ms": 225.7,
-   "event": 74
-  },
-  {
-   "t_ms": 235.8,
-   "event": 32
-  },
-  {
-   "t_ms": 236.3,
-   "event": 33
-  },
-  {
-   "t_ms": 242.1,
-   "event": 74
-  },
-  {
-   "t_ms": 252.3,
-   "event": 32
-  },
-  {
-   "t_ms": 252.8,
-   "event": 33
-  },
-  {
-   "t_ms": 258.6,
-   "event": 74
-  },
-  {
-   "t_ms": 268.3,
-   "event": 32
-  },
-  {
-   "t_ms": 268.8,
-   "event": 33
-  },
-  {
-   "t_ms": 274.4,
-   "event": 74
-  },
-  {
-   "t_ms": 284.5,
-   "event": 32
-  },
-  {
-   "t_ms": 285.0,
-   "event": 33
-  },
-  {
-   "t_ms": 290.7,
-   "event": 74
-  },
-  {
-   "t_ms": 300.5,
-   "event": 32
-  },
-  {
-   "t_ms": 301.0,
-   "event": 33
-  }
- ]
+ "events": []
 }
