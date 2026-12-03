@@ -29753,9 +29753,9 @@ int font_get_spacing_by_index(uint param_1)
 }
 
 
-// ==== 000212e4 FUN_000212e4
+// ==== 000212e4 text_width_of_char
 
-void FUN_000212e4(undefined1 param_1)
+void text_width_of_char(undefined1 param_1)
 
 {
   undefined1 local_8;
@@ -29781,9 +29781,9 @@ void FUN_00021308(undefined2 param_1,undefined4 param_2)
 }
 
 
-// ==== 00021310 FUN_00021310
+// ==== 00021310 text_width_of_msg
 
-void FUN_00021310(undefined4 param_1,undefined4 param_2)
+void text_width_of_msg(undefined4 param_1,undefined4 param_2)
 
 {
   undefined4 uVar1;
@@ -29950,10 +29950,11 @@ void text_draw_msg_page(undefined2 param_1,int param_2,undefined4 param_3,undefi
 }
 
 
-// ==== 0002160c FUN_0002160c
+// ==== 0002160c text_draw_msg_to_page_ptr
 
-void FUN_0002160c(undefined2 param_1,undefined4 param_2,undefined4 param_3,undefined1 param_4,
-                 undefined4 param_5,undefined4 param_6,undefined4 param_7)
+void text_draw_msg_to_page_ptr
+               (undefined2 param_1,undefined4 param_2,undefined4 param_3,undefined1 param_4,
+               undefined4 param_5,undefined4 param_6,undefined4 param_7)
 
 {
   undefined4 uVar1;
@@ -30142,10 +30143,11 @@ void text_printf_page(char *param_1,int param_2,undefined4 param_3,undefined1 pa
 }
 
 
-// ==== 00021aec FUN_00021aec
+// ==== 00021aec text_printf_str_to_page_ptr
 
-void FUN_00021aec(undefined4 param_1,undefined4 param_2,undefined4 param_3,undefined1 param_4,
-                 undefined4 param_5,undefined4 param_6,undefined4 param_7)
+void text_printf_str_to_page_ptr
+               (undefined4 param_1,undefined4 param_2,undefined4 param_3,undefined1 param_4,
+               undefined4 param_5,undefined4 param_6,undefined4 param_7)
 
 {
   char *in_r12;

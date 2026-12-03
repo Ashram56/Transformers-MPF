@@ -3128,3 +3128,7 @@ address,name,origin_status,proposed_neutral_name
 010032f8,deff_body_three_frames_bitmaps_0x596_0x598_3_ticks_each_twin_3,code: 0x010032f8: byte-identical twin of 0x010031e4 [read in full 2026-12-03],
 01040984,service_screen_msg_0x3eb_then_value_msg_0x3ec_field_0x28,"code: 0x01040984: msg 0x3eb at y 0x0e, msg 0x3ec printf(*(param+0x28)) at y 0x15, centred x 0x40, page 0x37660 [read in full 2026-12-03]",
 01040c54,service_screen_msg_0x3ed_then_value_msg_0x3ee_field_0x2c,"code: 0x01040c54: msg 0x3ed at y 0x0e, msg 0x3ee printf(*(param+0x2c)) at y 0x15, centred x 0x40, page 0x37660 [read in full 2026-12-03]",
+000212e4,text_width_of_char,"code: 0x000212e4: builds a 2-byte string {char, 0} and returns text_width(str, font) [read in full 2026-12-03]",
+00021310,text_width_of_msg,"code: 0x00021310: text_width(msg_get(id), font) [read in full 2026-12-03]",
+0002160c,text_draw_msg_to_page_ptr,"code: 0x0002160c: text_draw_str(msg_get(id), page pointer, font, flags, x, y, palette) [read in full 2026-12-03]",
+00021aec,text_printf_str_to_page_ptr,"code: 0x00021aec: vsprintf into a 128-byte buffer then text_draw_str(buf, page pointer, font, flags, x, y, palette) [read in full 2026-12-03]",
